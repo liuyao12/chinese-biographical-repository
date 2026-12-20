@@ -30,10 +30,10 @@ class ChenQunTaiSource(unittest.TestCase):
  def test_chentai_existing_identity_and_zi(self):self.assertEqual(who('received_body','泰'),'9w8_tqh_ysn_AAA');self.assertEqual(who('received_body','玄伯'),'9w8_tqh_ysn_AAA')
  def test_sima_titles_reuse(self):self.assertEqual(who('received_body','司馬文王'),'dkn_ge4_286_AAAAI');self.assertEqual(who('received_body','司馬景王'),'dkn_ge4_286_AAAAH');self.assertEqual(who('quoted_weishi_chunqiu','司馬孚'),'dkn_ge4_286_AAAC')
  def test_wei_and_han_monarchs_distinct(self):
-  self.assertEqual(who('qun_received_body','文帝'),'tix_jqk_w1o');self.assertEqual(who('qun_received_body','明帝'),'932_46f_026');self.assertNotEqual(who('qun_received_body','漢明帝'),'932_46f_026');self.assertEqual(who('sunsheng_criticism','武帝'),'yqp_nlb_p1p_ACAA')
+  self.assertEqual(who('qun_received_body','文帝'),'dad_b77_b38_E');self.assertEqual(who('qun_received_body','明帝'),'dad_b77_b38_EA');self.assertNotEqual(who('qun_received_body','漢明帝'),'dad_b77_b38_EA');self.assertEqual(who('sunsheng_criticism','武帝'),'yqp_nlb_p1p_ACAA')
  def test_poem_wen_not_sima(self):self.assertEqual(who('qun_received_body','文王'),'y4i_pjk_4gn_A')
  def test_zhugeliang_existing_kongming(self):self.assertEqual(who('received_body','諸葛亮'),'11e_f2d_5d2')
- def test_gaogui_emperor_same_event(self):self.assertEqual(who('quoted_ganbao_jinji','高貴鄉公'),'d6b_ea7_928');self.assertEqual(who('quoted_weishi_chunqiu','帝'),'d6b_ea7_928')
+ def test_gaogui_emperor_same_event(self):self.assertEqual(who('quoted_ganbao_jinji','高貴鄉公'),'dad_b77_b38_EBA');self.assertEqual(who('quoted_weishi_chunqiu','帝'),'dad_b77_b38_EBA')
  def test_qun_tai_parent_explicit(self):self.assertTrue(any(a['subject_person_id']=='9w8_tqh_ysn_AAA' and a['predicate']=='father' and a['object_person_id']=='9w8_tqh_ysn_AA' and a['qualifiers']['source_term']=='子泰嗣' for a in A))
  def test_xun_after_note_remains_tai_son(self):
   x=who('received_body','恂');self.assertTrue(any(a['subject_person_id']==x and a['predicate']=='father' and a['object_person_id']=='9w8_tqh_ysn_AAA' for a in A));self.assertFalse(any(a['subject_person_id']==x and a['object_person_id']=='9w8_tqh_ysn_AA' for a in A))

@@ -14,7 +14,7 @@ class FanchangFamily(unittest.TestCase):
         people, _ = catalog
         father = next(p['id'] for p in people.values() if p['label'] == '始興王憺')
         daughter = next(p['id'] for p in people.values() if p['label'] == '繁昌主')
-        self.assertTrue(daughter.startswith(father + '_'))
+        self.assertEqual(daughter[:-1], father)
         _, assembled = load_assemblies(ROOT, catalog)
         self.assertEqual(assembled[daughter]['parent_person_id'], father)
         b = bundle(daughter, ROOT, catalog=catalog)

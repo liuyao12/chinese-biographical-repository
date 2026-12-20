@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanqishu-040-ziyue', 'c-nanqishu-040-ziwen', 'c-nanqishu-040-zijun', 'c-nanqishu-040-zilin', 'c-nanqishu-040-zijian', 'c-nanqishu-040-zixia', 'c-nanqishu-040-lastprinces-mothers', 'c-nanqishu-006-lastprinces-qi6', 'c-nanqishu-045-lastprinces-min', 'c-nanshi-044-lastprinces-nan', 'c-zizhitongjian-141-lastprinces-huren')
 F='source-evidence/nanqi040-lastprinces/frames.json'
-FS='01dfe7783f953f692e41c0795d73408618d051e2f10c0d3ff4deff9395ee515a'
+FS='b31f90614f3d5284477e526fd3939b03de802e4db1d951de2f6b53a1063c571f'
 R='source-evidence/nanqi040-lastprinces/reading.json'
 RS='b473e41852ed32686bd54e2e64e84c66c23a825c21ec05a61cc623528074c246'
 PROPOSALS={}

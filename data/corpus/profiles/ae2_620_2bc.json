@@ -13,7 +13,38 @@
     "袁曜卿"
   ],
   "titles": [],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-da002f275c1d3f4f",
+      "person_id": "ae2_620_2bc",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "陳郡扶樂",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "陳郡扶樂",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-sanguozhi",
+          "book_id": "b-sanguozhi-011",
+          "source_id": "s-sanguozhi-011-sgz11-ws2373044",
+          "chapter_id": "c-sanguozhi-011-sgz11",
+          "paragraph_id": "c-sanguozhi-011-sgz11:p001",
+          "person_mention_id": "c-sanguozhi-011-sgz11:p001:m0000",
+          "quote_passage_ref": "data/corpus/sanguozhi/011-sgz11.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "陳郡扶樂",
+      "quote": "袁渙字曜卿，陳郡扶樂人也。"
+    }
+  ],
   "occurrences": [
     {
       "number": 10,
@@ -217,7 +248,7 @@
   "relations": [
     {
       "id": "a-sanguozhi-011-sgz11-m0002-base-father",
-      "subject_person_id": "ev9_lyp_ry2",
+      "subject_person_id": "ae2_620_2bc_D",
       "predicate": "father",
       "object_person_id": "ae2_620_2bc",
       "status": "source_attested",
@@ -244,7 +275,7 @@
     },
     {
       "id": "a-sanguozhi-011-sgz11-m0013-quote-father",
-      "subject_person_id": "ev9_lyp_ry2",
+      "subject_person_id": "ae2_620_2bc_D",
       "predicate": "father",
       "object_person_id": "ae2_620_2bc",
       "status": "source_attested",
@@ -298,7 +329,7 @@
     },
     {
       "id": "a-sanguozhi-011-sgz11-m0017-quote-father",
-      "subject_person_id": "7oq_6nv_85l",
+      "subject_person_id": "ae2_620_2bc_C",
       "predicate": "father",
       "object_person_id": "ae2_620_2bc",
       "status": "source_attested",
@@ -352,11 +383,11 @@
     }
   ],
   "related_people": {
-    "7oq_6nv_85l": "袁奧",
     "ae2_620_2bc": "袁渙",
     "ae2_620_2bc_A": "袁㝢",
     "ae2_620_2bc_B": "袁準",
-    "ev9_lyp_ry2": "袁侃"
+    "ae2_620_2bc_C": "袁奧",
+    "ae2_620_2bc_D": "袁侃"
   },
   "dates": [],
   "name_components": [],
@@ -366,7 +397,7 @@
   "preferred_relations": [
     {
       "id": "a-sanguozhi-011-sgz11-m0002-base-father",
-      "subject_person_id": "ev9_lyp_ry2",
+      "subject_person_id": "ae2_620_2bc_D",
       "predicate": "father",
       "object_person_id": "ae2_620_2bc",
       "status": "source_attested",
@@ -393,7 +424,7 @@
     },
     {
       "id": "a-sanguozhi-011-sgz11-m0013-quote-father",
-      "subject_person_id": "ev9_lyp_ry2",
+      "subject_person_id": "ae2_620_2bc_D",
       "predicate": "father",
       "object_person_id": "ae2_620_2bc",
       "status": "source_attested",
@@ -447,7 +478,7 @@
     },
     {
       "id": "a-sanguozhi-011-sgz11-m0017-quote-father",
-      "subject_person_id": "7oq_6nv_85l",
+      "subject_person_id": "ae2_620_2bc_C",
       "predicate": "father",
       "object_person_id": "ae2_620_2bc",
       "status": "source_attested",

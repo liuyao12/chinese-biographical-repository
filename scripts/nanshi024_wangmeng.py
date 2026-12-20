@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangmeng', 'c-chenshu-014-wangyong', 'c-chenshu-014-fangqing-family-context', 'c-chenshu-014-zhengwanqing-father-context', 'c-chenshu-028-wangmeng-commanders-context', 'c-chenshu-006-wangmeng-houzhu-context', 'c-chenshu-009-wumingche-family-context', 'c-nanshi-077-kongfan-family-context', 'c-suishu-047-weiguang-family-context', 'c-suishu-047-weiguang-siku-heading-context', 'c-suishu-001-yangjian-family-context', 'c-suishu-048-yangsu-family-context')
 F='source-evidence/nanshi024-wangmeng/frames.json'
-FS='803e9407463a99a8238c2a6f92c307c2c77a3b884b7bbe23801659b097551134'
+FS='e6aeae1911e77a556125422e39fd33920efe323c4c0f55519fb13b29a08b2658'
 R='source-evidence/nanshi024-wangmeng/reading.json'
 RS='259a6532ca43a0e97b4f62131c3145217a34abb50c9eb304cc42c6728d054a8e'
 PROPOSALS={}
@@ -78,7 +78,7 @@ def funeral_award(holding, chapter, events, root):
             return (anchor['paragraph_id']==paragraph['id'] and 0<=anchor['start']<anchor['end']<=len(paragraph['text'])
                     and paragraph['text'][anchor['start']:anchor['end']]==anchor['surface'])
         da, ga = basis['death_anchor'], basis['grant_anchor']
-        return (holding['person_id']==death['person_id']=='72e_1a7_3ac_AAAA' and death['event_type']=='death'
+        return (holding['person_id']==death['person_id']=='7r6_k52_qji_ABDBBBAAAAAA' and death['event_type']=='death'
                 and death['source_anchor']['paragraph_id']==paragraph['id']
                 and exact(da) and exact(ga) and exact(att)
                 and da['start']<=death['source_anchor']['start']<death['source_anchor']['end']<=da['end']<=ga['start']

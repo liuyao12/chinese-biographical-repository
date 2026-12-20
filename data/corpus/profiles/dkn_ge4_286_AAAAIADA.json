@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "id": "dkn_ge4_286_AAAAIADA",
+  "canonical_person_id": "dkn_ge4_286_AAAAIADA",
+  "label": "碩〔乂子〕",
+  "identity_note": "本卷具體來源身份；新號只表示暫分，非斷言與他篇必為異人。",
+  "review": "ai_provisional",
+  "names": [
+    "碩"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 59,
+      "category": "",
+      "title": "長沙厲王乂傳",
+      "paragraph_id": "c-jinshu-059-yi:p009",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-059-yi:p009"
+      ],
+      "mention_ids": [
+        "c-jinshu-059-yi:p009:m0154"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-059-yi:p009:m0154": "c-jinshu-059-yi:p009"
+      },
+      "mention_id": "c-jinshu-059-yi:p009:m0154",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-059-yi:p009:m0154",
+          "mention_ids": [
+            "c-jinshu-059-yi:p009:m0154"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-059",
+      "chapter_id": "c-jinshu-059-yi",
+      "source_id": "s-jinshu-059-ws2650517-yi",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/059-yi.json",
+      "quote_span": [
+        66,
+        116
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-059-yi",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-059",
+      "source_id": "s-jinshu-059-ws2650517-yi",
+      "chapter_ref": "data/corpus/jinshu/059-yi.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin059-yi-direct-002",
+      "subject_person_id": "dkn_ge4_286_AAAAIADA",
+      "predicate": "father",
+      "object_person_id": "dkn_ge4_286_AAAAIAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "乂子碩",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "named_parent_son",
+          "roles": {
+            "child": "c-jinshu-059-yi:p009:m0154",
+            "parent": "c-jinshu-059-yi:p009:m0153"
+          },
+          "clause_start": 99,
+          "clause_end": 102,
+          "paragraph_sha256": "d592863a6019301362cd5d485618242f99bedb5c2f96aac0820c838f798f403b",
+          "revision_id": 2650517
+        },
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-059",
+          "source_id": "s-jinshu-059-ws2650517-yi",
+          "chapter_id": "c-jinshu-059-yi",
+          "paragraph_id": "c-jinshu-059-yi:p009",
+          "subject_person_mention_id": "c-jinshu-059-yi:p009:m0154",
+          "object_person_mention_id": "c-jinshu-059-yi:p009:m0153",
+          "quote_passage_ref": "data/corpus/jinshu/059-yi.json"
+        }
+      ],
+      "interpretation_note": "逐字角色與完整原段綁定；不補未載生母、子女絕對排列、父祖闕代或收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "dkn_ge4_286_AAAAIAD": "乂（長沙王）",
+    "dkn_ge4_286_AAAAIADA": "碩〔乂子〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "dkn_ge4_286_AAAAIADA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin059-yi-direct-002",
+      "subject_person_id": "dkn_ge4_286_AAAAIADA",
+      "predicate": "father",
+      "object_person_id": "dkn_ge4_286_AAAAIAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "乂子碩",
+        "source_clause_binding": {
+          "kind": "biography_family_clause",
+          "rule": "named_parent_son",
+          "roles": {
+            "child": "c-jinshu-059-yi:p009:m0154",
+            "parent": "c-jinshu-059-yi:p009:m0153"
+          },
+          "clause_start": 99,
+          "clause_end": 102,
+          "paragraph_sha256": "d592863a6019301362cd5d485618242f99bedb5c2f96aac0820c838f798f403b",
+          "revision_id": 2650517
+        },
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-059",
+          "source_id": "s-jinshu-059-ws2650517-yi",
+          "chapter_id": "c-jinshu-059-yi",
+          "paragraph_id": "c-jinshu-059-yi:p009",
+          "subject_person_mention_id": "c-jinshu-059-yi:p009:m0154",
+          "object_person_mention_id": "c-jinshu-059-yi:p009:m0153",
+          "quote_passage_ref": "data/corpus/jinshu/059-yi.json"
+        }
+      ],
+      "interpretation_note": "逐字角色與完整原段綁定；不補未載生母、子女絕對排列、父祖闕代或收養。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

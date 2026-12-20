@@ -198,6 +198,20 @@ def validate_courtesy_name(name, paragraph=None):
         if not called_by_zi:
             raise ValueError('稱字記載須連到傳首人物及故稱字原詞，不能據顯示名猜字')
     if name.get('ming') == zi:
+        # 誌首「公諱某，字某」不連書姓。諱、字仍須分別指向同一人。
+        if (paragraph and paragraph.get('text_layer') == 'epitaph_as_modernly_transcribed'
+                and paragraph.get('id') == name.get('paragraph_id')
+                and isinstance(zi, str) and zi and name.get('surname') is None):
+            t = paragraph['text']
+            lead = t[:2]
+            form = lead + zi + '，字' + zi
+            spans = {(m['start'], m['end'], m['surface']) for m in paragraph['mentions']
+                     if m.get('person_id') == name.get('person_id') and m.get('kind') == 'person'}
+            if (lead in ('公諱', '公讳', '君諱') and t.startswith((form + '，', form + '……'))
+                    and name.get('quote') == form
+                    and (2, 2 + len(zi), zi) in spans
+                    and (len(form) - len(zi), len(form), zi) in spans):
+                return
         # 梁、南兩傳均明書「王僧孺字僧孺」。兩見必須各有本人的原文錨點。
         surname = name.get('surname')
         if not (paragraph and paragraph['id'] == name.get('paragraph_id')
@@ -273,6 +287,28 @@ def validate_former_given_name(name, paragraph=None):
         named = {(m['start'], m['end'], m['surface']) for m in paragraph['mentions']
                  if m.get('kind') == 'person' and m.get('person_id') == name['person_id']}
         quote = name.get('quote', '')
+        # A biography can introduce the current name, followed by 本名.
+        # Require both mentions at the opening, bound to the same person.
+        full = (name.get('surname') or '') + current
+        prefix = full + '，本名'
+        if (text.startswith(prefix + former + '，') and quote == text
+                and (0, len(full), full) in named
+                and (len(prefix), len(prefix) + len(former), former) in named):
+            return
+        # A courtesy name may intervene, as in 子彰，字明遠，本名士沈。
+        if name.get('zi'):
+            prefix = current + '，字' + name['zi'] + '，本名'
+            for start, end, surface in named:
+                pos = start + len(prefix)
+                if (surface == current and quote == text and text.startswith(prefix + former + '。', start)
+                        and (pos, pos + len(former), former) in named):
+                    return
+        # An appended biography may omit the surname, as in 澄本名滌，玄宗改焉。
+        prefix = current + '本名'
+        if (quote == text and text.startswith(prefix + former + '，玄宗改焉。')
+                and (0, len(current), current) in named
+                and (len(prefix), len(prefix) + len(former), former) in named):
+            return
         for first, verb, second in ((former, '改名', current), (current, '初名', former)):
             clause = first + verb + second
             if not isinstance(quote, str) or clause not in quote:
@@ -407,6 +443,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
             ids = expanded
     related_equivalences = [d for d in equivalences if ids.intersection(d['person_ids'])]
     mentions, relations, titles, identities, addresses, life_events, ages, person_events, age_differences = [], [], [], [], [], [], [], [], []
+    death_bounds = []
     family_counts = []
     person_references = []
     table_occurrences, occurrence_cells = [], {}
@@ -422,6 +459,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
                 for ref in record['annotation'].get('person_reference_occurrences', [])
                 if ref['person_id'] in ids)
             ages.extend(a for a in record['annotation'].get('age_assertions', []) if a['person_id'] in ids)
+            death_bounds.extend(b for b in record['annotation'].get('death_bounds', []) if b['person_id'] in ids)
             family_counts.extend(a for a in record['annotation'].get('family_count_reports', []) if a['parent_person_id'] in ids)
             age_differences.extend(a for a in record['annotation'].get('age_difference_assertions', []) if ids.intersection((a['person_id'], a['reference_person_id'])))
             for paragraph in record['paragraphs']:
@@ -932,6 +970,7 @@ def bundle(person_id, root=ROOT, include_provisional=False, catalog=None):
                if any('chinese_civil_year' in e for e in life_events + person_events) else {}),
             **({'life_event_date_decisions': date_decisions, 'selected_life_event_dates': selected_life_dates} if date_decisions else {}),
             **({'age_assertions': ages} if ages else {}),
+            **({'death_bounds': death_bounds} if death_bounds else {}),
             **({'family_count_reports': family_counts} if family_counts else {}),
             **({'age_difference_assertions': age_differences} if age_differences else {}),
             'mentions': mentions, 'relations': relations, 'title_holdings': titles, 'address_assertions': addresses,

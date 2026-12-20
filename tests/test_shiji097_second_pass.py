@@ -80,7 +80,7 @@ class LiLuLifeEventTests(unittest.TestCase):
         self.assertNotIn('歲',a['source_term'])
 
     def test_three_title_candidates_reconcile_with_same_events(self):
-        self.assertEqual(ids(6,'義帝'),{'c2w_s7g_en0_*A'})
+        self.assertEqual(ids(6,'義帝'),{'42z_cse_1ka_AA*A'})
         self.assertEqual(ids(6,'成安君'),{'rx0_vif_1xq'})
         self.assertEqual(ids(20,'辟陽侯'),{'qg7_n12_fne'})
         for old in ['eqd_qrh_r6x','82r_i62_9f9','697_9f9_d41']:
@@ -146,9 +146,9 @@ class LiLuContextTitleTests(unittest.TestCase):
 
 class LiLuAllusionScopeTests(unittest.TestCase):
     def test_founding_kings_and_fuchai_keep_literal_allusion_scope(self):
-        self.assertEqual(ids(12,'湯'),{'tpz_x3m_e0h'})
+        self.assertEqual(ids(12,'湯'),{'ea8_yum_lvj_AAAAAAAAAAAAA'})
         self.assertEqual(ids(12,'武'),{'y4i_pjk_4gn_AA'})
-        self.assertEqual(ids(12,'吳王夫差'),{'5dm_e40_rqh_AAAAAAAAAAAAAAAAAAAAA'})
+        self.assertEqual(ids(12,'吳王夫差'),{'jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'})
         p=para(12);start=p['text'].index('文武并用')
         self.assertFalse(any(m['start']<start+4 and start<m['end'] for m in p['mentions']))
 

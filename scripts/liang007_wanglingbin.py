@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-007-wanglingbin', 'c-nanshi-012-wanglingbin', 'c-liangshu-003-wanglingbin-death', 'c-liangshu-044-wanglingbin-sons', 'c-liangshu-035-wanglingbin-elegist')
 F='source-evidence/liang007-wanglingbin/frames.json'
-FS='5740d2b5feb5229672099d593de22a3b8f161f3cbf5618bef3b94e95fee938c8'
+FS='983ca5a37a5f7f922102a7685d7ba29b1c8dba2da942caea2bcccb0e2915b1c8'
 R='source-evidence/liang007-wanglingbin/reading.json'
 RS='cfa6f7197f83c4304860fdcfb2cd4b232ea129b2fa2913b264feec4a8df3bce7'
 PROPOSALS={}

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-059-wangsengru', 'c-nanqishu-052-jiayuan-genealogies', 'c-suishu-034-quanyuanqi-suwen')
 F='source-evidence/nanshi059-wangsengru/frames.json'
-FS='f480e2f6dec99d9b6ba935950aff82023283edf95091c054cf6286fce3c60129'
+FS='b98da5d5713c16acf8aa848a132e6b13e6fd60385bdd1e89834f1d2d1cd58c38'
 R='source-evidence/nanshi059-wangsengru/reading.json'
 RS='df073ce60d83c563edaeb46f5ab9ba730a1a0eeb79414ad87d613f1e296de7b0'
 PROPOSALS={'tp-nanshi059-wangsengru-father': ('c-nanshi-059-wangsengru:p001', '48a3ac7f04427537db28ab80ee75e6ab03a8d522672ae0c5038f21f4a930dc47', '9ccf3382bc0d0c34b2dde225436ad61d145f83d45e5d69f5e54feff6474ce4fd'), 'tp-nanshi059-wangsengru-palace': ('c-nanshi-059-wangsengru:p003', 'd5c8c17ba6b53d796384a3446cba1b8c5066f9ea68db99bc924ab6924abe9feb', '488fd2b10589a38050fd68d352fd75fd9ce45b6ee48b90099659590984bc61a0')}

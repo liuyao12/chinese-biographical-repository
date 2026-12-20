@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "id": "ea8_yum_lvj_AA",
+  "canonical_person_id": "ea8_yum_lvj_AA",
+  "label": "相土",
+  "identity_note": "依《殷本紀》的特定敘事建立；個別史實及出土材料對應尚未覆核，不按同名跨卷合併。",
+  "review": "ai_provisional",
+  "names": [
+    "相土"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 3,
+      "category": "benji",
+      "title": "殷本紀第三",
+      "paragraph_id": "c-shiji-003-yin:p002",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-003-yin:p002"
+      ],
+      "mention_ids": [
+        "c-shiji-003-yin:m002-0013",
+        "c-shiji-003-yin:m002-0017"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-003-yin:m002-0013": "c-shiji-003-yin:p002",
+        "c-shiji-003-yin:m002-0017": "c-shiji-003-yin:p002"
+      },
+      "mention_id": "c-shiji-003-yin:m002-0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m002-0013",
+          "mention_ids": [
+            "c-shiji-003-yin:m002-0013"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m002-0017",
+          "mention_ids": [
+            "c-shiji-003-yin:m002-0017"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-003",
+      "chapter_id": "c-shiji-003-yin",
+      "source_id": "s-shiji-003-yin",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/003.json",
+      "quote_span": [
+        0,
+        115
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t1-r005-c06",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t1-r005-c06-m001",
+        "start": 3,
+        "end": 5,
+        "surface": "相土",
+        "person_id": "ea8_yum_lvj_AA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉本欄世系與《五帝本紀》《夏本紀》《殷本紀》《周本紀》暫定同指；不跨國別套用同名。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    },
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t1-r006-c06",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t1-r006-c06-m000",
+        "start": 0,
+        "end": 2,
+        "surface": "相土",
+        "person_id": "ea8_yum_lvj_AA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉本欄世系與《五帝本紀》《夏本紀》《殷本紀》《周本紀》暫定同指；不跨國別套用同名。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-003-yin",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-003",
+      "source_id": "s-shiji-003-yin",
+      "chapter_ref": "data/corpus/shiji/003.json"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-013",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "table_source_ref": "shiji-013"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji003-004",
+      "subject_person_id": "ea8_yum_lvj_AA",
+      "predicate": "father",
+      "object_person_id": "ea8_yum_lvj_A",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p002",
+          "quote": "昭明卒，子相土立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-005",
+      "subject_person_id": "ea8_yum_lvj_AAA",
+      "predicate": "father",
+      "object_person_id": "ea8_yum_lvj_AA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p002",
+          "quote": "相土卒，子昌若立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "ea8_yum_lvj_A": "昭明",
+    "ea8_yum_lvj_AA": "相土",
+    "ea8_yum_lvj_AAA": "昌若"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "ea8_yum_lvj_AA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji003-004",
+      "subject_person_id": "ea8_yum_lvj_AA",
+      "predicate": "father",
+      "object_person_id": "ea8_yum_lvj_A",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p002",
+          "quote": "昭明卒，子相土立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-005",
+      "subject_person_id": "ea8_yum_lvj_AAA",
+      "predicate": "father",
+      "object_person_id": "ea8_yum_lvj_AA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p002",
+          "quote": "相土卒，子昌若立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji003-004",
+      "person_id": "ea8_yum_lvj_AA",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "paragraph_id": "c-shiji-003-yin:p002",
+          "person_mention_id": "c-shiji-003-yin:m002-0013",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "source_term": "相土卒",
+      "interpretation_note": "保存明言出生或卒的來源敘述；玄鳥故事及商先祖譜系不作獨立史實確證，不補生父或公元年。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

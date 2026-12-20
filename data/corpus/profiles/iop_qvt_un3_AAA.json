@@ -1,0 +1,510 @@
+{
+  "schema_version": 1,
+  "id": "iop_qvt_un3_AAA",
+  "canonical_person_id": "iop_qvt_un3_AAA",
+  "label": "帝乙",
+  "identity_note": "依《殷本紀》的特定敘事建立；個別史實及出土材料對應尚未覆核，不按同名跨卷合併。",
+  "review": "ai_provisional",
+  "names": [
+    "帝乙",
+    "殷帝乙"
+  ],
+  "titles": [
+    {
+      "id": "th-shiji003-039",
+      "person_id": "iop_qvt_un3_AAA",
+      "title": "帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "paragraph_id": "c-shiji-003-yin:p026",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji003-039:a001",
+          "paragraph_id": "c-shiji-003-yin:p026",
+          "start": 82,
+          "end": 83,
+          "surface": "帝",
+          "person_mention_id": "c-shiji-003-yin:m026-0082",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": null,
+          "evidence": [
+            {
+              "chapter_id": "c-shiji-003-yin",
+              "source_id": "s-shiji-003-yin",
+              "paragraph_id": "c-shiji-003-yin:p026",
+              "quote_passage_ref": "data/corpus/shiji/003.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "即位及授任依同段事件保存；高宗明言立廟，正后僅保存母親用稱。三公分記三位受任者，不補三公內部分職、年分或終點。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 3,
+      "category": "benji",
+      "title": "殷本紀第三",
+      "paragraph_id": "c-shiji-003-yin:p026",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-003-yin:p026",
+        "c-shiji-003-yin:p027"
+      ],
+      "mention_ids": [
+        "c-shiji-003-yin:m026-0082",
+        "c-shiji-003-yin:m026-0086",
+        "c-shiji-003-yin:m027-0000",
+        "c-shiji-003-yin:m027-0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-003-yin:m026-0082": "c-shiji-003-yin:p026",
+        "c-shiji-003-yin:m026-0086": "c-shiji-003-yin:p026",
+        "c-shiji-003-yin:m027-0000": "c-shiji-003-yin:p027",
+        "c-shiji-003-yin:m027-0030": "c-shiji-003-yin:p027"
+      },
+      "mention_id": "c-shiji-003-yin:m026-0082",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m026-0082",
+          "mention_ids": [
+            "c-shiji-003-yin:m026-0082"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m026-0086",
+          "mention_ids": [
+            "c-shiji-003-yin:m026-0086"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m027-0000",
+          "mention_ids": [
+            "c-shiji-003-yin:m027-0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m027-0030",
+          "mention_ids": [
+            "c-shiji-003-yin:m027-0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-003",
+      "chapter_id": "c-shiji-003-yin",
+      "source_id": "s-shiji-003-yin",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/003.json",
+      "quote_span": [
+        47,
+        94
+      ]
+    },
+    {
+      "number": 33,
+      "category": "shijia",
+      "title": "魯周公世家第三",
+      "paragraph_id": "c-shiji-033-lu:p009",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-033-lu:p009"
+      ],
+      "mention_ids": [
+        "c-shiji-033-lu:m009-0212"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-033-lu:m009-0212": "c-shiji-033-lu:p009"
+      },
+      "mention_id": "c-shiji-033-lu:m009-0212",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-033-lu:m009-0212",
+          "mention_ids": [
+            "c-shiji-033-lu:m009-0212"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-033",
+      "chapter_id": "c-shiji-033-lu",
+      "source_id": "s-shiji-033-lu",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/033.json",
+      "quote_span": [
+        177,
+        281
+      ]
+    },
+    {
+      "number": 38,
+      "category": "shijia",
+      "title": "宋微子世家第八",
+      "paragraph_id": "c-shiji-038-song:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-038-song:p001"
+      ],
+      "mention_ids": [
+        "c-shiji-038-song:m001-0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-038-song:m001-0005": "c-shiji-038-song:p001"
+      },
+      "mention_id": "c-shiji-038-song:m001-0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-038-song:m001-0005",
+          "mention_ids": [
+            "c-shiji-038-song:m001-0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-038",
+      "chapter_id": "c-shiji-038-song",
+      "source_id": "s-shiji-038-song",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/038.json",
+      "quote_span": [
+        0,
+        108
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t2-r028-c00",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t2-r028-c00-m000",
+        "start": 0,
+        "end": 2,
+        "surface": "帝乙",
+        "person_id": "iop_qvt_un3_AAA",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉殷王世系與《殷本紀》暫定同指；湯子太丁與武乙子太丁分別辨認。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-003-yin",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-003",
+      "source_id": "s-shiji-003-yin",
+      "chapter_ref": "data/corpus/shiji/003.json"
+    },
+    {
+      "chapter_id": "c-shiji-033-lu",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-033",
+      "source_id": "s-shiji-033-lu",
+      "chapter_ref": "data/corpus/shiji/033.json"
+    },
+    {
+      "chapter_id": "c-shiji-038-song",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-038",
+      "source_id": "s-shiji-038-song",
+      "chapter_ref": "data/corpus/shiji/038.json"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-013",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "table_source_ref": "shiji-013"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji003-033",
+      "subject_person_id": "iop_qvt_un3_AAA",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p026",
+          "quote": "帝太丁崩，子帝乙立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-034",
+      "subject_person_id": "iop_qvt_un3_AAAA",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p027",
+          "quote": "帝乙長子曰微子啓",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "scope": "sons_of_parent",
+          "parent_person_id": "iop_qvt_un3_AAA",
+          "interpretation_status": "source_attested",
+          "source_term": "長子",
+          "interpretation_note": "長子為兒子序列第一，不表示全部子女序列。"
+        }
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-035",
+      "subject_person_id": "iop_qvt_un3_AAAB",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p027",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": null,
+          "position": "younger_or_youngest",
+          "parent_person_id": "iop_qvt_un3_AAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "ambiguous",
+          "source_term": "少子",
+          "interpretation_note": "少子保存較幼或最幼的歧義，不由兩位具名兒子推辛為第二子。"
+        }
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji038-001",
+      "subject_person_id": "iop_qvt_un3_AAAA",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-038-song",
+          "source_id": "s-shiji-038-song",
+          "paragraph_id": "c-shiji-038-song:p001",
+          "quote_passage_ref": "data/corpus/shiji/038.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "殷帝乙之首子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存本篇明示父、子、兄弟、夫人及曾庶孫說；不由繼位補父子，不補母名、共父母或闕代。來源主張與確證史實分開。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "iop_qvt_un3_AA": "太丁（武乙子）",
+    "iop_qvt_un3_AAA": "帝乙",
+    "iop_qvt_un3_AAAA": "微子啓",
+    "iop_qvt_un3_AAAB": "紂"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "iop_qvt_un3_AAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji003-033",
+      "subject_person_id": "iop_qvt_un3_AAA",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p026",
+          "quote": "帝太丁崩，子帝乙立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-034",
+      "subject_person_id": "iop_qvt_un3_AAAA",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p027",
+          "quote": "帝乙長子曰微子啓",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "scope": "sons_of_parent",
+          "parent_person_id": "iop_qvt_un3_AAA",
+          "interpretation_status": "source_attested",
+          "source_term": "長子",
+          "interpretation_note": "長子為兒子序列第一，不表示全部子女序列。"
+        }
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-035",
+      "subject_person_id": "iop_qvt_un3_AAAB",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p027",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": null,
+          "position": "younger_or_youngest",
+          "parent_person_id": "iop_qvt_un3_AAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "ambiguous",
+          "source_term": "少子",
+          "interpretation_note": "少子保存較幼或最幼的歧義，不由兩位具名兒子推辛為第二子。"
+        }
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji038-001",
+      "subject_person_id": "iop_qvt_un3_AAAA",
+      "predicate": "father",
+      "object_person_id": "iop_qvt_un3_AAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-038-song",
+          "source_id": "s-shiji-038-song",
+          "paragraph_id": "c-shiji-038-song:p001",
+          "quote_passage_ref": "data/corpus/shiji/038.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "殷帝乙之首子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存本篇明示父、子、兄弟、夫人及曾庶孫說；不由繼位補父子，不補母名、共父母或闕代。來源主張與確證史實分開。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji003-045",
+      "person_id": "iop_qvt_un3_AAA",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "paragraph_id": "c-shiji-003-yin:p027",
+          "person_mention_id": "c-shiji-003-yin:m027-0000",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "source_term": "帝乙崩",
+      "interpretation_note": "依本段明言崩、卒、死或殺害保存；剖心、醢、脯保留原語。未知年分不補造；不據死亡推定全部稱號終點。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

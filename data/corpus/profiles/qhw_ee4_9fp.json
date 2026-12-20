@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "id": "qhw_ee4_9fp",
+  "canonical_person_id": "qhw_ee4_9fp",
+  "label": "李沉",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "沉"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 72,
+      "category": "",
+      "title": "新唐書卷72上（宰相世系表序）",
+      "paragraph_id": "c-xintangshu-072a-branches:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-072a-branches:p001"
+      ],
+      "mention_ids": [
+        "c-xintangshu-072a-branches:p001:m0056",
+        "c-xintangshu-072a-branches:p001:m0058"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-072a-branches:p001:m0056": "c-xintangshu-072a-branches:p001",
+        "c-xintangshu-072a-branches:p001:m0058": "c-xintangshu-072a-branches:p001"
+      },
+      "mention_id": "c-xintangshu-072a-branches:p001:m0056",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-072a-branches:p001:m0056",
+          "mention_ids": [
+            "c-xintangshu-072a-branches:p001:m0056"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-xintangshu-072a-branches:p001:m0058",
+          "mention_ids": [
+            "c-xintangshu-072a-branches:p001:m0058"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "chapter_id": "c-xintangshu-072a-branches",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/072a-branches.json",
+      "quote_span": [
+        21,
+        62
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-xintangshu-072a-branches",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "chapter_ref": "data/corpus/xintangshu/072a-branches.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-xintangshu-072a-branches-p001-r5",
+      "predicate": "brother",
+      "subject_person_id": "qhw_ee4_9fp",
+      "object_person_id": "v0t_lw5_yr1_AAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "弟沉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0056",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0039",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 55,
+            "end": 57,
+            "surface": "弟沉"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之弟。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p001-r6",
+      "predicate": "ancestor",
+      "subject_person_id": "tte_06p_7in",
+      "object_person_id": "qhw_ee4_9fp",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沉孫根",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0060",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0056",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 58,
+            "end": 61,
+            "surface": "沉孫根"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "qhw_ee4_9fp": "李沉",
+    "tte_06p_7in": "李根〔李弼六世祖〕",
+    "v0t_lw5_yr1_AAAA": "李志〔字彥道〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-xintangshu-072a-branches-p001-m0056",
+      "person_id": "qhw_ee4_9fp",
+      "surname": "李",
+      "ming": "沉",
+      "title": null,
+      "chapter_id": "c-xintangshu-072a-branches",
+      "paragraph_id": "c-xintangshu-072a-branches:p001",
+      "person_mention_ids": [
+        "c-xintangshu-072a-branches:p001:m0056"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-072a",
+      "source_id": "s-xintangshu-072a-branches-ws14169165",
+      "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+    }
+  ],
+  "person_ids": [
+    "qhw_ee4_9fp"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-xintangshu-072a-branches-p001-r5",
+      "predicate": "brother",
+      "subject_person_id": "qhw_ee4_9fp",
+      "object_person_id": "v0t_lw5_yr1_AAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "弟沉"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0056",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0039",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 55,
+            "end": 57,
+            "surface": "弟沉"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之弟。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-072a-branches-p001-r6",
+      "predicate": "ancestor",
+      "subject_person_id": "tte_06p_7in",
+      "object_person_id": "qhw_ee4_9fp",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "沉孫根",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-072a",
+          "source_id": "s-xintangshu-072a-branches-ws14169165",
+          "chapter_id": "c-xintangshu-072a-branches",
+          "paragraph_id": "c-xintangshu-072a-branches:p001",
+          "subject_person_mention_id": "c-xintangshu-072a-branches:p001:m0060",
+          "object_person_mention_id": "c-xintangshu-072a-branches:p001:m0056",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-072a-branches:p001",
+            "start": 58,
+            "end": 61,
+            "surface": "沉孫根"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/072a-branches.json"
+        }
+      ],
+      "interpretation_note": "本傳追述遠祖，缺代處不連父子。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

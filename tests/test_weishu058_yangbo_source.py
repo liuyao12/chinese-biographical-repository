@@ -24,7 +24,14 @@ class YangboSourceTests(unittest.TestCase):
  def test_oldest_one_and_no_other_ordinals(self):
   orders=[x for x in self.a if 'birth_order'in x['qualifiers']];self.assertEqual(len(orders),1);x=orders[0];self.assertEqual(x['subject_person_id'],self.ids['shichong']);self.assertEqual(x['qualifiers']['birth_order']['ordinal'],1);self.assertNotIn('birth_order',next(x for x in self.a if x['subject_person_id']==self.ids['chuntuo'])['qualifiers'])
  def test_anonymous_daughter_no_fabricated_spouse(self):
-  self.assertIn((self.ids['daughter'],'father',self.ids['wei']),{(x['subject_person_id'],x['predicate'],x['object_person_id'])for x in self.a});self.assertFalse(any(x['predicate']=='spouse'for x in self.a));self.assertNotIn('family_path',self.reg[self.ids['daughter']])
+  daughter=self.ids['daughter']
+  path=self.reg[daughter]['family_path']
+  father=next(x for x in self.a if x['id']==path['source_assertion_id'])
+  self.assertEqual((father['subject_person_id'],father['predicate'],father['object_person_id']),
+                   (daughter,'father',self.ids['wei']))
+  self.assertEqual(path['parent_person_id'],self.ids['wei'])
+  self.assertEqual(daughter[:-1],self.ids['wei']+'_')
+  self.assertFalse(any(x['predicate']=='spouse'for x in self.a))
  def test_death_year_and_no_birth_or_all_office_end(self):
   es=json.loads((R/(CH+'-life-events.json')).read_text())['events'];self.assertEqual(len(es),3);e=next(x for x in es if x['person_id']==self.ids['bo']);self.assertEqual(e['normalized_date']['year'],513);self.assertEqual(e['date_expression'],'延昌二年');self.assertTrue(all(x['event_type']=='death'for x in es));hs=json.loads((R/(CH+'-titles.json')).read_text())['holdings'];self.assertTrue(all(h['effective_period']['end']['status']=='unknown'for h in hs))
  def test_ming_glyph_variants_and_source_local_context(self):

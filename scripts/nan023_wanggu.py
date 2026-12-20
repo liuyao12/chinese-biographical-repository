@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-023-wanggu-zijian', 'c-chenshu-021-wanggu-daughter-marriage')
 F='source-evidence/nan023-wanggu/frames.json'
-FS='aad034497986e41b03af83440bc6589b97a01b0ea00feb650d223dcd53c554ad'
+FS='9ff833b6ce0f622c09e96771de1fb50fd54a3f8d1d84710e1d5dced38aa254d6'
 R='source-evidence/nan023-wanggu/reading.json'
 RS='9db942b19b551355643ed223d66785a814452bee230afec79d6fb9b8cc71855d'
 PROPOSALS={}

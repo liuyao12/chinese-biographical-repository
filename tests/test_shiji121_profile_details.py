@@ -30,7 +30,7 @@ class ProfileDetailSourceTests(unittest.TestCase):
         names={n['person_id']:n for n in read('data/corpus/profile-names.json')['records']}
         for pid,surname,ming in [('482_ly0_otk','顓孫','師'),('oxa_rta_lvd','澹臺','滅明'),('7c4_6v2_yvm','端木','賜')]:
             self.assertEqual((names[pid]['surname'],names[pid]['ming']),(surname,ming));self.assertFalse(names[pid]['human_reviewed'])
-        for pid,zi in [('t7x_2x7_1fc','子路'),('482_ly0_otk','子張'),('oxa_rta_lvd','子羽'),('z8l_wje_08d','子夏'),('7c4_6v2_yvm','子貢'),('66i_9gx_pc4','子木'),('fp6_ia6_7yw','仲尼')]:
+        for pid,zi in [('t7x_2x7_1fc','子路'),('482_ly0_otk','子張'),('oxa_rta_lvd','子羽'),('z8l_wje_08d','子夏'),('7c4_6v2_yvm','子貢'),('66i_9gx_pc4','子木'),('f8d_j5p_nop_AAA','仲尼')]:
             self.assertEqual(names_for_evidence(names[pid])['zi'],zi);self.assertIn('字'+zi,names[pid]['quote'])
         king=names['yqp_nlb_p1p_ACAN'];self.assertEqual((king['title'],king['surname'],king['ming']),('膠西于王','劉','端'))
         ev=next(e for e in king['component_evidence'] if 'surname' in e['field_names']);self.assertEqual(ev['basis'],'documented_paternal_lineage_context');self.assertEqual(ev['source_assertion_id'],'a-shiji059-011')
@@ -41,7 +41,7 @@ class ProfileDetailPublicTests(unittest.TestCase):
         profile=read('data/corpus/profiles/yqp_nlb_p1p_ACAN.json');self.assertTrue({'c-shiji-059-wuzong','c-shiji-121-rulin'}.issubset({o['chapter_id'] for o in profile['occurrences']}))
         self.assertEqual({r['object_person_id'] for r in profile['preferred_relations'] if r['predicate']=='father' and r['subject_person_id']==profile['id']},{'yqp_nlb_p1p_ACA'})
     def test_exported_compound_names_keep_surname_and_full_ming(self):
-        for pid,surname,ming in [('482_ly0_otk','顓孫','師'),('oxa_rta_lvd','澹臺','滅明'),('7c4_6v2_yvm','端木','賜'),('fp6_ia6_7yw','孔','丘')]:
+        for pid,surname,ming in [('482_ly0_otk','顓孫','師'),('oxa_rta_lvd','澹臺','滅明'),('7c4_6v2_yvm','端木','賜'),('f8d_j5p_nop_AAA','孔','丘')]:
             for folder in ['exports/persons','data/corpus/profiles']:
                 data=read(folder+'/'+pid+'.json');self.assertTrue(any(n['surname']==surname and n['ming']==ming for n in data['name_components']))
     def test_public_office_end_events_are_not_synthetic_years(self):

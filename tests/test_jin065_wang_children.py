@@ -48,7 +48,7 @@ class WangChildren(unittest.TestCase):
     def test_ages_and_relationships(self):
         self.assertEqual([(x['reports'][0]['age'],x['reports'][1]['age']) for x in self.proof['source_age_readings']],[(36,26),(38,28)])
         self.assertEqual([x['source_ordinal'] for x in self.proof['ranked_sons']],[1,2,3])
-        expected=[('001','father','3da_7da_fe2','peq_fze_t0g'),('035','mother','7r6_k52_qji_ABAAC','wv1_vsj_6xy')]
+        expected=[('001','father','peq_fze_t0g_A','peq_fze_t0g'),('035','mother','7r6_k52_qji_ABAAC','wv1_vsj_6xy')]
         for n,predicate,subject,obj in expected:
             rows=read('corpus/shishuoxinyu/'+n+'-wangdao-source-assertions.json')['assertions']
             self.assertIn((subject,predicate,obj),[(r['subject_person_id'],r['predicate'],r['object_person_id']) for r in rows])

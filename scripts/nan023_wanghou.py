@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-nanshi-012-chen-wang-empress-and-zhize', 'c-chenshu-007-wang-empress-and-zhize', 'c-chenshu-003-wang-empress-marriage-annal', 'c-chenshu-004-wang-empress-enthronement', 'c-chenshu-004-zhize-son-of-bozong', 'c-chenshu-003-zhize-birth-annal')
 F='source-evidence/nan023-wanghou/frames.json'
-FS='d1b33a8ef9f24966aa67d1ddeadd08a9a60c0cdd6aa05d2d0d2a14e706643222'
+FS='b7cef638f00adc7ab9c0918bc89d47ed077e37625947fddd074224ad8b72aff5'
 R='source-evidence/nan023-wanghou/reading.json'
 RS='c9b4407e9efd27252d611860136dfbf24214632466f5e3f64d085fdde759eccc'
 PROPOSALS={}

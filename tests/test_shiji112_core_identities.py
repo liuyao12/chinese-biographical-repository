@@ -13,7 +13,7 @@ class PingjinCore(unittest.TestCase):
   for d in ds:
    r=d['references'][0];self.assertEqual(r['quote'],'師古曰呉呉起也孫孫武也');self.assertFalse(r['image_verified']);self.assertIn('/blob/',r['url']);self.assertIn('不宣稱',d['rationale'])
  def test_emperor_and_family_titles_by_context(self):
-  self.assertEqual(pid('112',2,'天子'),'yqp_nlb_p1p_ACAA');self.assertEqual(pid('112',10,'衛將軍'),'5dd_l1c_6g8');self.assertEqual(pid('112',30,'衛青'),'5dd_l1c_6g8');self.assertEqual(pid('112',30,'霍去病'),'3tw_nq2_gyn');self.assertEqual(pid('112',23,'衛皇后'),'l5c_h8i_d5q')
+  self.assertEqual(pid('112',2,'天子'),'yqp_nlb_p1p_ACAA');self.assertEqual(pid('112',10,'衛將軍'),'8s7_pof_xsh_A');self.assertEqual(pid('112',30,'衛青'),'8s7_pof_xsh_A');self.assertEqual(pid('112',30,'霍去病'),'3tw_nq2_gyn');self.assertEqual(pid('112',23,'衛皇后'),'l5c_h8i_d5q')
  def test_zhufu_different_accounts_join_with_evidence(self):
   for n,k in [('011',18),('052',29),('080',20),('121',19),('122',38),('112',10)]:self.assertEqual(pid(n,k,'主父偃'),'vbr_ff1_yc4')
   d=next(d for d in load('corpus/shiji/112-equivalences.json')['decisions']if d['id']=='eq-shiji112-core-zhufu');self.assertIn('篇末追評',d['rationale']);self.assertEqual(len(d['chapter_ids']),6)

@@ -51,7 +51,7 @@ class XunUnassumedAppointments(unittest.TestCase):
         q=next(q for q in self.cases if 'context' in q['evidence'][0])
         for mutation in ['recipient','context-person','quote','missing-context','wrong-paragraph']:
             bad=copy.deepcopy(q)
-            if mutation=='recipient':bad['person_id']='84i_4jp_gmc'
+            if mutation=='recipient':bad['person_id']='qpk_4pt_y6r_A'
             elif mutation=='context-person':bad['evidence'][0]['context']['person_mention_id']='not-a-mention'
             elif mutation=='quote':bad['evidence'][0]['context']['quote']='無妄言'
             elif mutation=='missing-context':bad['evidence'][0].pop('context')
@@ -64,7 +64,7 @@ class XunUnassumedAppointments(unittest.TestCase):
         q=self.cases[0];c=copy.deepcopy(self.chapter)
         p=next(p for p in c['paragraphs'] if p['id']==q['evidence'][0]['paragraph_id'])
         role=next(m for m in p['mentions'] if m['id']==q['role_mention_id'])
-        p['mentions'].append(dict(id='synthetic-conflicting-recipient',kind='person',person_id='84i_4jp_gmc',start=role['start'],end=role['start']+1,surface=role['surface'][0]))
+        p['mentions'].append(dict(id='synthetic-conflicting-recipient',kind='person',person_id='qpk_4pt_y6r_A',start=role['start'],end=role['start']+1,surface=role['surface'][0]))
         self.assertFalse(unassumed_appointment_valid(q,c))
 
     def test_explicit_declining_cannot_be_reclassified_as_unexplained_nonattendance(self):

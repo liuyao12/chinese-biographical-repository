@@ -85,7 +85,7 @@ class ZhangCourtIdentityTests(unittest.TestCase):
         self.assertIn('周昌令王稱疾不行',para(96,8)['text'])
 
     def test_court_officers_and_same_name_clerk_remain_distinct(self):
-        self.assertEqual(ids(para(96,5),'留侯'),{'ea5_zvr_hlp'})
+        self.assertEqual(ids(para(96,5),'留侯'),{'31t_28w_hda_A'})
         self.assertEqual(ids(para(96,7),'陳豨'),{'1xx_s1v_svn'})
         self.assertEqual(ids(para(96,11),'絳侯'),{'koy_6jg_gcc'})
         self.assertEqual(ids(para(96,20),'陳平'),{'i3f_9l9_g53'})

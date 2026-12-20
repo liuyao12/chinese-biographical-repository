@@ -117,4 +117,4 @@ class NanshiYanzhiReadings(unittest.TestCase):
         readings = {r['source_quote']: r for r in book['annotation']['source_reading_cases']
                     if r['kind'] == 'witness_collation'}
         self.assertEqual(readings['下官曾祖是謝仁祖外孫']['person_id'], '7r6_k52_qji_ABDABAABAA')
-        self.assertEqual(readings['覽自吏部尚書出為吳興郡']['person_id'], 'g2h_mgn_tvz')
+        self.assertEqual(readings['覽自吏部尚書出為吳興郡']['person_id'], 'aa6_83c_juy_DBABACB')

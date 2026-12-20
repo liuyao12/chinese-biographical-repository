@@ -2,7 +2,7 @@
 from hashlib import sha256
 
 # Chapter, clause and predicate determine both endpoints in their source order.
-CASES = {('c-songshu-041-wangzhenfeng', '明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛', 'father', 'cti_o52_4nz_B'): ('伯姒', '太宗', 'cti_o52_4nz_B', 'cti_o52_4nz'), ('c-songshu-041-wangzhenfeng', '明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛', 'father', 'cti_o52_4nz_C'): ('伯媛', '太宗', 'cti_o52_4nz_C', 'cti_o52_4nz'), ('c-songshu-041-wangzhenfeng', '太后與帝遜于東邸，因遷居丹陽宮，拜汝陰王太妃。順帝殂於丹陽，更立第京邑。建元元年，薨于第，時年四十四。追加號諡，葬以宋后禮。父僧朗，事別見景文傳。', 'father', 'q7m_r8k_2vn_B'): ('太后', '僧朗', 'q7m_r8k_2vn_B', 'q7m_r8k_2vn'), ('c-songshu-041-wangzhenfeng', '后兄揚州刺史景文', 'brother', 'q7m_r8k_2vn_B'): ('后', '景文', 'q7m_r8k_2vn_B', '1tc_q18_x7v'), ('c-songshu-041-wangzhenfeng', '貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗', 'spouse', 'q7m_r8k_2vn_B'): ('貞風', '太宗', 'q7m_r8k_2vn_B', 'cti_o52_4nz')}
+CASES = {('c-songshu-041-wangzhenfeng', '明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛', 'father', '3qs_nqa_ioa_AAAEIB'): ('伯姒', '太宗', '3qs_nqa_ioa_AAAEIB', '3qs_nqa_ioa_AAAEI'), ('c-songshu-041-wangzhenfeng', '明恭王皇后諱貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗改封，又為湘東王妃。生晉陵長公主伯姒、建安長公主伯媛', 'father', '3qs_nqa_ioa_AAAEIC'): ('伯媛', '太宗', '3qs_nqa_ioa_AAAEIC', '3qs_nqa_ioa_AAAEI'), ('c-songshu-041-wangzhenfeng', '太后與帝遜于東邸，因遷居丹陽宮，拜汝陰王太妃。順帝殂於丹陽，更立第京邑。建元元年，薨于第，時年四十四。追加號諡，葬以宋后禮。父僧朗，事別見景文傳。', 'father', 'q7m_r8k_2vn_B'): ('太后', '僧朗', 'q7m_r8k_2vn_B', 'q7m_r8k_2vn'), ('c-songshu-041-wangzhenfeng', '后兄揚州刺史景文', 'brother', 'q7m_r8k_2vn_B'): ('后', '景文', 'q7m_r8k_2vn_B', 'q7m_r8k_2vn_F'), ('c-songshu-041-wangzhenfeng', '貞風，琅邪臨沂人也。元嘉二十五年，拜淮陽王妃。太宗', 'spouse', 'q7m_r8k_2vn_B'): ('貞風', '太宗', 'q7m_r8k_2vn_B', '3qs_nqa_ioa_AAAEI')}
 REVISIONS={'b-songshu-041':2634831}
 
 def valid(claim, evidence, chapter, root):

@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanshi-024-wangsiyuan', 'c-jinshu-093-heyu-he-shudu', 'c-songshu-066-heshangzhi-uncle-line', 'c-nanshi-030-hechangyu-father', 'c-nanqishu-043-hechangyu-grandfather')
 F='source-evidence/nanshi024-wangsiyuan/frames.json'
-FS='ec8820248ea2103dd0e82a9a2fd01b468e1bf688c2de885a1f791495e9c8c022'
+FS='3bc85a06aba32d0593e5e508efc453ec84df569689aa8ddf21f31f0ae22097f3'
 R='source-evidence/nanshi024-wangsiyuan/reading.json'
 RS='fd5dc10b296fba31c7a3aea250a5cba3795dcf5ada1045b11f66396fe76951cb'
-PROPOSALS={'tp-nanshi024-wangsiyuan-libulang': ('c-nanshi-024-wangsiyuan:p003', '85eafea4b56038f9dca7d40da09f176e5f3a75305dad42b715c5c7d744b87d7a', '73230a7ab8f744e63329a0354feb106fdb2f230351e96919ac9e8fb395ea5ece')}
+PROPOSALS={'tp-nanshi024-wangsiyuan-libulang': ('c-nanshi-024-wangsiyuan:p003', '85eafea4b56038f9dca7d40da09f176e5f3a75305dad42b715c5c7d744b87d7a', 'cda7f2f5da4f48ef4db946b47de4951d43b1563205a400efb1fa42b9570c3d70')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
@@ -77,7 +77,7 @@ def funeral_award(holding, chapter, events, root):
             return (anchor['paragraph_id']==paragraph['id'] and 0<=anchor['start']<anchor['end']<=len(paragraph['text'])
                     and paragraph['text'][anchor['start']:anchor['end']]==anchor['surface'])
         da, ga = basis['death_anchor'], basis['grant_anchor']
-        return (holding['person_id']==death['person_id']=='0cf_pqs_mnm' and death['event_type']=='death'
+        return (holding['person_id']==death['person_id']=='7r6_k52_qji_ABDACABCC' and death['event_type']=='death'
                 and death['source_anchor']['paragraph_id']==paragraph['id']
                 and exact(da) and exact(ga) and exact(att)
                 and da['start']<=death['source_anchor']['start']<death['source_anchor']['end']<=da['end']<=ga['start']

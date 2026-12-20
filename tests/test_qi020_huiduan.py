@@ -36,13 +36,13 @@ class HuiduanWitnessTests(unittest.TestCase):
                 self.assertFalse(marriage_valid(dict(spouse, object_person_id='47p_kjh_ez7'), evidence, chapter))
                 self.assertEqual({(a['predicate'], a['object_person_id']) for a in kin}, {
                     ('father', 'gjl_f5h_2a6'), ('grandfather', 'vus_7f1_rrz'),
-                    ('mother', 'q20_pas_ain'), ('spouse', 'w4m_9tw_147')})
+                    ('mother', 'q20_pas_ain'), ('spouse', 'egx_xax_4ic_BC')})
                 gifts = [h for h in read(stem + '-titles.json')['holdings']
                          if h.get('posthumous_basis', {}).get('kind') == 'qi020_huiduan_named_gifts']
                 self.assertEqual({v['title'] for v in gifts}, {'宣城王妃', '金紫光祿大夫', '平陽鄉君'})
                 for holding in gifts:
                     self.assertTrue(grant_valid(holding, index, marks))
-                    self.assertFalse(grant_valid(dict(holding, person_id='w4m_9tw_147'), index, marks))
+                    self.assertFalse(grant_valid(dict(holding, person_id='egx_xax_4ic_BC'), index, marks))
 
     def test_wenxuan_layers_and_different_kinship_readings(self):
         for layer in ('shan', 'liang', 'received', 'aice'):

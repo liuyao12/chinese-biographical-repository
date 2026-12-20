@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "id": "h77_7g6_r43_ABAA",
+  "canonical_person_id": "h77_7g6_r43_ABAA",
+  "label": "江恆〔江敳子、西中郎長史〕",
+  "identity_note": "江恆〔江敳子、西中郎長史〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "恆"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 56,
+      "category": "",
+      "title": "晉書卷五十六·江虨",
+      "paragraph_id": "c-jinshu-056-jiang-bin:p001",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-056-jiang-bin:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-056-jiang-bin:p001:m0279",
+        "c-jinshu-056-jiang-bin:p001:m0291"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-056-jiang-bin:p001:m0279": "c-jinshu-056-jiang-bin:p001",
+        "c-jinshu-056-jiang-bin:p001:m0291": "c-jinshu-056-jiang-bin:p001"
+      },
+      "mention_id": "c-jinshu-056-jiang-bin:p001:m0279",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-056-jiang-bin:p001:m0279",
+          "mention_ids": [
+            "c-jinshu-056-jiang-bin:p001:m0279"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-056-jiang-bin:p001:m0291",
+          "mention_ids": [
+            "c-jinshu-056-jiang-bin:p001:m0291"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-056",
+      "chapter_id": "c-jinshu-056-jiang-bin",
+      "source_id": "s-jinshu-056-jiang-bin-ws1557685",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/056-jiang-bin.json",
+      "quote_span": [
+        244,
+        298
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-056-jiang-bin",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-056",
+      "source_id": "s-jinshu-056-jiang-bin-ws1557685",
+      "chapter_ref": "data/corpus/jinshu/056-jiang-bin.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin056-volume-jiang-heng-father",
+      "subject_person_id": "h77_7g6_r43_ABAA",
+      "object_person_id": "h77_7g6_r43_ABA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "敳子恆"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-056",
+          "chapter_id": "c-jinshu-056-jiang-bin",
+          "source_id": "s-jinshu-056-jiang-bin-ws1557685",
+          "paragraph_id": "c-jinshu-056-jiang-bin:p001",
+          "subject_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0279",
+          "object_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0264",
+          "quote_passage_ref": "data/corpus/jinshu/056-jiang-bin.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段明具父子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin056-volume-jiang-yi-brother",
+      "subject_person_id": "f8f_8b2_11c",
+      "object_person_id": "h77_7g6_r43_ABAA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "恆弟夷"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-056",
+          "chapter_id": "c-jinshu-056-jiang-bin",
+          "source_id": "s-jinshu-056-jiang-bin-ws1557685",
+          "paragraph_id": "c-jinshu-056-jiang-bin:p001",
+          "subject_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0293",
+          "object_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0279",
+          "quote_passage_ref": "data/corpus/jinshu/056-jiang-bin.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段明具恆弟夷。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "f8f_8b2_11c": "江夷",
+    "h77_7g6_r43_ABA": "江敳〔江虨子、琅邪內史〕",
+    "h77_7g6_r43_ABAA": "江恆〔江敳子、西中郎長史〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "h77_7g6_r43_ABAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin056-volume-jiang-heng-father",
+      "subject_person_id": "h77_7g6_r43_ABAA",
+      "object_person_id": "h77_7g6_r43_ABA",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "敳子恆"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-056",
+          "chapter_id": "c-jinshu-056-jiang-bin",
+          "source_id": "s-jinshu-056-jiang-bin-ws1557685",
+          "paragraph_id": "c-jinshu-056-jiang-bin:p001",
+          "subject_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0279",
+          "object_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0264",
+          "quote_passage_ref": "data/corpus/jinshu/056-jiang-bin.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段明具父子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin056-volume-jiang-yi-brother",
+      "subject_person_id": "f8f_8b2_11c",
+      "object_person_id": "h77_7g6_r43_ABAA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "恆弟夷"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-056",
+          "chapter_id": "c-jinshu-056-jiang-bin",
+          "source_id": "s-jinshu-056-jiang-bin-ws1557685",
+          "paragraph_id": "c-jinshu-056-jiang-bin:p001",
+          "subject_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0293",
+          "object_person_mention_id": "c-jinshu-056-jiang-bin:p001:m0279",
+          "quote_passage_ref": "data/corpus/jinshu/056-jiang-bin.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段明具恆弟夷。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

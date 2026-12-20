@@ -17,10 +17,10 @@ class RoyalSiblings(unittest.TestCase):
    m=next(m for m in p['mentions']if m['id'].endswith(mid));self.assertEqual((m['start'],m['end'],m['surface'],m['person_id']),(start,start+1,'姊','er5_u4u_i79'))
   self.assertEqual(pid('112',25,'姊'),'er5_u4u_i79')
  def test_sister_predicate_subject_is_female_sibling(self):
-  for n,aid,subject,obj in [('111','a-shiji111-008','l5c_h8i_d5q','5dd_l1c_6g8'),('112','a-shiji112-003','er5_u4u_i79','qok_ik2_99j_A')]:
+  for n,aid,subject,obj in [('111','a-shiji111-008','l5c_h8i_d5q','8s7_pof_xsh_A'),('112','a-shiji112-003','er5_u4u_i79','qok_ik2_99j_A')]:
    a=assertion(n,aid);self.assertEqual((a['subject_person_id'],a['predicate'],a['object_person_id']),(subject,'sister',obj));r=a['qualifiers']['relative_birth_order'];self.assertEqual((r['older_person_id'],r['younger_person_id']),(subject,obj));self.assertIsNone(r['older_ordinal']);self.assertIsNone(r['younger_ordinal'])
  def test_conflicting_wei_age_order_stays_literal(self):
-  a=assertion('111','a-shiji111-008');b=assertion('126','a-shiji126-005');self.assertEqual(a['qualifiers']['relative_birth_order']['older_person_id'],'l5c_h8i_d5q');self.assertEqual(b['qualifiers']['relative_birth_order']['older_person_id'],'5dd_l1c_6g8');self.assertIn('而姊衛子夫',para('111',1)['text']);self.assertIn('衛后兄也',para('126',19)['text'])
+  a=assertion('111','a-shiji111-008');b=assertion('126','a-shiji126-005');self.assertEqual(a['qualifiers']['relative_birth_order']['older_person_id'],'l5c_h8i_d5q');self.assertEqual(b['qualifiers']['relative_birth_order']['older_person_id'],'8s7_pof_xsh_A');self.assertIn('而姊衛子夫',para('111',1)['text']);self.assertIn('衛后兄也',para('126',19)['text'])
  def test_sister_not_spouse_or_invented_father(self):
   for n in ['052','112']:
    claims=load('corpus/shiji/'+n+'-assertions.json')['assertions'];self.assertFalse(any(a['predicate']=='spouse'and {a['subject_person_id'],a['object_person_id']}=={'er5_u4u_i79','qok_ik2_99j_A'}for a in claims));self.assertFalse(any(a['predicate']=='father'and a['subject_person_id']=='er5_u4u_i79'for a in claims))

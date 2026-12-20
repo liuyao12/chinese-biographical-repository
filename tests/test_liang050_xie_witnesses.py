@@ -19,7 +19,7 @@ class LiangXieWitnessTests(unittest.TestCase):
             chapter = read('050-xiezheng' + suffix)
             self.assertEqual(errors(chapter, ROOT), [])
             ancestor = next(r for r in chapter['annotation']['person_reference_occurrences'] if r['quote'] == '高祖景仁')
-            ancestor['person_id'] = 'fo7_f8v_rmf'
+            ancestor['person_id'] = 'qvt_eq1_lcf_AI'
             self.assertTrue(errors(chapter, ROOT))
 
     def test_refusal_by_father(self):

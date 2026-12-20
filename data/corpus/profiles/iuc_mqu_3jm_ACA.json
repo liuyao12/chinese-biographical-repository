@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "iuc_mqu_3jm_ACA",
+  "canonical_person_id": "iuc_mqu_3jm_ACA",
+  "label": "周懋〔周靖子、晉陵太守〕",
+  "identity_note": "周懋〔周靖子、晉陵太守〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "懋"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 58,
+      "category": "",
+      "title": "晉書卷五十八·周劄",
+      "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-058-zhou-zha:p002",
+        "c-jinshu-058-zhou-zha:p003"
+      ],
+      "mention_ids": [
+        "c-jinshu-058-zhou-zha:p002:m0051",
+        "c-jinshu-058-zhou-zha:p002:m0062",
+        "c-jinshu-058-zhou-zha:p003:m0063"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-058-zhou-zha:p002:m0051": "c-jinshu-058-zhou-zha:p002",
+        "c-jinshu-058-zhou-zha:p002:m0062": "c-jinshu-058-zhou-zha:p002",
+        "c-jinshu-058-zhou-zha:p003:m0063": "c-jinshu-058-zhou-zha:p003"
+      },
+      "mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+          "mention_ids": [
+            "c-jinshu-058-zhou-zha:p002:m0051"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-058-zhou-zha:p002:m0062",
+          "mention_ids": [
+            "c-jinshu-058-zhou-zha:p002:m0062"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-058-zhou-zha:p003:m0063",
+          "mention_ids": [
+            "c-jinshu-058-zhou-zha:p003:m0063"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "chapter_id": "c-jinshu-058-zhou-zha",
+      "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-zha.json",
+      "quote_span": [
+        16,
+        152
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-058-zhou-zha",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-zha.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin058-volume-zhou-mao-father",
+      "subject_person_id": "iuc_mqu_3jm_ACA",
+      "object_person_id": "iuc_mqu_3jm_AC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靖子懋"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "羣從官職段明具懋為靖子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin058-volume-zhou-yan-brother",
+      "subject_person_id": "jo4_7hm_ivw",
+      "object_person_id": "iuc_mqu_3jm_ACA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "懋弟筵"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0064",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段明稱懋弟筵。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "iuc_mqu_3jm_AC": "周靖〔周處子、早卒〕",
+    "iuc_mqu_3jm_ACA": "周懋〔周靖子、晉陵太守〕",
+    "jo4_7hm_ivw": "周筵"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "iuc_mqu_3jm_ACA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin058-volume-zhou-mao-father",
+      "subject_person_id": "iuc_mqu_3jm_ACA",
+      "object_person_id": "iuc_mqu_3jm_AC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靖子懋"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "羣從官職段明具懋為靖子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin058-volume-zhou-yan-brother",
+      "subject_person_id": "jo4_7hm_ivw",
+      "object_person_id": "iuc_mqu_3jm_ACA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "懋弟筵"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0064",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "同段明稱懋弟筵。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-liangshu-007-xihui', 'c-nanshi-012-xihui')
 F='source-evidence/liang007-xihui/frames.json'
-FS='c5d6ae4da46df9395ea7d7447eafdaea51847ccf91106c968433bc11b98c72ee'
+FS='06ba94a1b911826def029383d8e5b21386c33136093d9ac12a1c39ff955c272e'
 R='source-evidence/liang007-xihui/reading.json'
 RS='0c2cbb4f0e4a9842be9ffc0859eec78c119421c11d0d5b5bee7bcd997a78d405'
 PROPOSALS={}

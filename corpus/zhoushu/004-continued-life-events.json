@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-zhoushu-004-continued",
+  "events": [
+    {
+      "id": "le-zhoushu-004-continued-p001-m0012",
+      "person_id": "vcz_cx7_88z_AAA",
+      "event_type": "death",
+      "source_term": "薨",
+      "source_anchor": {
+        "paragraph_id": "c-zhoushu-004-continued:p001",
+        "start": 14,
+        "end": 15,
+        "surface": "薨"
+      },
+      "status": "source_attested",
+      "date_expression": "十月癸酉",
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-004",
+          "source_id": "s-zhoushu-004-continued-ws14167753",
+          "chapter_id": "c-zhoushu-004-continued",
+          "paragraph_id": "c-zhoushu-004-continued:p001",
+          "quote": "冬十月癸酉，太師、趙國公李弼薨。",
+          "person_mention_id": "c-zhoushu-004-continued:p001:m0012"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 557,
+        "year": 557,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "十月癸酉",
+        "status": "editorial_provisional",
+        "original_quote": "冬十月癸酉，太師、趙國公李弼薨。",
+        "evidence": [
+          {
+            "work_id": "w-zhoushu",
+            "book_id": "b-zhoushu-004",
+            "source_id": "s-zhoushu-004-continued-ws14167753",
+            "chapter_id": "c-zhoushu-004-continued",
+            "paragraph_id": "c-zhoushu-004-continued:p001",
+            "quote": "冬十月癸酉，太師、趙國公李弼薨。",
+            "person_mention_id": "c-zhoushu-004-continued:p001:m0012"
+          }
+        ],
+        "references": [
+          {
+            "title": "《周書》卷四明帝紀元年",
+            "url": "https://zh.wikisource.org/w/index.php?oldid=14167753",
+            "quote": "元年",
+            "scope": "regnal_year_context",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北周",
+              "era_name": "明帝",
+              "first_year": "557",
+              "last_year": "560"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 557,
+          "end_ce_year": 560,
+          "regnal_year": 1,
+          "source_number": "元",
+          "era_name": "明帝",
+          "source_era_name": "明帝"
+        },
+        "rationale": "《周書》卷四明帝元年冬十月癸酉李弼薨。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

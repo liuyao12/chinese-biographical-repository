@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanqishu-040-zilong', 'c-nanqishu-040-zilong-mother', 'c-nanshi-044-zilong-nan', 'c-nanqishu-005-zilong-an', 'c-nanshi-032-zilong-xu')
 F='source-evidence/nanqi040-zilong/frames.json'
-FS='f901394a53c219f61e6e26053a65fbc324b605de153d23b4ec1d1aff0edc77cb'
+FS='c67a5764682bc01130e0c4a8e375ad8180de1b6d38b65d1bbd504ab0bf4ac041'
 R='source-evidence/nanqi040-zilong/reading.json'
 RS='377e0281fd96d762033da5e1931a8a8314055dae2eadd91dcfaa993df124007c'
-PROPOSALS={'tp-nanqi040-zilong-jiangzhou': ('c-nanqishu-040-zilong:p001', '13d8f2b4abd0a8cdb5b7b2897fd40a97b561d9b1f276e4e9d980326b1a6006a1', '5670901af3e49be534ba14c4cfc35d43883f79335f6e84cff311abea1a363ce0'), 'tp-nanqi040-zilong-zhongshu': ('c-nanqishu-040-zilong:p001', '13d8f2b4abd0a8cdb5b7b2897fd40a97b561d9b1f276e4e9d980326b1a6006a1', 'dfd9aaa17f4e38e1828ee5542ccf05deb40c689a3c7a5402466d918d186d11e7')}
+PROPOSALS={'tp-nanqi040-zilong-jiangzhou': ('c-nanqishu-040-zilong:p001', '13d8f2b4abd0a8cdb5b7b2897fd40a97b561d9b1f276e4e9d980326b1a6006a1', 'bd7187d8536c182b3e1da2ba73b4d73e67e4e1f3c3416d7af28f3703c1d387e9'), 'tp-nanqi040-zilong-zhongshu': ('c-nanqishu-040-zilong:p001', '13d8f2b4abd0a8cdb5b7b2897fd40a97b561d9b1f276e4e9d980326b1a6006a1', '3523c3348d91de5c103ffe6d55aa44709f14e6175dbe207400a7280bb66c91d4')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')
@@ -73,7 +73,7 @@ def proposal_valid(q, ch):
                 [p['source_position']['first_line'], n['source_position']['first_line']] == [134, 136] and
                 hd(q) == record and h(p['text']) == digest and p['id'] == pid and
                 p['text'].endswith('遷長兼中書令。') and '未及拜，仍遷中護軍' in n['text'] and
-                m['person_id'] == q['person_id'] == '4tg_ud8_zdy' and
+                m['person_id'] == q['person_id'] == '47p_kjh_ez7_IU' and
                 e['paragraph_id'] == p['id'] and f['paragraph_id'] == n['id'] and
                 e['quote'] == p['text'] and f['quote'] == n['text'] and
                 all(a['paragraph_id'] == para['id'] and para['text'][a['start']:a['end']] == a['surface']

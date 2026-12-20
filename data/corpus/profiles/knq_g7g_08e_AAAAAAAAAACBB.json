@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "knq_g7g_08e_AAAAAAAAAACBB",
+  "canonical_person_id": "knq_g7g_08e_AAAAAAAAAACBB",
+  "label": "獨孤氏〔郁長子〕",
+  "identity_note": "據所引原文之姓名及家屬辨識。",
+  "review": "ai_provisional",
+  "names": [
+    "某"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 565,
+      "category": "",
+      "title": "全唐文卷五六五　韓愈秘書少監贈絳州刺史獨孤府君墓誌銘",
+      "paragraph_id": "c-quantangwen-565-households:l2",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-quantangwen-565-households:l2"
+      ],
+      "mention_ids": [
+        "c-quantangwen-565-households:l2:m0429"
+      ],
+      "mention_paragraph_ids": {
+        "c-quantangwen-565-households:l2:m0429": "c-quantangwen-565-households:l2"
+      },
+      "mention_id": "c-quantangwen-565-households:l2:m0429",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-quantangwen-565-households:l2:m0429",
+          "mention_ids": [
+            "c-quantangwen-565-households:l2:m0429"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-quantangwen",
+      "book_id": "b-quantangwen-565",
+      "chapter_id": "c-quantangwen-565-households",
+      "source_id": "s-quantangwen-565-households-ws480537",
+      "work_title": "全唐文",
+      "chapter_ref": "data/corpus/quantangwen/565-households.json",
+      "quote_span": [
+        394,
+        530
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-quantangwen-565-households",
+      "work_id": "w-quantangwen",
+      "book_id": "b-quantangwen-565",
+      "source_id": "s-quantangwen-565-households-ws480537",
+      "chapter_ref": "data/corpus/quantangwen/565-households.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-quantangwen-565-households-l2-m0429",
+      "predicate": "father",
+      "subject_person_id": "knq_g7g_08e_AAAAAAAAAACBB",
+      "object_person_id": "knq_g7g_08e_AAAAAAAAAACB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長曰某",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "knq_g7g_08e_AAAAAAAAAACB",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-quantangwen",
+          "book_id": "b-quantangwen-565",
+          "source_id": "s-quantangwen-565-households-ws480537",
+          "chapter_id": "c-quantangwen-565-households",
+          "paragraph_id": "c-quantangwen-565-households:l2",
+          "subject_person_mention_id": "c-quantangwen-565-households:l2:m0429",
+          "object_person_mention_id": "c-quantangwen-565-households:l2:m0002",
+          "relationship_anchor": {
+            "paragraph_id": "c-quantangwen-565-households:l2",
+            "start": 427,
+            "end": 430,
+            "surface": "長曰某"
+          },
+          "quote_passage_ref": "data/corpus/quantangwen/565-households.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "knq_g7g_08e_AAAAAAAAAACB": "獨孤郁",
+    "knq_g7g_08e_AAAAAAAAAACBB": "獨孤氏〔郁長子〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "knq_g7g_08e_AAAAAAAAAACBB"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-quantangwen-565-households-l2-m0429",
+      "predicate": "father",
+      "subject_person_id": "knq_g7g_08e_AAAAAAAAAACBB",
+      "object_person_id": "knq_g7g_08e_AAAAAAAAAACB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長曰某",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "knq_g7g_08e_AAAAAAAAAACB",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-quantangwen",
+          "book_id": "b-quantangwen-565",
+          "source_id": "s-quantangwen-565-households-ws480537",
+          "chapter_id": "c-quantangwen-565-households",
+          "paragraph_id": "c-quantangwen-565-households:l2",
+          "subject_person_mention_id": "c-quantangwen-565-households:l2:m0429",
+          "object_person_mention_id": "c-quantangwen-565-households:l2:m0002",
+          "relationship_anchor": {
+            "paragraph_id": "c-quantangwen-565-households:l2",
+            "start": 427,
+            "end": 430,
+            "surface": "長曰某"
+          },
+          "quote_passage_ref": "data/corpus/quantangwen/565-households.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

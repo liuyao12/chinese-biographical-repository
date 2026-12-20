@@ -5,14 +5,14 @@
   "assertions": [
     {
       "id": "a-early-tang-changle-fifth",
-      "subject_person_id": "6qq_rkp_x1d_R",
-      "object_person_id": "6qq_rkp_x1d",
+      "subject_person_id": "qwt_zhw_3ki_AИR",
+      "object_person_id": "qwt_zhw_3ki_AИ",
       "predicate": "father",
       "qualifiers": {
         "source_term": "皇帝之第五女",
         "lineage": "paternal",
         "birth_order": {
-          "parent_person_id": "6qq_rkp_x1d",
+          "parent_person_id": "qwt_zhw_3ki_AИ",
           "scope": "daughters_of_parent",
           "ordinal": 5,
           "position": "unspecified",
@@ -45,11 +45,27 @@
     },
     {
       "id": "a-early-tang-changle-zhangsun",
-      "subject_person_id": "6qq_rkp_x1d_R",
-      "object_person_id": "lk0_qva_7ja",
+      "subject_person_id": "qwt_zhw_3ki_AИR",
+      "object_person_id": "a16_d7f_d7e_AAACAAAA",
       "predicate": "spouse",
       "qualifiers": {
-        "source_term": "降殯於宗正少卿、河南長孫衝"
+        "source_term": "降殯於宗正少卿、河南長孫衝",
+        "marriage_date": {
+          "year": 633,
+          "date_expression": "貞觀七年",
+          "source_term": "七年，降殯",
+          "paragraph_id": "c-epitaph-changle-excerpts:grant-marry-death",
+          "alternative": {
+            "work_id": "w-tanghuiyao",
+            "book_id": "b-tanghuiyao-006",
+            "source_id": "s-tanghuiyao-006-guanlong-ws1485233",
+            "chapter_id": "c-tanghuiyao-006-guanlong-ranks",
+            "paragraph_id": "c-tanghuiyao-006-guanlong-ranks:changle",
+            "year": 631,
+            "source_term": "貞觀五年",
+            "person_mention_id": "c-tanghuiyao-006-guanlong-ranks:changle:m0005"
+          }
+        }
       },
       "evidence": [
         {
@@ -69,7 +85,7 @@
           }
         }
       ],
-      "interpretation_note": "錄文「降殯」照錄。婚姻由原段下嫁語境及《新唐書》明書下嫁長孫沖共同支持。",
+      "interpretation_note": "錄文「降殯」照錄。婚姻由原段下嫁語境及《新唐書》明書下嫁長孫沖共同支持。《唐會要》作貞觀五年，從本誌七年。",
       "status": "source_attested",
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
@@ -77,14 +93,14 @@
     },
     {
       "id": "a-early-tang-zhangsun-chong-eldest",
-      "subject_person_id": "lk0_qva_7ja",
-      "object_person_id": "ca8_h1d_2ys",
+      "subject_person_id": "a16_d7f_d7e_AAACAAAA",
+      "object_person_id": "a16_d7f_d7e_AAACAAA",
       "predicate": "father",
       "qualifiers": {
         "source_term": "無忌之長子",
         "lineage": "paternal",
         "birth_order": {
-          "parent_person_id": "ca8_h1d_2ys",
+          "parent_person_id": "a16_d7f_d7e_AAACAAA",
           "scope": "sons_of_parent",
           "ordinal": 1,
           "position": "eldest",

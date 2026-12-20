@@ -53,7 +53,7 @@ class HeEmpressCompleteUnitTests(unittest.TestCase):
         self.assertEqual({d['references'][0]['book_id'] for d in officials}, {'b-jinshu-065', 'b-jinshu-076'})
         emperor = next(d for d in decisions if d['id'] == 'd-jin032-he-aidi')
         second = {m['surface']: m for m in chapter['paragraphs'][1]['mentions']}
-        self.assertEqual(second['哀帝']['person_id'], 'emb_vx4_gm9')
+        self.assertEqual(second['哀帝']['person_id'], 'dkn_ge4_286_AAAAAAAAAA')
         self.assertIn(second['哀帝']['id'], emperor['identification_basis']['target_mention_ids'])
         self.assertEqual(mentions['綜']['kind'], 'unresolved')
 

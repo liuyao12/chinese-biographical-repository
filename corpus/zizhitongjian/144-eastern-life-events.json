@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-zizhitongjian-144-eastern",
+  "events": [
+    {
+      "id": "le-zizhitongjian-144-eastern-l14-m0013",
+      "person_id": "o15_yzm_ndr_AAAAA",
+      "event_type": "death",
+      "source_term": "死獄中",
+      "source_anchor": {
+        "paragraph_id": "c-zizhitongjian-144-eastern:l14",
+        "start": 51,
+        "end": 54,
+        "surface": "死獄中"
+      },
+      "status": "source_attested",
+      "date_expression": "中興元年",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-144",
+          "source_id": "s-zizhitongjian-144-eastern-ws14175065",
+          "chapter_id": "c-zizhitongjian-144-eastern",
+          "paragraph_id": "c-zizhitongjian-144-eastern:l14",
+          "quote": "和皇帝中興元年\n\n河內太守陸琇聞禧敗，斬送禧子通首。魏朝以琇於禧未敗之前不收捕通，責其通情，征詣廷尉，死獄中。",
+          "person_mention_id": "c-zizhitongjian-144-eastern:l14:m0013"
+        }
+      ],
+      "interpretation_note": "齊中興元年，魏景明二年。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 501,
+        "year": 501,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "中興元年",
+        "status": "editorial_provisional",
+        "original_quote": "和皇帝中興元年\n\n河內太守陸琇聞禧敗，斬送禧子通首。魏朝以琇於禧未敗之前不收捕通，責其通情，征詣廷尉，死獄中。",
+        "evidence": [
+          {
+            "work_id": "w-zizhitongjian",
+            "book_id": "b-zizhitongjian-144",
+            "source_id": "s-zizhitongjian-144-eastern-ws14175065",
+            "chapter_id": "c-zizhitongjian-144-eastern",
+            "paragraph_id": "c-zizhitongjian-144-eastern:l14",
+            "quote": "和皇帝中興元年\n\n河內太守陸琇聞禧敗，斬送禧子通首。魏朝以琇於禧未敗之前不收捕通，責其通情，征詣廷尉，死獄中。",
+            "person_mention_id": "c-zizhitongjian-144-eastern:l14:m0013"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（景明）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "景明",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北魏",
+              "era_name": "景明",
+              "first_year": "500",
+              "last_year": "503"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 500,
+          "end_ce_year": 503,
+          "regnal_year": 2,
+          "source_number": "二",
+          "era_name": "景明",
+          "source_era_name": "景明"
+        },
+        "rationale": "本卷所繫景明二年，據原文年次或本紀月日。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

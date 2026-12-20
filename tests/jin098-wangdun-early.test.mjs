@@ -20,7 +20,7 @@ test('開篇十段的固定見證、吹笛與行酒各自的主人', () => {
 });
 test('元帝引用中的吾與卿分層；叔父兩端、襄城封號與父婚皆有對應', () => {
   const rr=chapter.annotation.person_reference_occurrences.filter(x=>x.quote==='吾與卿及茂弘');
-  assert.deepEqual(rr.map(x=>[x.surface,x.person_id,x.referent_role]),[['吾','dkn_ge4_286_AAAAAAA','speaker_self'],['卿','39o_b6y_n74','addressee']]);
+  assert.deepEqual(rr.map(x=>[x.surface,x.person_id,x.referent_role]),[['吾','dkn_ge4_286_AAAAAAA','speaker_self'],['卿','7r6_k52_qji_ABBA','addressee']]);
   const a=read('corpus/jinshu/098-jin033-wangji-assertions.json').assertions.filter(a=>a.id.includes('dun-early'));
   assert.ok(a.some(a=>a.predicate==='paternal_uncle'&&a.qualifiers.source_term==='敦叔父彥'));
   const m=a.find(x=>x.predicate==='spouse'); assert.equal(a.find(x=>x.predicate==='father').subject_person_id,m.object_person_id);

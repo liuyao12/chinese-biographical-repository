@@ -57,7 +57,7 @@ class QiConsorts(unittest.TestCase):
                            and e['subject_person_id'] == role['subject_person_id']]
                 self.assertEqual(role['qualifiers']['source_term'],'嫡母'+surname)
                 self.assertNotEqual(actual['object_person_id'], role['object_person_id'])
-                self.assertNotEqual(role['object_person_id'],'hx8_st4_jdd_C')
+                self.assertNotEqual(role['object_person_id'],'3qs_nqa_ioa_AAAEKC')
                 self.assertTrue(maternal_role_valid(role,paragraphs))
                 for field, value in [('object_person_id',actual['object_person_id']),
                                      ('subject_person_id',actual['object_person_id'])]:

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "iat_7nc_mhk_AA",
+  "canonical_person_id": "iat_7nc_mhk_AA",
+  "label": "劉綏〔劉隗子〕",
+  "identity_note": "劉綏〔劉隗子〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "綏"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 69,
+      "category": "",
+      "title": "晉書卷六十九·劉隗",
+      "paragraph_id": "c-jinshu-069-liuwei:p005",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-069-liuwei:p005"
+      ],
+      "mention_ids": [
+        "c-jinshu-069-liuwei:p005:m0297"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-069-liuwei:p005:m0297": "c-jinshu-069-liuwei:p005"
+      },
+      "mention_id": "c-jinshu-069-liuwei:p005:m0297",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-069-liuwei:p005:m0297",
+          "mention_ids": [
+            "c-jinshu-069-liuwei:p005:m0297"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-069",
+      "chapter_id": "c-jinshu-069-liuwei",
+      "source_id": "s-jinshu-069-liuwei-ws2012453",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/069-liuwei.json",
+      "quote_span": [
+        262,
+        325
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-069-liuwei",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-069",
+      "source_id": "s-jinshu-069-liuwei-ws2012453",
+      "chapter_ref": "data/corpus/jinshu/069-liuwei.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin069-liusui-father",
+      "subject_person_id": "iat_7nc_mhk_AA",
+      "object_person_id": "iat_7nc_mhk_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子綏，初舉秀才"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-069",
+          "chapter_id": "c-jinshu-069-liuwei",
+          "source_id": "s-jinshu-069-liuwei-ws2012453",
+          "paragraph_id": "c-jinshu-069-liuwei:p005",
+          "subject_person_mention_id": "c-jinshu-069-liuwei:p005:m0297",
+          "object_person_mention_id": "c-jinshu-069-liuwei:p005:m0002",
+          "quote_passage_ref": "data/corpus/jinshu/069-liuwei.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隨父奔石勒，另載子綏卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "iat_7nc_mhk_A": "劉隗",
+    "iat_7nc_mhk_AA": "劉綏〔劉隗子〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "iat_7nc_mhk_AA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin069-liusui-father",
+      "subject_person_id": "iat_7nc_mhk_AA",
+      "object_person_id": "iat_7nc_mhk_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "子綏，初舉秀才"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-069",
+          "chapter_id": "c-jinshu-069-liuwei",
+          "source_id": "s-jinshu-069-liuwei-ws2012453",
+          "paragraph_id": "c-jinshu-069-liuwei:p005",
+          "subject_person_mention_id": "c-jinshu-069-liuwei:p005:m0297",
+          "object_person_mention_id": "c-jinshu-069-liuwei:p005:m0002",
+          "quote_passage_ref": "data/corpus/jinshu/069-liuwei.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "隨父奔石勒，另載子綏卒。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-jin069-liusui",
+      "person_id": "iat_7nc_mhk_AA",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-jinshu-069-liuwei:p005",
+        "start": 319,
+        "end": 320,
+        "surface": "卒"
+      },
+      "date_expression": null,
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-069",
+          "chapter_id": "c-jinshu-069-liuwei",
+          "source_id": "s-jinshu-069-liuwei-ws2012453",
+          "paragraph_id": "c-jinshu-069-liuwei:p005",
+          "person_mention_id": "c-jinshu-069-liuwei:p005:m0297",
+          "quote_passage_ref": "data/corpus/jinshu/069-liuwei.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "按同段人物與次第核所屬卒事。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

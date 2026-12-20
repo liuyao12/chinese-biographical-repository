@@ -17,7 +17,7 @@ class LiushuContextTests(unittest.TestCase):
   p=next(p for p in read('registry/persons.json')['persons'] if p['id']=='ao3_0fy_d45_AAAA')
   self.assertFalse(any(e.get('mention_id')=='c-shiji-099-liushu:m003-0021' for e in p['evidence']))
  def test_chu_huai_is_xin_not_the_grandfather(self):
-  self.assertEqual({m['person_id'] for m in para(8)['mentions'] if m['surface'] in ['懷王','義帝']},{'c2w_s7g_en0_*A'})
+  self.assertEqual({m['person_id'] for m in para(8)['mentions'] if m['surface'] in ['懷王','義帝']},{'42z_cse_1ka_AA*A'})
  def test_nested_jin_prince_is_not_han_prince_or_office_component(self):
   ms=[m for m in para(16)['mentions'] if m['surface']=='太子']
   self.assertIsNone(ms[0]['person_id']);self.assertIn('職名',ms[0]['note'])

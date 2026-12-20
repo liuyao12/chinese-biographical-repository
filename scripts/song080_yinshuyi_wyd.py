@@ -2,7 +2,7 @@
 from pathlib import Path
 import hashlib,json
 CID='c-songshu-080-yinshuyi-wyd'
-FILES={'source-evidence/song080-yinshuyi-wyd/column-collation.json': '717a89af9a75eebcfbd6b02d961ddb3f13f09bc8b9f534d3f78193e00aec16dc', 'source-evidence/song080-yinshuyi-wyd/columns.txt': 'decae79aae97c5d073f20a297a85a6089ef8a3b6cd45b769eca114fba95e7023', 'corpus/songshu/080-yinshuyi-wyd.json': '7cb4889f71efc6a8b39fc9af0dca7bb659fcfc9b0bb6f0f2764981e496ac35e8', 'corpus/songshu/080-yinshuyi-wyd-assertions.json': 'a3905eadeb3484bafc863c284d47477e036045c26d9ba759f3363f65d705b007'}
+FILES={'source-evidence/song080-yinshuyi-wyd/column-collation.json': '71b6d6df02fbf2be4df69b6f8aae1cecd58a726058dc5c70b86e3afa41752694', 'source-evidence/song080-yinshuyi-wyd/columns.txt': 'decae79aae97c5d073f20a297a85a6089ef8a3b6cd45b769eca114fba95e7023', 'corpus/songshu/080-yinshuyi-wyd.json': 'f2d73d687e98461bb62cb59ad7adb1e1eac581098c7059876c2a731aae45ee6f', 'corpus/songshu/080-yinshuyi-wyd-assertions.json': '44f7412f7ae9e1f1c3954ac6cae54471af56e96b03dc00fc9435885b1610471e'}
 RECORD='corpus/songshu/080-yinshuyi-wyd.json'
 LEDGER='source-evidence/song080-yinshuyi-wyd/column-collation.json'
 def digest(text):return hashlib.sha256(text.encode()).hexdigest()

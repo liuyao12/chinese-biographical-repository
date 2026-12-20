@@ -31,7 +31,7 @@ test('Qin unified-table colspan survives as rowspan after axis switch, without d
   assert.equal(cell.text, row.cells[1].text);
 });
 test('Western labels preserve BCE/CE and never create a year zero or resolve missing dates', () => {
-  assert.equal(yearLabel({era:'BCE',value:841}), '西元前 841 年');
+  assert.equal(yearLabel({era:'BCE',value:841}), '前841');
   assert.equal(yearLabel({era:'CE',value:1},'en'), '1 CE');
   assert.equal(yearLabel({era:'BCE',value:0}), '年份未定');
   assert.equal(yearLabel(null), '年份未定');

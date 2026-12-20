@@ -16,7 +16,7 @@ test('王戎觀虎約齡、與阮籍年差、長女及妻的原證各自成立',
   assert.equal(source.hash, '#page=' + page.pdf_page);
   assert.match(page.capture_sha256, /^[a-f0-9]{64}$/);
  }
- assert.equal(proof.kinship_source_terms[1].term,'長女');assert.equal(proof.kinship_source_terms[1].person_id,'cxf_421_onp');
+ assert.equal(proof.kinship_source_terms[1].term,'長女');assert.equal(proof.kinship_source_terms[1].person_id,'rj2_m1s_n3l_AB');
  const wife=read('corpus/shishuoxinyu/035-jin043-wangrong-assertions.json').assertions[0];assert.equal(wife.predicate,'spouse');assert.equal(wife.subject_person_id,'c46_7o5_azx');
  const note=read('corpus/shishuoxinyu/017-jin043-wangrong.json').paragraphs.find(p=>p.id.endsWith(':zhulin'));assert.match(note.text,/中朝所不聞/);
 });

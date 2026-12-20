@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "id": "t4b_ak9_4nx_ABBAAAAAABF",
+  "canonical_person_id": "t4b_ak9_4nx_ABBAAAAAABF",
+  "label": "裴氏〔皇甫子熙嫂〕",
+  "identity_note": "據所引原文之姓名及家屬辨識。",
+  "review": "ai_provisional",
+  "names": [
+    "嫂"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 80,
+      "category": "",
+      "title": "北史卷八十　皇甫子熙嫂",
+      "paragraph_id": "c-beishi-080-households:l134",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-beishi-080-households:l134"
+      ],
+      "mention_ids": [
+        "c-beishi-080-households:l134:m0002"
+      ],
+      "mention_paragraph_ids": {
+        "c-beishi-080-households:l134:m0002": "c-beishi-080-households:l134"
+      },
+      "mention_id": "c-beishi-080-households:l134:m0002",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-beishi-080-households:l134:m0002",
+          "mention_ids": [
+            "c-beishi-080-households:l134:m0002"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-080",
+      "chapter_id": "c-beishi-080-households",
+      "source_id": "s-beishi-080-households-ws14168425",
+      "work_title": "北史",
+      "chapter_ref": "data/corpus/beishi/080-households.json",
+      "quote_span": [
+        0,
+        11
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-beishi-080-households",
+      "work_id": "w-beishi",
+      "book_id": "b-beishi-080",
+      "source_id": "s-beishi-080-households-ws14168425",
+      "chapter_ref": "data/corpus/beishi/080-households.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-beishi-080-households-l134-m0002",
+      "predicate": "father",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAABF",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "裴佗女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-080",
+          "source_id": "s-beishi-080-households-ws14168425",
+          "chapter_id": "c-beishi-080-households",
+          "paragraph_id": "c-beishi-080-households:l134",
+          "subject_person_mention_id": "c-beishi-080-households:l134:m0002",
+          "object_person_mention_id": "c-beishi-080-households:l134:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-080-households:l134",
+            "start": 7,
+            "end": 10,
+            "surface": "裴佗女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/080-households.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "t4b_ak9_4nx_ABBAAAAAAB": "裴佗",
+    "t4b_ak9_4nx_ABBAAAAAABF": "裴氏〔皇甫子熙嫂〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "t4b_ak9_4nx_ABBAAAAAABF"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-beishi-080-households-l134-m0002",
+      "predicate": "father",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAABF",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAB",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "裴佗女",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-080",
+          "source_id": "s-beishi-080-households-ws14168425",
+          "chapter_id": "c-beishi-080-households",
+          "paragraph_id": "c-beishi-080-households:l134",
+          "subject_person_mention_id": "c-beishi-080-households:l134:m0002",
+          "object_person_mention_id": "c-beishi-080-households:l134:m0008",
+          "relationship_anchor": {
+            "paragraph_id": "c-beishi-080-households:l134",
+            "start": 7,
+            "end": 10,
+            "surface": "裴佗女"
+          },
+          "quote_passage_ref": "data/corpus/beishi/080-households.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

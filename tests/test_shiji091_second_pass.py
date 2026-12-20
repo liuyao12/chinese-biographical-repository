@@ -69,7 +69,7 @@ class QingbuIdentityTests(unittest.TestCase):
         self.assertEqual(bu['source_term'], '番陽人殺布茲鄉民田舍')
         self.assertIsNone(bu['date_expression'])
         self.assertNotIn('normalized_date', bu)
-        yi = next(e for e in data if e['person_id'] == 'c2w_s7g_en0_*A')
+        yi = next(e for e in data if e['person_id'] == '42z_cse_1ka_AA*A')
         self.assertEqual(yi['date_expression'], '其八月')
         self.assertEqual(yi['normalized_date']['era_year'], 206)
         xin = next(e for e in data if e['person_id'] == 'ofc_8ei_jb7')

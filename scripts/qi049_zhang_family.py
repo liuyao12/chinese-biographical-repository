@@ -3,8 +3,8 @@ def valid(a, e, chapter):
     cases = {
         ('c-nanshi-032-dai-mother-zhangchong', 'mother'): (1494939, '沖母戴顒女，有儀范，張氏內取則焉。', '沖母戴顒女', ('沖', False, 'd50_8f5_wul_AAACBB'), ('母', True, 'odl_r9a_hli_A')),
         ('c-nanshi-032-dai-mother-zhangchong', 'father'): (1494939, '沖母戴顒女，有儀范，張氏內取則焉。', '戴顒女', ('女', True, 'odl_r9a_hli_A'), ('戴顒', False, 'odl_r9a_hli')),
-        ('c-nanqishu-040-ziming-zhangchong', 'father'): (2272748, '西陽王子明字雲光，世祖第十子也。', '世祖第十子也', ('子明', False, 'kix_r92_2ed_H'), ('世祖', True, 'kix_r92_2ed')),
-        ('c-songshu-080-zan-zhangchong', 'father'): (2261200, '武陵王贊字仲敷，明帝第九子也。', '明帝第九子也', ('贊', False, 'cti_o52_4nz_E'), ('明帝', True, 'cti_o52_4nz')),
+        ('c-nanqishu-040-ziming-zhangchong', 'father'): (2272748, '西陽王子明字雲光，世祖第十子也。', '世祖第十子也', ('子明', False, '47p_kjh_ez7_IH'), ('世祖', True, '47p_kjh_ez7_I')),
+        ('c-songshu-080-zan-zhangchong', 'father'): (2261200, '武陵王贊字仲敷，明帝第九子也。', '明帝第九子也', ('贊', False, '3qs_nqa_ioa_AAAEIE'), ('明帝', True, '3qs_nqa_ioa_AAAEI')),
     }
     try:
         rev, text, term, sub, obj = cases[(chapter['id'], a['predicate'])]

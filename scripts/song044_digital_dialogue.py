@@ -5,7 +5,7 @@ CHAPTER = 'c-songshu-044-xiehui-digital'
 SOURCE = 's-songshu-044-xiehui-digital-ws1746033'
 RAW_SHA = '9ca7cb37e05e0ebcc400fb220a1f3970ddc2c0f948483f04b71ea93847a69898'
 PARAGRAPH_SHA = 'a51dc0836ba394f21b7862c6986e002a716e5770d4ce637ff975c8a34858f67b'
-HUI, DAN, XIAN = 'aa6_83c_juy_AAAA', 'ph1_0cf_nxw', 'yoo_ox0_545_BABAAAB'
+HUI, DAN, XIAN = 'aa6_83c_juy_AAAA', 'aa6_83c_juy_BCA', 'yoo_ox0_545_BABAAAB'
 
 
 def occurrence(rows, paragraph, clause, word, person):

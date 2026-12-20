@@ -663,6 +663,36 @@
   ],
   "addresses": [
     {
+      "id": "pa-origin-caad8e0921777708",
+      "person_id": "3qs_nqa_ioa_AAA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "彭城縣綏輿里",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "彭城縣綏輿里",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-001",
+          "source_id": "s-songshu-001-imperial-11136436",
+          "chapter_id": "c-songshu-001-imperial",
+          "paragraph_id": "c-songshu-001-imperial:l012-c000",
+          "person_mention_id": "c-songshu-001-imperial:l012-c000:m0006",
+          "quote_passage_ref": "data/corpus/songshu/001-imperial.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "彭城縣綏輿里",
+      "quote": "高祖武皇帝諱裕，字德輿，小名寄奴，彭城縣綏輿里人，漢高帝弟楚元王交之後也。交生紅懿侯富，富生"
+    },
+    {
       "id": "pa-song041-120-pengcheng",
       "person_id": "3qs_nqa_ioa_AAA",
       "relation": "residence",
@@ -3518,6 +3548,45 @@
       ]
     },
     {
+      "number": 70,
+      "category": "",
+      "title": "魏書卷70（人物世系選段）",
+      "paragraph_id": "c-weishu-weishou-070-branches:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-weishu-weishou-070-branches:p001"
+      ],
+      "mention_ids": [
+        "c-weishu-weishou-070-branches:p001:m0030"
+      ],
+      "mention_paragraph_ids": {
+        "c-weishu-weishou-070-branches:p001:m0030": "c-weishu-weishou-070-branches:p001"
+      },
+      "mention_id": "c-weishu-weishou-070-branches:p001:m0030",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-weishu-weishou-070-branches:p001:m0030",
+          "mention_ids": [
+            "c-weishu-weishou-070-branches:p001:m0030"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-070",
+      "chapter_id": "c-weishu-weishou-070-branches",
+      "source_id": "s-weishu-weishou-070-branches-ws14167556",
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/070-branches.json",
+      "quote_span": [
+        0,
+        37
+      ]
+    },
+    {
       "number": 74,
       "category": "",
       "title": "桓彝及附桓氏家族完整單元",
@@ -4974,6 +5043,13 @@
       "book_id": "b-weishu-weishou-038",
       "source_id": "s-weishu-weishou-038-wanghuilong",
       "chapter_ref": "data/corpus/weishu-weishou/038-wanghuilong.json"
+    },
+    {
+      "chapter_id": "c-weishu-weishou-070-branches",
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-070",
+      "source_id": "s-weishu-weishou-070-branches-ws14167556",
+      "chapter_ref": "data/corpus/weishu-weishou/070-branches.json"
     }
   ],
   "relations": [
@@ -5155,7 +5231,7 @@
     },
     {
       "id": "a-imperial-0ab-f5d-337-father",
-      "subject_person_id": "0ab_f5d_337",
+      "subject_person_id": "3qs_nqa_ioa_AAAD",
       "object_person_id": "3qs_nqa_ioa_AAA",
       "predicate": "father",
       "qualifiers": {
@@ -5188,7 +5264,7 @@
     },
     {
       "id": "a-imperial-3bh-k4m-fg4-father",
-      "subject_person_id": "3bh_k4m_fg4",
+      "subject_person_id": "3qs_nqa_ioa_AAAE",
       "object_person_id": "3qs_nqa_ioa_AAA",
       "predicate": "father",
       "qualifiers": {
@@ -5584,13 +5660,13 @@
     }
   ],
   "related_people": {
-    "0ab_f5d_337": "宋少帝義符",
-    "3bh_k4m_fg4": "宋太祖義隆",
     "3qs_nqa_ioa_AA": "翹〔孝皇帝；高祖之父〕",
     "3qs_nqa_ioa_AAA": "宋高祖裕",
     "3qs_nqa_ioa_AAAA": "劉榮男（吳興長公主）",
     "3qs_nqa_ioa_AAAB": "宋新安公主（劉裕第五女）",
     "3qs_nqa_ioa_AAAC": "劉欣男（豫章康長公主，南史作次男）",
+    "3qs_nqa_ioa_AAAD": "宋少帝義符",
+    "3qs_nqa_ioa_AAAE": "宋太祖義隆",
     "3qs_nqa_ioa_AAC": "臨川王道規",
     "olf_c6j_hmg": "劉懷肅",
     "ph1_ms8_hyq_A": "蕭卓",
@@ -5806,10 +5882,6 @@
       "status": "editorial_provisional",
       "human_reviewed": false,
       "model": null,
-      "work_id": "w-songshu",
-      "book_id": "b-songshu-001",
-      "source_id": "s-songshu-001-parents-reference",
-      "quote_passage_ref": "data/corpus/songshu/001-parents-reference.json",
       "aliases": [
         {
           "value": "徳輿",
@@ -5877,7 +5949,11 @@
             }
           }
         }
-      ]
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-001",
+      "source_id": "s-songshu-001-parents-reference",
+      "quote_passage_ref": "data/corpus/songshu/001-parents-reference.json"
     },
     {
       "id": "name-wei035-liuyu-explicit",
@@ -6690,7 +6766,7 @@
       "reading": "建業克復，仲德抱兄子方回見劉裕；給事中、安復縣侯屬死後追贈元德，中兵參軍屬仲德。",
       "person_ids": [
         "3qs_nqa_ioa_AAA",
-        "kzo_ye4_nvh",
+        "lrq_cdc_wxj_A",
         "lrq_cdc_wxj",
         "qsd_v11_ya1_AA"
       ],
@@ -6729,7 +6805,7 @@
       "person_ids": [
         "3qs_nqa_ioa_AAA",
         "a59_2c3_a2e",
-        "m8n_ntm_79h_ABBA**A"
+        "m8n_ntm_79h_ABBA*AA"
       ],
       "human_reviewed": false,
       "person_id": "3qs_nqa_ioa_AAA",
@@ -6748,7 +6824,7 @@
       "person_ids": [
         "3qs_nqa_ioa_AAA",
         "qsd_v11_ya1_AA",
-        "s6y_280_81r"
+        "dkn_ge4_286_AAAAAAAFCC"
       ],
       "human_reviewed": false,
       "person_id": "3qs_nqa_ioa_AAA",
@@ -7043,7 +7119,7 @@
       "persons": [
         "wip_vh5_2zm_A",
         "92a_026_432",
-        "wow_07g_swu",
+        "d9b_790_9f0_ABA",
         "258_ae3_26e_AAA"
       ],
       "mao_death": 446,
@@ -13737,7 +13813,7 @@
     },
     {
       "id": "a-imperial-0ab-f5d-337-father",
-      "subject_person_id": "0ab_f5d_337",
+      "subject_person_id": "3qs_nqa_ioa_AAAD",
       "object_person_id": "3qs_nqa_ioa_AAA",
       "predicate": "father",
       "qualifiers": {
@@ -13770,7 +13846,7 @@
     },
     {
       "id": "a-imperial-3bh-k4m-fg4-father",
-      "subject_person_id": "3bh_k4m_fg4",
+      "subject_person_id": "3qs_nqa_ioa_AAAE",
       "object_person_id": "3qs_nqa_ioa_AAA",
       "predicate": "father",
       "qualifiers": {

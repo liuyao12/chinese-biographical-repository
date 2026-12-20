@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-jinshu-093-heyu-grandfather-context', 'c-songshu-041-heyu-ancestors-context')
 F='source-evidence/nan023-heyucontext/frames.json'
-FS='40cc9ed7b25f354bfdfa461f70c09ac9df240341245371cbba9c8cb1a1db679d'
+FS='c3c66501158fadf95eafedf7374e9d5511e438fcf056a084f85d1a57740195a9'
 R='source-evidence/nan023-heyucontext/reading.json'
 RS='861186497b04b43f39776ea8bfe6664e13d1a99d9639983339f08328eda8479e'
 PROPOSALS={}

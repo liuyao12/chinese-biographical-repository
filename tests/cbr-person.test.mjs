@@ -65,8 +65,8 @@ test('full person page renders the checked primary passage for a table identity 
 test('profile preserves alternative death years and marks the scoped provisional default', () => {
  const p={id:'abc_def_123',label:'synthetic person',dates:[{era:'BCE',era_year:252,record_id:'old',original_quote:'synthetic earlier account'},{era:'BCE',era_year:251,record_id:'new',original_quote:'synthetic other account'}],life_event_date_decisions:[{candidate_event_ids:['old','new'],preferred_event_id:'new',status:'editorial_provisional',rationale:'synthetic comparison <script>',evidence:[]}],life_events:[{event_type:'death',date_expression:'synthetic year',source_term:'synthetic death',evidence:[]}]};
  const html=personCard(p,true);
- assert.match(html,/西元前252年/);assert.match(html,/西元前251年/);
- assert.match(html,/來源異說/);assert.match(html,/本項預設/);assert.ok(html.indexOf('西元前251年') < html.indexOf('西元前252年'));
+ assert.match(html,/前252/);assert.match(html,/前251/);
+ assert.match(html,/來源異說/);assert.match(html,/本項預設/);assert.ok(html.indexOf('前251') < html.indexOf('前252'));
  assert.match(html,/來源所記生卒/);assert.match(html,/synthetic comparison &lt;script&gt;/);
  p.life_event_date_decisions[0].status='unresolved';p.life_event_date_decisions[0].preferred_event_id=null;
  assert.doesNotMatch(personCard(p,true),/本項預設/);assert.match(personCard(p,true),/取捨未定/);
@@ -102,14 +102,14 @@ test('known grandfather survives a missing father and undated death retains sour
  const p={id:'abc_def_123',label:'甲',life_events:[{person_id:'abc_def_123',event_type:'death',source_term:'甲卒',evidence:[{quote:'甲卒'}]}],age_assertions:[{person_id:'abc_def_123',value:70,evidence:[]}],titles:[{title:'君',period:'未定 → 未定'}]};
  const html=personCard(p,true,'main',family);
  assert.match(html,/<dt>祖<\/dt>/);assert.doesNotMatch(html,/<dt>(父|曾祖|生母|配偶|子女|生|卒)<\/dt>/);
- assert.match(html,/70 歲/);assert.match(html,/甲卒/);assert.match(html,/稱號與持職/);
+ assert.match(html,/年七十歲/);assert.match(html,/甲卒/);assert.match(html,/稱號與持職/);
  assert.doesNotMatch(html,/起訖未定|原文未明紀年|來源所記地望/);
 });
 test('a dated death shows its available year without an absent birth or Chinese date placeholder', () => {
  const p={id:'abc_def_123',label:'甲',life_events:[{person_id:'abc_def_123',event_type:'death',normalized_date:{era:'BCE',era_year:243},evidence:[]}]};
  for(const full of [false,true]) {
   const html=personCard(p,full);
-  assert.match(html,/<dt>卒<\/dt>/);assert.match(html,/西元前243年/);
+  assert.match(html,/<dt>卒<\/dt>/);assert.match(html,/前243/);
   assert.doesNotMatch(html,/<dt>(生|年齡)<\/dt>|原文未明紀年/);
  }
 });
@@ -139,8 +139,8 @@ test('title year evidence is shown only when available and source text stays ine
 test('a dated approximate age identifies the reporting period without inventing lifespan',()=>{
  const p={id:'abc_def_123',label:'趙午',age_assertions:[{person_id:'abc_def_123',value:null,source_term:'年六十餘',date_expression:'漢七年',normalized_date:{era:'BCE',era_year:200},evidence:[]}]};
  const html=personCard(p,true);
- assert.match(html,/年六十餘/);assert.match(html,/漢七年/);assert.match(html,/西元前200年/);assert.match(html,/報齡時/);
- assert.doesNotMatch(html,/<dt>生<\/dt>|<dt>卒<\/dt>|60 歲|享年/);
+ assert.match(html,/年六十餘/);assert.match(html,/漢七年/);assert.match(html,/前200/);assert.match(html,/報齡時/);
+ assert.doesNotMatch(html,/<dt>生<\/dt>|<dt>卒<\/dt>|年六十歲|享年/);
  const unknown=personCard({...p,age_assertions:[{...p.age_assertions[0],date_expression:null,normalized_date:null}]},true);
  assert.doesNotMatch(unknown,/報齡時|西元|未定/);
 });
@@ -273,8 +273,8 @@ test('life summary retains explicit year ranges, source age and reference safety
  const evidence=[{chapter_id:'c-shiji-096-zhang',paragraph_id:'c-shiji-096-zhang:p014',quote:'孝景前五年，蒼卒。'}];
  const range={earliest:{era:'BCE',era_year:153,year:-152},latest:{era:'BCE',era_year:152,year:-151},references:[{url:'https://example.com/calendar',title:'曆法',quote:'十月為歲首'},{url:'javascript:alert(1)',quote:'<script>bad</script>'}]};
  const p={id:'synthetic_cang',label:'測試人物',life_events:[{person_id:'synthetic_cang',event_type:'death',date_expression:'孝景前五年',normalized_date_range:range,evidence}],age_assertions:[{person_id:'synthetic_cang',value:null,source_term:'百有餘歲',bounds:{lower:100,lower_inclusive:false,upper:null},evidence}]};
- const html=personCard(p,true);assert.match(html,/西元前153至152年（暫定範圍）/);assert.match(html,/孝景前五年/);assert.match(html,/百有餘歲/);assert.match(html,/https:\/\/example.com\/calendar/);
- assert.doesNotMatch(html,/100 歲|享年|<strong>西元前152年<\/strong>|javascript:|<script>/);
+ const html=personCard(p,true);assert.match(html,/前153至152（暫定範圍）/);assert.match(html,/孝景前五年/);assert.match(html,/百有餘歲/);assert.match(html,/https:\/\/example.com\/calendar/);
+ assert.doesNotMatch(html,/年一百歲|享年|<strong>前152<\/strong>|javascript:|<script>/);
 });
 test('傳說分類在卡片與人物頁明示，缺資料時省略',()=>{
  const p={id:'synthetic_legend',label:'合成傳說人物',historicity:'legendary_tradition'};
@@ -365,7 +365,7 @@ test('table name components render known ming, omit unknown surname and link ori
 
 test('reported age shows its editorial year window without a birth year',()=>{
  const p={id:'abc_def_123',label:'測試人物',age_assertions:[{person_id:'abc_def_123',value:62,date_expression:'七國之發',normalized_date_range:{earliest:{era:'BCE',era_year:155,year:-154},latest:{era:'BCE',era_year:154,year:-153}},evidence:[]}]};
- const html=personCard(p,true);assert.match(html,/西元前155至154年/);assert.match(html,/報齡時/);assert.match(html,/七國之發/);assert.doesNotMatch(html,/<dt>生<\/dt>/);
+ const html=personCard(p,true);assert.match(html,/前155至154/);assert.match(html,/報齡時/);assert.match(html,/七國之發/);assert.doesNotMatch(html,/<dt>生<\/dt>/);
 });
 
 test('received kinship people link directly to profiles and retain literal source evidence',()=>{
@@ -375,13 +375,13 @@ test('received kinship people link directly to profiles and retain literal sourc
 
 test('compact title summary shows attested periods while full profile retains undated sources',()=>{
  const p={id:'abc_def_123',label:'測試人物',titles:[{title:'吳王',kind:'royal_rank',period:'未定 → 未定',evidence:[]},{title:'沛侯',kind:'noble_rank',period:'未定 → 未定',evidence:[]},{title:'吳王',kind:'royal_rank',period:'西元前196至195年（暫定範圍） → 未定',evidence:[]}]};
- const compact=personCard(p,false),full=personCard(p,true);assert.match(compact,/西元前196至195年/);assert.equal((compact.match(/<strong>吳王<\/strong>/g)||[]).length,1);assert.equal((full.match(/<strong>吳王<\/strong>/g)||[]).length,2);assert.match(compact,/沛侯/);
+ const compact=personCard(p,false),full=personCard(p,true);assert.match(compact,/前196至195/);assert.equal((compact.match(/<strong>吳王<\/strong>/g)||[]).length,1);assert.equal((full.match(/<strong>吳王<\/strong>/g)||[]).length,2);assert.match(compact,/沛侯/);
 });
 
 test('生卒首選與異說範圍保留並展示古注依據',()=>{
  setLocale('zh-Hant',{persist:false});
  const p=storedProfile(JSON.parse(readFileSync(new URL('../data/corpus/profiles/nuf_tb9_fjs_A.json',import.meta.url),'utf8')));const html=personCard(p,true);
- assert.match(html,/data-event-id="le-hanshu006-003" data-choice="preferred"/);assert.match(html,/data-event-id="le-shiji107-003" data-choice="alternative"/);assert.match(html,/西元前132至131年/);assert.match(html,/西元前131至130年/);assert.match(html,/按：五年者，誤也。/);assert.match(html,/oldid=2514777/);
+ assert.match(html,/data-event-id="le-hanshu006-003" data-choice="preferred"/);assert.match(html,/data-event-id="le-shiji107-003" data-choice="alternative"/);assert.match(html,/前132至131/);assert.match(html,/前131至130/);assert.match(html,/按：五年者，誤也。/);assert.match(html,/oldid=2514777/);
 });
 test('紀年狀態可切英文，取捨參考拒絕腳本連結並轉義引文',()=>{
  const p=storedProfile(JSON.parse(readFileSync(new URL('../data/corpus/profiles/nuf_tb9_fjs_A.json',import.meta.url),'utf8')));const d=p.life_event_date_decisions.find(d=>d.id==='ld-shiji107-death-001');d.references=[{url:'javascript:alert(1)',quote:'<script>synthetic</script>',title:'synthetic'}];setLocale('en',{persist:false});let html=personCard(p,true);assert.match(html,/Provisional preferred date/);assert.doesNotMatch(html,/href="javascript:/);assert.match(html,/&lt;script&gt;synthetic&lt;\/script&gt;/);d.status='unresolved';d.preferred_event_id=null;html=personCard(p,true);assert.match(html,/Date choice unresolved/);setLocale('zh-Hant',{persist:false});
@@ -667,7 +667,7 @@ test('source-backed customary titles head the new Wang profiles',()=>{
 test('quoted kin age is marked approximate while its literal words and unknown exact value remain intact',()=>{
  const p={id:'synthetic-parent',label:'Synthetic parent',age_assertions:[{person_id:'synthetic-parent',value:null,source_number:'八十',source_term:'八十老父',approximation:{kind:'quoted_kin_age_designation',target_age:80},birth_year:null,counting:'unspecified_source_age',age_context:{kind:'during_life'},evidence:[{paragraph_id:'synthetic-paragraph',quote:'Synthetic quotation with 八十老父'}]}]};const before=JSON.stringify(p);
  try{for(const full of [false,true]){
-  setLocale('zh-Hant');let html=personCard(p,full);assert.match(html,/八十老父（<span[^>]*data-i18n="Source age approximation"[^>]*>來源約數/);assert.doesNotMatch(html,/80 歲|享年|出生年|NaN|undefined/);
+  setLocale('zh-Hant');let html=personCard(p,full);assert.match(html,/八十老父（<span[^>]*data-i18n="Source age approximation"[^>]*>來源約數/);assert.doesNotMatch(html,/年八十歲|享年|出生年|NaN|undefined/);
   setLocale('en');html=personCard(p,full);assert.match(html,/八十老父/);assert.match(html,/Source age approximation/);assert.doesNotMatch(html,/80 years old/);
  }}finally{setLocale('zh-Hant');}assert.equal(JSON.stringify(p),before);
 });

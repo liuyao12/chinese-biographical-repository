@@ -13,7 +13,7 @@ class TablePersonIdentityTests(unittest.TestCase):
                 self.assertTrue(any(cell['person_mentions'] for cell in cells(number)))
     def test_two_shang_taidings_remain_distinct(self):
         people = {mention['person_id'] for cell in cells(13) for mention in cell['person_mentions'] if mention['surface'] == '太丁'}
-        self.assertEqual(people, {'tlt_5h1_n6y', 'bnu_h9l_z1o'})
+        self.assertEqual(people, {'tlt_5h1_n6y', 'iop_qvt_un3_AA'})
     def test_han_king_xin_is_not_huaiyin_general(self):
         cell = next(cell for cell in cells(17) if '初王韓信元年' in cell['text'])
         self.assertEqual(cell['person_mentions'][0]['person_id'], 'l9e_fbr_36a_*A')

@@ -13,7 +13,7 @@ class CollateralTitleSuccessionTests(unittest.TestCase):
   self.assertEqual(a['inheritance']['predecessor_holding_id'],'th-song047-020');self.assertEqual(b['inheritance']['predecessor_holding_id'],a['id'])
   for x in(a,b):
    self.assertEqual(x['inheritance']['resolved_title'],'東興縣侯');self.assertIsNone(x['effective_period']['start']['date_expression']);self.assertNotIn('normalized_date',x['effective_period']['start']);self.assertEqual(x['effective_period']['end'],{'status':'unknown','date_expression':None,'evidence':[]})
-  self.assertFalse(any(r['subject_person_id']=='myg_cco_ng6'and r['object_person_id']=='olf_c6j_hmg'and r['predicate']in('father','adoptive_father')for r in self.rels))
+  self.assertFalse(any(r['subject_person_id']=='tyh_fzo_pb6_B'and r['object_person_id']=='olf_c6j_hmg'and r['predicate']in('father','adoptive_father')for r in self.rels))
  def test_collateral_clause_wrong_source_binding_and_dates_rejected(self):
   a=self.h['th-song047-weizu-succession']
   for kind in('predecessor','role','term','position','father','brother','title','year','end','quote','revision'):

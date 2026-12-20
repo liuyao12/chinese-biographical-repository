@@ -11,6 +11,6 @@ def valid(a,e,c):
     def which(p,word,mid=None):
         rows=[m for m in p['mentions']if m['surface']==word and (mid is None or m['id']==mid) and p['text'][m['start']:m['end']]==word]
         return rows[0]['person_id'] if len(rows)==1 else None
-    return (which(first,'盧循')==which(last,'循')=='m8n_ntm_79h_ABBA**A'
+    return (which(first,'盧循')==which(last,'循')=='m8n_ntm_79h_ABBA*AA'
             and which(first,'諶',one['object_person_mention_id'])==a['object_person_id']=='m8n_ntm_79h_ABBA'
             and which(last,'嘏',two['subject_person_mention_id'])==a['subject_person_id']=='m8n_ntm_79h_ABBA*A')

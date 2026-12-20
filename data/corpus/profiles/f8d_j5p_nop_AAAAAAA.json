@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "id": "f8d_j5p_nop_AAAAAAA",
+  "canonical_person_id": "f8d_j5p_nop_AAAAAAA",
+  "label": "求（孔子世家子家候選）",
+  "identity_note": null,
+  "review": "ai_provisional",
+  "names": [
+    "求",
+    "子家"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 47,
+      "category": "shijia",
+      "title": "孔子世家第十七",
+      "paragraph_id": "c-shiji-047-kong:p081",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-047-kong:p081"
+      ],
+      "mention_ids": [
+        "c-shiji-047-kong:m081-0017",
+        "c-shiji-047-kong:m081-0020",
+        "c-shiji-047-kong:m081-0028"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-047-kong:m081-0017": "c-shiji-047-kong:p081",
+        "c-shiji-047-kong:m081-0020": "c-shiji-047-kong:p081",
+        "c-shiji-047-kong:m081-0028": "c-shiji-047-kong:p081"
+      },
+      "mention_id": "c-shiji-047-kong:m081-0017",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-047-kong:m081-0017",
+          "mention_ids": [
+            "c-shiji-047-kong:m081-0017"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-047-kong:m081-0020",
+          "mention_ids": [
+            "c-shiji-047-kong:m081-0020"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-047-kong:m081-0028",
+          "mention_ids": [
+            "c-shiji-047-kong:m081-0028"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-047",
+      "chapter_id": "c-shiji-047-kong",
+      "source_id": "s-shiji-047-kong",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/047.json",
+      "quote_span": [
+        0,
+        72
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-047-kong",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-047",
+      "source_id": "s-shiji-047-kong",
+      "chapter_ref": "data/corpus/shiji/047.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji047-013",
+      "subject_person_id": "f8d_j5p_nop_AAAAAAA",
+      "predicate": "father",
+      "object_person_id": "f8d_j5p_nop_AAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-047-kong",
+          "source_id": "s-shiji-047-kong",
+          "paragraph_id": "c-shiji-047-kong:p081",
+          "quote_passage_ref": "data/corpus/shiji/047.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子上生求",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "按明示生與弟保存世系主張，名／字限本段明示對應；不補闕代、母親及未見配偶，世系真實性與版本仍待覆核。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji047-014",
+      "subject_person_id": "f8d_j5p_nop_AAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "f8d_j5p_nop_AAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-047-kong",
+          "source_id": "s-shiji-047-kong",
+          "paragraph_id": "c-shiji-047-kong:p081",
+          "quote_passage_ref": "data/corpus/shiji/047.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子家生箕",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "按明示生與弟保存世系主張，名／字限本段明示對應；不補闕代、母親及未見配偶，世系真實性與版本仍待覆核。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "f8d_j5p_nop_AAAAAA": "白（孔子世家子上候選）",
+    "f8d_j5p_nop_AAAAAAA": "求（孔子世家子家候選）",
+    "f8d_j5p_nop_AAAAAAAA": "箕（孔子世家子京候選）"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "f8d_j5p_nop_AAAAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji047-013",
+      "subject_person_id": "f8d_j5p_nop_AAAAAAA",
+      "predicate": "father",
+      "object_person_id": "f8d_j5p_nop_AAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-047-kong",
+          "source_id": "s-shiji-047-kong",
+          "paragraph_id": "c-shiji-047-kong:p081",
+          "quote_passage_ref": "data/corpus/shiji/047.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子上生求",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "按明示生與弟保存世系主張，名／字限本段明示對應；不補闕代、母親及未見配偶，世系真實性與版本仍待覆核。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji047-014",
+      "subject_person_id": "f8d_j5p_nop_AAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "f8d_j5p_nop_AAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-047-kong",
+          "source_id": "s-shiji-047-kong",
+          "paragraph_id": "c-shiji-047-kong:p081",
+          "quote_passage_ref": "data/corpus/shiji/047.json"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子家生箕",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "按明示生與弟保存世系主張，名／字限本段明示對應；不補闕代、母親及未見配偶，世系真實性與版本仍待覆核。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji047-027",
+      "person_id": "f8d_j5p_nop_AAAAAAA",
+      "event_type": "birth",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-047-kong",
+          "source_id": "s-shiji-047-kong",
+          "paragraph_id": "c-shiji-047-kong:p081",
+          "person_mention_id": "c-shiji-047-kong:m081-0017",
+          "quote_passage_ref": "data/corpus/shiji/047.json"
+        }
+      ],
+      "source_term": "子上生求",
+      "interpretation_note": "保存本篇明示生死，原曆及回述不借其他段落紀年，年齡不自動變死亡年；身份、版本與數字紀年仍待核。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

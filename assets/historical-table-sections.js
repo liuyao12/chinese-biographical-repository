@@ -9,7 +9,7 @@ export function sectionMarkup(table, horizontal, language = 'zh-Hant') {
     const western = columns[0]?.kind === 'western_year';
     const local = {...table, independent_sections: false, columns, fragments: [fragment]};
     const heading = (text, column, row, side = false) => `<div role="${side ? 'rowheader' : 'columnheader'}" class="grid-cell ${side ? 'side-heading' : 'axis-heading'}" style="grid-column:${column};grid-row:${row}">${h(text)}</div>`;
-    const editorial = language === 'en' ? 'Western year · editorial addition · axis 0' : '西元對照 · 編輯增補 · 第零軸';
+    const editorial = language === 'en' ? 'Western year · editorial addition · axis 0' : '年代對照 · 編輯增補 · 第零軸';
     let headers = '';
     if (horizontal) {
       headers = columns.map((c, i) => heading(c.kind === 'western_year' ? editorial : c.text, 1, i + (western ? 1 : 2), true)).join('');

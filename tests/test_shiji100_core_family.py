@@ -18,9 +18,9 @@ class JibuCoreFamilyTests(unittest.TestCase):
   self.assertTrue(any('冒頓乃爲書遺高后' in e['quote'] for e in d['evidence']))
  def test_chu_paternal_path_includes_jian_and_baigong_sheng(self):
   people={p['id']:p for p in read('registry/persons.json')['persons']}
-  for pid,parent in [('q8m_d0c_kq3_AE','q8m_d0c_kq3_A'),('q8m_d0c_kq3_AEB','q8m_d0c_kq3_AE'),('q8m_d0c_kq3_AEBA','q8m_d0c_kq3_AEB'),('q8m_d0c_kq3_AEA','q8m_d0c_kq3_AE')]:
+  for pid,parent in [('0va_zus_2zt_AAE','0va_zus_2zt_AA'),('0va_zus_2zt_AAEB','0va_zus_2zt_AAE'),('0va_zus_2zt_AAEBA','0va_zus_2zt_AAEB'),('0va_zus_2zt_AAEA','0va_zus_2zt_AAE')]:
    self.assertEqual(people[pid]['family_path']['parent_person_id'],parent)
-  self.assertEqual(people['q8m_d0c_kq3_AEBA']['label'],'白公勝')
+  self.assertEqual(people['0va_zus_2zt_AAEBA']['label'],'白公勝')
  def test_identified_mothers_merge_only_the_matched_sons_contexts(self):
   expected={'a-shiji031-032':'fbw_boe_fyu','a-shiji040-050':'fbw_boe_fyu','a-shiji066-007':'fbw_boe_fyu','a-shiji040-047':'hil_pvv_3c6','a-shiji066-006':'hil_pvv_3c6'}
   for n in ['031','040','066']:
@@ -30,8 +30,8 @@ class JibuCoreFamilyTests(unittest.TestCase):
  def test_zhao_wang_names_and_return_accounts_are_not_silently_rewritten(self):
   self.assertIn('生熊珍',para('040','p041')['text']);self.assertIn('生子軫',para('066','p002')['text'])
   self.assertIn('巣大夫',para('040','p055')['text']);self.assertIn('邊邑鄢',para('066','p021')['text'])
-  self.assertEqual(next(m['person_id'] for m in para('040','p045')['mentions'] if m['surface']=='昭王'),'q8m_d0c_kq3_AEA')
-  self.assertEqual(next(m['person_id'] for m in para('066','p008')['mentions'] if m['surface']=='昭王'),'q8m_d0c_kq3_AEA')
+  self.assertEqual(next(m['person_id'] for m in para('040','p045')['mentions'] if m['surface']=='昭王'),'0va_zus_2zt_AAEA')
+  self.assertEqual(next(m['person_id'] for m in para('066','p008')['mentions'] if m['surface']=='昭王'),'0va_zus_2zt_AAEA')
  def test_all_twenty_two_retired_ids_and_jsons_are_gone(self):
   people={p['id'] for p in read('registry/persons.json')['persons']};self.assertFalse(people & RETIRED)
   for pid in RETIRED:

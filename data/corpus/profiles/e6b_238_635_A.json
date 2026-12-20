@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "e6b_238_635_A",
+  "canonical_person_id": "e6b_238_635_A",
+  "label": "胡淵〔胡烈子、字世元〕",
+  "identity_note": "胡淵〔胡烈子、字世元〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "世元"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 57,
+      "category": "",
+      "title": "晉書卷五十七·胡奮",
+      "paragraph_id": "c-jinshu-057-hu-fen:p004",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-057-hu-fen:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-057-hu-fen:p004:m0026"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-057-hu-fen:p004:m0026": "c-jinshu-057-hu-fen:p004"
+      },
+      "mention_id": "c-jinshu-057-hu-fen:p004:m0026",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-057-hu-fen:p004:m0026",
+          "mention_ids": [
+            "c-jinshu-057-hu-fen:p004:m0026"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-057",
+      "chapter_id": "c-jinshu-057-hu-fen",
+      "source_id": "s-jinshu-057-hu-fen-ws2413329",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/057-hu-fen.json",
+      "quote_span": [
+        0,
+        78
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-057-hu-fen",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-057",
+      "source_id": "s-jinshu-057-hu-fen-ws2413329",
+      "chapter_ref": "data/corpus/jinshu/057-hu-fen.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin057-volume-hu-yuan",
+      "subject_person_id": "e6b_238_635_A",
+      "object_person_id": "e6b_238_635",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "烈子世元"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-057",
+          "chapter_id": "c-jinshu-057-hu-fen",
+          "source_id": "s-jinshu-057-hu-fen-ws2413329",
+          "paragraph_id": "c-jinshu-057-hu-fen:p004",
+          "subject_person_mention_id": "c-jinshu-057-hu-fen:p004:m0026",
+          "object_person_mention_id": "c-jinshu-057-hu-fen:p004:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/057-hu-fen.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳稱世元，裴引晉諸公贊明名淵字世元。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "e6b_238_635": "胡烈",
+    "e6b_238_635_A": "胡淵〔胡烈子、字世元〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "e6b_238_635_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin057-volume-hu-yuan",
+      "subject_person_id": "e6b_238_635_A",
+      "object_person_id": "e6b_238_635",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "烈子世元"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-057",
+          "chapter_id": "c-jinshu-057-hu-fen",
+          "source_id": "s-jinshu-057-hu-fen-ws2413329",
+          "paragraph_id": "c-jinshu-057-hu-fen:p004",
+          "subject_person_mention_id": "c-jinshu-057-hu-fen:p004:m0026",
+          "object_person_mention_id": "c-jinshu-057-hu-fen:p004:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/057-hu-fen.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "本傳稱世元，裴引晉諸公贊明名淵字世元。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

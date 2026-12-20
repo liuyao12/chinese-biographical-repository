@@ -14,7 +14,68 @@
     "如願"
   ],
   "titles": [],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-4b2ce0b15954a258",
+      "person_id": "tp8_bk2_zv1",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "河南洛陽",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "河南洛陽",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-epitaph-duguxin",
+          "book_id": "b-epitaph-duguxin-full",
+          "source_id": "s-epitaph-duguxin-image",
+          "chapter_id": "c-epitaph-duguxin-full",
+          "paragraph_id": "c-epitaph-duguxin-full:p001",
+          "person_mention_id": "c-epitaph-duguxin-full:p001:m0011",
+          "quote_passage_ref": "data/corpus/epitaph-duguxin/full.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "河南洛陽",
+      "quote": "周故柱國大將軍雍州刺史河內戾公墓誌。曾祖有居斤。曾祖母賀蘭氏。祖初豆伐。祖母達奚氏。父者，使持節司空公冀州刺史。母費連氏，長樂郡君。公姓獨孤，諱信，字期彌頭，河南洛陽人。以周之元年歲維星紀三月己酉薨于長安。時年五十四。諡曰戾。四月壬申葬于石安之北原。懼陵谷之貿遷，故刊石而誌焉。妻如羅氏，廣陽郡君。長息善，字弩引，使持節驃騎大將軍開府儀同三司河州刺史長城郡開國公。第二息藏，字拔臣，武平縣開國公。第三息震，字毗賀周。"
+    },
+    {
+      "id": "pa-origin-38f8bab95dca9188",
+      "person_id": "tp8_bk2_zv1",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "雲中",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "雲中",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-016",
+          "source_id": "s-zhoushu-016-guanlong-ws2432549",
+          "chapter_id": "c-zhoushu-016-guanlong",
+          "paragraph_id": "c-zhoushu-016-guanlong:dugu-origin",
+          "person_mention_id": "c-zhoushu-016-guanlong:dugu-origin:m0000",
+          "quote_passage_ref": "data/corpus/zhoushu/016-guanlong.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "雲中",
+      "quote": "獨孤信，雲中人也，本名如願。魏氏之初，有三十六部，其先伏留屯者，爲部落大人，與魏倶起。祖俟尼，和平中，以良家子自雲中鎭武川，因家焉。父庫者，爲領民酋長，少雄豪有節義，北州咸敬服之。"
+    }
+  ],
   "occurrences": [
     {
       "number": 14,
@@ -183,6 +244,45 @@
       ]
     },
     {
+      "number": 55,
+      "category": "",
+      "title": "隋書卷五十五　獨孤楷",
+      "paragraph_id": "c-suishu-055-households:l29",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-055-households:l29"
+      ],
+      "mention_ids": [
+        "c-suishu-055-households:l29:m0047"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-055-households:l29:m0047": "c-suishu-055-households:l29"
+      },
+      "mention_id": "c-suishu-055-households:l29:m0047",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-055-households:l29:m0047",
+          "mention_ids": [
+            "c-suishu-055-households:l29:m0047"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-055",
+      "chapter_id": "c-suishu-055-households",
+      "source_id": "s-suishu-055-households-ws14167997",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/055-households.json",
+      "quote_span": [
+        12,
+        148
+      ]
+    },
+    {
       "number": null,
       "category": "",
       "title": "獨孤信墓誌",
@@ -262,6 +362,13 @@
       "book_id": "b-suishu-036",
       "source_id": "s-suishu-036-imperial-250b9592f59c",
       "chapter_ref": "data/corpus/suishu/036-imperial.json"
+    },
+    {
+      "chapter_id": "c-suishu-055-households",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-055",
+      "source_id": "s-suishu-055-households-ws14167997",
+      "chapter_ref": "data/corpus/suishu/055-households.json"
     },
     {
       "chapter_id": "c-zhoushu-016-guanlong",
@@ -438,7 +545,7 @@
     },
     {
       "id": "a-jiapu-sui-dugu-father",
-      "subject_person_id": "eh3_l41_y5p",
+      "subject_person_id": "tp8_bk2_zv1_J",
       "object_person_id": "tp8_bk2_zv1",
       "predicate": "father",
       "qualifiers": {
@@ -537,7 +644,7 @@
     },
     {
       "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0022-father-m0000",
-      "subject_person_id": "eh3_l41_y5p",
+      "subject_person_id": "tp8_bk2_zv1_J",
       "object_person_id": "tp8_bk2_zv1",
       "predicate": "father",
       "qualifiers": {
@@ -735,7 +842,7 @@
     },
     {
       "id": "a-early-tang-zhoushu-dugu-luo",
-      "subject_person_id": "1vr_a2k_d49",
+      "subject_person_id": "tp8_bk2_zv1_I",
       "object_person_id": "tp8_bk2_zv1",
       "predicate": "father",
       "qualifiers": {
@@ -768,8 +875,6 @@
     }
   ],
   "related_people": {
-    "1vr_a2k_d49": "獨孤羅",
-    "eh3_l41_y5p": "獨孤氏（隋文獻皇后）",
     "g9c_q23_z7n": "如羅氏",
     "tp8_bk2_zv1": "獨孤信〔河內郡公〕",
     "tp8_bk2_zv1_A": "獨孤氏〔周明敬皇后〕",
@@ -779,7 +884,9 @@
     "tp8_bk2_zv1_E": "獨孤震",
     "tp8_bk2_zv1_F": "獨孤穆",
     "tp8_bk2_zv1_G": "獨孤順",
-    "tp8_bk2_zv1_H": "獨孤陁"
+    "tp8_bk2_zv1_H": "獨孤陁",
+    "tp8_bk2_zv1_I": "獨孤羅",
+    "tp8_bk2_zv1_J": "獨孤氏（隋文獻皇后）"
   },
   "dates": [
     {
@@ -1051,7 +1158,7 @@
     },
     {
       "id": "a-jiapu-sui-dugu-father",
-      "subject_person_id": "eh3_l41_y5p",
+      "subject_person_id": "tp8_bk2_zv1_J",
       "object_person_id": "tp8_bk2_zv1",
       "predicate": "father",
       "qualifiers": {
@@ -1150,7 +1257,7 @@
     },
     {
       "id": "a-jiapu-zhoushu-016-guanlong-dugu-daughters-m0022-father-m0000",
-      "subject_person_id": "eh3_l41_y5p",
+      "subject_person_id": "tp8_bk2_zv1_J",
       "object_person_id": "tp8_bk2_zv1",
       "predicate": "father",
       "qualifiers": {
@@ -1348,7 +1455,7 @@
     },
     {
       "id": "a-early-tang-zhoushu-dugu-luo",
-      "subject_person_id": "1vr_a2k_d49",
+      "subject_person_id": "tp8_bk2_zv1_I",
       "object_person_id": "tp8_bk2_zv1",
       "predicate": "father",
       "qualifiers": {

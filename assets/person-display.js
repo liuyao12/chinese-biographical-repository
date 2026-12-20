@@ -1,18 +1,16 @@
+import {ageNumeral, yearCycle} from './year-display.js';
 import {t, ui, bindText, getLocale} from './i18n.js';
 /** Display projections. Stored source wording and calendar assertions are never rewritten. */
 import {canonicalName, ageAtDeath} from './profiles.js';
 import {escapeHTML as h} from './core.js';
 import {nameDetailsHTML} from './name-history.js';
 
-const STEMS = [...'甲乙丙丁戊己庚辛壬癸'];
-const BRANCHES = [...'子丑寅卯辰巳午未申酉戌亥'];
 const validYear = year => Number.isSafeInteger(year) && year >= 1 && year <= 9999;
 
 /** Input is an explicitly resolved Chinese civil-year label, NOT a Gregorian event year. */
 export function ganzhi(chineseYear) {
   if (!validYear(chineseYear)) return null;
-  const mod = (a, n) => ((a % n) + n) % n;
-  return STEMS[mod(chineseYear - 4, 10)] + BRANCHES[mod(chineseYear - 4, 12)];
+  return yearCycle(chineseYear);
 }
 
 export function chineseNumber(number) {
@@ -28,7 +26,7 @@ export function chineseYearText(record) {
   if (!validYear(record?.chineseYear)) return '中曆年未定';
   const reign = record.era && Number.isSafeInteger(record.eraYear) && record.eraYear > 0
     ? `${record.era}${record.eraYear === 1 ? '元' : chineseNumber(record.eraYear)}年`
-    : `中曆 ${record.chineseYear} 年`;
+    : `${record.chineseYear} `;
   return `${reign}${ganzhi(record.chineseYear)}`;
 }
 
@@ -93,7 +91,7 @@ export function personHeading(profile, {linked = false, history} = {}) {
     <p class="person-name-details">${nameDetailsHTML(profile,history)}</p>
     <p class="person-ad">${h(lifeYearsText(profile))}</p>
     ${westernYearFallbackHTML(profile)}
-    <p class="person-chinese" lang="zh-Hant"><span>${ui("Birth 生：")}${h(chineseYearText(profile.life?.birth))}</span><span>${ui("Death 卒：")}${h(chineseYearText(profile.life?.death))}</span>${age === null ? '' : `<span class="person-sui">${ui("Age at death: {age}",{age})}</span>`}</p>
+    <p class="person-chinese" lang="zh-Hant"><span>${ui("Birth 生：")}${h(chineseYearText(profile.life?.birth))}</span><span>${ui("Death 卒：")}${h(chineseYearText(profile.life?.death))}</span>${age === null ? '' : `<span class="person-sui">${ui("Age at death: {age}",{age:getLocale() === 'en' ? age : ageNumeral(age)})}</span>`}</p>
   </div>`;
 }
 

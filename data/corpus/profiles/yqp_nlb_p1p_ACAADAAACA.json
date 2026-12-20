@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "yqp_nlb_p1p_ACAADAAACA",
-  "canonical_person_id": "ej7_lgf_bc5",
+  "canonical_person_id": "yqp_nlb_p1p_ACAADAAACA",
   "label": "劉衎",
   "identity_note": "固定HHS062完整來源具名身份；不據同字合併或補生父。",
   "review": "ai_provisional",
@@ -13,7 +13,7 @@
   "titles": [
     {
       "id": "th-han-family-ping-00",
-      "person_id": "ej7_lgf_bc5",
+      "person_id": "yqp_nlb_p1p_ACAADAAACA",
       "title": "皇帝",
       "kind": "imperial_rank",
       "mode": "accession",
@@ -324,8 +324,8 @@
   "relations": [
     {
       "id": "a-han-family-ping-xing-father-012",
-      "subject_person_id": "ej7_lgf_bc5",
-      "object_person_id": "u1f_1tu_l11",
+      "subject_person_id": "yqp_nlb_p1p_ACAADAAACA",
+      "object_person_id": "yqp_nlb_p1p_ACAADAAAC",
       "predicate": "father",
       "qualifiers": {
         "source_term": "中山孝王子也",
@@ -357,7 +357,7 @@
     },
     {
       "id": "a-han-family-ping-pingwei-mother-012",
-      "subject_person_id": "ej7_lgf_bc5",
+      "subject_person_id": "yqp_nlb_p1p_ACAADAAACA",
       "object_person_id": "l8j_ehp_gvp",
       "predicate": "mother",
       "qualifiers": {
@@ -389,9 +389,9 @@
     }
   ],
   "related_people": {
-    "ej7_lgf_bc5": "劉衎",
     "l8j_ehp_gvp": "衛姬（漢平帝母）",
-    "u1f_1tu_l11": "劉興（中山孝王）"
+    "yqp_nlb_p1p_ACAADAAAC": "劉興（中山孝王）",
+    "yqp_nlb_p1p_ACAADAAACA": "劉衎"
   },
   "dates": [
     {
@@ -434,7 +434,7 @@
       "human_reviewed": false,
       "model": null,
       "record_id": "le-han-family-ping-birth",
-      "person_id": "ej7_lgf_bc5",
+      "person_id": "yqp_nlb_p1p_ACAADAAACA",
       "date_role": "life_event",
       "event_type": "birth"
     },
@@ -478,7 +478,7 @@
       "human_reviewed": false,
       "model": null,
       "record_id": "th-han-family-ping-00",
-      "person_id": "ej7_lgf_bc5",
+      "person_id": "yqp_nlb_p1p_ACAADAAACA",
       "endpoint": "start",
       "title": "皇帝"
     }
@@ -486,7 +486,7 @@
   "name_components": [
     {
       "id": "nc-han-names-ej7-lgf-bc5",
-      "person_id": "ej7_lgf_bc5",
+      "person_id": "yqp_nlb_p1p_ACAADAAACA",
       "title": "平帝",
       "surname": "劉",
       "ming": "衎",
@@ -526,20 +526,20 @@
           "image_verified": false
         }
       ],
-      "work_id": "w-hanshu",
-      "book_id": "b-hanshu-012",
-      "source_id": "s-hanshu-012-han-family-ws7903647",
-      "quote_passage_ref": "data/corpus/hanshu/012-han-family.json",
       "aliases": [
         {
           "value": "箕子",
           "type": "former_ming",
           "source_form": "初名箕子"
         }
-      ]
+      ],
+      "work_id": "w-hanshu",
+      "book_id": "b-hanshu-012",
+      "source_id": "s-hanshu-012-han-family-ws7903647",
+      "quote_passage_ref": "data/corpus/hanshu/012-han-family.json"
     },
     {
-      "person_id": "ej7_lgf_bc5",
+      "person_id": "yqp_nlb_p1p_ACAADAAACA",
       "title": "平帝",
       "surname": null,
       "ming": null,
@@ -555,13 +555,13 @@
     }
   ],
   "person_ids": [
-    "ej7_lgf_bc5"
+    "yqp_nlb_p1p_ACAADAAACA"
   ],
   "preferred_relations": [
     {
       "id": "a-han-family-ping-xing-father-012",
-      "subject_person_id": "ej7_lgf_bc5",
-      "object_person_id": "u1f_1tu_l11",
+      "subject_person_id": "yqp_nlb_p1p_ACAADAAACA",
+      "object_person_id": "yqp_nlb_p1p_ACAADAAAC",
       "predicate": "father",
       "qualifiers": {
         "source_term": "中山孝王子也",
@@ -593,7 +593,7 @@
     },
     {
       "id": "a-han-family-ping-pingwei-mother-012",
-      "subject_person_id": "ej7_lgf_bc5",
+      "subject_person_id": "yqp_nlb_p1p_ACAADAAACA",
       "object_person_id": "l8j_ehp_gvp",
       "predicate": "mother",
       "qualifiers": {
@@ -626,9 +626,9 @@
   ],
   "assembled_identity": {
     "person_id": "yqp_nlb_p1p_ACAADAAACA",
-    "representative_source_person_id": "ej7_lgf_bc5",
+    "representative_source_person_id": "yqp_nlb_p1p_ACAADAAACA",
     "source_person_ids": [
-      "ej7_lgf_bc5"
+      "yqp_nlb_p1p_ACAADAAACA"
     ],
     "identity_equivalence_decision_ids": [],
     "parent_person_id": "yqp_nlb_p1p_ACAADAAAC",
@@ -642,7 +642,7 @@
   "life_events": [
     {
       "id": "le-han-family-ping-birth",
-      "person_id": "ej7_lgf_bc5",
+      "person_id": "yqp_nlb_p1p_ACAADAAACA",
       "event_type": "birth",
       "source_term": "生平帝",
       "source_anchor": {

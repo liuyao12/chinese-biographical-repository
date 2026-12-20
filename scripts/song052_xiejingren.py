@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-songshu-052-xiejingren', 'c-jinshu-010-xieyu-death')
 F='source-evidence/song052-xiejingren/frames.json'
-FS='f09dc4022ec38bcc8cdb9f44fc4971aa53a6f9388bff466c5be76fed72434492'
+FS='b3c8d4ba5a646055c33d49dea0818df33fc4198c38c19fcc2d37151f05dd76a9'
 R='source-evidence/song052-xiejingren/reading.json'
 RS='91cd90d481de341600a25a7e62740f6cbda374a7eaec66d01d29d6c2818da5fc'
 PROPOSALS={}
@@ -60,8 +60,8 @@ def proposal_valid(q,ch):
 
 def gift_valid(h0,ch,events,root):
     if ch['id']!='c-songshu-052-xiejingren' or errors(ch,root) or h0 not in frame(ch,root)['offices']:return False
-    b=h0.get('posthumous_basis',{});ev=events.get(b.get('death_event_id'),{});q=b.get('source_term','');a,=h0['attestations'];return ev.get('person_id')==h0.get('person_id')=='684_eaa_511' and b.get('evidence')==h0['evidence']==ev.get('evidence')==h0['effective_period']['start']['evidence'] and ev.get('source_term')==b.get('death_term')=='卒' and '十二年，卒，時年四十七。追贈金紫光祿大夫，加散騎常侍' in q and q[a['start']:a['end']]==h0['title'] and b['grant_term'] in ('追贈金紫光祿大夫','加散騎常侍') and b['grant_term'].endswith(h0['title'])
+    b=h0.get('posthumous_basis',{});ev=events.get(b.get('death_event_id'),{});q=b.get('source_term','');a,=h0['attestations'];return ev.get('person_id')==h0.get('person_id')=='aa6_83c_juy_ABD' and b.get('evidence')==h0['evidence']==ev.get('evidence')==h0['effective_period']['start']['evidence'] and ev.get('source_term')==b.get('death_term')=='卒' and '十二年，卒，時年四十七。追贈金紫光祿大夫，加散騎常侍' in q and q[a['start']:a['end']]==h0['title'] and b['grant_term'] in ('追贈金紫光祿大夫','加散騎常侍') and b['grant_term'].endswith(h0['title'])
 
 def age_valid(a,ch,root):
     if ch.get('id')!='c-songshu-052-xiejingren' or errors(ch,root):return False
-    p=ch['paragraphs'][1];q,chose=a.get('source_repeated_age',{}),a.get('source_anchor',{});txt=p['text'];return a in ch['annotation'].get('age_assertions',[]) and a.get('id')=='age-song052-xiejingren-thirty2' and a.get('value')==30 and a.get('source_term')==a.get('source_number')=='三十' and q.get('speaker_id')=='u9s_w6j_8mc_AAF' and txt[chose['start']:chose['end']]=='三十' and txt[q['quotation_anchor']['start']:q['quotation_anchor']['end']]=='謝景仁三十方作著作佐郎' and txt[q['narration_anchor']['start']:q['narration_anchor']['end']]=='年三十' and a['person_id']=='684_eaa_511' and any(m['id']==a['evidence'][0].get('person_mention_id') and m['person_id']==a['person_id'] and m['start']==q['quotation_anchor']['start']for m in p['mentions'])
+    p=ch['paragraphs'][1];q,chose=a.get('source_repeated_age',{}),a.get('source_anchor',{});txt=p['text'];return a in ch['annotation'].get('age_assertions',[]) and a.get('id')=='age-song052-xiejingren-thirty2' and a.get('value')==30 and a.get('source_term')==a.get('source_number')=='三十' and q.get('speaker_id')=='u9s_w6j_8mc_AAF' and txt[chose['start']:chose['end']]=='三十' and txt[q['quotation_anchor']['start']:q['quotation_anchor']['end']]=='謝景仁三十方作著作佐郎' and txt[q['narration_anchor']['start']:q['narration_anchor']['end']]=='年三十' and a['person_id']=='aa6_83c_juy_ABD' and any(m['id']==a['evidence'][0].get('person_mention_id') and m['person_id']==a['person_id'] and m['start']==q['quotation_anchor']['start']for m in p['mentions'])

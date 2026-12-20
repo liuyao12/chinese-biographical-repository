@@ -11,7 +11,38 @@
     "光"
   ],
   "titles": [],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-5d6f32c5fc208428",
+      "person_id": "72h_bvx_bj5",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "江夏鐘武",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "江夏鐘武",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-057",
+          "source_id": "s-jinshu-057-zhang-guang-ws2413329",
+          "chapter_id": "c-jinshu-057-zhang-guang",
+          "paragraph_id": "c-jinshu-057-zhang-guang:p001",
+          "person_mention_id": "c-jinshu-057-zhang-guang:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/057-zhang-guang.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "江夏鐘武",
+      "quote": "張光，字景武，江夏鐘武人也。身長八尺，明眉目，美音聲。少為郡吏，家世有部曲，以牙門將伐吳有功，遷江夏西部都尉，轉北地都尉。"
+    }
+  ],
   "occurrences": [
     {
       "number": 57,
@@ -551,7 +582,7 @@
   "relations": [
     {
       "id": "a-jin057-volume-zhang-yuan",
-      "subject_person_id": "n4t_jiu_bd4",
+      "subject_person_id": "72h_bvx_bj5_B",
       "object_person_id": "72h_bvx_bj5",
       "predicate": "father",
       "qualifiers": {
@@ -577,7 +608,7 @@
     },
     {
       "id": "a-jin057-volume-zhang-jiong",
-      "subject_person_id": "zc4_3gf_dcf",
+      "subject_person_id": "72h_bvx_bj5_C",
       "object_person_id": "72h_bvx_bj5",
       "predicate": "father",
       "qualifiers": {
@@ -603,7 +634,7 @@
     },
     {
       "id": "a-jin057-volume-zhang-mai",
-      "subject_person_id": "lil_j6z_oct",
+      "subject_person_id": "72h_bvx_bj5_A",
       "object_person_id": "72h_bvx_bj5",
       "predicate": "father",
       "qualifiers": {
@@ -630,9 +661,9 @@
   ],
   "related_people": {
     "72h_bvx_bj5": "張光〔字景武、梁州刺史〕",
-    "lil_j6z_oct": "張邁〔張光子、權領州事〕",
-    "n4t_jiu_bd4": "張援〔張光子、中流矢死〕",
-    "zc4_3gf_dcf": "張炅〔張光子、太宰掾〕"
+    "72h_bvx_bj5_A": "張邁〔張光子、權領州事〕",
+    "72h_bvx_bj5_B": "張援〔張光子、中流矢死〕",
+    "72h_bvx_bj5_C": "張炅〔張光子、太宰掾〕"
   },
   "dates": [],
   "name_components": [],
@@ -742,7 +773,7 @@
   "preferred_relations": [
     {
       "id": "a-jin057-volume-zhang-yuan",
-      "subject_person_id": "n4t_jiu_bd4",
+      "subject_person_id": "72h_bvx_bj5_B",
       "object_person_id": "72h_bvx_bj5",
       "predicate": "father",
       "qualifiers": {
@@ -768,7 +799,7 @@
     },
     {
       "id": "a-jin057-volume-zhang-jiong",
-      "subject_person_id": "zc4_3gf_dcf",
+      "subject_person_id": "72h_bvx_bj5_C",
       "object_person_id": "72h_bvx_bj5",
       "predicate": "father",
       "qualifiers": {
@@ -794,7 +825,7 @@
     },
     {
       "id": "a-jin057-volume-zhang-mai",
-      "subject_person_id": "lil_j6z_oct",
+      "subject_person_id": "72h_bvx_bj5_A",
       "object_person_id": "72h_bvx_bj5",
       "predicate": "father",
       "qualifiers": {

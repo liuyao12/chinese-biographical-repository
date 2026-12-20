@@ -24,7 +24,7 @@ class WangDao(unittest.TestCase):
   self.assertCountEqual([x['title'] for x in entries],[x['title'] for x in original+additions])
   self.assertTrue(all(x['item_reviewed'] for x in entries))
  def test_identity_and_reference(self):
-  for s,pid in [('周圮','i1w_a4z_a3g'),('紀贍','23e_6ed_438'),('管夷吾','h1v_8ap_b9y')]:
+  for s,pid in [('周圮','iuc_mqu_3jm_AB'),('紀贍','8h9_qyd_2x6_AA'),('管夷吾','761_6ot_9wz_A')]:
    self.assertEqual(next(m['person_id']for m in self.ms.values()if m['surface']==s),pid)
   refs={f['id']:f for f in self.c['annotation']['person_reference_occurrences']};prefix=self.c['id']
   for suffix in ['line032:m0067','line046:m0052']:

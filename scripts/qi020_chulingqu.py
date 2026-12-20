@@ -22,8 +22,8 @@ def named_prince_valid(assertion, chapter, root):
         accession, son, _ = chapter['paragraphs']
         child_evidence, father_evidence = assertion['evidence']
         for line, p, e, role, label, pid, context in [
-                (124, accession, father_evidence, 'object', '寶卷', 'w4m_9tw_147_A', '廢帝東昏侯諱寶卷'),
-                (138, son, child_evidence, 'subject', '誦', 'w4m_9tw_147_AA', '立皇子誦為皇太子')]:
+                (124, accession, father_evidence, 'object', '寶卷', 'egx_xax_4ic_BCA', '廢帝東昏侯諱寶卷'),
+                (138, son, child_evidence, 'subject', '誦', 'egx_xax_4ic_BCAA', '立皇子誦為皇太子')]:
             pos = p['source_position']
             offsets = pos['raw_character_offsets']
             base = sum(map(len, lines[:line - 1]))

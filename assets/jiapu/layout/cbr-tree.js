@@ -1,7 +1,7 @@
 // Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.
 import { HAN_ROOT_ID, isCbrPersonId } from './cbr-client.js';
 import { isValidDescendantSuffix } from './id-suffix.js';
-import { normalizeDynastyTitle } from './contextual-dynasty-title.js';
+import { normalizeDynastyTitle, princelyLabelParts } from './contextual-dynasty-title.js';
 import { toChineseRank } from './chinese-rank.js';
 
 const REQUEST_BATCH = 4;
@@ -66,11 +66,11 @@ function qualifyTitle(title, dynasty) {
 
 function cbrTitleEventName(holding) {
   const title = holding.title.trim();
-  const rank = /(?:太皇太后|皇太后|太后|太上皇|皇帝|帝|皇后|太子|公主|國公|郡公|郡王|親王|王|公|侯|伯|子|男)$/.exec(title)?.[0];
+  const rank = /(?:太皇太后|皇太后|太后|太上皇|皇帝|帝|皇后|太子|皇太弟|皇太孫|公主|國公|郡公|郡王|親王|攝政王|王|公|侯|伯|子|男|宰相|貴妃|妃|嬪)$/.exec(title)?.[0];
   if (rank === '太后') return '皇太后';
-  if (rank === '帝') return '皇帝';
+  if (rank === '帝' || rank === '皇帝') return holding.kind === 'imperial_rank' ? '皇帝' : '';
   return rank || (holding.kind === 'noble_rank' ? '侯'
-    : holding.kind === 'royal_rank' ? '王' : '皇帝');
+    : holding.kind === 'royal_rank' ? '王' : '');
 }
 
 function cbrTitleEvents(profile) {
@@ -79,7 +79,9 @@ function cbrTitleEvents(profile) {
   return (Array.isArray(profile.title_holdings) ? profile.title_holdings : []).flatMap(holding => {
     if (typeof holding?.title !== 'string' || !holding.title.trim()
       || typeof holding.id !== 'string' || !holding.id
-      || !['imperial_rank', 'royal_rank', 'noble_rank'].includes(holding.kind)
+      || holding.posthumous || holding.isPosthumous || /^(追|贈|諡)/.test(holding.title.trim())
+      || ['attestation','posthumous_grant'].includes(holding.mode)
+      || !['imperial_rank', 'royal_rank', 'noble_rank', 'office'].includes(holding.kind)
       || !validYear(holding.start_year) || !validYear(holding.end_year) || holding.start_year > holding.end_year) return [];
     const title = qualifyTitle(holding.title.trim(), holding.dynasty);
     const year = holding.start_year === holding.end_year
@@ -87,7 +89,9 @@ function cbrTitleEvents(profile) {
     const key = JSON.stringify([title, year]);
     if (seen.has(key)) return [];
     seen.add(key);
-    return [{ id: 'cbr-' + holding.id, cbrHoldingId: holding.id, name: cbrTitleEventName(holding), title, year }];
+    const name = cbrTitleEventName(holding);
+    return name ? [{ id: 'cbr-' + holding.id, cbrHoldingId: holding.id, name, title, year,
+      startYear:holding.start_year, endYear:holding.end_year }] : [];
   });
 }
 
@@ -102,13 +106,28 @@ function aliasAddendum(aliases) {
     alias.source_form || (aliasPrefixes[alias.type || alias.kind] || '') + alias.value.trim()))].join('、');
 }
 
+// A spouse may be visible while their natal household is still unloaded.
+// Retain only a direct, unambiguous father label for this display hint.
+function spouseFatherLabel(profile, father) {
+  if (profile.family?.ancestors?.[0]?.length !== 1 || father.length !== 1) return '';
+  const row = father[0];
+  if (row.id === profile.id || row.role === 'assembly_inferred' || row.role === 'legal_or_dynastic'
+      || row.inference_note || row.ancestry_cycle || row.ancestry_unavailable) return '';
+  const label = String(row.label || '').trim();
+  if (label === row.id || /候選|待考|未詳|不詳|未名|佚名|無名/.test(label)) return '';
+  return label.split(/[（〔(]/u, 1)[0].trim();
+}
+
 function toTreePerson(profile) {
   const label = profile.heading || profile.label || '';
   const note = /（([^（）]+)）$/.exec(profile.label || label);
-  const heading = note && label.endsWith(note[0]) ? label.slice(0, -note[0].length) : label;
+  const royal = princelyLabelParts(profile.label || label);
+  const heading = royal && (!profile.label || label === profile.label) ? royal.name
+    : note && label.endsWith(note[0]) ? label.slice(0, -note[0].length) : label;
+  const extra = royal ? royal.notes.join('、') : note?.[0] || '';
   const [legacyTitle, legacyName] = /^(.+?)\s+(.+)$/.exec(heading)?.slice(1) || ['', heading];
   const name = profile.name;
-  const title = name ? name.title || '' : legacyTitle;
+  const title = (name ? name.title : legacyTitle) || (!profile.timelineTitle && royal?.title) || '';
   const surname = name?.surname || '';
   const fullName = name?.full_name || '';
   const hala = name?.hala || '';
@@ -126,18 +145,26 @@ function toTreePerson(profile) {
     : /(?:公主|女|皇后|呂后|夫人|太后|王后|妃|媼|姬)$/.test(title || heading) ? 'female'
       : /(?:王|帝|太子|侯|公|太公|高祖|孝惠)$/.test(title || heading) ? 'male' : 'unknown';
   const order = profile.birth_order;
-  const rank = ['sons_of_parent', 'daughters_of_parent', 'children_of_parent'].includes(order?.scope)
-    ? toChineseRank(order.ordinal) : '';
   const father = publishedLinks(family.ancestors?.[0]);
   const mother = publishedLinks(family.mother);
+  // A maternal ordinal is not a rank among a father's children by all
+  // partners. The detail panel still reports it with its own parent.
+  const inScope = order?.parent_role !== 'mother' && (!order?.parent_person_id ||
+    (father.length === 1 && father[0].id === order.parent_person_id));
+  const rank = inScope && ['sons_of_parent', 'daughters_of_parent', 'children_of_parent'].includes(order?.scope)
+    ? toChineseRank(order.ordinal) : '';
   return {
     id: treeId(profile.id), workspaceId: WORKSPACE_ID, cbrPersonId: profile.id,
-    title: qualifyTitle(title, name?.dynasty), firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
-    addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : note?.[0] || ''), bYear: publishedYear(profile.life?.birth), dYear: publishedDeathYear(profile),
+    title: qualifyTitle(title, name?.dynasty) || profile.timelineTitle || '', firstname, surname, gender, rank, hala, mukun: name?.mukun || '', hometown: profile.jiguan || [], hometownDisplay: hala,
+    addendum: aliasAddendum(profile.aliases) || (sourceContext ? '' : extra),
+    bYear: publishedYear(profile.life?.birth) || (profile.sampleBirth ? String(profile.sampleBirth[0]) : ''),
+    dYear: publishedDeathYear(profile), rankScope: order?.scope, parentDeathBound: profile.parentDeathBound,
+    ...(profile.life?.death_bounds && {deathBounds: profile.life.death_bounds}),
+    cbrFatherLabel: spouseFatherLabel(profile, father),
     bioFatherId: father.length === 1 ? treeId(father[0].id) : '',
     motherId: mother.length === 1 ? treeId(mother[0].id) : '',
     adoptiveFatherIds: publishedLinks(family.adoptive_father).map(row => treeId(row.id)),
-    children: [], spouses: [], events: cbrTitleEvents(profile)
+    children: [], spouses: [], events: profile.timelineEvents || cbrTitleEvents(profile)
   };
 }
 
@@ -173,6 +200,11 @@ function createCbrTree(client) {
   function project(preview = []) {
     const people = Object.fromEntries([...profiles.values()].map(profile => {
       const person = toTreePerson(profile);
+      // Display-only clan origin. Editable addresses remain the subject's own.
+      if (profile.junwang?.place && !profile.identity_unresolved) {
+        person.hometown = [profile.junwang.place, ...person.hometown.filter(p => p !== profile.junwang.place)];
+        person.inferredHometown = !profile.jiguan?.includes(profile.junwang.place);
+      }
       return [person.id, person];
     }));
     const hasUnresolvedSourceGender = id => profiles.get(people[id]?.cbrPersonId)?.gender === 'unknown';
@@ -225,17 +257,34 @@ function createCbrTree(client) {
         }
       }
     }
+    // Jiāpu draws a mother's branch through the corresponding spouse.
+    // When only her child list was opened, project the child's own father
+    // link into that household without guessing among her spouses.
+    for (const mother of Object.values(people)) {
+      if (mother.gender !== 'female' || !mother.children.length) continue;
+      for (const id of mother.children) {
+        const child = people[id];
+        const father = people[child.bioFatherId];
+        if (!father || father.gender !== 'male' || !mother.spouses.includes(father.id)) continue;
+        const family = profiles.get(child.cbrPersonId)?.family;
+        const parents = family?.ancestors?.[0];
+        if (parents?.length !== 1 || parents[0].role === 'legal_or_dynastic'
+          || parents[0].role === 'assembly_inferred' || parents[0].inference_note
+          || child.motherId !== mother.id || child.id === father.id) continue;
+        addUnique(father.children, child.id);
+      }
+    }
     return { activeRootId: root ? treeId(root) : '', people };
   }
 
-  async function loadBranches(id, links, onProgress = () => {}) {
+  async function loadBranches(id, links, onProgress = () => {}, active = () => true) {
     if (!links.length || loading.has(id)) return [];
     loading.add(id);
     failed.delete(id);
     if (!opened.has(id)) opened.set(id, new Set());
     const added = [];
     try {
-      for (let index = 0; index < links.length; index += REQUEST_BATCH) {
+      for (let index = 0; active() && index < links.length; index += REQUEST_BATCH) {
         const batch = links.slice(index, index + REQUEST_BATCH);
         const results = await Promise.all(batch.map(link =>
           client.load(link.id).catch(() => null)));
@@ -251,7 +300,6 @@ function createCbrTree(client) {
           added.push(profile.id);
         });
         onProgress();
-        if (failed.has(id)) break;
       }
     } finally {
       loading.delete(id);
@@ -260,23 +308,61 @@ function createCbrTree(client) {
   }
 
   return {
-    async open(rootId, { fits, update, view }) {
+    async open(rootId, { fits, update, view, paternalLine = false, active = () => true }) {
       const profile = await client.load(rootId);
       root = rootId;
       profiles.set(rootId, profile);
       update();
-      let level = [rootId];
+      const ancestors = [];
+      // Seed the path before applying the viewport budget. A younger child
+      // can be far beyond the first screen of a large sibling group.
+      while (paternalLine && active()) {
+        const fathers = profiles.get(root).family?.ancestors?.[0];
+        if (fathers?.length !== 1) break;
+        const [link] = publishedLinks(fathers);
+        if (!link || link.role === 'legal_or_dynastic' || profiles.has(link.id)) break;
+        const father = await client.load(link.id).catch(() => null);
+        if (!father || father.id !== link.id || father.gender === 'female' || father.gender === 'unknown') break;
+        const child = directBranches(father).find(row => row.id === root);
+        if (child && (child.type !== 'child' || child.role === 'legal_or_dynastic')) break;
+        // A direct father assertion can be published on the child's side
+        // alone. Reflect it in this view without altering the cached summary.
+        const children = father.family?.children || [];
+        if (!child && children.some(row => row.id === root)) break;
+        profiles.set(father.id, child ? father : {...father, family:{
+          ...father.family, children:[...children, {id:root, label:profiles.get(root).label}],
+        }});
+        opened.set(father.id, new Set([root]));
+        root = father.id;
+        ancestors.push(root);
+        update();
+      }
+      // Every generation gets its sibling rows, even beyond the screen.
+      // Their households stay pending until visible or explicitly expanded.
+      let level = [rootId, ...ancestors];
       const visited = new Set(level);
+      for (const owner of ancestors) {
+        if (!active()) return;
+        const siblings = pending(owner, view).filter(link => link.type === 'child');
+        const added = await loadBranches(owner, siblings, update, active);
+        for (const id of added) {
+          if (!visited.has(id)) {
+            visited.add(id);
+            level.push(id);
+          }
+        }
+      }
       while (level.length) {
         const next = [];
         for (const owner of level) {
+          if (!active()) return;
           const selection = [];
           for (const link of pending(owner, view)) {
             const preview = [...selection, { owner, link }];
-            if (!fits(project(preview), treeId(link.id))) break;
+            if (!fits(project(preview), treeId(link.id), treeId(owner))) break;
             selection.push({ owner, link });
           }
-          const added = await loadBranches(owner, selection.map(row => row.link), update);
+          const added = await loadBranches(owner, selection.map(row => row.link), update, active);
           for (const id of added) {
             if (!visited.has(id)) {
               visited.add(id);
@@ -297,4 +383,4 @@ function createCbrTree(client) {
   };
 }
 
-export { createCbrTree, treeId, publishedYear };
+export { createCbrTree, treeId, publishedYear, cbrTitleEvents, toTreePerson };

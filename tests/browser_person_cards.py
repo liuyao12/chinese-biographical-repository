@@ -8,7 +8,7 @@ from urllib.parse import urlencode
 from playwright.sync_api import sync_playwright
 
 BASE = os.environ.get('READER_URL', 'http://127.0.0.1:8794/').rstrip('/') + '/'
-SELECTED = 'oho_r3f_c6y'
+SELECTED = 'iqs_91w_s5e_AAAAB'
 INCIDENTAL = 'yqp_nlb_p1p_ACAA'
 
 with sync_playwright() as pw:

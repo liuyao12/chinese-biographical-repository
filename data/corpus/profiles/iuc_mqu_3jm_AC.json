@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "id": "iuc_mqu_3jm_AC",
+  "canonical_person_id": "iuc_mqu_3jm_AC",
+  "label": "周靖〔周處子、早卒〕",
+  "identity_note": "周靖〔周處子、早卒〕，見本組原文及身份互校。",
+  "review": "ai_provisional",
+  "names": [
+    "靖"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 58,
+      "category": "",
+      "title": "晉書卷五十八·周處",
+      "paragraph_id": "c-jinshu-058-zhou-chu:p004",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-058-zhou-chu:p004"
+      ],
+      "mention_ids": [
+        "c-jinshu-058-zhou-chu:p004:m0191",
+        "c-jinshu-058-zhou-chu:p004:m0195"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-058-zhou-chu:p004:m0191": "c-jinshu-058-zhou-chu:p004",
+        "c-jinshu-058-zhou-chu:p004:m0195": "c-jinshu-058-zhou-chu:p004"
+      },
+      "mention_id": "c-jinshu-058-zhou-chu:p004:m0191",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-058-zhou-chu:p004:m0191",
+          "mention_ids": [
+            "c-jinshu-058-zhou-chu:p004:m0191"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jinshu-058-zhou-chu:p004:m0195",
+          "mention_ids": [
+            "c-jinshu-058-zhou-chu:p004:m0195"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "chapter_id": "c-jinshu-058-zhou-chu",
+      "source_id": "s-jinshu-058-zhou-chu-ws1775463",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-chu.json",
+      "quote_span": [
+        156,
+        206
+      ]
+    },
+    {
+      "number": 58,
+      "category": "",
+      "title": "晉書卷五十八·周劄",
+      "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-058-zhou-zha:p002"
+      ],
+      "mention_ids": [
+        "c-jinshu-058-zhou-zha:p002:m0049"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-058-zhou-zha:p002:m0049": "c-jinshu-058-zhou-zha:p002"
+      },
+      "mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+          "mention_ids": [
+            "c-jinshu-058-zhou-zha:p002:m0049"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "chapter_id": "c-jinshu-058-zhou-zha",
+      "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-zha.json",
+      "quote_span": [
+        14,
+        150
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-058-zhou-chu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "source_id": "s-jinshu-058-zhou-chu-ws1775463",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-chu.json"
+    },
+    {
+      "chapter_id": "c-jinshu-058-zhou-zha",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-058",
+      "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+      "chapter_ref": "data/corpus/jinshu/058-zhou-zha.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jin058-volume-zhou-jing-father",
+      "subject_person_id": "iuc_mqu_3jm_AC",
+      "object_person_id": "iuc_mqu_3jm_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有三子：玘、靖、劄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-chu",
+          "source_id": "s-jinshu-058-zhou-chu-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-chu:p004",
+          "subject_person_mention_id": "c-jinshu-058-zhou-chu:p004:m0191",
+          "object_person_mention_id": "c-jinshu-058-zhou-chu:p004:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-chu.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "並列早卒之靖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin058-volume-zhou-jing-brother",
+      "subject_person_id": "iuc_mqu_3jm_AC",
+      "object_person_id": "iuc_mqu_3jm_AA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "劄兄靖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0008",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "周家為同父兄弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin058-volume-zhou-mao-father",
+      "subject_person_id": "iuc_mqu_3jm_ACA",
+      "object_person_id": "iuc_mqu_3jm_AC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靖子懋"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "羣從官職段明具懋為靖子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "related_people": {
+    "iuc_mqu_3jm_A": "周處〔字子隱，周魴子〕",
+    "iuc_mqu_3jm_AA": "周劄〔字宣季〕",
+    "iuc_mqu_3jm_AC": "周靖〔周處子、早卒〕",
+    "iuc_mqu_3jm_ACA": "周懋〔周靖子、晉陵太守〕"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "iuc_mqu_3jm_AC"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jin058-volume-zhou-jing-father",
+      "subject_person_id": "iuc_mqu_3jm_AC",
+      "object_person_id": "iuc_mqu_3jm_A",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "有三子：玘、靖、劄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-chu",
+          "source_id": "s-jinshu-058-zhou-chu-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-chu:p004",
+          "subject_person_mention_id": "c-jinshu-058-zhou-chu:p004:m0191",
+          "object_person_mention_id": "c-jinshu-058-zhou-chu:p004:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-chu.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "並列早卒之靖。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin058-volume-zhou-jing-brother",
+      "subject_person_id": "iuc_mqu_3jm_AC",
+      "object_person_id": "iuc_mqu_3jm_AA",
+      "predicate": "brother",
+      "qualifiers": {
+        "source_term": "劄兄靖"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0008",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "周家為同父兄弟。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    },
+    {
+      "id": "a-jin058-volume-zhou-mao-father",
+      "subject_person_id": "iuc_mqu_3jm_ACA",
+      "object_person_id": "iuc_mqu_3jm_AC",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "靖子懋"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "chapter_id": "c-jinshu-058-zhou-zha",
+          "source_id": "s-jinshu-058-zhou-zha-ws1775463",
+          "paragraph_id": "c-jinshu-058-zhou-zha:p002",
+          "subject_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0051",
+          "object_person_mention_id": "c-jinshu-058-zhou-zha:p002:m0049",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-zha.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "羣從官職段明具懋為靖子。",
+      "reviewer": "Codex（AI代理）",
+      "model": null,
+      "human_reviewed": false
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

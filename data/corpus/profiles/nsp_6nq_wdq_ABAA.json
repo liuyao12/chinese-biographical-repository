@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "nsp_6nq_wdq_ABAA",
+  "canonical_person_id": "nsp_6nq_wdq_ABAA",
+  "label": "王崇基",
+  "identity_note": "依本段人名、親屬及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "崇基"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 70,
+      "category": "",
+      "title": "舊唐書卷70（王珪上世、子及尚主）",
+      "paragraph_id": "c-jiutangshu-070-clans:sons",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-070-clans:sons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-070-clans:sons:m0089"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-070-clans:sons:m0089": "c-jiutangshu-070-clans:sons"
+      },
+      "mention_id": "c-jiutangshu-070-clans:sons:m0089",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-070-clans:sons:m0089",
+          "mention_ids": [
+            "c-jiutangshu-070-clans:sons:m0089"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-070",
+      "chapter_id": "c-jiutangshu-070-clans",
+      "source_id": "s-jiutangshu-070-clans-ws14168887",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/070-clans.json",
+      "quote_span": [
+        54,
+        130
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-070-clans",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-070",
+      "source_id": "s-jiutangshu-070-clans-ws14168887",
+      "chapter_ref": "data/corpus/jiutangshu/070-clans.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiutangshu-070-clans-sons-m0089",
+      "predicate": "father",
+      "subject_person_id": "nsp_6nq_wdq_ABAA",
+      "object_person_id": "nsp_6nq_wdq_ABA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "nsp_6nq_wdq_ABA",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:sons",
+          "subject_person_mention_id": "c-jiutangshu-070-clans:sons:m0089",
+          "object_person_mention_id": "c-jiutangshu-070-clans:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-070-clans:sons",
+            "start": 87,
+            "end": 89,
+            "surface": "長子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/070-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "nsp_6nq_wdq_ABA": "王珪",
+    "nsp_6nq_wdq_ABAA": "王崇基"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-070-clans-sons-m0089",
+      "person_id": "nsp_6nq_wdq_ABAA",
+      "surname": "王",
+      "ming": "崇基",
+      "title": null,
+      "chapter_id": "c-jiutangshu-070-clans",
+      "paragraph_id": "c-jiutangshu-070-clans:sons",
+      "person_mention_ids": [
+        "c-jiutangshu-070-clans:sons:m0089"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-070",
+      "source_id": "s-jiutangshu-070-clans-ws14168887",
+      "quote_passage_ref": "data/corpus/jiutangshu/070-clans.json"
+    }
+  ],
+  "person_ids": [
+    "nsp_6nq_wdq_ABAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiutangshu-070-clans-sons-m0089",
+      "predicate": "father",
+      "subject_person_id": "nsp_6nq_wdq_ABAA",
+      "object_person_id": "nsp_6nq_wdq_ABA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "nsp_6nq_wdq_ABA",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-070",
+          "source_id": "s-jiutangshu-070-clans-ws14168887",
+          "chapter_id": "c-jiutangshu-070-clans",
+          "paragraph_id": "c-jiutangshu-070-clans:sons",
+          "subject_person_mention_id": "c-jiutangshu-070-clans:sons:m0089",
+          "object_person_mention_id": "c-jiutangshu-070-clans:sons:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-070-clans:sons",
+            "start": 87,
+            "end": 89,
+            "surface": "長子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/070-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

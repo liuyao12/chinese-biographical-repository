@@ -44,7 +44,8 @@ def inventory_page(root):
         for row in data['witnesses']:
             if row['report'] != key:
                 continue
-            html.append(f"<li><strong>{escape(row['title'])}</strong>（{escape(row['period'])}，{escape(row['locus'])}）")
+            html.append(f'<li id="{escape(row["id"])}"><strong>{escape(row["title"])}</strong>'
+                        f'（{escape(row["period"])}，{escape(row["locus"])}）')
             if row['status'] == 'catalogued':
                 html.append(' · 已登目，錄文待核')
             else:

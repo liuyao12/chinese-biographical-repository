@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "id": "deu_ude_d2i",
+  "canonical_person_id": "deu_ude_d2i",
+  "label": "陸泰",
+  "identity_note": "據所引原文之姓名及家屬辨識。",
+  "review": "ai_provisional",
+  "names": [
+    "泰"
+  ],
+  "titles": [
+    {
+      "id": "th-epitaph-lushilun-excerpts-p001-m0019-23",
+      "person_id": "deu_ude_d2i",
+      "title": "司农寺丞",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-lushilun",
+          "book_id": "b-epitaph-lushilun-excerpts",
+          "source_id": "s-epitaph-lushilun-excerpts-study",
+          "chapter_id": "c-epitaph-lushilun-excerpts",
+          "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+          "person_mention_id": "c-epitaph-lushilun-excerpts:p001:m0019",
+          "quote_passage_ref": "data/corpus/epitaph-lushilun/excerpts.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-epitaph-lushilun-excerpts-p001-m0019-23:a01",
+          "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+          "start": 23,
+          "end": 27,
+          "surface": "司农寺丞",
+          "person_mention_id": "c-epitaph-lushilun-excerpts:p001:m0019",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": null,
+      "category": "",
+      "title": "陸士倫墓記",
+      "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-epitaph-lushilun-excerpts:p001"
+      ],
+      "mention_ids": [
+        "c-epitaph-lushilun-excerpts:p001:m0019"
+      ],
+      "mention_paragraph_ids": {
+        "c-epitaph-lushilun-excerpts:p001:m0019": "c-epitaph-lushilun-excerpts:p001"
+      },
+      "mention_id": "c-epitaph-lushilun-excerpts:p001:m0019",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-epitaph-lushilun-excerpts:p001:m0019",
+          "mention_ids": [
+            "c-epitaph-lushilun-excerpts:p001:m0019"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-epitaph-lushilun",
+      "book_id": "b-epitaph-lushilun-excerpts",
+      "chapter_id": "c-epitaph-lushilun-excerpts",
+      "source_id": "s-epitaph-lushilun-excerpts-study",
+      "work_title": "陸士倫墓記",
+      "chapter_ref": "data/corpus/epitaph-lushilun/excerpts.json",
+      "quote_span": [
+        0,
+        120
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-epitaph-lushilun-excerpts",
+      "work_id": "w-epitaph-lushilun",
+      "book_id": "b-epitaph-lushilun-excerpts",
+      "source_id": "s-epitaph-lushilun-excerpts-study",
+      "chapter_ref": "data/corpus/epitaph-lushilun/excerpts.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-epitaph-lushilun-excerpts-p001-m0030",
+      "predicate": "father",
+      "subject_person_id": "deu_ude_d2i_A",
+      "object_person_id": "deu_ude_d2i",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "曾祖讳泰",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-lushilun",
+          "book_id": "b-epitaph-lushilun-excerpts",
+          "source_id": "s-epitaph-lushilun-excerpts-study",
+          "chapter_id": "c-epitaph-lushilun-excerpts",
+          "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-lushilun-excerpts:p001:m0030",
+          "object_person_mention_id": "c-epitaph-lushilun-excerpts:p001:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "曾祖讳泰"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-lushilun/excerpts.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "deu_ude_d2i": "陸泰",
+    "deu_ude_d2i_A": "陸景祥"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-epitaph-lushilun-excerpts-p001-m0019",
+      "person_id": "deu_ude_d2i",
+      "surname": "陸",
+      "ming": "泰",
+      "title": null,
+      "chapter_id": "c-epitaph-lushilun-excerpts",
+      "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+      "person_mention_ids": [
+        "c-epitaph-lushilun-excerpts:p001:m0019"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-epitaph-lushilun",
+      "book_id": "b-epitaph-lushilun-excerpts",
+      "source_id": "s-epitaph-lushilun-excerpts-study",
+      "quote_passage_ref": "data/corpus/epitaph-lushilun/excerpts.json"
+    }
+  ],
+  "person_ids": [
+    "deu_ude_d2i"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-epitaph-lushilun-excerpts-p001-m0030",
+      "predicate": "father",
+      "subject_person_id": "deu_ude_d2i_A",
+      "object_person_id": "deu_ude_d2i",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "曾祖讳泰",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-epitaph-lushilun",
+          "book_id": "b-epitaph-lushilun-excerpts",
+          "source_id": "s-epitaph-lushilun-excerpts-study",
+          "chapter_id": "c-epitaph-lushilun-excerpts",
+          "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+          "subject_person_mention_id": "c-epitaph-lushilun-excerpts:p001:m0030",
+          "object_person_mention_id": "c-epitaph-lushilun-excerpts:p001:m0019",
+          "relationship_anchor": {
+            "paragraph_id": "c-epitaph-lushilun-excerpts:p001",
+            "start": 16,
+            "end": 20,
+            "surface": "曾祖讳泰"
+          },
+          "quote_passage_ref": "data/corpus/epitaph-lushilun/excerpts.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

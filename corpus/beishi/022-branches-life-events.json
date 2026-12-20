@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-beishi-022-branches",
+  "events": [
+    {
+      "id": "le-beishi-022-branches-p008-m0000",
+      "person_id": "a16_d7f_d7e_AAA",
+      "event_type": "death",
+      "source_term": "薨",
+      "source_anchor": {
+        "paragraph_id": "c-beishi-022-branches:p008",
+        "start": 32,
+        "end": 33,
+        "surface": "薨"
+      },
+      "status": "source_attested",
+      "date_expression": "大統元年",
+      "evidence": [
+        {
+          "work_id": "w-beishi",
+          "book_id": "b-beishi-022",
+          "source_id": "s-beishi-022-branches-ws14168301",
+          "chapter_id": "c-beishi-022-branches",
+          "paragraph_id": "c-beishi-022-branches:p008",
+          "quote": "承業時鎮武牢，亦隨赴長安，位太師、錄尚書事，封上党王。大統元年，薨，贈假黃鉞、大丞相、都督三十州諸軍事、雍州刺史，諡曰文宣。",
+          "person_mention_id": "c-beishi-022-branches:p008:m0000"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 535,
+        "year": 535,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "大統元年",
+        "status": "editorial_provisional",
+        "original_quote": "承業時鎮武牢，亦隨赴長安，位太師、錄尚書事，封上党王。大統元年，薨，贈假黃鉞、大丞相、都督三十州諸軍事、雍州刺史，諡曰文宣。",
+        "evidence": [
+          {
+            "work_id": "w-beishi",
+            "book_id": "b-beishi-022",
+            "source_id": "s-beishi-022-branches-ws14168301",
+            "chapter_id": "c-beishi-022-branches",
+            "paragraph_id": "c-beishi-022-branches:p008",
+            "quote": "承業時鎮武牢，亦隨赴長安，位太師、錄尚書事，封上党王。大統元年，薨，贈假黃鉞、大丞相、都督三十州諸軍事、雍州刺史，諡曰文宣。",
+            "person_mention_id": "c-beishi-022-branches:p008:m0000"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（大統）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "大統",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西魏",
+              "era_name": "大統",
+              "first_year": "535",
+              "last_year": "551"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 535,
+          "end_ce_year": 551,
+          "regnal_year": 1,
+          "source_number": "元",
+          "era_name": "大統",
+          "source_era_name": "大統"
+        },
+        "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

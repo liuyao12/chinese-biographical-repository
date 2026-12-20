@@ -6,7 +6,7 @@ SOURCE = "s-songshu-071-wangsengchuo"
 PARAGRAPH = CHAPTER + ":p004"
 TEXT_SHA = "0fc0186cb601b04bd7d59995c40908154847dcf8efe37f16e7e27241e531e09b"
 WANG = "7r6_k52_qji_ABAAAAEA"
-EMPEROR = "hx8_st4_jdd"
+EMPEROR = "3qs_nqa_ioa_AAAEK"
 TERMS = {
     "散騎常侍": ("posthumous_grant", "office", "追贈散騎常侍金紫光禄大夫"),
     "金紫光禄大夫": ("posthumous_grant", "office", "追贈散騎常侍金紫光禄大夫"),

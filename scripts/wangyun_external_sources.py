@@ -4,7 +4,7 @@ from pathlib import Path
 import json
 
 UNITS = 'source-evidence/wangyun-external/units.json'
-DIGEST = 'f70a20d9f0e9ed32020180210c47bdfdfc51f2c4c1ee252f947495d29c31e583'
+DIGEST = 'c619e776d489f94daa60e3fbd3162dd6c9c3d0d562927c35eac4c2ed9f5a7417'
 CHAPTERS = ('c-suishu-076-wangzhou-wangyun', 'c-liangshu-021-wangtai-wangyun', 'c-liangshu-008-xiaotong-wangyun', 'c-gaosengzhuan-010-baozhi-wangyun')
 
 

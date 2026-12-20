@@ -206,7 +206,38 @@
       "period": "未定 → 未定"
     }
   ],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-020f9f2625a019b0",
+      "person_id": "iuc_mqu_3jm_A",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "義興陽羨",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "義興陽羨",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-058",
+          "source_id": "s-jinshu-058-zhou-chu-ws1775463",
+          "chapter_id": "c-jinshu-058-zhou-chu",
+          "paragraph_id": "c-jinshu-058-zhou-chu:p001",
+          "person_mention_id": "c-jinshu-058-zhou-chu:p001:m0000",
+          "quote_passage_ref": "data/corpus/jinshu/058-zhou-chu.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "義興陽羨",
+      "quote": "周處，字子隱，義興陽羨人也。父魴，呉鄱陽太守。處少孤，未弱冠，膂力絶人，好馳騁田獵，不修細行，縱情肆欲，州曲患之。處自知爲人所惡，乃慨然有改勵之志，謂父老曰：「今時和歳豐，何苦而不樂耶？」父老歎曰：「三害未除，何樂之有！」處曰：「何謂也？」答曰：「南山白額猛獸，長橋下蛟，並子爲三矣。」處曰：「若此爲患，吾能除之。」父老曰：「子若除之，則一郡之大慶，非徒去害而已。」處乃入山射殺猛獸，因投水搏蛟，蛟或沈或浮，行數十里，而處與之俱，經三日三夜，人謂死，皆相慶賀。處果殺蛟而反，聞鄕里相慶，始知人患己之甚，乃入呉尋二陸。時機不在，見雲，具以情告，曰：「欲自修而年已蹉跎，恐將無及。」雲曰：「古人貴朝聞夕改，君前途尚可，且患志之不立，何憂名之不彰！」處遂勵志好學，有文思，志存義烈，言必忠信克己。期年，州府交辟。仕呉爲東觀左丞。孫皓末，爲無難督。及呉平，王渾登建鄴宮釃酒，既酣，謂呉人曰：「諸君亡國之餘，得無戚乎？」處對曰：「漢末分崩，三國鼎立，魏滅於前，呉亡於後，亡國之戚，豈惟一人！」渾有慚色。"
+    }
+  ],
   "occurrences": [
     {
       "number": 58,
@@ -708,7 +739,7 @@
     },
     {
       "id": "a-jin058-volume-zhou-qi-father",
-      "subject_person_id": "i1w_a4z_a3g",
+      "subject_person_id": "iuc_mqu_3jm_AB",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -734,7 +765,7 @@
     },
     {
       "id": "a-jin058-volume-zhou-jing-father",
-      "subject_person_id": "nsr_l6t_nor",
+      "subject_person_id": "iuc_mqu_3jm_AC",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -760,7 +791,7 @@
     },
     {
       "id": "a-jin058-volume-zhou-zha-father",
-      "subject_person_id": "1a4_h3u_5rc",
+      "subject_person_id": "iuc_mqu_3jm_AA",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -838,7 +869,7 @@
     },
     {
       "id": "a-wu060-zhoufang-1",
-      "subject_person_id": "i1w_a4z_a3g",
+      "subject_person_id": "iuc_mqu_3jm_AB",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -864,7 +895,7 @@
     },
     {
       "id": "a-wu060-zhoufang-2",
-      "subject_person_id": "1a4_h3u_5rc",
+      "subject_person_id": "iuc_mqu_3jm_AA",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -890,11 +921,11 @@
     }
   ],
   "related_people": {
-    "1a4_h3u_5rc": "周劄〔字宣季〕",
-    "i1w_a4z_a3g": "周玘",
     "iuc_mqu_3jm": "周魴",
     "iuc_mqu_3jm_A": "周處〔字子隱，周魴子〕",
-    "nsr_l6t_nor": "周靖〔周處子、早卒〕",
+    "iuc_mqu_3jm_AA": "周劄〔字宣季〕",
+    "iuc_mqu_3jm_AB": "周玘",
+    "iuc_mqu_3jm_AC": "周靖〔周處子、早卒〕",
     "z4b_xp2_6lt": "周處母〔未名〕"
   },
   "dates": [],
@@ -995,9 +1026,9 @@
       "related_person_ids": [
         "mhe_05y_s6w",
         "ohj_90f_2tx",
-        "i1w_a4z_a3g",
-        "1a4_h3u_5rc",
-        "39o_b6y_n74"
+        "iuc_mqu_3jm_AB",
+        "iuc_mqu_3jm_AA",
+        "7r6_k52_qji_ABBA"
       ],
       "reading": "虞預晉書記入晉、戰死，及子玘札；札為庫中周劄字宣季之原號。下文「悉处列位」之处是動詞。",
       "chapter_id": "c-sanguozhi-060-zhoufang",
@@ -1062,7 +1093,7 @@
     },
     {
       "id": "a-jin058-volume-zhou-qi-father",
-      "subject_person_id": "i1w_a4z_a3g",
+      "subject_person_id": "iuc_mqu_3jm_AB",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -1088,7 +1119,7 @@
     },
     {
       "id": "a-jin058-volume-zhou-jing-father",
-      "subject_person_id": "nsr_l6t_nor",
+      "subject_person_id": "iuc_mqu_3jm_AC",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -1114,7 +1145,7 @@
     },
     {
       "id": "a-jin058-volume-zhou-zha-father",
-      "subject_person_id": "1a4_h3u_5rc",
+      "subject_person_id": "iuc_mqu_3jm_AA",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -1192,7 +1223,7 @@
     },
     {
       "id": "a-wu060-zhoufang-1",
-      "subject_person_id": "i1w_a4z_a3g",
+      "subject_person_id": "iuc_mqu_3jm_AB",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {
@@ -1218,7 +1249,7 @@
     },
     {
       "id": "a-wu060-zhoufang-2",
-      "subject_person_id": "1a4_h3u_5rc",
+      "subject_person_id": "iuc_mqu_3jm_AA",
       "object_person_id": "iuc_mqu_3jm_A",
       "predicate": "father",
       "qualifiers": {

@@ -15,7 +15,7 @@ class ZhangMaoduSource(unittest.TestCase):
  def test_later_emperor_resumption(self):self.assertEqual(at('髙祖西伐劉毅')['person_id'],'3qs_nqa_ioa_AAA')
  def test_era_name_not_person_jia(self):self.assertIsNone(at('元嘉元年'))
  def test_langyawang_has_fixed_primary_bridge(self):
-  self.assertEqual(at('琅邪王')['person_id'],'ije_ngm_cmj');ref=json.loads((R/'source-evidence/song053-zhangmaodu-native/langyawang-identity-reference.json').read_bytes());self.assertIn('恭帝諱徳文',ref['complete_unit_read']);self.assertFalse(ref['wikipedia_used_as_authority'])
+  self.assertEqual(at('琅邪王')['person_id'],'dkn_ge4_286_AAAAAAAFCB');ref=json.loads((R/'source-evidence/song053-zhangmaodu-native/langyawang-identity-reference.json').read_bytes());self.assertIn('恭帝諱徳文',ref['complete_unit_read']);self.assertFalse(ref['wikipedia_used_as_authority'])
  def test_explicit_yan_father(self):self.assertTrue(any(a['predicate']=='father'and a['subject_person_id']=='d50_8f5_wul_AAAAA'and a['object_person_id']=='d50_8f5_wul_AAAA'for a in AA))
  def test_no_jing_father_inference(self):self.assertFalse(any(a['predicate']=='father'and a['subject_person_id']=='d50_8f5_wul_AAAAB'for a in AA))
  def test_no_yan_shao_father(self):self.assertFalse(any(a['predicate']=='father'and a['subject_person_id']=='d50_8f5_wul_AAAAA'and a['object_person_id']=='d50_8f5_wul_AAAC'for a in AA))
@@ -41,6 +41,6 @@ class ZhangMaoduSource(unittest.TestCase):
   d=copy.deepcopy(DATE);d['relative_year_reference']['antecedent_expression']='十七年';self.assertTrue(normalized_date_errors(d,{C['id']:C},R))
  def test_67_is_reported_not_birth(self):
   a=C['annotation']['age_assertions'][0];self.assertEqual(a['value'],67);self.assertEqual(source_age_number(a['source_number']),67);self.assertEqual(a['counting'],'unspecified_source_age');self.assertIsNone(a['birth_year'])
- def test_no_distant_genealogy_in_kinship(self):self.assertFalse(any(a['object_person_id']=='ea5_zvr_hlp'for a in AA))
+ def test_no_distant_genealogy_in_kinship(self):self.assertFalse(any(a['object_person_id']=='31t_28w_hda_A'for a in AA))
  def test_di_death_not_imposed(self):self.assertNotEqual(L['person_id'],'v3n_puj_x6k');self.assertEqual(L['person_id'],'d50_8f5_wul_AAAA')
 if __name__=='__main__':unittest.main(verbosity=2)

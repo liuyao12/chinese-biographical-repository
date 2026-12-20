@@ -20,7 +20,7 @@ class HanSurnamesTest(unittest.TestCase):
         )
 
     def test_patronymic_and_birth_clan_are_structured(self):
-        parent = self.name('fwv_rva_mk0')
+        parent = self.name('yqp_nlb_p1p_ACAOAAAA')
         self.assertEqual((parent['surname'], parent['ming']), ('劉', '欽'))
         self.assertTrue(any(ref.get('assertion_id') for ref in parent['references']))
         consort = self.name('j6o_yei_mtu')
@@ -30,7 +30,7 @@ class HanSurnamesTest(unittest.TestCase):
     def test_table_brother_uses_its_own_name_and_verified_surname(self):
         name = self.name('wmi_5k6_add')
         self.assertEqual((name['surname'], name['ming']), ('劉', '霸'))
-        names = [self.name('4cw_48w_epq')]
+        names = [self.name('yqp_nlb_p1p_ABFAAAAABA')]
         relations = [record for group in self.catalog[1]
                      if group.get('record_type') == 'person_assertion_set'
                      for record in group['assertions']]

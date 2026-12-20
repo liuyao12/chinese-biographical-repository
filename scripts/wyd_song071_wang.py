@@ -10,10 +10,10 @@ DATA = 'source-evidence/song071-wang/wyd-comparison.json'
 FRAMES = 'source-evidence/song071-wang/wyd-kinship-frames.json'
 RAW_SHA = '60ee7e528b226268cfec0ccb2fdb23c4e886e05e02826b35d582cb08eae7c4d6'
 DATA_SHA = '16cde9e9f0b5517cf003cfa22563220c6a7e83f43bd74ab8b1907940a3ec3e35'
-FRAMES_SHA = 'e831b257d6cd7e9a18fa344394db4eba8b28f4d36c6fc0042aa8b1cb64b36d20'
+FRAMES_SHA = 'c88b05d2a5bd455d6b0801cea677c4bd893ebe00e61555ace10d53e59415ba17'
 TEXT_SHA = '37f68013bb9099e0d7ff48f6fabf5b4cdb61d1fbfa9a73a3aa9b29c1b15fd624'
 WANG = '7r6_k52_qji_ABAAAAEA'
-EMPEROR = 'hx8_st4_jdd'
+EMPEROR = '3qs_nqa_ioa_AAAEK'
 
 
 def checked(root,rel,digest):

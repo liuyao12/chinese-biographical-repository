@@ -5,7 +5,7 @@ import hashlib
 
 CIDS=('c-songshu-052-xiechun',)
 F='source-evidence/song052-xiechun/frames.json'
-FS='4dcd4f139a5cf2188a450515f8329980e6353f665fb55da11f2f075c0f572f18'
+FS='593a450ad1a47a3f1bafedafa0f056ee5ecf2653f78a0d2b1c6160ad857f9c77'
 R='source-evidence/song052-xiechun/reading.json'
 RS='ea2f26cf0c68581fc7d0ef1e4686647192a72e18cef141c52f0ca87cdd348ba4'
 PROPOSALS={}

@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-nanqishu-040-zimao', 'c-nanqishu-040-zimao-mother', 'c-nanshi-044-zimao-ruan')
 F='source-evidence/nanqi040-zimao/frames.json'
-FS='c2cbe97509ad241487287155eb60d8399e2f007f40ff5dbd90cfbc516f126ca9'
+FS='5541adf0f5084a722e6389f1351b98148dc10482075256b5b353320a9983eed8'
 R='source-evidence/nanqi040-zimao/reading.json'
 RS='902f43514cb33ff2b3dab862ad75bd82990bd8a5830e648df6b301fdcf6e0ce8'
-PROPOSALS={'tp-nanqi040-zimao-changshi': ('c-nanqishu-040-zimao:p001', '689b112e4128e6f27f57ad3d33984284e0401ac9ce1b1b5b64ce2dd6a38c4487', '47556f20f3dade432888dbea7d3950770eb9d652418f6d47856f4ee63ebb62e7'), 'tp-nanqi040-zimao-zhongshujian': ('c-nanqishu-040-zimao:p001', '689b112e4128e6f27f57ad3d33984284e0401ac9ce1b1b5b64ce2dd6a38c4487', '3c78c2be0d02a5125212358ec3751a7b98aaa88b9fba3bc0e935c485dae56e9d')}
+PROPOSALS={'tp-nanqi040-zimao-changshi': ('c-nanqishu-040-zimao:p001', '689b112e4128e6f27f57ad3d33984284e0401ac9ce1b1b5b64ce2dd6a38c4487', '83e79c5f6be13e4acfc366637d890c5bb43b927baa966ccaa8a468137669dd7d'), 'tp-nanqi040-zimao-zhongshujian': ('c-nanqishu-040-zimao:p001', '689b112e4128e6f27f57ad3d33984284e0401ac9ce1b1b5b64ce2dd6a38c4487', 'bacd63542bf6562fac416edc05f1f15288159499cccac9656ce0cd690709dcf9')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')

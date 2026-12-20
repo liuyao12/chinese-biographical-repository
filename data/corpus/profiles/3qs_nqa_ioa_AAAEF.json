@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "id": "3qs_nqa_ioa_AAAEF",
+  "canonical_person_id": "3qs_nqa_ioa_AAAEF",
+  "label": "劉英媚（新蔡公主）",
+  "identity_note": "宋文帝第十女，何邁妻；未以廢帝所稱薨沒為實死。",
+  "review": "ai_provisional",
+  "names": [
+    "英媚"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 11,
+      "category": "",
+      "title": "前廢帝皇后何令婉及何瑀、邁、衍",
+      "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-nanshi-011-helingwan-family:p003"
+      ],
+      "mention_ids": [
+        "c-nanshi-011-helingwan-family:p003:m0013"
+      ],
+      "mention_paragraph_ids": {
+        "c-nanshi-011-helingwan-family:p003:m0013": "c-nanshi-011-helingwan-family:p003"
+      },
+      "mention_id": "c-nanshi-011-helingwan-family:p003:m0013",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-nanshi-011-helingwan-family:p003:m0013",
+          "mention_ids": [
+            "c-nanshi-011-helingwan-family:p003:m0013"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-011",
+      "chapter_id": "c-nanshi-011-helingwan-family",
+      "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+      "work_title": "南史",
+      "chapter_ref": "data/corpus/nanshi/011-helingwan-family.json",
+      "quote_span": [
+        0,
+        109
+      ]
+    },
+    {
+      "number": 41,
+      "category": "",
+      "title": "前廢帝何皇后及何氏家屬",
+      "paragraph_id": "c-songshu-041-helingwan-family:p003",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-songshu-041-helingwan-family:p003"
+      ],
+      "mention_ids": [
+        "c-songshu-041-helingwan-family:p003:m0014"
+      ],
+      "mention_paragraph_ids": {
+        "c-songshu-041-helingwan-family:p003:m0014": "c-songshu-041-helingwan-family:p003"
+      },
+      "mention_id": "c-songshu-041-helingwan-family:p003:m0014",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-songshu-041-helingwan-family:p003:m0014",
+          "mention_ids": [
+            "c-songshu-041-helingwan-family:p003:m0014"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "chapter_id": "c-songshu-041-helingwan-family",
+      "source_id": "s-songshu-041-helingwan-family-ws2634831",
+      "work_title": "宋書",
+      "chapter_ref": "data/corpus/songshu/041-helingwan-family.json",
+      "quote_span": [
+        0,
+        116
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-nanshi-011-helingwan-family",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-011",
+      "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+      "chapter_ref": "data/corpus/nanshi/011-helingwan-family.json"
+    },
+    {
+      "chapter_id": "c-songshu-041-helingwan-family",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-helingwan-family-ws2634831",
+      "chapter_ref": "data/corpus/songshu/041-helingwan-family.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-nanshi011-helingwan-m-xin-cai",
+      "subject_person_id": "3qs_nqa_ioa_AAAEF",
+      "object_person_id": "3qs_nqa_ioa_AAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝第十女",
+        "nanshi011_helingwan_reading": "m-xin-cai",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "3qs_nqa_ioa_AAAE",
+          "scope": "daughters_of_parent",
+          "ordinal": 10,
+          "position": "unspecified",
+          "source_term": "第十女",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-011",
+          "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+          "chapter_id": "c-nanshi-011-helingwan-family",
+          "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+          "subject_person_mention_id": "c-nanshi-011-helingwan-family:p003:m0013",
+          "object_person_reference_id": "c-nanshi-011-helingwan-family:p003:r0003",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+            "surface": "文帝第十女",
+            "start": 3,
+            "end": 8
+          },
+          "quote_passage_ref": "data/corpus/nanshi/011-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "英媚為文帝第十女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi011-helingwan-m-xincai-married",
+      "subject_person_id": "3ea_uzt_2n2_BA*AB",
+      "object_person_id": "3qs_nqa_ioa_AAAEF",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚文帝第十女新蔡公主",
+        "nanshi011_helingwan_reading": "m-xincai-married"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-011",
+          "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+          "chapter_id": "c-nanshi-011-helingwan-family",
+          "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+          "subject_person_mention_id": "c-nanshi-011-helingwan-family:p003:m0001",
+          "object_person_mention_id": "c-nanshi-011-helingwan-family:p003:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+            "surface": "尚文帝第十女新蔡公主",
+            "start": 2,
+            "end": 12
+          },
+          "quote_passage_ref": "data/corpus/nanshi/011-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳載新蔡公主嫁何邁。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi011-helingwan-s-xin-cai",
+      "subject_person_id": "3qs_nqa_ioa_AAAEF",
+      "object_person_id": "3qs_nqa_ioa_AAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太祖第十女",
+        "nanshi011_helingwan_reading": "s-xin-cai",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "3qs_nqa_ioa_AAAE",
+          "scope": "daughters_of_parent",
+          "ordinal": 10,
+          "position": "unspecified",
+          "source_term": "第十女",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-helingwan-family-ws2634831",
+          "chapter_id": "c-songshu-041-helingwan-family",
+          "paragraph_id": "c-songshu-041-helingwan-family:p003",
+          "subject_person_mention_id": "c-songshu-041-helingwan-family:p003:m0014",
+          "object_person_reference_id": "c-songshu-041-helingwan-family:p003:r0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-helingwan-family:p003",
+            "surface": "太祖第十女",
+            "start": 4,
+            "end": 9
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "英媚為文帝第十女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi011-helingwan-s-xincai-married",
+      "subject_person_id": "3ea_uzt_2n2_BA*AB",
+      "object_person_id": "3qs_nqa_ioa_AAAEF",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太祖第十女新蔡公主",
+        "nanshi011_helingwan_reading": "s-xincai-married"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-helingwan-family-ws2634831",
+          "chapter_id": "c-songshu-041-helingwan-family",
+          "paragraph_id": "c-songshu-041-helingwan-family:p003",
+          "subject_person_mention_id": "c-songshu-041-helingwan-family:p003:m0001",
+          "object_person_mention_id": "c-songshu-041-helingwan-family:p003:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-helingwan-family:p003",
+            "surface": "尚太祖第十女新蔡公主",
+            "start": 3,
+            "end": 13
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳載新蔡公主嫁何邁。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "3ea_uzt_2n2_BA*AB": "何邁（何瑀子，新蔡公主夫）",
+    "3qs_nqa_ioa_AAAE": "宋太祖義隆",
+    "3qs_nqa_ioa_AAAEF": "劉英媚（新蔡公主）"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-nanshi011-helingwan-英媚",
+      "person_id": "3qs_nqa_ioa_AAAEF",
+      "ming": "英媚",
+      "chapter_id": "c-nanshi-011-helingwan-family",
+      "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "surname": "劉",
+      "work_id": "w-nanshi",
+      "book_id": "b-nanshi-011",
+      "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-helingwan-family.json"
+    },
+    {
+      "id": "nc-nanshi011-helingwan-英媚",
+      "person_id": "3qs_nqa_ioa_AAAEF",
+      "ming": "英媚",
+      "chapter_id": "c-songshu-041-helingwan-family",
+      "paragraph_id": "c-songshu-041-helingwan-family:p003",
+      "status": "editorial_provisional",
+      "human_reviewed": false,
+      "surname": "劉",
+      "work_id": "w-songshu",
+      "book_id": "b-songshu-041",
+      "source_id": "s-songshu-041-helingwan-family-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-helingwan-family.json"
+    }
+  ],
+  "person_references": [
+    {
+      "id": "c-nanshi-011-helingwan-family:p003:r0008",
+      "surface": "新蔡公主",
+      "start": 8,
+      "end": 12,
+      "person_id": "3qs_nqa_ioa_AAAEF",
+      "referent_role": "third_person",
+      "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+      "note": "依本段當事人、爵號與人稱。",
+      "chapter_id": "c-nanshi-011-helingwan-family",
+      "book_id": "b-nanshi-011",
+      "work_id": "w-nanshi",
+      "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-helingwan-family.json"
+    },
+    {
+      "id": "c-nanshi-011-helingwan-family:p003:r0047",
+      "surface": "公主",
+      "start": 47,
+      "end": 49,
+      "person_id": "3qs_nqa_ioa_AAAEF",
+      "referent_role": "third_person",
+      "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+      "note": "依本段當事人、爵號與人稱。",
+      "chapter_id": "c-nanshi-011-helingwan-family",
+      "book_id": "b-nanshi-011",
+      "work_id": "w-nanshi",
+      "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+      "quote_passage_ref": "data/corpus/nanshi/011-helingwan-family.json"
+    },
+    {
+      "id": "c-songshu-041-helingwan-family:p003:r0009",
+      "surface": "新蔡公主",
+      "start": 9,
+      "end": 13,
+      "person_id": "3qs_nqa_ioa_AAAEF",
+      "referent_role": "third_person",
+      "paragraph_id": "c-songshu-041-helingwan-family:p003",
+      "note": "依本段當事人、爵號與人稱。",
+      "chapter_id": "c-songshu-041-helingwan-family",
+      "book_id": "b-songshu-041",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-041-helingwan-family-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-helingwan-family.json"
+    },
+    {
+      "id": "c-songshu-041-helingwan-family:p003:r0102",
+      "surface": "公主",
+      "start": 102,
+      "end": 104,
+      "person_id": "3qs_nqa_ioa_AAAEF",
+      "referent_role": "third_person",
+      "paragraph_id": "c-songshu-041-helingwan-family:p003",
+      "note": "依本段當事人、爵號與人稱。",
+      "chapter_id": "c-songshu-041-helingwan-family",
+      "book_id": "b-songshu-041",
+      "work_id": "w-songshu",
+      "source_id": "s-songshu-041-helingwan-family-ws2634831",
+      "quote_passage_ref": "data/corpus/songshu/041-helingwan-family.json"
+    }
+  ],
+  "person_ids": [
+    "3qs_nqa_ioa_AAAEF"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-nanshi011-helingwan-m-xin-cai",
+      "subject_person_id": "3qs_nqa_ioa_AAAEF",
+      "object_person_id": "3qs_nqa_ioa_AAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "文帝第十女",
+        "nanshi011_helingwan_reading": "m-xin-cai",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "3qs_nqa_ioa_AAAE",
+          "scope": "daughters_of_parent",
+          "ordinal": 10,
+          "position": "unspecified",
+          "source_term": "第十女",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-011",
+          "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+          "chapter_id": "c-nanshi-011-helingwan-family",
+          "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+          "subject_person_mention_id": "c-nanshi-011-helingwan-family:p003:m0013",
+          "object_person_reference_id": "c-nanshi-011-helingwan-family:p003:r0003",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+            "surface": "文帝第十女",
+            "start": 3,
+            "end": 8
+          },
+          "quote_passage_ref": "data/corpus/nanshi/011-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "英媚為文帝第十女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi011-helingwan-m-xincai-married",
+      "subject_person_id": "3ea_uzt_2n2_BA*AB",
+      "object_person_id": "3qs_nqa_ioa_AAAEF",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚文帝第十女新蔡公主",
+        "nanshi011_helingwan_reading": "m-xincai-married"
+      },
+      "evidence": [
+        {
+          "work_id": "w-nanshi",
+          "book_id": "b-nanshi-011",
+          "source_id": "s-nanshi-011-helingwan-family-ws2288359",
+          "chapter_id": "c-nanshi-011-helingwan-family",
+          "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+          "subject_person_mention_id": "c-nanshi-011-helingwan-family:p003:m0001",
+          "object_person_mention_id": "c-nanshi-011-helingwan-family:p003:m0013",
+          "relationship_anchor": {
+            "paragraph_id": "c-nanshi-011-helingwan-family:p003",
+            "surface": "尚文帝第十女新蔡公主",
+            "start": 2,
+            "end": 12
+          },
+          "quote_passage_ref": "data/corpus/nanshi/011-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳載新蔡公主嫁何邁。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi011-helingwan-s-xin-cai",
+      "subject_person_id": "3qs_nqa_ioa_AAAEF",
+      "object_person_id": "3qs_nqa_ioa_AAAE",
+      "predicate": "father",
+      "qualifiers": {
+        "source_term": "太祖第十女",
+        "nanshi011_helingwan_reading": "s-xin-cai",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "3qs_nqa_ioa_AAAE",
+          "scope": "daughters_of_parent",
+          "ordinal": 10,
+          "position": "unspecified",
+          "source_term": "第十女",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-helingwan-family-ws2634831",
+          "chapter_id": "c-songshu-041-helingwan-family",
+          "paragraph_id": "c-songshu-041-helingwan-family:p003",
+          "subject_person_mention_id": "c-songshu-041-helingwan-family:p003:m0014",
+          "object_person_reference_id": "c-songshu-041-helingwan-family:p003:r0004",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-helingwan-family:p003",
+            "surface": "太祖第十女",
+            "start": 4,
+            "end": 9
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "英媚為文帝第十女。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-nanshi011-helingwan-s-xincai-married",
+      "subject_person_id": "3ea_uzt_2n2_BA*AB",
+      "object_person_id": "3qs_nqa_ioa_AAAEF",
+      "predicate": "spouse",
+      "qualifiers": {
+        "source_term": "尚太祖第十女新蔡公主",
+        "nanshi011_helingwan_reading": "s-xincai-married"
+      },
+      "evidence": [
+        {
+          "work_id": "w-songshu",
+          "book_id": "b-songshu-041",
+          "source_id": "s-songshu-041-helingwan-family-ws2634831",
+          "chapter_id": "c-songshu-041-helingwan-family",
+          "paragraph_id": "c-songshu-041-helingwan-family:p003",
+          "subject_person_mention_id": "c-songshu-041-helingwan-family:p003:m0001",
+          "object_person_mention_id": "c-songshu-041-helingwan-family:p003:m0014",
+          "relationship_anchor": {
+            "paragraph_id": "c-songshu-041-helingwan-family:p003",
+            "surface": "尚太祖第十女新蔡公主",
+            "start": 3,
+            "end": 13
+          },
+          "quote_passage_ref": "data/corpus/songshu/041-helingwan-family.json"
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": "傳載新蔡公主嫁何邁。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

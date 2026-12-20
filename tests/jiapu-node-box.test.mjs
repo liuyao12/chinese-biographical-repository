@@ -26,6 +26,18 @@ test('uses the Jiāpu birth-order priority, exact-age lifespan and faded open en
   assert.equal(jiapuNode.rowStep,56);
 });
 
+test('an inferred death fades from the last evidence of life without an exact death edge', () => {
+  function render(options) {
+    const p = person({bYear:'610',deathBounds:[{not_before:620,not_after:626}],...options});
+    const node = calculateLayout({activeRootId:id,people:{[id]:p}},config).nodes[0];
+    return [node.timelineEndYear,nodeBox(node,false).fadeFrom,nodeBox(node,false).endEdge,p.dYear];
+  }
+  assert.deepEqual(render({}),[626,62.5,false,undefined]);
+  assert.deepEqual(render({events:[{name:'王',year:'622'}]}),[626,75,false,undefined]);
+  assert.deepEqual(render({dYear:'624'}),[624,null,true,'624']);
+  assert.deepEqual(render({deathBounds:[{not_before:626,not_after:620}]}),[690,87.5,false,undefined]);
+});
+
 test('does not cover the death edge with a title duration or join distinct years', () => {
   const db = {activeRootId:id,people:{[id]:person({bYear:'600',dYear:'610',events:[
     {name:'王',year:'602~604'},

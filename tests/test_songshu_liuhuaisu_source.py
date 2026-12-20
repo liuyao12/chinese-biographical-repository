@@ -24,7 +24,7 @@ class Song047SourceTests(unittest.TestCase):
 
     def test_shared_and_unresolved_identity_limits(self):
         c=self.c;marks=[m for p in c['paragraphs']for m in p['mentions']]
-        self.assertTrue(any(m.get('person_id')=='kd4_921_4cr'for m in marks))
+        self.assertTrue(any(m.get('person_id')=='8y9_3bd_cd7_A'for m in marks))
         u=next(m for m in marks if m['surface']=='張暢之')
         self.assertEqual('unresolved',u['kind']);self.assertIsNone(u['person_id'])
         self.assertEqual(['q7q_j3y_nhj'],u['candidate_person_ids'])
@@ -38,12 +38,12 @@ class Song047SourceTests(unittest.TestCase):
         events=json.loads((ROOT/'corpus/songshu/047-liuhuaisu-life-events.json').read_text())['events']
         death=next(e for e in events if e['id']=='le-song047-huaisu-death');self.assertEqual(407,death['normalized_date']['year'])
         self.assertFalse(any(a['predicate']=='adoptive_father'for a in self.relations))
-        self.assertEqual(['myg_cco_ng6'],[a['object_person_id']for a in self.relations if a['subject_person_id']=='h1l_zwj_gdd'and a['predicate']=='father'])
+        self.assertEqual(['tyh_fzo_pb6_B'],[a['object_person_id']for a in self.relations if a['subject_person_id']=='tyh_fzo_pb6_BA'and a['predicate']=='father'])
         for a in self.relations:
             if a['predicate']=='maternal_role':
                 self.assertIsNone(a['qualifiers']['biological_mother']);self.assertIsNone(a['qualifiers']['father_person_id'])
-        self.assertEqual(3,next(a['qualifiers']['birth_order']['ordinal']for a in self.relations if a['subject_person_id']=='6ie_gjx_w1x'))
-        self.assertEqual('children_of_parent',next(a['qualifiers']['birth_order']['scope']for a in self.relations if a['subject_person_id']=='6ie_gjx_w1x'))
+        self.assertEqual(3,next(a['qualifiers']['birth_order']['ordinal']for a in self.relations if a['subject_person_id']=='g2n_d4n_mzr_A'))
+        self.assertEqual('children_of_parent',next(a['qualifiers']['birth_order']['scope']for a in self.relations if a['subject_person_id']=='g2n_d4n_mzr_A'))
 
     def test_actual_bundle_preserves_raw_but_suppresses_disputed_order(self):
         cat=load_catalog(ROOT)

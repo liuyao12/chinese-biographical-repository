@@ -14,7 +14,7 @@ RAW = 'sources/witnesses/song071-ws2485515.wikitext'
 FRAMES = 'source-evidence/song071-wang/ws-kinship-frames.json'
 PROOF_SHA = 'f8ebab1af434f2bcd1805fb4cd31912e899b449629391729c60a1828934a873d'
 RAW_SHA = '271e5293fbe7a8cd22a724319792d4fd87887c8e245cf84ca64daf6595528d57'
-FRAMES_SHA = '35f93e63523e8677e85c1e2b0c3308ae15ad9b8dde1173366d929eb9eb8c1bb1'
+FRAMES_SHA = '6e713391bd8823b79361f3c294573956698f7604dd39c23132fb0d5d5f89d73f'
 
 def checked(root, path, digest):
     base = Path(root).resolve()
@@ -72,7 +72,7 @@ def kin_valid(a, ch, root):
         return False
 
 WANG = '7r6_k52_qji_ABAAAAEA'
-EMPEROR = 'hx8_st4_jdd'
+EMPEROR = '3qs_nqa_ioa_AAAEK'
 
 def award_valid(h,ch,events,root):
     try:

@@ -5,7 +5,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = {'c-shiji-117-xiangru:m020-0038': ('孫叔', 'yay_w6f_lis_A'),
-         'c-shiji-117-xiangru:m020-0043': ('衛公', '5dd_l1c_6g8'),
+         'c-shiji-117-xiangru:m020-0043': ('衛公', '8s7_pof_xsh_A'),
          'c-shiji-117-xiangru:m069-0008': ('平陵侯', 'ior_a2u_f1c')}
 
 def read(path):
@@ -48,7 +48,7 @@ class XiangruCommentaryIdentities(unittest.TestCase):
             self.assertTrue(any(a['surface'] == surface and mid in a['mention_ids']
                                 for a in people[pid]['aliases']))
             self.assertTrue(any(e['mention_id'] == mid for e in people[pid]['evidence']))
-        for pid, label in [('yay_w6f_lis_A', '公孫賀'), ('5dd_l1c_6g8', '衛青'), ('ior_a2u_f1c', '蘇建')]:
+        for pid, label in [('yay_w6f_lis_A', '公孫賀'), ('8s7_pof_xsh_A', '衛青'), ('ior_a2u_f1c', '蘇建')]:
             self.assertEqual(people[pid]['label'], label)
 
     def test_other_literary_and_unnamed_roles_are_not_absorbed(self):

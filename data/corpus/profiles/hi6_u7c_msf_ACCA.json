@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "id": "hi6_u7c_msf_ACCA",
+  "canonical_person_id": "hi6_u7c_msf_ACCA",
+  "label": "王祖幹",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "祖幹"
+  ],
+  "titles": [
+    {
+      "id": "th-weishu-weishou-093-branches-p008-m0063-31",
+      "person_id": "hi6_u7c_msf_ACCA",
+      "title": "并州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-093",
+          "source_id": "s-weishu-weishou-093-branches-ws14167615",
+          "chapter_id": "c-weishu-weishou-093-branches",
+          "paragraph_id": "c-weishu-weishou-093-branches:p008",
+          "person_mention_id": "c-weishu-weishou-093-branches:p008:m0063",
+          "quote_passage_ref": "data/corpus/weishu-weishou/093-branches.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-weishu-weishou-093-branches-p008-m0063-31:a01",
+          "paragraph_id": "c-weishu-weishou-093-branches:p008",
+          "start": 31,
+          "end": 35,
+          "surface": "并州刺史",
+          "person_mention_id": "c-weishu-weishou-093-branches:p008:m0063",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 93,
+      "category": "",
+      "title": "魏書卷93（人物世系選段）",
+      "paragraph_id": "c-weishu-weishou-093-branches:p008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-weishu-weishou-093-branches:p008"
+      ],
+      "mention_ids": [
+        "c-weishu-weishou-093-branches:p008:m0063"
+      ],
+      "mention_paragraph_ids": {
+        "c-weishu-weishou-093-branches:p008:m0063": "c-weishu-weishou-093-branches:p008"
+      },
+      "mention_id": "c-weishu-weishou-093-branches:p008:m0063",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-weishu-weishou-093-branches:p008:m0063",
+          "mention_ids": [
+            "c-weishu-weishou-093-branches:p008:m0063"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-093",
+      "chapter_id": "c-weishu-weishou-093-branches",
+      "source_id": "s-weishu-weishou-093-branches-ws14167615",
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/093-branches.json",
+      "quote_span": [
+        28,
+        106
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-weishu-weishou-093-branches",
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-093",
+      "source_id": "s-weishu-weishou-093-branches-ws14167615",
+      "chapter_ref": "data/corpus/weishu-weishou/093-branches.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-weishu-weishou-093-branches-p008-m0063",
+      "predicate": "father",
+      "subject_person_id": "hi6_u7c_msf_ACCA",
+      "object_person_id": "hi6_u7c_msf_ACC",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子祖幹",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-093",
+          "source_id": "s-weishu-weishou-093-branches-ws14167615",
+          "chapter_id": "c-weishu-weishou-093-branches",
+          "paragraph_id": "c-weishu-weishou-093-branches:p008",
+          "subject_person_mention_id": "c-weishu-weishou-093-branches:p008:m0063",
+          "object_person_mention_id": "c-weishu-weishou-093-branches:p008:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-093-branches:p008",
+            "start": 62,
+            "end": 65,
+            "surface": "子祖幹"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/093-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "hi6_u7c_msf_ACC": "王殖〔字永興〕",
+    "hi6_u7c_msf_ACCA": "王祖幹"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-weishu-weishou-093-branches-p008-m0063",
+      "person_id": "hi6_u7c_msf_ACCA",
+      "surname": "王",
+      "ming": "祖幹",
+      "title": null,
+      "chapter_id": "c-weishu-weishou-093-branches",
+      "paragraph_id": "c-weishu-weishou-093-branches:p008",
+      "person_mention_ids": [
+        "c-weishu-weishou-093-branches:p008:m0063"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-093",
+      "source_id": "s-weishu-weishou-093-branches-ws14167615",
+      "quote_passage_ref": "data/corpus/weishu-weishou/093-branches.json"
+    }
+  ],
+  "person_ids": [
+    "hi6_u7c_msf_ACCA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-weishu-weishou-093-branches-p008-m0063",
+      "predicate": "father",
+      "subject_person_id": "hi6_u7c_msf_ACCA",
+      "object_person_id": "hi6_u7c_msf_ACC",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子祖幹",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-093",
+          "source_id": "s-weishu-weishou-093-branches-ws14167615",
+          "chapter_id": "c-weishu-weishou-093-branches",
+          "paragraph_id": "c-weishu-weishou-093-branches:p008",
+          "subject_person_mention_id": "c-weishu-weishou-093-branches:p008:m0063",
+          "object_person_mention_id": "c-weishu-weishou-093-branches:p008:m0049",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-093-branches:p008",
+            "start": 62,
+            "end": 65,
+            "surface": "子祖幹"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/093-branches.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

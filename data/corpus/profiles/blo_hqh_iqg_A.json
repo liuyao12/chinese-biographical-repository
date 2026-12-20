@@ -1,0 +1,816 @@
+{
+  "schema_version": 1,
+  "id": "blo_hqh_iqg_A",
+  "canonical_person_id": "blo_hqh_iqg_A",
+  "label": "武丁",
+  "identity_note": "依《殷本紀》的特定敘事建立；個別史實及出土材料對應尚未覆核，不按同名跨卷合併。",
+  "review": "ai_provisional",
+  "names": [
+    "帝武丁",
+    "武丁",
+    "王",
+    "高宗",
+    "髙宗"
+  ],
+  "titles": [
+    {
+      "id": "th-shiji003-027",
+      "person_id": "blo_hqh_iqg_A",
+      "title": "帝",
+      "kind": "imperial_rank",
+      "mode": "accession",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "paragraph_id": "c-shiji-003-yin:p021",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji003-027:a001",
+          "paragraph_id": "c-shiji-003-yin:p021",
+          "start": 6,
+          "end": 7,
+          "surface": "帝",
+          "person_mention_id": "c-shiji-003-yin:m021-0006",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "accession",
+          "date_expression": null,
+          "evidence": [
+            {
+              "chapter_id": "c-shiji-003-yin",
+              "source_id": "s-shiji-003-yin",
+              "paragraph_id": "c-shiji-003-yin:p021",
+              "quote_passage_ref": "data/corpus/shiji/003.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "明言立或任相保存事件，父子、兄弟另由親屬主張解析，不以先王崩推出同年授任。中宗與高后保留用稱，未知年代、終點與授予方式不補造。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-shiji003-033",
+      "person_id": "blo_hqh_iqg_A",
+      "title": "高宗",
+      "kind": "honorific",
+      "mode": "attestation",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "paragraph_id": "c-shiji-003-yin:p023",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji003-033:a001",
+          "paragraph_id": "c-shiji-003-yin:p023",
+          "start": 27,
+          "end": 29,
+          "surface": "高宗",
+          "person_mention_id": "c-shiji-003-yin:m023-0027",
+          "usage": "posthumous_usage",
+          "date_expression": null
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "即位及授任依同段事件保存；高宗明言立廟，正后僅保存母親用稱。三公分記三位受任者，不補三公內部分職、年分或終點。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    },
+    {
+      "id": "th-shiji033-006",
+      "person_id": "blo_hqh_iqg_A",
+      "title": "髙宗",
+      "kind": "unclassified",
+      "mode": "attestation",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-033-lu",
+          "source_id": "s-shiji-033-lu",
+          "paragraph_id": "c-shiji-033-lu:p009",
+          "quote": "其在髙宗，久勞于外"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-shiji033-006:a001",
+          "paragraph_id": "c-shiji-033-lu:p009",
+          "start": 99,
+          "end": 101,
+          "surface": "髙宗",
+          "person_mention_id": "c-shiji-033-lu:m009-0099",
+          "usage": "retrospective"
+        }
+      ],
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "interpretation_note": "封授與用稱分開；伯禽歬受封不推卒後新授，太保派遣時用稱不當任職起點，未知曆日與終點不按卒日補造。",
+      "reviewer": "Codex（AI 代理）",
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 3,
+      "category": "benji",
+      "title": "殷本紀第三",
+      "paragraph_id": "c-shiji-003-yin:p021",
+      "count": 14,
+      "raw_count": 14,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-003-yin:p021",
+        "c-shiji-003-yin:p022",
+        "c-shiji-003-yin:p023"
+      ],
+      "mention_ids": [
+        "c-shiji-003-yin:m021-0006",
+        "c-shiji-003-yin:m021-0011",
+        "c-shiji-003-yin:m021-0046",
+        "c-shiji-003-yin:m021-0104",
+        "c-shiji-003-yin:m021-0107",
+        "c-shiji-003-yin:m022-0000",
+        "c-shiji-003-yin:m022-0019",
+        "c-shiji-003-yin:m022-0028",
+        "c-shiji-003-yin:m022-0042",
+        "c-shiji-003-yin:m022-0099",
+        "c-shiji-003-yin:m022-0118",
+        "c-shiji-003-yin:m023-0000",
+        "c-shiji-003-yin:m023-0014",
+        "c-shiji-003-yin:m023-0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-003-yin:m021-0006": "c-shiji-003-yin:p021",
+        "c-shiji-003-yin:m021-0011": "c-shiji-003-yin:p021",
+        "c-shiji-003-yin:m021-0046": "c-shiji-003-yin:p021",
+        "c-shiji-003-yin:m021-0104": "c-shiji-003-yin:p021",
+        "c-shiji-003-yin:m021-0107": "c-shiji-003-yin:p021",
+        "c-shiji-003-yin:m022-0000": "c-shiji-003-yin:p022",
+        "c-shiji-003-yin:m022-0019": "c-shiji-003-yin:p022",
+        "c-shiji-003-yin:m022-0028": "c-shiji-003-yin:p022",
+        "c-shiji-003-yin:m022-0042": "c-shiji-003-yin:p022",
+        "c-shiji-003-yin:m022-0099": "c-shiji-003-yin:p022",
+        "c-shiji-003-yin:m022-0118": "c-shiji-003-yin:p022",
+        "c-shiji-003-yin:m023-0000": "c-shiji-003-yin:p023",
+        "c-shiji-003-yin:m023-0014": "c-shiji-003-yin:p023",
+        "c-shiji-003-yin:m023-0027": "c-shiji-003-yin:p023"
+      },
+      "mention_id": "c-shiji-003-yin:m021-0006",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m021-0006",
+          "mention_ids": [
+            "c-shiji-003-yin:m021-0006"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m021-0011",
+          "mention_ids": [
+            "c-shiji-003-yin:m021-0011"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m021-0046",
+          "mention_ids": [
+            "c-shiji-003-yin:m021-0046"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m021-0104",
+          "mention_ids": [
+            "c-shiji-003-yin:m021-0104"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m021-0107",
+          "mention_ids": [
+            "c-shiji-003-yin:m021-0107"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m022-0000",
+          "mention_ids": [
+            "c-shiji-003-yin:m022-0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m022-0019",
+          "mention_ids": [
+            "c-shiji-003-yin:m022-0019"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m022-0028",
+          "mention_ids": [
+            "c-shiji-003-yin:m022-0028"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m022-0042",
+          "mention_ids": [
+            "c-shiji-003-yin:m022-0042"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m022-0099",
+          "mention_ids": [
+            "c-shiji-003-yin:m022-0099"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m022-0118",
+          "mention_ids": [
+            "c-shiji-003-yin:m022-0118"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m023-0000",
+          "mention_ids": [
+            "c-shiji-003-yin:m023-0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m023-0014",
+          "mention_ids": [
+            "c-shiji-003-yin:m023-0014"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-003-yin:m023-0027",
+          "mention_ids": [
+            "c-shiji-003-yin:m023-0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-003",
+      "chapter_id": "c-shiji-003-yin",
+      "source_id": "s-shiji-003-yin",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/003.json",
+      "quote_span": [
+        0,
+        109
+      ]
+    },
+    {
+      "number": 33,
+      "category": "shijia",
+      "title": "魯周公世家第三",
+      "paragraph_id": "c-shiji-033-lu:p009",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-033-lu:p009"
+      ],
+      "mention_ids": [
+        "c-shiji-033-lu:m009-0099",
+        "c-shiji-033-lu:m009-0149"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-033-lu:m009-0099": "c-shiji-033-lu:p009",
+        "c-shiji-033-lu:m009-0149": "c-shiji-033-lu:p009"
+      },
+      "mention_id": "c-shiji-033-lu:m009-0099",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-033-lu:m009-0099",
+          "mention_ids": [
+            "c-shiji-033-lu:m009-0099"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-033-lu:m009-0149",
+          "mention_ids": [
+            "c-shiji-033-lu:m009-0149"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-033",
+      "chapter_id": "c-shiji-033-lu",
+      "source_id": "s-shiji-033-lu",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/033.json",
+      "quote_span": [
+        64,
+        201
+      ]
+    },
+    {
+      "number": 34,
+      "category": "shijia",
+      "title": "燕召公世家第四",
+      "paragraph_id": "c-shiji-034-yan:p002",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-034-yan:p002"
+      ],
+      "mention_ids": [
+        "c-shiji-034-yan:m002-0116"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-034-yan:m002-0116": "c-shiji-034-yan:p002"
+      },
+      "mention_id": "c-shiji-034-yan:m002-0116",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-034-yan:m002-0116",
+          "mention_ids": [
+            "c-shiji-034-yan:m002-0116"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-034",
+      "chapter_id": "c-shiji-034-yan",
+      "source_id": "s-shiji-034-yan",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/034.json",
+      "quote_span": [
+        81,
+        145
+      ]
+    },
+    {
+      "number": 38,
+      "category": "shijia",
+      "title": "宋微子世家第八",
+      "paragraph_id": "c-shiji-038-song:p059",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-038-song:p059"
+      ],
+      "mention_ids": [
+        "c-shiji-038-song:m059-0088"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-038-song:m059-0088": "c-shiji-038-song:p059"
+      },
+      "mention_id": "c-shiji-038-song:m059-0088",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-038-song:m059-0088",
+          "mention_ids": [
+            "c-shiji-038-song:m059-0088"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-038",
+      "chapter_id": "c-shiji-038-song",
+      "source_id": "s-shiji-038-song",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/038.json",
+      "quote_span": [
+        53,
+        134
+      ]
+    },
+    {
+      "number": 57,
+      "category": "",
+      "title": "張溫傳",
+      "paragraph_id": "c-sanguozhi-057-zhangwen:line046",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-sanguozhi-057-zhangwen:line046"
+      ],
+      "mention_ids": [
+        "c-sanguozhi-057-zhangwen:line046:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-sanguozhi-057-zhangwen:line046:m0001": "c-sanguozhi-057-zhangwen:line046"
+      },
+      "mention_id": "c-sanguozhi-057-zhangwen:line046:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-sanguozhi-057-zhangwen:line046:m0001",
+          "mention_ids": [
+            "c-sanguozhi-057-zhangwen:line046:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-057",
+      "chapter_id": "c-sanguozhi-057-zhangwen",
+      "source_id": "s-sanguozhi-057-zhangwen",
+      "work_title": "三國志",
+      "chapter_ref": "data/corpus/sanguozhi/057-zhangwen.json",
+      "quote_span": [
+        0,
+        103
+      ]
+    },
+    {
+      "number": 61,
+      "category": "",
+      "title": "周浚及嵩、謨、馥完整選定單元",
+      "paragraph_id": "c-jinshu-061-zhou-family:p010",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-061-zhou-family:p010"
+      ],
+      "mention_ids": [
+        "c-jinshu-061-zhou-family:p010:m0005"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-061-zhou-family:p010:m0005": "c-jinshu-061-zhou-family:p010"
+      },
+      "mention_id": "c-jinshu-061-zhou-family:p010:m0005",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-061-zhou-family:p010:m0005",
+          "mention_ids": [
+            "c-jinshu-061-zhou-family:p010:m0005"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-061",
+      "chapter_id": "c-jinshu-061-zhou-family",
+      "source_id": "s-jinshu-061-ws7903772",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/061-zhou-family.json",
+      "quote_span": [
+        0,
+        107
+      ]
+    },
+    {
+      "number": 72,
+      "category": "",
+      "title": "晉書卷七十二·郭璞",
+      "paragraph_id": "c-jinshu-072-guopu:p008",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-072-guopu:p008"
+      ],
+      "mention_ids": [
+        "c-jinshu-072-guopu:p008:m0062"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-072-guopu:p008:m0062": "c-jinshu-072-guopu:p008"
+      },
+      "mention_id": "c-jinshu-072-guopu:p008:m0062",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-072-guopu:p008:m0062",
+          "mention_ids": [
+            "c-jinshu-072-guopu:p008:m0062"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-072",
+      "chapter_id": "c-jinshu-072-guopu",
+      "source_id": "s-jinshu-072-guopu-ws2595548",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/072-guopu.json",
+      "quote_span": [
+        27,
+        164
+      ]
+    },
+    {
+      "number": 130,
+      "category": "liezhuan",
+      "title": "太史公自序第七十",
+      "paragraph_id": "c-shiji-130-taishigong:p015",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-130-taishigong:p015"
+      ],
+      "mention_ids": [
+        "c-shiji-130-taishigong:m015-0020",
+        "c-shiji-130-taishigong:m015-0027"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-130-taishigong:m015-0020": "c-shiji-130-taishigong:p015",
+        "c-shiji-130-taishigong:m015-0027": "c-shiji-130-taishigong:p015"
+      },
+      "mention_id": "c-shiji-130-taishigong:m015-0020",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-130-taishigong:m015-0020",
+          "mention_ids": [
+            "c-shiji-130-taishigong:m015-0020"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-130-taishigong:m015-0027",
+          "mention_ids": [
+            "c-shiji-130-taishigong:m015-0027"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-130",
+      "chapter_id": "c-shiji-130-taishigong",
+      "source_id": "s-shiji130-taishigong",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/130.json",
+      "quote_span": [
+        0,
+        47
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "shiji-013",
+      "cell_id": "shiji-013-t2-r021-c00",
+      "title": "《史記·三代世表》",
+      "year": null,
+      "mention": {
+        "id": "shiji-013-t2-r021-c00-m000",
+        "start": 1,
+        "end": 3,
+        "surface": "武丁",
+        "person_id": "blo_hqh_iqg_A",
+        "status": "contextual_provisional",
+        "interpretation_note": "依〈三代世表〉殷王世系與《殷本紀》暫定同指；湯子太丁與武乙子太丁分別辨認。"
+      },
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "chapter_id": "table-chapter-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "source_revision": "2606991",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-jinshu-061-zhou-family",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-061",
+      "source_id": "s-jinshu-061-ws7903772",
+      "chapter_ref": "data/corpus/jinshu/061-zhou-family.json"
+    },
+    {
+      "chapter_id": "c-jinshu-072-guopu",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-072",
+      "source_id": "s-jinshu-072-guopu-ws2595548",
+      "chapter_ref": "data/corpus/jinshu/072-guopu.json"
+    },
+    {
+      "chapter_id": "c-sanguozhi-057-zhangwen",
+      "work_id": "w-sanguozhi",
+      "book_id": "b-sanguozhi-057",
+      "source_id": "s-sanguozhi-057-zhangwen",
+      "chapter_ref": "data/corpus/sanguozhi/057-zhangwen.json"
+    },
+    {
+      "chapter_id": "c-shiji-003-yin",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-003",
+      "source_id": "s-shiji-003-yin",
+      "chapter_ref": "data/corpus/shiji/003.json"
+    },
+    {
+      "chapter_id": "c-shiji-033-lu",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-033",
+      "source_id": "s-shiji-033-lu",
+      "chapter_ref": "data/corpus/shiji/033.json"
+    },
+    {
+      "chapter_id": "c-shiji-034-yan",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-034",
+      "source_id": "s-shiji-034-yan",
+      "chapter_ref": "data/corpus/shiji/034.json"
+    },
+    {
+      "chapter_id": "c-shiji-038-song",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-038",
+      "source_id": "s-shiji-038-song",
+      "chapter_ref": "data/corpus/shiji/038.json"
+    },
+    {
+      "chapter_id": "c-shiji-130-taishigong",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-130",
+      "source_id": "s-shiji130-taishigong",
+      "chapter_ref": "data/corpus/shiji/130.json"
+    },
+    {
+      "chapter_id": "table-chapter-shiji-013",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-013",
+      "source_id": "table-witness-shiji-013",
+      "table_source_ref": "shiji-013"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji003-028",
+      "subject_person_id": "blo_hqh_iqg_A",
+      "predicate": "father",
+      "object_person_id": "blo_hqh_iqg",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p021",
+          "quote": "帝小乙崩，子帝武丁立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-029",
+      "subject_person_id": "blo_hqh_iqg_AA",
+      "predicate": "father",
+      "object_person_id": "blo_hqh_iqg_A",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p023",
+          "quote": "帝武丁崩，子帝祖庚立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "blo_hqh_iqg": "小乙",
+    "blo_hqh_iqg_A": "武丁",
+    "blo_hqh_iqg_AA": "祖庚"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "blo_hqh_iqg_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji003-028",
+      "subject_person_id": "blo_hqh_iqg_A",
+      "predicate": "father",
+      "object_person_id": "blo_hqh_iqg",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p021",
+          "quote": "帝小乙崩，子帝武丁立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji003-029",
+      "subject_person_id": "blo_hqh_iqg_AA",
+      "predicate": "father",
+      "object_person_id": "blo_hqh_iqg_A",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-003-yin:p023",
+          "quote": "帝武丁崩，子帝祖庚立",
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "子",
+        "historicity": "historical_tradition"
+      },
+      "interpretation_note": "保存原文明示關係；不把繼位本身當作父子證據，未與出土材料對讀。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji003-038",
+      "person_id": "blo_hqh_iqg_A",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-003-yin",
+          "source_id": "s-shiji-003-yin",
+          "paragraph_id": "c-shiji-003-yin:p023",
+          "person_mention_id": "c-shiji-003-yin:m023-0000",
+          "quote_passage_ref": "data/corpus/shiji/003.json"
+        }
+      ],
+      "source_term": "帝武丁崩",
+      "interpretation_note": "依本段明言崩、卒、死或殺害保存；剖心、醢、脯保留原語。未知年分不補造；不據死亡推定全部稱號終點。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

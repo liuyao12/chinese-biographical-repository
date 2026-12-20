@@ -4979,7 +4979,38 @@
       "period": "昇明末 → 未定"
     }
   ],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-origin-78e57343046c65ba",
+      "person_id": "7r6_k52_qji_ABAAAAEAA",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "琅琊臨沂",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "琅琊臨沂",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-nanqishu",
+          "book_id": "b-nanqishu-023",
+          "source_id": "s-nanqishu-023-wangjian-ws1545488",
+          "chapter_id": "c-nanqishu-023-wangjian",
+          "paragraph_id": "c-nanqishu-023-wangjian:p001",
+          "person_mention_id": "c-nanqishu-023-wangjian:p001:m0002",
+          "quote_passage_ref": "data/corpus/nanqishu/023-wangjian.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "琅琊臨沂",
+      "quote": "　　王儉字仲寶，琅琊臨沂人也。祖曇首，宋右光祿。父僧綽，金紫光祿大夫。儉生而僧綽遇害，爲叔父僧虔所養。數歲，襲爵豫章侯，拜受茅土，流涕嗚咽。"
+    }
+  ],
   "occurrences": [
     {
       "number": 7,
@@ -10307,7 +10338,7 @@
     {
       "id": "a-nanqishu-023-wangjian-jian-marriage",
       "subject_person_id": "7r6_k52_qji_ABAAAAEAA",
-      "object_person_id": "cti_o52_4nz_A",
+      "object_person_id": "3qs_nqa_ioa_AAAEIA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "尚陽羨公主",
@@ -10428,7 +10459,7 @@
     },
     {
       "id": "a-nanqi047-wangrong-congshu",
-      "subject_person_id": "euq_wt7_i8i",
+      "subject_person_id": "7r6_k52_qji_ABAAAAABAA",
       "object_person_id": "7r6_k52_qji_ABAAAAEAA",
       "predicate": "agnatic_senior_kin",
       "qualifiers": {
@@ -10463,7 +10494,7 @@
     },
     {
       "id": "a-nanqi047-wangrong-wyd-congshu",
-      "subject_person_id": "euq_wt7_i8i",
+      "subject_person_id": "7r6_k52_qji_ABAAAAABAA",
       "object_person_id": "7r6_k52_qji_ABAAAAEAA",
       "predicate": "agnatic_senior_kin",
       "qualifiers": {
@@ -10785,7 +10816,7 @@
     {
       "id": "a-nanshi-022-wangjian-spouse",
       "subject_person_id": "7r6_k52_qji_ABAAAAEAA",
-      "object_person_id": "cti_o52_4nz_A",
+      "object_person_id": "3qs_nqa_ioa_AAAEIA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "尚陽羨公主",
@@ -11190,7 +11221,7 @@
     },
     {
       "id": "a-wenxiantongkao-258-yangxian-princess-spouse",
-      "subject_person_id": "cti_o52_4nz_A",
+      "subject_person_id": "3qs_nqa_ioa_AAAEIA",
       "object_person_id": "7r6_k52_qji_ABAAAAEAA",
       "predicate": "spouse",
       "qualifiers": {
@@ -11244,6 +11275,8 @@
     }
   ],
   "related_people": {
+    "3qs_nqa_ioa_AAAEIA": "陽羨公主",
+    "7r6_k52_qji_ABAAAAABAA": "王融（南齊）",
     "7r6_k52_qji_ABAAAAE": "王曇首",
     "7r6_k52_qji_ABAAAAEA": "王僧綽",
     "7r6_k52_qji_ABAAAAEAA": "王儉",
@@ -11259,8 +11292,6 @@
     "7r6_k52_qji_ABAAAAEAB": "王遜",
     "7r6_k52_qji_ABAAAAEB": "王僧虔",
     "7r6_k52_qji_ABAAAAEBA": "王慈",
-    "cti_o52_4nz_A": "陽羨公主",
-    "euq_wt7_i8i": "王融（南齊）",
     "j6q_sq9_i6l": "武康公主",
     "p93_tgr_t8r_A": "王僧祐"
   },
@@ -12547,7 +12578,7 @@
     {
       "id": "a-nanqishu-023-wangjian-jian-marriage",
       "subject_person_id": "7r6_k52_qji_ABAAAAEAA",
-      "object_person_id": "cti_o52_4nz_A",
+      "object_person_id": "3qs_nqa_ioa_AAAEIA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "尚陽羨公主",
@@ -12668,7 +12699,7 @@
     },
     {
       "id": "a-nanqi047-wangrong-congshu",
-      "subject_person_id": "euq_wt7_i8i",
+      "subject_person_id": "7r6_k52_qji_ABAAAAABAA",
       "object_person_id": "7r6_k52_qji_ABAAAAEAA",
       "predicate": "agnatic_senior_kin",
       "qualifiers": {
@@ -12703,7 +12734,7 @@
     },
     {
       "id": "a-nanqi047-wangrong-wyd-congshu",
-      "subject_person_id": "euq_wt7_i8i",
+      "subject_person_id": "7r6_k52_qji_ABAAAAABAA",
       "object_person_id": "7r6_k52_qji_ABAAAAEAA",
       "predicate": "agnatic_senior_kin",
       "qualifiers": {
@@ -13025,7 +13056,7 @@
     {
       "id": "a-nanshi-022-wangjian-spouse",
       "subject_person_id": "7r6_k52_qji_ABAAAAEAA",
-      "object_person_id": "cti_o52_4nz_A",
+      "object_person_id": "3qs_nqa_ioa_AAAEIA",
       "predicate": "spouse",
       "qualifiers": {
         "source_term": "尚陽羨公主",
@@ -13430,7 +13461,7 @@
     },
     {
       "id": "a-wenxiantongkao-258-yangxian-princess-spouse",
-      "subject_person_id": "cti_o52_4nz_A",
+      "subject_person_id": "3qs_nqa_ioa_AAAEIA",
       "object_person_id": "7r6_k52_qji_ABAAAAEAA",
       "predicate": "spouse",
       "qualifiers": {

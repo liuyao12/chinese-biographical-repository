@@ -18,9 +18,9 @@ class JiZhengCoreIdentitiesTests(unittest.TestCase):
   self.assertTrue(any(m['surface']=='孝文' and m['person_id']!='yqp_nlb_p1p_ACAA' for m in ancestors['mentions']))
  def test_sister_subject_is_the_queen_without_reversing_the_recorded_order(self):
   a=next(a for a in read('corpus/shiji/120-assertions.json')['assertions'] if a['id']=='a-shiji120-003')
-  self.assertEqual((a['subject_person_id'],a['predicate'],a['object_person_id']),('l5c_h8i_d5q','sister','5dd_l1c_6g8'))
+  self.assertEqual((a['subject_person_id'],a['predicate'],a['object_person_id']),('l5c_h8i_d5q','sister','8s7_pof_xsh_A'))
   order=a['qualifiers']['relative_birth_order']
-  self.assertEqual((order['older_person_id'],order['younger_person_id']),('l5c_h8i_d5q','5dd_l1c_6g8'))
+  self.assertEqual((order['older_person_id'],order['younger_person_id']),('l5c_h8i_d5q','8s7_pof_xsh_A'))
   self.assertIsNone(order['older_ordinal']);self.assertIsNone(order['younger_ordinal'])
   self.assertEqual(a['qualifiers']['source_term'],'姊')
   self.assertIn('姊為皇后',a['evidence'][0]['quote'])
@@ -30,16 +30,16 @@ class JiZhengCoreIdentitiesTests(unittest.TestCase):
   self.assertTrue(any(e['paragraph_id']=='c-shiji-111-wei-huo:p001' and '姊衛子夫' in e['quote'] for e in queen['evidence']))
   self.assertTrue(any(e['paragraph_id']=='c-shiji-111-wei-huo:p005' and '立為皇后' in e['quote'] for e in queen['evidence']))
  def test_alternative_sibling_chronology_remains_a_source_claim(self):
-  pair={'l5c_h8i_d5q','5dd_l1c_6g8'};claims=[]
+  pair={'l5c_h8i_d5q','8s7_pof_xsh_A'};claims=[]
   for n in ['111','120','126']:
    for a in read('corpus/shiji/'+n+'-assertions.json')['assertions']:
     if {a.get('subject_person_id'),a.get('object_person_id')}==pair:
      o=a.get('qualifiers',{}).get('relative_birth_order')
      if o:claims.append((n,o['older_person_id']))
   self.assertIn(('120','l5c_h8i_d5q'),claims)
-  self.assertIn('5dd_l1c_6g8',{older for _,older in claims})
+  self.assertIn('8s7_pof_xsh_A',{older for _,older in claims})
  def test_six_profiles_include_the_original_chapter_without_nlu(self):
-  for pid in ['yqp_nlb_p1p_ACA','yqp_nlb_p1p_ACAA','7mz_d13_9ka_A','5dd_l1c_6g8','l5c_h8i_d5q','yqp_nlb_p1p_AFA']:
+  for pid in ['yqp_nlb_p1p_ACA','yqp_nlb_p1p_ACAA','7mz_d13_9ka_A','8s7_pof_xsh_A','l5c_h8i_d5q','yqp_nlb_p1p_AFA']:
    p=read('data/corpus/profiles/'+pid+'.json')
    self.assertTrue(any(o['work_id']=='w-shiji' and o['chapter_id']=='c-shiji-120-jizheng' for o in p['occurrences']),pid)
  def test_retired_source_candidates_leave_no_registry_bundle_or_profile(self):

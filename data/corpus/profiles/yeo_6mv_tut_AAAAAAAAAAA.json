@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "id": "yeo_6mv_tut_AAAAAAAAAAA",
+  "canonical_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+  "label": "秦莊公",
+  "identity_note": "依本卷特定時代與敘事暫定身份；稱號同字不跨時代合併，未見本名不補造。",
+  "review": "ai_provisional",
+  "names": [
+    "莊公"
+  ],
+  "titles": [],
+  "addresses": [
+    {
+      "id": "pa-shiji005-007",
+      "person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "relation": "residence",
+      "place": {
+        "source_name": "西犬丘",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin",
+          "paragraph_id": "c-shiji-005-qin:p008",
+          "quote_passage_ref": "data/corpus/shiji/005.json"
+        }
+      ],
+      "source_term": "莊公居其故西犬丘",
+      "interpretation_note": "依明言居、徙、死於、至而卒或葬保存原地名；戎的地域範圍不細化，酈山不默改驪山，未知今日轄區不補。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false,
+      "term": "莊公居其故西犬丘",
+      "quote": "莊公居其故西犬丘，生子三人，其長男世父。世父曰：「戎殺我大父仲，我非殺戎王則不敢入邑。」遂將擊戎，讓其弟襄公。襄公為太子。莊公立四十四年，卒，太子襄公代立。"
+    }
+  ],
+  "occurrences": [
+    {
+      "number": 5,
+      "category": "benji",
+      "title": "秦本紀第五",
+      "paragraph_id": "c-shiji-005-qin:p007",
+      "count": 4,
+      "raw_count": 4,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:p008"
+      ],
+      "mention_ids": [
+        "c-shiji-005-qin:m007-0077",
+        "c-shiji-005-qin:m007-0085",
+        "c-shiji-005-qin:m008-0000",
+        "c-shiji-005-qin:m008-0061"
+      ],
+      "mention_paragraph_ids": {
+        "c-shiji-005-qin:m007-0077": "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:m007-0085": "c-shiji-005-qin:p007",
+        "c-shiji-005-qin:m008-0000": "c-shiji-005-qin:p008",
+        "c-shiji-005-qin:m008-0061": "c-shiji-005-qin:p008"
+      },
+      "mention_id": "c-shiji-005-qin:m007-0077",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m007-0077",
+          "mention_ids": [
+            "c-shiji-005-qin:m007-0077"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m007-0085",
+          "mention_ids": [
+            "c-shiji-005-qin:m007-0085"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m008-0000",
+          "mention_ids": [
+            "c-shiji-005-qin:m008-0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-shiji-005-qin:m008-0061",
+          "mention_ids": [
+            "c-shiji-005-qin:m008-0061"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-005",
+      "chapter_id": "c-shiji-005-qin",
+      "source_id": "s-shiji-005-qin",
+      "work_title": "史記",
+      "chapter_ref": "data/corpus/shiji/005.json",
+      "quote_span": [
+        42,
+        132
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-shiji-005-qin",
+      "work_id": "w-shiji",
+      "book_id": "b-shiji-005",
+      "source_id": "s-shiji-005-qin",
+      "chapter_ref": "data/corpus/shiji/005.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-shiji005-024",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "quote": "秦仲立二十三年，死於戎。有子五人，其長者曰莊公",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "有子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "parent_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "source_attested",
+          "source_term": "其長者",
+          "interpretation_note": "中子在明列三子的語境記第二子；少子保留較幼或最幼，不逕給數字。長子限定父親的兒子，不包括女兒。"
+        }
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji005-025",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p008",
+          "quote": "莊公居其故西犬丘，生子三人，其長男世父",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "長男",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "parent_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "source_attested",
+          "source_term": "長男",
+          "interpretation_note": "中子在明列三子的語境記第二子；少子保留較幼或最幼，不逕給數字。長子限定父親的兒子，不包括女兒。"
+        }
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "related_people": {
+    "yeo_6mv_tut_AAAAAAAAAA": "秦仲",
+    "yeo_6mv_tut_AAAAAAAAAAA": "秦莊公",
+    "yeo_6mv_tut_AAAAAAAAAAAA": "世父"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "yeo_6mv_tut_AAAAAAAAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-shiji005-024",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p007",
+          "quote": "秦仲立二十三年，死於戎。有子五人，其長者曰莊公",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "有子",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "parent_person_id": "yeo_6mv_tut_AAAAAAAAAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "source_attested",
+          "source_term": "其長者",
+          "interpretation_note": "中子在明列三子的語境記第二子；少子保留較幼或最幼，不逕給數字。長子限定父親的兒子，不包括女兒。"
+        }
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    },
+    {
+      "id": "a-shiji005-025",
+      "subject_person_id": "yeo_6mv_tut_AAAAAAAAAAAA",
+      "predicate": "father",
+      "object_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "status": "source_attested",
+      "evidence": [
+        {
+          "paragraph_id": "c-shiji-005-qin:p008",
+          "quote": "莊公居其故西犬丘，生子三人，其長男世父",
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin"
+        }
+      ],
+      "qualifiers": {
+        "source_term": "長男",
+        "historicity": "historical_tradition",
+        "birth_order": {
+          "ordinal": 1,
+          "position": "eldest",
+          "parent_person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+          "scope": "sons_of_parent",
+          "interpretation_status": "source_attested",
+          "source_term": "長男",
+          "interpretation_note": "中子在明列三子的語境記第二子；少子保留較幼或最幼，不逕給數字。長子限定父親的兒子，不包括女兒。"
+        }
+      },
+      "interpretation_note": "只保存本文明示關係，不由繼位或熟知世系推導；數位見證仍待校勘。",
+      "reviewer": "Codex（AI 代理）"
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [
+    {
+      "id": "le-shiji005-017",
+      "person_id": "yeo_6mv_tut_AAAAAAAAAAA",
+      "event_type": "death",
+      "status": "source_attested",
+      "date_expression": null,
+      "evidence": [
+        {
+          "chapter_id": "c-shiji-005-qin",
+          "source_id": "s-shiji-005-qin",
+          "paragraph_id": "c-shiji-005-qin:p008",
+          "person_mention_id": "c-shiji-005-qin:m008-0000",
+          "quote_passage_ref": "data/corpus/shiji/005.json"
+        }
+      ],
+      "source_term": "莊公立四十四年，卒",
+      "interpretation_note": "保存明言生、殺、弒或卒；世父被虜、復歸不推死亡。寧公十歲立、出子五歲立保留原文，不倒算精確生日或將在位年數加成年齡。",
+      "reviewer": "Codex（AI 代理）",
+      "human_reviewed": false
+    }
+  ],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

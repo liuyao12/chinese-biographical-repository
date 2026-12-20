@@ -13,7 +13,7 @@ class GeneralsZhao(unittest.TestCase):
         for num,aid in [('043','a-shiji043-064'),('102','a-shiji102-007')]:
             d=json.loads((ROOT/f'corpus/shiji/{num}-assertions.json').read_text())
             a=next(a for a in d['assertions'] if a['id']==aid)
-            self.assertEqual(a['subject_person_id'],'q6w_qm5_w2b_AA')
+            self.assertEqual(a['subject_person_id'],'txj_z8z_5me_ABAAA')
             self.assertEqual(a['object_person_id'],'xdq_h9k_zzl')
             self.assertEqual(a['predicate'],'mother')
             self.assertIn('其母倡也',a['evidence'][0]['quote'])

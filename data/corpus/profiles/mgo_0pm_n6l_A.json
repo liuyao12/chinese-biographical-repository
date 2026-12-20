@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "id": "mgo_0pm_n6l_A",
+  "canonical_person_id": "mgo_0pm_n6l_A",
+  "label": "柳景猷",
+  "identity_note": "據本段姓名、親屬、官爵及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "景猷"
+  ],
+  "titles": [
+    {
+      "id": "th-xintangshu-073a-ancestry-p001-m0046-50",
+      "person_id": "mgo_0pm_n6l_A",
+      "title": "侍中",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-xintangshu-073a-ancestry-p001-m0046-50:a01",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "start": 50,
+          "end": 52,
+          "surface": "侍中",
+          "person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 73,
+      "category": "",
+      "title": "新唐書卷73上（宰相世系表序）",
+      "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-xintangshu-073a-ancestry:p001"
+      ],
+      "mention_ids": [
+        "c-xintangshu-073a-ancestry:p001:m0046"
+      ],
+      "mention_paragraph_ids": {
+        "c-xintangshu-073a-ancestry:p001:m0046": "c-xintangshu-073a-ancestry:p001"
+      },
+      "mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "mention_ids": [
+            "c-xintangshu-073a-ancestry:p001:m0046"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-073a",
+      "chapter_id": "c-xintangshu-073a-ancestry",
+      "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+      "work_title": "新唐書",
+      "chapter_ref": "data/corpus/xintangshu/073a-ancestry.json",
+      "quote_span": [
+        11,
+        71
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-xintangshu-073a-ancestry",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-073a",
+      "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+      "chapter_ref": "data/corpus/xintangshu/073a-ancestry.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-xintangshu-073a-ancestry-p001-m0046",
+      "predicate": "father",
+      "subject_person_id": "mgo_0pm_n6l_A",
+      "object_person_id": "mgo_0pm_n6l",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生景猷",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "subject_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "object_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0037",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+            "start": 45,
+            "end": 48,
+            "surface": "生景猷"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-ancestry-p001-m0056",
+      "predicate": "father",
+      "subject_person_id": "mgo_0pm_n6l_AA",
+      "object_person_id": "mgo_0pm_n6l_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二子：耆、純",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "subject_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0056",
+          "object_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+            "start": 53,
+            "end": 59,
+            "surface": "二子：耆、純"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-ancestry-p001-m0058",
+      "predicate": "father",
+      "subject_person_id": "mgo_0pm_n6l_AB",
+      "object_person_id": "mgo_0pm_n6l_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二子：耆、純",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "subject_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0058",
+          "object_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+            "start": 53,
+            "end": 59,
+            "surface": "二子：耆、純"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "mgo_0pm_n6l": "柳軌〔晉吏部尚書〕",
+    "mgo_0pm_n6l_A": "柳景猷",
+    "mgo_0pm_n6l_AA": "柳耆",
+    "mgo_0pm_n6l_AB": "柳純〔平陽太守不拜〕"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-xintangshu-073a-ancestry-p001-m0046",
+      "person_id": "mgo_0pm_n6l_A",
+      "surname": "柳",
+      "ming": "景猷",
+      "title": null,
+      "chapter_id": "c-xintangshu-073a-ancestry",
+      "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+      "person_mention_ids": [
+        "c-xintangshu-073a-ancestry:p001:m0046"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-073a",
+      "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+      "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+    }
+  ],
+  "person_ids": [
+    "mgo_0pm_n6l_A"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-xintangshu-073a-ancestry-p001-m0046",
+      "predicate": "father",
+      "subject_person_id": "mgo_0pm_n6l_A",
+      "object_person_id": "mgo_0pm_n6l",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "生景猷",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "subject_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "object_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0037",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+            "start": 45,
+            "end": 48,
+            "surface": "生景猷"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-ancestry-p001-m0056",
+      "predicate": "father",
+      "subject_person_id": "mgo_0pm_n6l_AA",
+      "object_person_id": "mgo_0pm_n6l_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二子：耆、純",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "subject_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0056",
+          "object_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+            "start": 53,
+            "end": 59,
+            "surface": "二子：耆、純"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-073a-ancestry-p001-m0058",
+      "predicate": "father",
+      "subject_person_id": "mgo_0pm_n6l_AB",
+      "object_person_id": "mgo_0pm_n6l_A",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二子：耆、純",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-073a",
+          "source_id": "s-xintangshu-073a-ancestry-ws14169171",
+          "chapter_id": "c-xintangshu-073a-ancestry",
+          "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+          "subject_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0058",
+          "object_person_mention_id": "c-xintangshu-073a-ancestry:p001:m0046",
+          "relationship_anchor": {
+            "paragraph_id": "c-xintangshu-073a-ancestry:p001",
+            "start": 53,
+            "end": 59,
+            "surface": "二子：耆、純"
+          },
+          "quote_passage_ref": "data/corpus/xintangshu/073a-ancestry.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

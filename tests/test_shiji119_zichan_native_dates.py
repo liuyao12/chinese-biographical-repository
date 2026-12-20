@@ -25,7 +25,7 @@ class ZichanNativeTableAndDatesTests(unittest.TestCase):
   self.assertEqual([(m['start'],m['person_id']) for m in marks if m['surface']=='子'],[(15,CHILD),(17,CHILD)])
   old=next(m for m in marks if m['surface']=='季札')
   self.assertEqual(old['id'],'shiji-014-r298-c13-m000')
-  self.assertEqual(old['person_id'],'5dm_e40_rqh_AAAAAAAAAAAAAAAAAAD')
+  self.assertEqual(old['person_id'],'jqy_1fv_u7v_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD')
  def test_zikong_and_zheng_zicheng_are_distinct_source_roles(self):
   rebel=next(m for m in self.cells['shiji-014-r279-c13']['person_mentions'] if m['surface']=='子孔')
   self.assertEqual(rebel['person_id'],'b5q_cso_92n')

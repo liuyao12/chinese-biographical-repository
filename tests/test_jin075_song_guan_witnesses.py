@@ -45,4 +45,4 @@ class XunWitnesses(unittest.TestCase):
         self.assertTrue(first['quote'].endswith('早卒。'))
         self.assertTrue(second['quote'].startswith('子靈運嗣。'))
         ref, = [r for r in second['mentions'] if r['surface'] == '世子']
-        self.assertEqual(ref['person_id'], '0ab_f5d_337')
+        self.assertEqual(ref['person_id'], '3qs_nqa_ioa_AAAD')

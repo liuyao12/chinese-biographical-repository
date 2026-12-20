@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "policy": "同一篇誌文的各本共用篇目識別碼。逐本保留原題、來源、文字與核讀範圍。僅同名、同墓或同一誌主不足以合篇。",
+  "collected_chapters": [
+    {
+      "work_id": "w-quantangwen",
+      "chapter_id": "c-quantangwen-396-lanling",
+      "paragraph_id": "c-quantangwen-396-lanling:p001",
+      "source_id": "s-quantangwen-396-lanling-ws1981358",
+      "path": "quantangwen/396-lanling.json",
+      "title": "大唐濟度寺故大德比邱尼惠源和尚神空誌銘",
+      "author": "楊休烈",
+      "collection": "《全唐文》卷三九六"
+    }
+  ],
+  "texts": [
+    {
+      "id": "epitaph-liumeizi",
+      "title": "劉媚子墓誌",
+      "basis": "南京象山九號墓兩本開頭、家屬次序、卒葬年月及結語相應。磚本省去部分人名與干支，末欄尚待核讀，兩本的親屬及日期證據分存。",
+      "witnesses": [
+        {
+          "id": "w-epitaph-liumeizi-stone",
+          "kind": "stone",
+          "path": "epitaph-liumeizi-stone/full.json",
+          "chapter_id": "c-epitaph-liumeizi-stone-full",
+          "paragraph_id": "c-epitaph-liumeizi-stone-full:p001",
+          "source_id": "s-epitaph-liumeizi-stone-xiangshan-m9",
+          "provenance": "南京象山 M9 · 石本 · 《故宮學刊》2016 年表一第19號"
+        },
+        {
+          "id": "w-epitaph-liumeizi-brick",
+          "kind": "brick",
+          "path": "epitaph-liumeizi-brick/full.json",
+          "chapter_id": "c-epitaph-liumeizi-brick-full",
+          "paragraph_id": "c-epitaph-liumeizi-brick-full:p001",
+          "source_id": "s-epitaph-liumeizi-brick-xiangshan-m9",
+          "provenance": "南京象山 M9 · 磚本 · 《故宮學刊》2016 年表一第18號，末欄待核"
+        }
+      ]
+    },
+    {
+      "id": "epitaph-dugu-shenshu",
+      "title": "獨孤申叔墓誌",
+      "author": "柳宗元",
+      "basis": "據戸崎哲彦〈なぜ石本は信頼できないのか〉《島大言語文化》第43卷（2017），頁2–4。兩本異題，同撰者、同誌主，約九成文字相合。末段友人名有異，石本讀法據該文頁4，未親核拓片。",
+      "witnesses": [
+        {
+          "id": "dugu-shenshu-quantangwen-588",
+          "title": "亡友故秘書省校書郎獨孤君墓碣",
+          "kind": "received",
+          "provenance": "《全唐文》卷五百八十八 · 末段友人名作「李行諶」",
+          "url": "https://zh.wikisource.org/w/index.php?oldid=14200564#亡友故秘書省校書郎獨孤君墓碣",
+          "image_verified": false
+        },
+        {
+          "id": "dugu-shenshu-changan-1999",
+          "title": "唐故祕書省校書郎獨孤君墓志",
+          "kind": "stone_reported",
+          "provenance": "1999 年長安縣出土，西安碑林博物館藏 · 戸崎哲彦，頁2–4，錄作「李行純」",
+          "url": "https://ir.lib.shimane-u.ac.jp/40685/files/10066#page=4",
+          "image_verified": false
+        }
+      ]
+    }
+  ]
+}

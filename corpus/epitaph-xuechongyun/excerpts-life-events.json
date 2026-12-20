@@ -1,0 +1,103 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-epitaph-xuechongyun-excerpts",
+  "events": [
+    {
+      "id": "le-epitaph-xuechongyun-death",
+      "person_id": "u7b_5aq_5wa_AABA",
+      "event_type": "death",
+      "source_term": "薨",
+      "source_anchor": {
+        "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+        "start": 133,
+        "end": 134,
+        "surface": "薨"
+      },
+      "status": "source_attested",
+      "date_expression": "開元廿六年十月五日",
+      "evidence": [
+        {
+          "work_id": "w-epitaph-xuechongyun",
+          "book_id": "b-epitaph-xuechongyun-excerpts",
+          "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218",
+          "chapter_id": "c-epitaph-xuechongyun-excerpts",
+          "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+          "quote": "君諱崇允，字崇允……高祖德充，皇朝相、衛、徐、泗州刺史，河東縣開國侯。曾祖懷昱，饒州刺史，右常侍，襲河東侯。大父瓘，宗正卿，左奉宸衛大將軍，尚城陽長公主，駙馬都尉。考緒，中散大夫，尚舍奉御，封翼城縣開國男，追贈使持節、隰州諸軍事、隰州刺史……以開元廿六年十月五日遘疾薨於長興里之私第也。悲夫！享年五十有五矣……嗣子前鄉貢明經、吏部常選回，次子因，次子固……",
+          "person_mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0002"
+        }
+      ],
+      "interpretation_note": "摘錄記薨於長興里之私第。報年五十五，未見生日。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 738,
+        "year": 738,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "開元廿六年",
+        "status": "editorial_provisional",
+        "original_quote": "君諱崇允，字崇允……高祖德充，皇朝相、衛、徐、泗州刺史，河東縣開國侯。曾祖懷昱，饒州刺史，右常侍，襲河東侯。大父瓘，宗正卿，左奉宸衛大將軍，尚城陽長公主，駙馬都尉。考緒，中散大夫，尚舍奉御，封翼城縣開國男，追贈使持節、隰州諸軍事、隰州刺史……以開元廿六年十月五日遘疾薨於長興里之私第也。悲夫！享年五十有五矣……嗣子前鄉貢明經、吏部常選回，次子因，次子固……",
+        "evidence": [
+          {
+            "work_id": "w-epitaph-xuechongyun",
+            "book_id": "b-epitaph-xuechongyun-excerpts",
+            "source_id": "s-epitaph-xuechongyun-excerpts-wp88835218",
+            "chapter_id": "c-epitaph-xuechongyun-excerpts",
+            "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+            "quote": "君諱崇允，字崇允……高祖德充，皇朝相、衛、徐、泗州刺史，河東縣開國侯。曾祖懷昱，饒州刺史，右常侍，襲河東侯。大父瓘，宗正卿，左奉宸衛大將軍，尚城陽長公主，駙馬都尉。考緒，中散大夫，尚舍奉御，封翼城縣開國男，追贈使持節、隰州諸軍事、隰州刺史……以開元廿六年十月五日遘疾薨於長興里之私第也。悲夫！享年五十有五矣……嗣子前鄉貢明經、吏部常選回，次子因，次子固……",
+            "person_mention_id": "c-epitaph-xuechongyun-excerpts:p000:m0002"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（開元）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "開元",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "開元",
+              "first_year": "713",
+              "last_year": "741"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 713,
+          "end_ce_year": 741,
+          "regnal_year": 26,
+          "source_number": "廿六",
+          "era_name": "開元"
+        },
+        "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      },
+      "epitaph_date_parts": {
+        "calendar": "chinese_lunisolar",
+        "month": 10,
+        "day": 5,
+        "month_anchor": {
+          "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+          "start": 127,
+          "end": 129,
+          "surface": "十月"
+        },
+        "day_anchor": {
+          "paragraph_id": "c-epitaph-xuechongyun-excerpts:p000",
+          "start": 129,
+          "end": 131,
+          "surface": "五日"
+        },
+        "precision": "source_month_day_no_gregorian_conversion"
+      }
+    }
+  ]
+}

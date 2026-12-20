@@ -4,7 +4,7 @@ import json,unittest
 from pathlib import Path
 from scripts.consolidate_person_ids import reference_files
 R=Path(__file__).resolve().parents[1]
-MAPPING={'3jq_7f4_ci2': 'ob7_g6i_7pp', 'ofj_de9_33w': 'yqp_nlb_p1p_A', '8ev_710_2op': 'yqp_nlb_p1p_AA', 'z8w_wsi_81x': 'yqp_nlb_p1p_ACA', 'al0_ke0_9c7': '7mz_d13_9ka_A', 'i7l_4us_u58': '71j_ydc_ly7', 'ksx_r3f_pjy': '6hy_i1z_hu2', 'oj7_6jw_4hs': '6hy_i1z_hu2', '0c3_ttl_f14': '6ym_eva_k4a', 'qfq_48j_lpj': 'yqp_nlb_p1p_CA', 'qfq_48j_lpj_A': 'yqp_nlb_p1p_CAE', '7ly_s1p_rqd': 'i7a_22p_qda', 'zsv_bdr_gyu': '6ip_dr3_fbl', 'r6p_87v_nc8': 'o0l_em5_5v9', 'a8x_0ou_7ud': 'pme_eis_xqi_*A*AAAAA', 'y1h_fo3_brs': 'yqp_nlb_p1p_ACAA', 'gcy_833_xmx': 'yqp_nlb_p1p_ABFA', 'gfy_kw8_8tm': 'yqp_nlb_p1p_ABFA', 'gcy_833_xmx_A': 'yqp_nlb_p1p_ABFAB'}
+MAPPING={'3jq_7f4_ci2': 'ob7_g6i_7pp', 'ofj_de9_33w': 'yqp_nlb_p1p_A', '8ev_710_2op': 'yqp_nlb_p1p_AA', 'z8w_wsi_81x': 'yqp_nlb_p1p_ACA', 'al0_ke0_9c7': '7mz_d13_9ka_A', 'i7l_4us_u58': '71j_ydc_ly7', 'ksx_r3f_pjy': '6hy_i1z_hu2', 'oj7_6jw_4hs': '6hy_i1z_hu2', '0c3_ttl_f14': '6ym_eva_k4a', 'qfq_48j_lpj': 'yqp_nlb_p1p_CA', 'qfq_48j_lpj_A': 'yqp_nlb_p1p_CAE', '7ly_s1p_rqd': '0lu_mmj_s8t_A', 'zsv_bdr_gyu': 'iqs_91w_s5e_ABABA', 'r6p_87v_nc8': 'o0l_em5_5v9', 'a8x_0ou_7ud': 'pme_eis_xqi_*A*AAAAA', 'y1h_fo3_brs': 'yqp_nlb_p1p_ACAA', 'gcy_833_xmx': 'yqp_nlb_p1p_ABFA', 'gfy_kw8_8tm': 'yqp_nlb_p1p_ABFA', 'gcy_833_xmx_A': 'yqp_nlb_p1p_ABFAB'}
 ROLES={'c-shiji-114-dongyue:m003-0186': '7mz_d13_9ka_A', 'c-shiji-114-dongyue:m004-0081': 'xp5_39k_w5w', 'c-shiji-114-dongyue:m004-0125': 'xp5_39k_w5w', 'c-shiji-114-dongyue:m004-0168': 'xp5_39k_w5w', 'c-shiji-114-dongyue:m004-0189': 'xp5_39k_w5w', 'c-shiji-114-dongyue:m004-0192': 'xp5_39k_w5w', 'c-shiji-114-dongyue:m004-0225': 'xp5_39k_w5w', 'c-shiji-114-dongyue:m004-0176': 'z2v_oh4_mhm', 'c-shiji-114-dongyue:m004-0179': 'z2v_oh4_mhm', 'c-shiji-114-dongyue:m004-0217': '6hy_i1z_hu2', 'c-shiji-114-dongyue:m008-0004': 'ub3_zen_skw'}
 TABLE_OLD={'zk4_cdn_dn4','ipu_au8_1uy','1fr_jqc_i3t'}
 def load(f):return json.loads((R/f).read_text())
@@ -39,7 +39,7 @@ class DongyueContextTests(unittest.TestCase):
   self.assertIn('e00_pe1_zri_*A',self.people);self.assertIn('1bh_uew_js1',self.people)
   for d in load('corpus/shiji/114-equivalences.json')['decisions']:self.assertFalse({'e00_pe1_zri_*A','1bh_uew_js1'}<=set(d['person_ids']))
  def test_remote_yu_goujian_claims_do_not_create_one_missing_generation(self):
-  self.assertIsNone(self.people['e00_pe1_zri'].get('family_path'));self.assertIsNone(self.people['ub6_g9c_hvb'].get('family_path'));a=load('corpus/shiji/114-assertions.json')['assertions'];self.assertEqual({x['object_person_id']for x in a if x['predicate']=='ancestor'},{'i7a_22p_qda'})
+  self.assertIsNone(self.people['e00_pe1_zri'].get('family_path'));self.assertIsNone(self.people['ub6_g9c_hvb'].get('family_path'));a=load('corpus/shiji/114-assertions.json')['assertions'];self.assertEqual({x['object_person_id']for x in a if x['predicate']=='ancestor'},{'0lu_mmj_s8t_A'})
  def test_three_table_candidates_retired_and_six_anchors_relinked(self):
   ids={p['id']for p in load('data/historical-tables/person-candidates.json')['persons']};self.assertFalse(ids&TABLE_OLD);found=[]
   for num,rows,pid in [('020',['r059'],'yqp_nlb_p1p_ABFAB'),('021',['r099'],'yqp_nlb_p1p_ABFAB'),('021',['r098'],'yqp_nlb_p1p_ABFAC')]:

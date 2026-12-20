@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="assets/locale-init.js"></script>
+<title data-i18n="Tang chancellor genealogies">唐宰相世系表</title>
+<link rel="stylesheet" href="assets/chancellors.css">
+<script type="module" src="assets/chancellors.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="./">人文</a>
+  <h1><a href="reader.html#work=w-xintangshu" lang="zh-Hant">《新唐書》</a><span data-i18n="Genealogies of the chancellors">宰相世系表</span></h1>
+  <div class="languages" role="group" data-i18n-aria-label="Interface language">
+    <button data-set-locale="zh-Hant" lang="zh-Hant">中文</button><button data-set-locale="en" lang="en">EN</button>
+  </div>
+</header>
+<main>
+  <div class="tools">
+    <select id="clans" data-i18n-aria-label="Combine tables by surname" disabled></select>
+    <select id="families" data-i18n-aria-label="Jump to a family" disabled></select>
+    <div class="folds">
+      <button id="fold" data-i18n="Fold branches" disabled>收起各支</button>
+      <button id="unfold" data-i18n="Unfold all" disabled>全部展開</button>
+    </div>
+    <form role="search">
+      <input type="search" id="query" data-i18n-aria-label="Name or cell text" data-i18n-placeholder="Name or cell text" placeholder="姓名或格內原文" autocomplete="off" disabled>
+      <output id="results"></output>
+      <button id="prev" type="button" data-i18n-aria-label="Previous match" disabled>↑</button>
+      <button id="next" data-i18n-aria-label="Next match" disabled>↓</button>
+    </form>
+  </div>
+  <div class="guide">
+    <span class="linked" data-i18n="CBR profile">CBR 人物</span>
+    <span class="pending" data-i18n="Unresolved name">待考人名</span>
+    <button id="biographies" data-i18n="Biographies" disabled>列傳</button>
+    <span id="count"></span>
+    <button id="notes" data-i18n="Source and notes" disabled>版本與凡例</button>
+  </div>
+  <div id="sheet" role="region" tabindex="0" data-i18n-aria-label="Tang chancellor genealogies">
+    <p id="loading" data-i18n="Loading tables…">載入世系表中…</p>
+    <div id="grid" role="table" aria-colcount="13" hidden>
+      <div class="head" role="row"></div>
+      <div id="rows" role="rowgroup" lang="zh-Hant"></div>
+    </div>
+  </div>
+</main>
+<dialog aria-labelledby="detail-title">
+  <form method="dialog"><button data-i18n-aria-label="Close">×</button></form>
+  <h2 id="detail-title"></h2>
+  <div id="detail"></div>
+</dialog>
+</body>
+</html>

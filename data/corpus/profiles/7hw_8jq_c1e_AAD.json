@@ -6,9 +6,58 @@
   "identity_note": "完整固定來源單元的明示身份；跨篇接合依contextual review，不以同名建立global alias。",
   "review": "ai_provisional",
   "names": [
-    "寬"
+    "寬",
+    "楊寬"
   ],
   "titles": [
+    {
+      "id": "th-suishu-048-continued-p001-m0012-20",
+      "person_id": "7hw_8jq_c1e_AAD",
+      "title": "小冡宰",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-048",
+          "source_id": "s-suishu-048-continued-ws14167983",
+          "chapter_id": "c-suishu-048-continued",
+          "paragraph_id": "c-suishu-048-continued:p001",
+          "person_mention_id": "c-suishu-048-continued:p001:m0012",
+          "quote_passage_ref": "data/corpus/suishu/048-continued.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-suishu-048-continued-p001-m0012-20:a01",
+          "paragraph_id": "c-suishu-048-continued:p001",
+          "start": 20,
+          "end": 23,
+          "surface": "小冡宰",
+          "person_mention_id": "c-suishu-048-continued:p001:m0012",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    },
     {
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
@@ -1773,10 +1822,187 @@
       "interpretation_note": "本源明授/遷/歷官或用稱；假/兼/領/正原字保留，未知年月及任終不補，不以卒年收各官。",
       "appointment_role": "appointment",
       "period": "西元534年（暫定） → 未定"
+    },
+    {
+      "id": "th-zhoushu-022-continued-p002-m0000-69",
+      "person_id": "7hw_8jq_c1e_AAD",
+      "title": "梁州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p002",
+          "person_mention_id": "c-zhoushu-022-continued:p002:m0000",
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-zhoushu-022-continued-p002-m0000-69:a01",
+          "paragraph_id": "c-zhoushu-022-continued:p002",
+          "start": 69,
+          "end": 73,
+          "surface": "梁州刺史",
+          "person_mention_id": "c-zhoushu-022-continued:p002:m0000",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
     }
   ],
-  "addresses": [],
+  "addresses": [
+    {
+      "id": "pa-zhoushu-022-continued-p001-m0000-6",
+      "person_id": "7hw_8jq_c1e_AAD",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "弘農華陰",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "弘農華陰",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p001",
+          "person_mention_id": "c-zhoushu-022-continued:p001:m0000",
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "弘農華陰",
+      "quote": "楊寬字景仁，弘農華陰人也。祖恩，魏鎮遠將軍、河間內史。父鈞，博學彊識，舉秀才，拜大理平，"
+    }
+  ],
   "occurrences": [
+    {
+      "number": 22,
+      "category": "",
+      "title": "周書卷22（人物世系選段）",
+      "paragraph_id": "c-zhoushu-022-continued:p001",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zhoushu-022-continued:p001",
+        "c-zhoushu-022-continued:p002",
+        "c-zhoushu-022-continued:p003"
+      ],
+      "mention_ids": [
+        "c-zhoushu-022-continued:p001:m0000",
+        "c-zhoushu-022-continued:p002:m0000",
+        "c-zhoushu-022-continued:p003:m0000"
+      ],
+      "mention_paragraph_ids": {
+        "c-zhoushu-022-continued:p001:m0000": "c-zhoushu-022-continued:p001",
+        "c-zhoushu-022-continued:p002:m0000": "c-zhoushu-022-continued:p002",
+        "c-zhoushu-022-continued:p003:m0000": "c-zhoushu-022-continued:p003"
+      },
+      "mention_id": "c-zhoushu-022-continued:p001:m0000",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zhoushu-022-continued:p001:m0000",
+          "mention_ids": [
+            "c-zhoushu-022-continued:p001:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-022-continued:p002:m0000",
+          "mention_ids": [
+            "c-zhoushu-022-continued:p002:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-zhoushu-022-continued:p003:m0000",
+          "mention_ids": [
+            "c-zhoushu-022-continued:p003:m0000"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-022",
+      "chapter_id": "c-zhoushu-022-continued",
+      "source_id": "s-zhoushu-022-continued-ws14167791",
+      "work_title": "周書",
+      "chapter_ref": "data/corpus/zhoushu/022-continued.json",
+      "quote_span": [
+        0,
+        44
+      ]
+    },
+    {
+      "number": 48,
+      "category": "",
+      "title": "隋書卷48（人物世系選段）",
+      "paragraph_id": "c-suishu-048-continued:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-suishu-048-continued:p001"
+      ],
+      "mention_ids": [
+        "c-suishu-048-continued:p001:m0012"
+      ],
+      "mention_paragraph_ids": {
+        "c-suishu-048-continued:p001:m0012": "c-suishu-048-continued:p001"
+      },
+      "mention_id": "c-suishu-048-continued:p001:m0012",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-suishu-048-continued:p001:m0012",
+          "mention_ids": [
+            "c-suishu-048-continued:p001:m0012"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-048",
+      "chapter_id": "c-suishu-048-continued",
+      "source_id": "s-suishu-048-continued-ws14167983",
+      "work_title": "隋書",
+      "chapter_ref": "data/corpus/suishu/048-continued.json",
+      "quote_span": [
+        0,
+        113
+      ]
+    },
     {
       "number": 58,
       "category": "",
@@ -1829,14 +2055,94 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-suishu-048-continued",
+      "work_id": "w-suishu",
+      "book_id": "b-suishu-048",
+      "source_id": "s-suishu-048-continued-ws14167983",
+      "chapter_ref": "data/corpus/suishu/048-continued.json"
+    },
+    {
       "chapter_id": "c-weishu-weishou-058-yangjin",
       "work_id": "w-weishu-weishou",
       "book_id": "b-weishu-weishou-058",
       "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
       "chapter_ref": "data/corpus/weishu-weishou/058-yangjin.json"
+    },
+    {
+      "chapter_id": "c-zhoushu-022-continued",
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-022",
+      "source_id": "s-zhoushu-022-continued-ws14167791",
+      "chapter_ref": "data/corpus/zhoushu/022-continued.json"
     }
   ],
   "relations": [
+    {
+      "id": "a-suishu-048-continued-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AADB",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父寬",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-048",
+          "source_id": "s-suishu-048-continued-ws14167983",
+          "chapter_id": "c-suishu-048-continued",
+          "paragraph_id": "c-suishu-048-continued:p001",
+          "subject_person_mention_id": "c-suishu-048-continued:p001:m0000",
+          "object_person_mention_id": "c-suishu-048-continued:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-048-continued:p001",
+            "start": 11,
+            "end": 13,
+            "surface": "父寬"
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-suishu-048-continued-p001-m0436",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AADA",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "讓封於弟文紀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-048",
+          "source_id": "s-suishu-048-continued-ws14167983",
+          "chapter_id": "c-suishu-048-continued",
+          "paragraph_id": "c-suishu-048-continued:p001",
+          "subject_person_mention_id": "c-suishu-048-continued:p001:m0436",
+          "object_person_mention_id": "c-suishu-048-continued:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-048-continued:p001",
+            "start": 432,
+            "end": 438,
+            "surface": "讓封於弟文紀"
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-continued.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
@@ -1881,13 +2187,201 @@
         }
       ],
       "interpretation_note": "逐來源明詞，兄弟只相對長幼、父系共祖未名不補；本源重述不多計獨立見證。"
+    },
+    {
+      "id": "a-zhoushu-022-continued-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AAD",
+      "object_person_id": "7hw_8jq_c1e_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父鈞",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-022-continued:p001:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p001",
+            "start": 27,
+            "end": 29,
+            "surface": "父鈞"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-022-continued-p002-m0097",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AADA",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子紀嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p002",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p002:m0097",
+          "object_person_mention_id": "c-zhoushu-022-continued:p002:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p002",
+            "start": 96,
+            "end": 99,
+            "surface": "子紀嗣"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-022-continued-p003-r4",
+      "predicate": "brother",
+      "subject_person_id": "7hw_8jq_c1e_AAB",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p003",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p003:m0004",
+          "object_person_mention_id": "c-zhoushu-022-continued:p003:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p003",
+            "start": 1,
+            "end": 3,
+            "surface": "二兄"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之兄。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-022-continued-p003-r5",
+      "predicate": "brother",
+      "subject_person_id": "7hw_8jq_c1e_AAC",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p003",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p003:m0006",
+          "object_person_mention_id": "c-zhoushu-022-continued:p003:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p003",
+            "start": 1,
+            "end": 3,
+            "surface": "二兄"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之兄。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "related_people": {
+    "7hw_8jq_c1e_AA": "楊鈞〔恒州刺史〕",
+    "7hw_8jq_c1e_AAB": "楊穆〔暄弟〕",
     "7hw_8jq_c1e_AAC": "楊儉〔穆弟〕",
-    "7hw_8jq_c1e_AAD": "楊寬〔儉弟〕"
+    "7hw_8jq_c1e_AAD": "楊寬〔儉弟〕",
+    "7hw_8jq_c1e_AADA": "楊文紀",
+    "7hw_8jq_c1e_AADB": "楊文思"
   },
   "dates": [
+    {
+      "era": "CE",
+      "era_year": 561,
+      "year": 561,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "保定元年",
+      "status": "editorial_provisional",
+      "original_quote": "寬性通敏，有器識。頻牧數州，號為清簡。歷居臺閣，有當官之譽。然與柳慶不協，欲按成其罪，時論頗以此譏之。保定元年，除總管梁興等十九州諸軍事、梁州刺史。其年，薨於州。贈華陝虞上潞五州刺史。諡曰元。子紀嗣。大象末，官至上儀同大將軍、虞部下大夫。",
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p002",
+          "person_mention_id": "c-zhoushu-022-continued:p002:m0000",
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（保定）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+          "quote": "保定",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "北周",
+            "era_name": "保定",
+            "first_year": "561",
+            "last_year": "565"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "start_ce_year": 561,
+        "end_ce_year": 565,
+        "regnal_year": 1,
+        "source_number": "元",
+        "era_name": "保定",
+        "source_era_name": "保定"
+      },
+      "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "record_id": "le-zhoushu-022-continued-p002-m0000",
+      "person_id": "7hw_8jq_c1e_AAD",
+      "date_role": "life_event",
+      "event_type": "death"
+    },
     {
       "era": "CE",
       "era_year": 529,
@@ -2540,12 +3034,103 @@
       "book_id": "b-weishu-weishou-058",
       "source_id": "s-weishu-weishou-058-yangjin-ws2087998",
       "quote_passage_ref": "data/corpus/weishu-weishou/058-yangjin.json"
+    },
+    {
+      "id": "nc-zhoushu-022-continued-p001-m0000",
+      "person_id": "7hw_8jq_c1e_AAD",
+      "surname": "楊",
+      "ming": "寬",
+      "title": null,
+      "chapter_id": "c-zhoushu-022-continued",
+      "paragraph_id": "c-zhoushu-022-continued:p001",
+      "person_mention_ids": [
+        "c-zhoushu-022-continued:p001:m0000"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "aliases": [
+        {
+          "type": "zi",
+          "value": "景仁"
+        }
+      ],
+      "work_id": "w-zhoushu",
+      "book_id": "b-zhoushu-022",
+      "source_id": "s-zhoushu-022-continued-ws14167791",
+      "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
     }
   ],
   "person_ids": [
     "7hw_8jq_c1e_AAD"
   ],
   "preferred_relations": [
+    {
+      "id": "a-suishu-048-continued-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AADB",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父寬",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-048",
+          "source_id": "s-suishu-048-continued-ws14167983",
+          "chapter_id": "c-suishu-048-continued",
+          "paragraph_id": "c-suishu-048-continued:p001",
+          "subject_person_mention_id": "c-suishu-048-continued:p001:m0000",
+          "object_person_mention_id": "c-suishu-048-continued:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-048-continued:p001",
+            "start": 11,
+            "end": 13,
+            "surface": "父寬"
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-suishu-048-continued-p001-m0436",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AADA",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "讓封於弟文紀",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-suishu",
+          "book_id": "b-suishu-048",
+          "source_id": "s-suishu-048-continued-ws14167983",
+          "chapter_id": "c-suishu-048-continued",
+          "paragraph_id": "c-suishu-048-continued:p001",
+          "subject_person_mention_id": "c-suishu-048-continued:p001:m0436",
+          "object_person_mention_id": "c-suishu-048-continued:p001:m0012",
+          "relationship_anchor": {
+            "paragraph_id": "c-suishu-048-continued:p001",
+            "start": 432,
+            "end": 438,
+            "surface": "讓封於弟文紀"
+          },
+          "quote_passage_ref": "data/corpus/suishu/048-continued.json"
+        }
+      ],
+      "interpretation_note": "依本段同胞或旁系稱謂推接父系，未言同母。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
     {
       "reviewer": "Codex（AI代理）",
       "human_reviewed": false,
@@ -2590,6 +3175,136 @@
         }
       ],
       "interpretation_note": "逐來源明詞，兄弟只相對長幼、父系共祖未名不補；本源重述不多計獨立見證。"
+    },
+    {
+      "id": "a-zhoushu-022-continued-p001-m0000",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AAD",
+      "object_person_id": "7hw_8jq_c1e_AA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "父鈞",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p001",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p001:m0000",
+          "object_person_mention_id": "c-zhoushu-022-continued:p001:m0028",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p001",
+            "start": 27,
+            "end": 29,
+            "surface": "父鈞"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-022-continued-p002-m0097",
+      "predicate": "father",
+      "subject_person_id": "7hw_8jq_c1e_AADA",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子紀嗣",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p002",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p002:m0097",
+          "object_person_mention_id": "c-zhoushu-022-continued:p002:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p002",
+            "start": 96,
+            "end": 99,
+            "surface": "子紀嗣"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-022-continued-p003-r4",
+      "predicate": "brother",
+      "subject_person_id": "7hw_8jq_c1e_AAB",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p003",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p003:m0004",
+          "object_person_mention_id": "c-zhoushu-022-continued:p003:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p003",
+            "start": 1,
+            "end": 3,
+            "surface": "二兄"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之兄。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-zhoushu-022-continued-p003-r5",
+      "predicate": "brother",
+      "subject_person_id": "7hw_8jq_c1e_AAC",
+      "object_person_id": "7hw_8jq_c1e_AAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "二兄"
+      },
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p003",
+          "subject_person_mention_id": "c-zhoushu-022-continued:p003:m0006",
+          "object_person_mention_id": "c-zhoushu-022-continued:p003:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-zhoushu-022-continued:p003",
+            "start": 1,
+            "end": 3,
+            "surface": "二兄"
+          },
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": "主體為對方之兄。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
     }
   ],
   "assembled_identity": {
@@ -3084,7 +3799,87 @@
     }
   ],
   "age_assertions": [],
-  "life_events": [],
+  "life_events": [
+    {
+      "id": "le-zhoushu-022-continued-p002-m0000",
+      "person_id": "7hw_8jq_c1e_AAD",
+      "event_type": "death",
+      "source_term": "薨",
+      "source_anchor": {
+        "paragraph_id": "c-zhoushu-022-continued:p002",
+        "start": 77,
+        "end": 78,
+        "surface": "薨"
+      },
+      "status": "source_attested",
+      "date_expression": "保定元年",
+      "evidence": [
+        {
+          "work_id": "w-zhoushu",
+          "book_id": "b-zhoushu-022",
+          "source_id": "s-zhoushu-022-continued-ws14167791",
+          "chapter_id": "c-zhoushu-022-continued",
+          "paragraph_id": "c-zhoushu-022-continued:p002",
+          "person_mention_id": "c-zhoushu-022-continued:p002:m0000",
+          "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 561,
+        "year": 561,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "保定元年",
+        "status": "editorial_provisional",
+        "original_quote": "寬性通敏，有器識。頻牧數州，號為清簡。歷居臺閣，有當官之譽。然與柳慶不協，欲按成其罪，時論頗以此譏之。保定元年，除總管梁興等十九州諸軍事、梁州刺史。其年，薨於州。贈華陝虞上潞五州刺史。諡曰元。子紀嗣。大象末，官至上儀同大將軍、虞部下大夫。",
+        "evidence": [
+          {
+            "work_id": "w-zhoushu",
+            "book_id": "b-zhoushu-022",
+            "source_id": "s-zhoushu-022-continued-ws14167791",
+            "chapter_id": "c-zhoushu-022-continued",
+            "paragraph_id": "c-zhoushu-022-continued:p002",
+            "person_mention_id": "c-zhoushu-022-continued:p002:m0000",
+            "quote_passage_ref": "data/corpus/zhoushu/022-continued.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（保定）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "保定",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北周",
+              "era_name": "保定",
+              "first_year": "561",
+              "last_year": "565"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 561,
+          "end_ce_year": 565,
+          "regnal_year": 1,
+          "source_number": "元",
+          "era_name": "保定",
+          "source_era_name": "保定"
+        },
+        "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ],
   "life_event_date_decisions": [],
   "selected_life_event_dates": []
 }

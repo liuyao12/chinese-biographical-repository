@@ -29,7 +29,7 @@ class BaomingWitnessTests(unittest.TestCase):
                 for h in gifts:
                     self.assertTrue(parent_grant_valid(h, chapters, mentions))
                     wrong = deepcopy(h)
-                    wrong['person_id'] = 'm9u_v4i_tk5'
+                    wrong['person_id'] = 'e8b_fms_9mk_A'
                     self.assertFalse(parent_grant_valid(wrong, chapters, mentions))
                     wrong = deepcopy(h)
                     wrong['attestations'][0]['start'] += 1
@@ -78,14 +78,14 @@ class BaomingWitnessTests(unittest.TestCase):
             stem = 'corpus/' + edition + '-wangbaoming-liang-annal'
             c = read(stem + '.json')
             events = [e for e in c['annotation']['narrative_readings'] if e['event_type'] == 'demotion']
-            self.assertEqual([e['person_ids'][0] for e in events], ['m9u_v4i_tk5', '7r6_k52_qji_ABAAAAEAA*A'])
+            self.assertEqual([e['person_ids'][0] for e in events], ['e8b_fms_9mk_A', '7r6_k52_qji_ABAAAAEAA*A'])
             self.assertEqual([p['text'] for p in c['paragraphs'][1:]], [
                 '十一年春正月壬辰', '冬十一月乙未', '癸丑，齊宣德太妃王氏薨。'])
             death, = read(stem + '-life-events.json')['events']
-            self.assertEqual((death['person_id'], death['date_expression']), ('m9u_v4i_tk5', '癸丑'))
+            self.assertEqual((death['person_id'], death['date_expression']), ('e8b_fms_9mk_A', '癸丑'))
         a, = [a for a in read('corpus/nanshi/044-wangbaoming-maternity-assertions.json')['assertions']
               if a['predicate'] == 'mother']
-        self.assertEqual((a['subject_person_id'], a['object_person_id']), ('iop_ybd_afm', 'm9u_v4i_tk5'))
+        self.assertEqual((a['subject_person_id'], a['object_person_id']), ('47p_kjh_ez7_IVD', 'e8b_fms_9mk_A'))
 
 
 if __name__ == '__main__':

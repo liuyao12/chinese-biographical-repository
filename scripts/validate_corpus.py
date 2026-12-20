@@ -32,6 +32,54 @@ def source_age_number(number):
 
 def direct_source_age_valid(age):
     number = age.get('source_number')
+    # These clauses have an unusual formula or no punctuation.
+    clauses = {
+        'c-epitaph-mushao-excerpts:p001': ('春秋五十一', '春秋五十一，以大魏普泰元年九月十三日薨'),
+        'c-epitaph-muyurong-excerpts:p001': ('春秋廿七', '徂于河阴遵让里，春秋廿七'),
+        'c-epitaph-muzuan-excerpts:p001': ('春秋卅', '春秋卅，鹍大魏正光二年二月己亥朔十八日丙辰卒'),
+        'c-epitaph-muziyan-excerpts:p001': ('春秋卅有五', '春秋卅有五，遘疾卒于邺京。'),
+        'c-epitaph-lushilun-excerpts:p001': ('享年六十二', '终于洛阳县福先伽蓝，享年六十二。'),
+        'c-quantangwen-679-eastern:l2': ('享年七十七', '寢疾薨於東都宣教里第，享年七十七'),
+        'c-quantangwen-784-eastern:l2': ('壽七十九', '冬棄背，壽七十九。'),
+        'c-epitaph-wei-mu-excerpts:p001': ('春秋六十六', '春秋六十六，神龟二年十一月十日薨于洛阳'),
+        'c-epitaph-muyan-shilue-excerpts:p001': ('春秋卅一', '春秋卅一，以永安二年六月廿三日暴薨'),
+        'c-epitaph-lushunhua-excerpts:p001': ('春秋五十有九', '春秋五十有九，以武定五年歲次丁卯五月丁酉朔十一日丁未薨'),
+        'c-quantangwen-393-households:l2': ('春秋五十七', '寢疾終於位，春秋五十七。'),
+        'c-quantangwen-393-households:l4': ('享壽六十有四', '終於會稽，享壽六十有四。'),
+        'c-quantangwen-229-households:l2': ('享年六十有五', '享年六十有五，開元十四年正月二日，薨於官舍。'),
+        'c-epitaph-wangzhangsun-excerpts:p001': ('春秋五十有四', '薨于汝州私第春秋五十有四夫人'),
+        'c-epitaph-doulu-guifei-excerpts:p001': ('岁七十有九', '甲申薨于亲仁里第，岁七十有九。'),
+        'c-epitaph-cuidoulu-excerpts:p001': ('存秋六十有六', '存秋六十有六，天宝四载三月廿四日，卒於洛阳县毓德里之私第也。'),
+        'c-epitaph-lishangdan-excerpts:p001': ('享年八十有三', '享年八十有三，终于私第。'),
+        'c-epitaph-douluqinwang-excerpts:p001': ('春秋八十有六', '即长安颁政里之私第，春秋八十有六'),
+        'c-epitaph-doulukuan-excerpts:p001': ('春秋六十有九', '薨于京城之宏德里第，春秋六十有九。'),
+        'c-epitaph-hebaliang-excerpts:p001': ('春秋七十有五', '薨于京城宣阳里第，春秋七十有五。'),
+    }
+    evidence = age.get('evidence') or []
+    if len(evidence) == 1 and evidence[0].get('paragraph_id') in clauses:
+        term, clause = clauses[evidence[0]['paragraph_id']]
+        return (age.get('source_term') == term and number == (term[1:] if term.startswith(('岁', '壽')) else term[2:])
+                and type(age.get('value')) is int and age['value'] == source_age_number(number)
+                and age.get('age_context', {}).get('kind') == 'at_death'
+                and evidence[0].get('quote', '').count(clause) == 1)
+    if len(evidence) == 1 and evidence[0].get('paragraph_id') == 'c-quantangwen-230-eastern:l2':
+        return ((age.get('source_term'), number, age.get('value')) in (
+                    ('年六十有二', '六十有二', 62), ('享年七十有六', '七十有六', 76))
+                and age.get('age_context', {}).get('kind') == 'at_death'
+                and '年六十有二，十月丁未，終於姚邨之逆旅' in evidence[0].get('quote', '')
+                and '享年七十有六，開元六年十一月丁未，終於洛陽' in evidence[0].get('quote', ''))
+    if len(evidence) == 1 and evidence[0].get('paragraph_id') == 'c-quantangwen-409-households:l2':
+        return (age.get('source_term') == '其壽也，五十有三年' and number == '五十有三'
+                and type(age.get('value')) is int and age['value'] == 53
+                and age.get('age_context', {}).get('kind') == 'at_death'
+                and '奄忽捐館。其時也，大曆十二年夏四月二十九日；其地也，常州之路寢；其壽也，五十有三年。'
+                in evidence[0].get('quote', ''))
+    if (isinstance(number, str) and age.get('source_term') == '春秋' + number
+            and age.get('age_context', {}).get('kind') == 'at_death'):
+        return (type(age.get('value')) is int and age['value'] == source_age_number(number)
+                and bool(age.get('evidence')) and all(
+                    re.search(r'卒[^。；]*，春秋' + re.escape(number) + r'[。；]', e.get('quote', ''))
+                    for e in age['evidence']))
     if (isinstance(number, str) and age.get('source_term') == number + '而卒'
             and age.get('age_context', {}).get('kind') == 'at_death'):
         term = age['source_term']
@@ -147,7 +195,8 @@ def normalized_date_errors(date, chapters=None, root=ROOT, bound_record=None, bo
                 parsed = 1 if number == '元' else source_age_number(number)
                 source_name = mapping.get('source_era_name', name)
                 spelling_ok = (source_name == name or (source_name, name) in
-                               (('昇平', '升平'), ('升明', '昇明'), ('興寜', '興寧')))
+                               (('昇平', '升平'), ('升明', '昇明'), ('興寜', '興寧'), ('开元', '開元'),
+                                ('显庆', '顯慶')))
                 if 'era_name_bridge' in date:
                     try:
                         from scripts.primary_era_abbreviation import valid as era_abbreviation_valid
@@ -186,6 +235,20 @@ def normalized_date_errors(date, chapters=None, root=ROOT, bound_record=None, bo
                 try:from scripts.wyd_song044_life import date_valid as wyd_execution_date_valid
                 except ImportError:from wyd_song044_life import date_valid as wyd_execution_date_valid
                 valid = bound_role == 'life_event' and wyd_execution_date_valid(date,bound_record,chapters or {},root)
+            if isinstance(mapping, dict) and mapping.get('kind') == 'continued_office_year':
+                try: from scripts.continued_dates import office_year_valid
+                except ImportError: from continued_dates import office_year_valid
+                valid = bound_role == 'start' and office_year_valid(date, bound_record, chapters)
+            if isinstance(mapping, dict) and mapping.get('kind') == 'continued_regnal_context':
+                try: from scripts.continued_dates import valid as continued_date_valid
+                except ImportError: from continued_dates import valid as continued_date_valid
+                valid = bound_role == 'life_event' and continued_date_valid(date, bound_record, chapters)
+            if isinstance(mapping, dict) and mapping.get('kind') == 'doudan_epitaph_era_span':
+                try:
+                    from scripts.dou_dan import death_year_valid
+                except ImportError:
+                    from dou_dan import death_year_valid
+                valid = bound_role == 'life_event' and death_year_valid(date, chapters or {})
             if isinstance(mapping, dict) and mapping.get('kind') == 'relative_ce_regnal_era_span':
                 try:
                     from scripts.relative_regnal_year import relative_regnal_year_valid
@@ -1114,8 +1177,10 @@ def _validate_uncached(root=ROOT):
         for chapter in chapters.values():
             errors.extend(unresolved_title_errors(chapter, pids))
         tree_decision_ids = set()
+        tree_decisions = []
         for path in (root / 'corpus').glob('*/family-tree-decisions.json'):
             record = json.loads(path.read_text())
+            tree_decisions.extend(record['decisions'])
             check(record.get('record_type') == 'family_tree_decision_set', '編輯世系集類型無效')
             for decision in record['decisions']:
                 check(decision['id'] not in tree_decision_ids, '編輯世系決定 ID 重複'); tree_decision_ids.add(decision['id'])
@@ -1151,11 +1216,24 @@ def _validate_uncached(root=ROOT):
                           and evidence['quote'] in hit[1]['text']
                           and chapters[hit[0]]['source_id'] == evidence['source_id'], '編輯世系引句或來源不符')
         assembly_path = root / 'registry/family-assemblies.json'
+        try:
+            from scripts.paternal_ids import father_links, matches, resolve_path
+        except ImportError:
+            from paternal_ids import father_links, matches, resolve_path
+        direct, _ = father_links(family_relations, tree_decisions, chapters.values())
+        for child, assertion in direct.items():
+            parent = assertion['object_person_id']
+            check(matches(child, parent), f'父子 ID 須逐代接合：{parent} → {child}（{assertion["id"]}），請執行 scripts/paternal_ids.py 核查下支')
         assembled_ids = {m['person_id'] for a in json.loads(assembly_path.read_text())['assemblies'] for m in a['members']} if assembly_path.exists() else set()
         for person in people:
             path = person.get('family_path')
             if path is None:
                 check(not (FAMILY.fullmatch(person['id']) and len(person['id']) > 11) or person['id'] in assembled_ids, '家族後代 ID 缺少有來源的親屬路徑')
+                continue
+            try:
+                path = resolve_path(person['id'], path, assertion_index, paragraphs)
+            except ValueError as exc:
+                errors.append(str(exc))
                 continue
             parent = path.get('ancestor_person_id', path.get('parent_person_id'))
             check(parent in pids and person['id'] != parent, '家族路徑所據親屬不存在或自環')
@@ -2201,7 +2279,7 @@ def _validate_uncached(root=ROOT):
                         explicit_naming = False
                         if isinstance(basis, dict) and isinstance(basis.get('source_term'), str):
                             term = basis['source_term']
-                            explicit_naming = bool(re.search(r'(?:諡|謚)(?:為|爲|曰)?' + re.escape(h['title']), term))
+                            explicit_naming = bool(re.search(r'(?:諡|謚|谥)(?:為|爲|为|曰)?' + re.escape(h['title']), term))
                             named = re.search(r'立號曰[「『]?' + re.escape(h['title']) + r'[」』]?', term)
                             death = basis.get('death_term')
                             if named and isinstance(death, str) and death and death in term:
@@ -3851,6 +3929,37 @@ def _validate_uncached(root=ROOT):
                     try:from scripts.punctuated_biography_career import sister_valid
                     except ImportError:from punctuated_biography_career import sister_valid
                     check(sister_valid(a, chapters[d['chapter_id']]), '有寡姊須綁完整同源雙端及姊長弟幼，不推父母婚姻')
+                if 'marriage_date' in qualifiers:
+                    wedding = qualifiers['marriage_date']
+                    valid = isinstance(wedding, dict) and a['predicate'] == 'spouse'
+                    if valid:
+                        year = wedding.get('year')
+                        term = wedding.get('source_term')
+                        valid = (isinstance(term, str) and bool(term) and
+                                 isinstance(wedding.get('date_expression'), str) and bool(wedding['date_expression']) and
+                                 'year' in wedding and (year is None or type(year) is int and 0 < abs(year) <= 9999) and
+                                 any(e.get('paragraph_id') == wedding.get('paragraph_id') and term in e.get('quote','')
+                                     for e in a['evidence']))
+                    check(valid, '婚期須繫於婚配原段，並保留原詞')
+                    if valid and 'reconstruction' in wedding:
+                        study = wedding['reconstruction']
+                        check(wedding['year'] is None and isinstance(study,dict) and
+                              study.get('status') == 'editorial_derivation' and
+                              type(study.get('year')) is int and 0 < abs(study['year']) <= 9999 and
+                              all(isinstance(study.get(k), str) and study[k].strip()
+                                  for k in ('date_expression','author','title','publication','url')) and
+                              study['url'].startswith('https://'), '婚期考訂須另署出處，與原文分存')
+                    if valid and 'alternative' in wedding:
+                        alt = wedding['alternative']
+                        other = paragraphs.get(alt.get('paragraph_id')) if isinstance(alt,dict) else None
+                        check(bool(other) and other[0] == alt.get('chapter_id') and
+                              all(alt.get(k) == chapters[other[0]][k] for k in ('work_id','book_id','source_id')) and
+                              type(alt.get('year')) is int and 0 < abs(alt['year']) <= 9999 and
+                              isinstance(alt.get('source_term'),str) and bool(alt['source_term']) and
+                              alt['source_term'] in other[1]['text'] and
+                              any(m['id'] == alt.get('person_mention_id') and
+                                  m.get('person_id') in (a['subject_person_id'],a['object_person_id'])
+                                  for m in other[1]['mentions']), '婚期異文須另繫原段及當事人')
                 if 'relative_birth_order' in qualifiers:
                     order = qualifiers['relative_birth_order']
                     check(a['predicate'] in ('brother', 'sister', 'agnatic_cousin', 'maternal_cousin'), '相對排行須為同輩親屬')
@@ -4539,7 +4648,7 @@ def _validate_uncached(root=ROOT):
                     epitaph_death_age = (
                         works[chapter['work_id']].get('work_type') == 'single_epitaph'
                         and age.get('age_context', {}).get('kind') == 'at_death'
-                        and age.get('source_term') == '春秋' + str(number)
+                        and age.get('source_term') in ('春秋' + str(number), '享年' + str(number))
                         and type(age.get('value')) is int and parsed == age['value'])
                     try: from scripts.nanshi022_wangxun_age import valid as xun_continued_age
                     except ImportError: from nanshi022_wangxun_age import valid as xun_continued_age
@@ -5234,6 +5343,11 @@ def _validate_uncached(root=ROOT):
                 check(expression is None or isinstance(expression, str) and bool(expression), '生卒日期表述無效')
                 local_death_date = False
                 event_date = event.get('normalized_date')
+                if isinstance(event_date, dict) and event_date.get('regnal_year_mapping', {}).get('kind') == 'continued_regnal_context':
+                    try: from scripts.continued_dates import valid as continued_date_valid
+                    except ImportError: from continued_dates import valid as continued_date_valid
+                    local_death_date = continued_date_valid(event_date, event, chapters)
+                    check(local_death_date, '卒年、本人、卒詞及本紀月日須與原段相符')
                 if isinstance(event_date, dict) and ('event_evidence_binding' in event_date or 'cross_chapter_event_binding' in event_date):
                     try:
                         from scripts.local_death_date_evidence import local_death_date_evidence_valid
@@ -5871,9 +5985,12 @@ def _validate_uncached(root=ROOT):
             validate_inferred_surname(n, all_name_records, chapters, family_relations, root=root)
         try:
             from scripts.epitaph_family_facts import errors as epitaph_fact_errors
+            from scripts.continued_dates import death_bound_errors
         except ImportError:
             from epitaph_family_facts import errors as epitaph_fact_errors
+            from continued_dates import death_bound_errors
         errors.extend(epitaph_fact_errors(chapters, catalog[1]))
+        errors.extend(death_bound_errors(chapters, catalog[1]))
         try:
             from scripts.biography_source_details import errors as biography_detail_errors
         except ImportError:

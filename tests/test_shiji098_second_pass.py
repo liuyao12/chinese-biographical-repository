@@ -1,6 +1,7 @@
 import json
 import unittest
 from pathlib import Path
+from scripts.passage_refs import PassageCatalog
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -81,7 +82,9 @@ class FuJinTableKinshipTests(unittest.TestCase):
         self.assertFalse(eq['references'][0]['image_verified'])
 
     def test_table_parent_is_parseable_and_not_a_fabricated_prose_passage(self):
-        b=read('exports/persons/bwv_ob8_6xi_A.json')
+        stored=read('exports/persons/bwv_ob8_6xi_A.json')
+        self.assertNotIn('table_passages',stored)
+        b=PassageCatalog(ROOT).expand(stored)
         a=next(a for a in b['preferred_relations'] if a['id']=='a-shiji016-linjiang-father')
         self.assertEqual((a['subject_person_id'],a['predicate'],a['object_person_id']),('bwv_ob8_6xi_A','father','bwv_ob8_6xi'))
         e=a['evidence'][0]

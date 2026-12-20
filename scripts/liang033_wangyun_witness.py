@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 UNITS = 'source-evidence/liang033-wangyun/verified-units.json'
-UNIT_SHA = '77354203dbee428fe73d04f9576d76d46ce9fd8a5b822bd901e2486d9afec591'
+UNIT_SHA = '5e73f5532ed97380f7f051c69a2c7991d5f14b5e478598a1180da62b1dec7c14'
 READING = 'source-evidence/liang033-wangyun/reading.json'
 READING_SHA = '3546a7907d1ac352821507ba7363711b8902498891629d5ac02c9772c4c53931'
 CIDS = ('c-liangshu-033-wangyun', 'c-nanshi-020-xielan-xieju-wangyun')

@@ -5,10 +5,10 @@ import hashlib
 
 CIDS=('c-songshu-052-wangdan',)
 F='source-evidence/song052-wangdan/frames.json'
-FS='a426350bce9d13676244e1421511413e6d276b809718c76a29d4432d4a838306'
+FS='9c938d6bfe54ebaa1eb5ebddb6ab070d6bed84197521c123ad7e3e9de56f17cb'
 R='source-evidence/song052-wangdan/reading.json'
 RS='17f92ce781ebd6894c31d08359981a5c702479f7d9122b8f1caf7a1c95227f71'
-PROPOSALS={'tp-song052-wangdan-1': ('c-songshu-052-wangdan:p004', 'dd1ac7cc7eb48bc7df2d03d067b0940e2668ee0f17386919e553983942d3416a', '56da66895aa497966bc4a88e0b2697116d2384ba40bd86eeb838fd6037dd8295'), 'tp-song052-wangdan-2': ('c-songshu-052-wangdan:p004', 'dd1ac7cc7eb48bc7df2d03d067b0940e2668ee0f17386919e553983942d3416a', 'f2e791a0df5ffc90261449143b4c4199b85b0f63368a45538e751afd1c47557a')}
+PROPOSALS={'tp-song052-wangdan-1': ('c-songshu-052-wangdan:p004', 'dd1ac7cc7eb48bc7df2d03d067b0940e2668ee0f17386919e553983942d3416a', '9570488fc904035aa082369b283df6f5a287d4c923c6fd43d80b5914c87cf9d4'), 'tp-song052-wangdan-2': ('c-songshu-052-wangdan:p004', 'dd1ac7cc7eb48bc7df2d03d067b0940e2668ee0f17386919e553983942d3416a', '31db97ead9cfd746e85d0260988ca4f09138a34830ee16355493861cfb6950d9')}
 
 def h(x):return hashlib.sha256(x.encode()).hexdigest()
 def hd(v):return h(json.dumps(v,ensure_ascii=False,indent=2)+'\n')

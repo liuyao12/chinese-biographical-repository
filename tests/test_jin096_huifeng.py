@@ -35,5 +35,5 @@ class HuifengReadings(unittest.TestCase):
         a=next(x for x in get('corpus/jinshu/053-jin096-huifeng-assertions.json')['assertions']
                if x['id']=='a-jin053-huifeng-elder-father')
         self.assertTrue(jin096_huifeng.elder_valid(a,a['evidence'][0],c))
-        swapped=copy.deepcopy(a);swapped['subject_person_id']='y5y_cch_05n'
+        swapped=copy.deepcopy(a);swapped['subject_person_id']='kwx_czc_d4c_AD'
         self.assertFalse(jin096_huifeng.elder_valid(swapped,swapped['evidence'][0],c))

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "id": "75i_e5v_71m_AAAD",
+  "canonical_person_id": "75i_e5v_71m_AAAD",
+  "label": "高真行",
+  "identity_note": "依本段人名、親屬及上下文識別。",
+  "review": "ai_provisional",
+  "names": [
+    "真行"
+  ],
+  "titles": [],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 65,
+      "category": "",
+      "title": "舊唐書卷65（高儉上世及六子、孫岐）",
+      "paragraph_id": "c-jiutangshu-065-clans:sons",
+      "count": 2,
+      "raw_count": 2,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-065-clans:qi",
+        "c-jiutangshu-065-clans:sons"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-065-clans:sons:m1655",
+        "c-jiutangshu-065-clans:qi:m0003"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-065-clans:sons:m1655": "c-jiutangshu-065-clans:sons",
+        "c-jiutangshu-065-clans:qi:m0003": "c-jiutangshu-065-clans:qi"
+      },
+      "mention_id": "c-jiutangshu-065-clans:sons:m1655",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-065-clans:sons:m1655",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:sons:m1655"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-jiutangshu-065-clans:qi:m0003",
+          "mention_ids": [
+            "c-jiutangshu-065-clans:qi:m0003"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "chapter_id": "c-jiutangshu-065-clans",
+      "source_id": "s-jiutangshu-065-clans-ws14168875",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/065-clans.json",
+      "quote_span": [
+        1620,
+        1710
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-065-clans",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "source_id": "s-jiutangshu-065-clans-ws14168875",
+      "chapter_ref": "data/corpus/jiutangshu/065-clans.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiutangshu-065-clans-sons-m1655",
+      "predicate": "father",
+      "subject_person_id": "75i_e5v_71m_AAAD",
+      "object_person_id": "75i_e5v_71m_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "六子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "subject_person_mention_id": "c-jiutangshu-065-clans:sons:m1655",
+          "object_person_mention_id": "c-jiutangshu-065-clans:sons:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-clans:sons",
+            "start": 1643,
+            "end": 1645,
+            "surface": "六子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-065-clans-qi-m0018",
+      "predicate": "father",
+      "subject_person_id": "75i_e5v_71m_AAADA",
+      "object_person_id": "75i_e5v_71m_AAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "其子典膳丞岐",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:qi",
+          "subject_person_mention_id": "c-jiutangshu-065-clans:qi:m0018",
+          "object_person_mention_id": "c-jiutangshu-065-clans:qi:m0003",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-clans:qi",
+            "start": 13,
+            "end": 19,
+            "surface": "其子典膳丞岐"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "75i_e5v_71m_AAA": "高儉",
+    "75i_e5v_71m_AAAD": "高真行",
+    "75i_e5v_71m_AAADA": "高岐"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-jiutangshu-065-clans-sons-m1655",
+      "person_id": "75i_e5v_71m_AAAD",
+      "surname": "高",
+      "ming": "真行",
+      "title": null,
+      "chapter_id": "c-jiutangshu-065-clans",
+      "paragraph_id": "c-jiutangshu-065-clans:sons",
+      "person_mention_ids": [
+        "c-jiutangshu-065-clans:sons:m1655"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-065",
+      "source_id": "s-jiutangshu-065-clans-ws14168875",
+      "quote_passage_ref": "data/corpus/jiutangshu/065-clans.json"
+    }
+  ],
+  "person_ids": [
+    "75i_e5v_71m_AAAD"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiutangshu-065-clans-sons-m1655",
+      "predicate": "father",
+      "subject_person_id": "75i_e5v_71m_AAAD",
+      "object_person_id": "75i_e5v_71m_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "六子",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:sons",
+          "subject_person_mention_id": "c-jiutangshu-065-clans:sons:m1655",
+          "object_person_mention_id": "c-jiutangshu-065-clans:sons:m0023",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-clans:sons",
+            "start": 1643,
+            "end": 1645,
+            "surface": "六子"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-jiutangshu-065-clans-qi-m0018",
+      "predicate": "father",
+      "subject_person_id": "75i_e5v_71m_AAADA",
+      "object_person_id": "75i_e5v_71m_AAAD",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "其子典膳丞岐",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-065",
+          "source_id": "s-jiutangshu-065-clans-ws14168875",
+          "chapter_id": "c-jiutangshu-065-clans",
+          "paragraph_id": "c-jiutangshu-065-clans:qi",
+          "subject_person_mention_id": "c-jiutangshu-065-clans:qi:m0018",
+          "object_person_mention_id": "c-jiutangshu-065-clans:qi:m0003",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-065-clans:qi",
+            "start": 13,
+            "end": 19,
+            "surface": "其子典膳丞岐"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/065-clans.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

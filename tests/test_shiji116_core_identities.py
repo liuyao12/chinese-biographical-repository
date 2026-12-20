@@ -3,7 +3,7 @@ from pathlib import Path
 from scripts.consolidate_person_ids import reference_files
 from scripts.person_bundle import bundle
 R=Path(__file__).resolve().parents[1]
-MAPPING={'pc2_4ah_30v':'42z_cse_1ka_A','pd6_bus_9va':'q8m_d0c_kq3','nvi_c32_k29':'yqp_nlb_p1p_ACAA','fd5_bpe_y1p':'dzl_mvt_l93','os8_nvr_8zp':'y4i_pjk_4gn_A'}
+MAPPING={'pc2_4ah_30v':'42z_cse_1ka_A','pd6_bus_9va':'0va_zus_2zt_A','nvi_c32_k29':'yqp_nlb_p1p_ACAA','fd5_bpe_y1p':'dzl_mvt_l93','os8_nvr_8zp':'y4i_pjk_4gn_A'}
 def read(p):return json.loads((R/p).read_text())
 class XinanyiCoreIdentities(unittest.TestCase):
  def test_five_decisions_keep_both_source_chapters_and_actual_quotes(self):

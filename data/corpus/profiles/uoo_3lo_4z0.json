@@ -7,11 +7,162 @@
   "review": "ai_provisional",
   "names": [
     "窦融",
-    "竇融"
+    "竇融",
+    "融"
   ],
-  "titles": [],
-  "addresses": [],
+  "titles": [
+    {
+      "id": "th-houhanshu-023-northern-l4-m0001-75",
+      "person_id": "uoo_3lo_4z0",
+      "title": "安豐侯",
+      "kind": "noble_rank",
+      "mode": "grant",
+      "effective_period": {
+        "start": {
+          "status": "source_event",
+          "event_type": "grant",
+          "date_expression": null,
+          "evidence": [
+            {
+              "work_id": "w-houhanshu",
+              "book_id": "b-houhanshu-023",
+              "source_id": "s-houhanshu-023-northern-ws14158095",
+              "chapter_id": "c-houhanshu-023-northern",
+              "paragraph_id": "c-houhanshu-023-northern:l4",
+              "person_mention_id": "c-houhanshu-023-northern:l4:m0001",
+              "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+            }
+          ]
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l4",
+          "person_mention_id": "c-houhanshu-023-northern:l4:m0001",
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-houhanshu-023-northern-l4-m0001-75:a01",
+          "paragraph_id": "c-houhanshu-023-northern:l4",
+          "start": 75,
+          "end": 78,
+          "surface": "安豐侯",
+          "person_mention_id": "c-houhanshu-023-northern:l4:m0001",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [
+    {
+      "id": "pa-houhanshu-023-northern-l4-m0001",
+      "person_id": "uoo_3lo_4z0",
+      "relation": "biographical_origin",
+      "place": {
+        "source_name": "扶風平陵",
+        "place_id": null,
+        "modern_identification": null
+      },
+      "source_term": "扶風平陵",
+      "date_expression": null,
+      "status": "source_attested",
+      "interpretation_note": null,
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l4",
+          "person_mention_id": "c-houhanshu-023-northern:l4:m0001",
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "term": "扶風平陵",
+      "quote": "竇融字周公，扶風平陵人也。七世祖廣國，孝文皇后之弟，封章武侯。融高祖父，宣帝時以吏二千石自常山徙焉。\n\n帝高融功，下詔以安豐、陽泉、蓼、安風四縣封融為安豐侯，弟友為顯親侯。\n\n二十年，大司徒戴涉坐所舉人盜金下獄，帝以三公參職，不得已乃策免融。明年，加位特進。二十三年，代陰興行衛尉事，特進如故，又兼領將作大匠。弟友為城門校尉，兄弟並典禁兵。"
+    }
+  ],
   "occurrences": [
+    {
+      "number": 23,
+      "category": "",
+      "title": "竇融、竇固、竇憲及竇章",
+      "paragraph_id": "c-houhanshu-023-northern:l4",
+      "count": 3,
+      "raw_count": 3,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-023-northern:l4",
+        "c-houhanshu-023-northern:l40",
+        "c-houhanshu-023-northern:l42"
+      ],
+      "mention_ids": [
+        "c-houhanshu-023-northern:l4:m0001",
+        "c-houhanshu-023-northern:l40:m0000",
+        "c-houhanshu-023-northern:l42:m0001"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-023-northern:l4:m0001": "c-houhanshu-023-northern:l4",
+        "c-houhanshu-023-northern:l40:m0000": "c-houhanshu-023-northern:l40",
+        "c-houhanshu-023-northern:l42:m0001": "c-houhanshu-023-northern:l42"
+      },
+      "mention_id": "c-houhanshu-023-northern:l4:m0001",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-023-northern:l4:m0001",
+          "mention_ids": [
+            "c-houhanshu-023-northern:l4:m0001"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-houhanshu-023-northern:l40:m0000",
+          "mention_ids": [
+            "c-houhanshu-023-northern:l40:m0000"
+          ],
+          "kind": "paragraph"
+        },
+        {
+          "canonical_mention_id": "c-houhanshu-023-northern:l42:m0001",
+          "mention_ids": [
+            "c-houhanshu-023-northern:l42:m0001"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-023",
+      "chapter_id": "c-houhanshu-023-northern",
+      "source_id": "s-houhanshu-023-northern-ws14158095",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/023-northern.json",
+      "quote_span": [
+        0,
+        102
+      ]
+    },
     {
       "number": 49,
       "category": "",
@@ -91,6 +242,45 @@
       ]
     },
     {
+      "number": 69,
+      "category": "",
+      "title": "竇武家世",
+      "paragraph_id": "c-houhanshu-069-northern:l4",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-houhanshu-069-northern:l4"
+      ],
+      "mention_ids": [
+        "c-houhanshu-069-northern:l4:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-houhanshu-069-northern:l4:m0016": "c-houhanshu-069-northern:l4"
+      },
+      "mention_id": "c-houhanshu-069-northern:l4:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-houhanshu-069-northern:l4:m0016",
+          "mention_ids": [
+            "c-houhanshu-069-northern:l4:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-069",
+      "chapter_id": "c-houhanshu-069-northern",
+      "source_id": "s-houhanshu-069-northern-ws14158234",
+      "work_title": "後漢書",
+      "chapter_ref": "data/corpus/houhanshu/069-northern.json",
+      "quote_span": [
+        0,
+        117
+      ]
+    },
+    {
       "number": 70,
       "category": "",
       "title": "晉書卷七十·甘卓",
@@ -151,6 +341,20 @@
   "table_occurrences": [],
   "sources": [
     {
+      "chapter_id": "c-houhanshu-023-northern",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-023",
+      "source_id": "s-houhanshu-023-northern-ws14158095",
+      "chapter_ref": "data/corpus/houhanshu/023-northern.json"
+    },
+    {
+      "chapter_id": "c-houhanshu-069-northern",
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-069",
+      "source_id": "s-houhanshu-069-northern-ws14158234",
+      "chapter_ref": "data/corpus/houhanshu/069-northern.json"
+    },
+    {
       "chapter_id": "c-jinshu-070-ganzhuo",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-070",
@@ -172,16 +376,190 @@
       "chapter_ref": "data/corpus/sanguozhi/052-zhangzhao-complete.json"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "a-houhanshu-023-northern-brother-m0080",
+      "predicate": "brother",
+      "subject_person_id": "vpw_cw8_40v",
+      "object_person_id": "uoo_3lo_4z0",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "弟友"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l4",
+          "subject_person_mention_id": "c-houhanshu-023-northern:l4:m0080",
+          "object_person_mention_id": "c-houhanshu-023-northern:l4:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-023-northern:l4",
+            "start": 79,
+            "end": 81,
+            "surface": "弟友"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhanshu-023-northern-l40-m0003",
+      "predicate": "father",
+      "subject_person_id": "uoo_3lo_4z0_A",
+      "object_person_id": "uoo_3lo_4z0",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "uoo_3lo_4z0",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l40",
+          "subject_person_mention_id": "c-houhanshu-023-northern:l40:m0003",
+          "object_person_mention_id": "c-houhanshu-023-northern:l40:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-023-northern:l40",
+            "start": 1,
+            "end": 3,
+            "surface": "長子"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "related_people": {
-    "uoo_3lo_4z0": "竇融〔歸漢〕"
+    "uoo_3lo_4z0": "竇融〔歸漢〕",
+    "uoo_3lo_4z0_A": "竇穆",
+    "vpw_cw8_40v": "竇友"
   },
   "dates": [],
-  "name_components": [],
+  "name_components": [
+    {
+      "id": "nc-houhanshu-023-northern-l4-m0001",
+      "person_id": "uoo_3lo_4z0",
+      "surname": "竇",
+      "ming": "融",
+      "title": null,
+      "chapter_id": "c-houhanshu-023-northern",
+      "paragraph_id": "c-houhanshu-023-northern:l4",
+      "person_mention_ids": [
+        "c-houhanshu-023-northern:l4:m0001"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "aliases": [
+        {
+          "type": "zi",
+          "value": "周公"
+        }
+      ],
+      "work_id": "w-houhanshu",
+      "book_id": "b-houhanshu-023",
+      "source_id": "s-houhanshu-023-northern-ws14158095",
+      "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+    }
+  ],
   "person_ids": [
     "uoo_3lo_4z0"
   ],
-  "preferred_relations": [],
+  "preferred_relations": [
+    {
+      "id": "a-houhanshu-023-northern-brother-m0080",
+      "predicate": "brother",
+      "subject_person_id": "vpw_cw8_40v",
+      "object_person_id": "uoo_3lo_4z0",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "弟友"
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l4",
+          "subject_person_mention_id": "c-houhanshu-023-northern:l4:m0080",
+          "object_person_mention_id": "c-houhanshu-023-northern:l4:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-023-northern:l4",
+            "start": 79,
+            "end": 81,
+            "surface": "弟友"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-houhanshu-023-northern-l40-m0003",
+      "predicate": "father",
+      "subject_person_id": "uoo_3lo_4z0_A",
+      "object_person_id": "uoo_3lo_4z0",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "長子",
+        "lineage": "paternal",
+        "birth_order": {
+          "parent_person_id": "uoo_3lo_4z0",
+          "scope": "sons_of_parent",
+          "ordinal": 1,
+          "position": "eldest",
+          "interpretation_status": "source_attested"
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-houhanshu",
+          "book_id": "b-houhanshu-023",
+          "source_id": "s-houhanshu-023-northern-ws14158095",
+          "chapter_id": "c-houhanshu-023-northern",
+          "paragraph_id": "c-houhanshu-023-northern:l40",
+          "subject_person_mention_id": "c-houhanshu-023-northern:l40:m0003",
+          "object_person_mention_id": "c-houhanshu-023-northern:l40:m0000",
+          "relationship_anchor": {
+            "paragraph_id": "c-houhanshu-023-northern:l40",
+            "start": 1,
+            "end": 3,
+            "surface": "長子"
+          },
+          "quote_passage_ref": "data/corpus/houhanshu/023-northern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
   "age_assertions": [],
   "life_events": [],
   "life_event_date_decisions": [],

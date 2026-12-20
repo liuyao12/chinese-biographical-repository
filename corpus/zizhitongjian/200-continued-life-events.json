@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-zizhitongjian-200-continued",
+  "events": [
+    {
+      "id": "le-zizhitongjian-200-continued-p001-m0007",
+      "person_id": "xke_dj3_6ba_AAAAAABAAAAB",
+      "event_type": "death",
+      "source_term": "卒",
+      "source_anchor": {
+        "paragraph_id": "c-zizhitongjian-200-continued:p001",
+        "start": 10,
+        "end": 11,
+        "surface": "卒"
+      },
+      "status": "source_attested",
+      "date_expression": "是歲",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-200",
+          "source_id": "s-zizhitongjian-200-continued-ws14175184",
+          "chapter_id": "c-zizhitongjian-200-continued",
+          "paragraph_id": "c-zizhitongjian-200-continued:p001",
+          "quote": "是歲，愛州刺史褚遂良卒。",
+          "person_mention_id": "c-zizhitongjian-200-continued:p001:m0007"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 658,
+        "year": 658,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "是歲",
+        "status": "editorial_provisional",
+        "original_quote": "是歲，愛州刺史褚遂良卒。",
+        "evidence": [
+          {
+            "work_id": "w-zizhitongjian",
+            "book_id": "b-zizhitongjian-200",
+            "source_id": "s-zizhitongjian-200-continued-ws14175184",
+            "chapter_id": "c-zizhitongjian-200-continued",
+            "paragraph_id": "c-zizhitongjian-200-continued:p001",
+            "quote": "是歲，愛州刺史褚遂良卒。",
+            "person_mention_id": "c-zizhitongjian-200-continued:p001:m0007"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（顯慶）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3",
+            "quote": "顯慶",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "顯慶",
+              "first_year": "656",
+              "last_year": "661"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 656,
+          "end_ce_year": 661,
+          "regnal_year": 3,
+          "source_number": "三",
+          "era_name": "顯慶",
+          "source_era_name": "顯慶"
+        },
+        "rationale": "《資治通鑑》卷二百顯慶三年歲末，參《舊唐書》卷八十顯慶二年後明年。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

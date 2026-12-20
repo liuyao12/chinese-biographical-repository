@@ -32,7 +32,7 @@ test('complete names, clan styles, surname-only, explicit full name and nonmatch
 
 test('nine actual labels equal to their ming do not claim label completion or lose source titles',()=>{
  const fixtures=JSON.parse(readFileSync(new URL('./fixtures/partial-name-title-profiles.json',import.meta.url),'utf8')).equal_ming_label_profiles;
- const expected=new Map([['43i_62q_gf6','開陵侯 敖'],['4zn_n9v_k0v','戈船將軍 嚴'],['7ty_ab1_ab9','無錫侯 多軍'],['98i_dd4_aof','夜郎侯 多同'],['bvb_d1z_fd0_*A','南越王 胡'],['dzl_mvt_l93','馳義侯 遺'],['h0h_wsl_1nf','滇王 嘗羌'],['iw9_udd_jr2','下瀨將軍 甲'],['z9d_qn5_wg8','朝鮮相 路人']]);
+ const expected=new Map([['43i_62q_gf6','開陵侯 敖'],['4zn_n9v_k0v','戈船將軍 嚴'],['7ty_ab1_ab9','無錫侯 多軍'],['98i_dd4_aof','夜郎侯 多同'],['bvb_d1z_fd0_*A','南越文王 胡'],['dzl_mvt_l93','馳義侯 遺'],['h0h_wsl_1nf','滇王 嘗羌'],['iw9_udd_jr2','下瀨將軍 甲'],['z9d_qn5_wg8','朝鮮相 路人']]);
  assert.equal(fixtures.length,9);
  for(const p of fixtures){const before=structuredClone(p);assert(p.name_components.some(x=>x.ming===p.label));for(const full of [false,true])assert.equal(heading(p,full),expected.get(p.id));assert.deepEqual(p,before);}
 });

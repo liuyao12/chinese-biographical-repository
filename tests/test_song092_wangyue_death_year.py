@@ -28,7 +28,7 @@ class WangYueDeathYear(unittest.TestCase):
         changed = copy.deepcopy(date)
         changed['narrative_era_scope']['unit_subject_mention_id'] = 'c-songshu-092-wangyue:p001:m0033'
         self.assertTrue(normalized_date_errors(changed, self.chapters, ROOT, self.event, 'life_event'))
-        self.assertFalse(binding_valid(date, dict(self.event, person_id='326_faf_cd3_*A'), 'life_event'))
+        self.assertFalse(binding_valid(date, dict(self.event, person_id='2hq_5un_2av_A*A'), 'life_event'))
         wrong_polity = copy.deepcopy(date)
         wrong_polity['references'][0]['columns']['dynasty'] = '晉'
         self.assertTrue(normalized_date_errors(wrong_polity, self.chapters, ROOT, self.event, 'life_event'))

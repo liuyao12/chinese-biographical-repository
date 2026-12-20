@@ -379,6 +379,45 @@
     {
       "number": 32,
       "category": "",
+      "title": "晉書卷32（人物世系選段）",
+      "paragraph_id": "c-jinshu-032-continued:p001",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jinshu-032-continued:p001"
+      ],
+      "mention_ids": [
+        "c-jinshu-032-continued:p001:m0033"
+      ],
+      "mention_paragraph_ids": {
+        "c-jinshu-032-continued:p001:m0033": "c-jinshu-032-continued:p001"
+      },
+      "mention_id": "c-jinshu-032-continued:p001:m0033",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jinshu-032-continued:p001:m0033",
+          "mention_ids": [
+            "c-jinshu-032-continued:p001:m0033"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "chapter_id": "c-jinshu-032-continued",
+      "source_id": "s-jinshu-032-continued-ws14158627",
+      "work_title": "晉書",
+      "chapter_ref": "data/corpus/jinshu/032-continued.json",
+      "quote_span": [
+        0,
+        135
+      ]
+    },
+    {
+      "number": 32,
+      "category": "",
       "title": "元明帝后妃與鄭阿春家世選段",
       "paragraph_id": "c-jinshu-032-zheng-achun-family:xun-lady-care:p001",
       "count": 2,
@@ -2043,6 +2082,13 @@
       "chapter_ref": "data/corpus/jinshu/008-imperial.json"
     },
     {
+      "chapter_id": "c-jinshu-032-continued",
+      "work_id": "w-jinshu",
+      "book_id": "b-jinshu-032",
+      "source_id": "s-jinshu-032-continued-ws14158627",
+      "chapter_ref": "data/corpus/jinshu/032-continued.json"
+    },
+    {
       "chapter_id": "c-jinshu-032-zheng-achun-family",
       "work_id": "w-jinshu",
       "book_id": "b-jinshu-032",
@@ -2345,7 +2391,7 @@
     },
     {
       "id": "a-imperial-emb-vx4-gm9-father",
-      "subject_person_id": "emb_vx4_gm9",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAAA",
       "object_person_id": "dkn_ge4_286_AAAAAAAAA",
       "predicate": "father",
       "qualifiers": {
@@ -2406,8 +2452,40 @@
       "model": null
     },
     {
+      "id": "a-jinshu-032-continued-p001-r2",
+      "predicate": "spouse",
+      "subject_person_id": "56f_8f7_e9f_AABAA",
+      "object_person_id": "dkn_ge4_286_AAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "拜為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "source_id": "s-jinshu-032-continued-ws14158627",
+          "chapter_id": "c-jinshu-032-continued",
+          "paragraph_id": "c-jinshu-032-continued:p001",
+          "subject_person_mention_id": "c-jinshu-032-continued:p001:m0006",
+          "object_person_mention_id": "c-jinshu-032-continued:p001:m0033",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-032-continued:p001",
+            "start": 48,
+            "end": 52,
+            "surface": "拜為皇后"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/032-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jin059-volume-yi-later-father",
-      "subject_person_id": "f9x_h7n_0pq",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAAB",
       "object_person_id": "dkn_ge4_286_AAAAAAAAA",
       "predicate": "father",
       "qualifiers": {
@@ -2433,7 +2511,7 @@
     },
     {
       "id": "a-jin064-yi-emperor-father",
-      "subject_person_id": "f9x_h7n_0pq",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAAB",
       "object_person_id": "dkn_ge4_286_AAAAAAAAA",
       "predicate": "father",
       "qualifiers": {
@@ -2522,10 +2600,11 @@
   "related_people": {
     "12b_2lg_vs3": "荀氏（明帝及裒生母）",
     "4qr_wrk_3vd_B": "庾亮",
+    "56f_8f7_e9f_AABAA": "杜陵陽",
     "dkn_ge4_286_AAAAAAAA": "晉明帝",
     "dkn_ge4_286_AAAAAAAAA": "晉成帝",
-    "emb_vx4_gm9": "晉哀帝",
-    "f9x_h7n_0pq": "司馬奕〔成帝子、嗣沖〕",
+    "dkn_ge4_286_AAAAAAAAAA": "晉哀帝",
+    "dkn_ge4_286_AAAAAAAAAB": "司馬奕〔成帝子、嗣沖〕",
     "qpk_4pt_y6r": "晉康帝"
   },
   "dates": [],
@@ -2572,13 +2651,13 @@
       "human_reviewed": false,
       "model": null,
       "note": "衍、世根及明帝長子據傳首；司馬為晉帝室編輯分姓，不冒稱原句書全名。",
-      "quote_passage_ref": "data/corpus/jinshu/007.json",
       "aliases": [
         {
           "value": "世根",
           "type": "zi"
         }
-      ]
+      ],
+      "quote_passage_ref": "data/corpus/jinshu/007.json"
     }
   ],
   "source_reading_cases": [
@@ -3168,7 +3247,7 @@
     },
     {
       "id": "a-imperial-emb-vx4-gm9-father",
-      "subject_person_id": "emb_vx4_gm9",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAAA",
       "object_person_id": "dkn_ge4_286_AAAAAAAAA",
       "predicate": "father",
       "qualifiers": {
@@ -3229,8 +3308,40 @@
       "model": null
     },
     {
+      "id": "a-jinshu-032-continued-p001-r2",
+      "predicate": "spouse",
+      "subject_person_id": "56f_8f7_e9f_AABAA",
+      "object_person_id": "dkn_ge4_286_AAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "拜為皇后"
+      },
+      "evidence": [
+        {
+          "work_id": "w-jinshu",
+          "book_id": "b-jinshu-032",
+          "source_id": "s-jinshu-032-continued-ws14158627",
+          "chapter_id": "c-jinshu-032-continued",
+          "paragraph_id": "c-jinshu-032-continued:p001",
+          "subject_person_mention_id": "c-jinshu-032-continued:p001:m0006",
+          "object_person_mention_id": "c-jinshu-032-continued:p001:m0033",
+          "relationship_anchor": {
+            "paragraph_id": "c-jinshu-032-continued:p001",
+            "start": 48,
+            "end": 52,
+            "surface": "拜為皇后"
+          },
+          "quote_passage_ref": "data/corpus/jinshu/032-continued.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
       "id": "a-jin059-volume-yi-later-father",
-      "subject_person_id": "f9x_h7n_0pq",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAAB",
       "object_person_id": "dkn_ge4_286_AAAAAAAAA",
       "predicate": "father",
       "qualifiers": {
@@ -3256,7 +3367,7 @@
     },
     {
       "id": "a-jin064-yi-emperor-father",
-      "subject_person_id": "f9x_h7n_0pq",
+      "subject_person_id": "dkn_ge4_286_AAAAAAAAAB",
       "object_person_id": "dkn_ge4_286_AAAAAAAAA",
       "predicate": "father",
       "qualifiers": {

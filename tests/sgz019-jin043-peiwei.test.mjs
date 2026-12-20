@@ -13,6 +13,6 @@ test('兩本裴注與樂廣傳、嵇紹傳、裴頠本傳各自核回完整原�
 });
 test('原始楊氏匯入樣本及固定讀本仍有原指紋，代詞候選及兩份可更新的來源包讀到本次人號',()=>{
  for(const row of q.immutable_captures){assert.equal(hash(file(row.path)),row.sha256);for(const e of row.current_endpoints)assert.equal(e.person_id,person);}
- const p=read('corpus/sanguozhi/019-yangxiu.json').paragraphs.find(p=>p.id.endsWith(':p006')),m=p.mentions.find(x=>x.id.endsWith(':m0106'));assert.equal(m.kind,'unresolved');assert.deepEqual(m.candidate_person_ids,[person,'591_360_8ca']);
+ const p=read('corpus/sanguozhi/019-yangxiu.json').paragraphs.find(p=>p.id.endsWith(':p006')),m=p.mentions.find(x=>x.id.endsWith(':m0106'));assert.equal(m.kind,'unresolved');assert.deepEqual(m.candidate_person_ids,[person,'8j2_0m4_x5p_A']);
  const joined=read('source-evidence/jin043-wangrong-source/identity-review.json').find(x=>x.key==='wei');assert.deepEqual(joined.same_surface_candidates,[]);assert.equal(joined.followup_interpretation.decision_id,q.decision_id);
 });

@@ -2,6 +2,15 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {traceFamily} from '../assets/person-family.js';
 const relation = (subject_person_id, predicate, object_person_id) => ({subject_person_id, predicate, object_person_id, evidence: []});
+test('provisional identities never replace the father or the child at either end of a recorded link', async () => {
+  const relations = [relation('bbb_ccc_ddd_AA','father','bbb_ccc_ddd_A')];
+  const person_ids = ['aaa_bbb_ccc','bbb_ccc_ddd_A'];
+  const load = async id => ({id, label:id, relations, person_ids:id.endsWith('AA') ? [id] : person_ids});
+  const branch = async id => traceFamily(await load(id),load);
+  assert.equal((await branch('bbb_ccc_ddd_AA')).ancestors[0][0].id,'bbb_ccc_ddd_A');
+  assert.equal((await branch('bbb_ccc_ddd_A')).children[0].id,'bbb_ccc_ddd_AA');
+  assert.deepEqual((await branch('aaa_bbb_ccc')).children,[]);
+});
 test('maternal ancestors stay outside the paternal three generations even when the mother is unnamed', async () => {
   const people = {
     child: {id:'child', relations:[relation('child','father','father'),

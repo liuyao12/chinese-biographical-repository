@@ -56,5 +56,5 @@ class ConnectedZhang(unittest.TestCase):
  def test_ambiguous_046_yan_jing_not_shao_children(self):
   aa=read('corpus/songshu/046-zhangshao-assertions.json')['assertions'];self.assertFalse(any(a['predicate']=='father'and a['subject_person_id']in(ROOT+'_AAAAA',ROOT+'_AAAAB')for a in aa))
  def test_distant_and_ambiguous_jin_excluded(self):
-  self.assertNotIn('ea5_zvr_hlp',ROWS);self.assertNotIn('k87_bb8_slb',ROWS);self.assertNotIn('2hb_pso_2r9',ROWS)
+  self.assertNotIn('31t_28w_hda_A',ROWS);self.assertNotIn('k87_bb8_slb',ROWS);self.assertNotIn('2hb_pso_2r9',ROWS)
 if __name__=='__main__':unittest.main(verbosity=2)

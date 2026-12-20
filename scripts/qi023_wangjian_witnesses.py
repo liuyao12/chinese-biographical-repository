@@ -6,7 +6,7 @@ from pathlib import Path
 UNITS = 'source-evidence/nanqi023-wangjian/units.json'
 UNITS_SHA = 'f5d7f2d294427b44dc529803464d28a85f58a9c21d3247992b85fece5f220c21'
 FRAMES = 'source-evidence/nanqi023-wangjian/kinship-frames.json'
-FRAMES_SHA = '3a2d7364000e6dc18b59f2c0c26b10ef8ba26e58daa7f7a3c4a685b23e088358'
+FRAMES_SHA = 'af6d763d3faab0542636a62e0f26b8731b92c76fc5fb6f1f342f53372c84cae4'
 CIDS = ('c-nanqishu-023-wangjian', 'c-nanqishu-039-lucheng-wangjian', 'c-nanshi-048-lucheng-wangjian', 'c-nanqishu-044-shenwenji-wangjian', 'c-sanguozhi-052-zhangzhao-wangjian', 'c-wenxiantongkao-258-yangxian')
 
 def checked(root,rel,digest):
@@ -82,7 +82,7 @@ def award_valid(h,ch,events,root):
                 and d['person_id']==h['person_id']==word['person_id']=='7r6_k52_qji_ABAAAAEAA'
                 and d['id']=='le-nanqi023-wangjian' and d['source_anchor']==anchor(deathp,'薨')
                 and b['death_term']==d['source_term']=='薨' and d['status']=='source_attested'
-                and issuer['person_id']=='kix_r92_2ed' and b['issuer_person_reference_id']==issuer['id']
+                and issuer['person_id']=='47p_kjh_ez7_I' and b['issuer_person_reference_id']==issuer['id']
                 and b['recipient_person_mention_id']==e['person_mention_id']==t['person_mention_id']==word['id']
                 and b['evidence']==[e] and e['quote']==p['text'] and e['chapter_id']==ch['id'] and e['paragraph_id']==p['id'] and e['source_id']==ch['source_id']
                 and t['usage']=='posthumous_usage' and all(t[k]==v for k,v in anchor(p,title).items())
@@ -104,7 +104,7 @@ def death_subject_valid(event, evidence, ch, root):
         successor,=[r for r in refs if r['paragraph_id']==p['id'] and r['start']==t.index('世祖卽位') and r['surface']=='世祖']
         expected=dict(work_id=ch['work_id'],book_id=ch['book_id'],source_id=ch['source_id'],chapter_id=ch['id'],paragraph_id=p['id'],quote=t,person_reference_id=who['id'])
         return (event['id']=='le-nanqi023-taizu' and event['event_type']=='death' and event['source_term']=='崩'
-                and who['person_id']==event['person_id']=='47p_kjh_ez7' and successor['person_id']=='kix_r92_2ed'
+                and who['person_id']==event['person_id']=='47p_kjh_ez7' and successor['person_id']=='47p_kjh_ez7_I'
                 and who['referent_role']==successor['referent_role']=='third_person'
                 and expected==evidence and event['evidence']==[expected]
                 and event['source_anchor']==dict(paragraph_id=p['id'],start=i+1,end=i+2,surface='崩'))

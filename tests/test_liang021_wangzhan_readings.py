@@ -17,9 +17,11 @@ def corpus(stem):
 class WangZhanReadings(unittest.TestCase):
     def test_baoyin_family_profile_uses_the_source_person_name(self):
         directory = ROOT / 'data/corpus/profiles'
-        family = json.loads((directory / 'w4m_9tw_147_D.json').read_text())
-        source = json.loads((directory / 'bni_9ky_npc.json').read_text())
-        self.assertEqual(family['label'], source['label'])
+        family = json.loads((directory / 'egx_xax_4ic_BCD.json').read_text())
+        registry = json.loads((ROOT / 'registry/persons.json').read_text())
+        source = next(p for p in registry['persons'] if p['id'] == family['id'])
+        self.assertEqual(family['canonical_person_id'], source['id'])
+        self.assertIn('蕭寶夤', source['label'])
         self.assertIn('蕭寶夤', family['label'])
         self.assertEqual({row['source_term'] for row in family['life_events']}, {'賜死', '誅'})
 

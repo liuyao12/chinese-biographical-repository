@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+  "canonical_person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+  "label": "裴融",
+  "identity_note": "據《新唐書》世系表相鄰世次，不據列次定排行。",
+  "review": "ai_provisional",
+  "names": [
+    "融"
+  ],
+  "titles": [
+    {
+      "id": "th-jiutangshu-057-households-l11-m0015-17",
+      "person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+      "title": "司本大夫",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-057",
+          "source_id": "s-jiutangshu-057-households-ws14168857",
+          "chapter_id": "c-jiutangshu-057-households",
+          "paragraph_id": "c-jiutangshu-057-households:l11",
+          "person_mention_id": "c-jiutangshu-057-households:l11:m0015",
+          "quote_passage_ref": "data/corpus/jiutangshu/057-households.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-jiutangshu-057-households-l11-m0015-17:a01",
+          "paragraph_id": "c-jiutangshu-057-households:l11",
+          "start": 17,
+          "end": 21,
+          "surface": "司本大夫",
+          "person_mention_id": "c-jiutangshu-057-households:l11:m0015",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 57,
+      "category": "",
+      "title": "舊唐書卷五十七　裴寂",
+      "paragraph_id": "c-jiutangshu-057-households:l11",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-jiutangshu-057-households:l11"
+      ],
+      "mention_ids": [
+        "c-jiutangshu-057-households:l11:m0015"
+      ],
+      "mention_paragraph_ids": {
+        "c-jiutangshu-057-households:l11:m0015": "c-jiutangshu-057-households:l11"
+      },
+      "mention_id": "c-jiutangshu-057-households:l11:m0015",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-jiutangshu-057-households:l11:m0015",
+          "mention_ids": [
+            "c-jiutangshu-057-households:l11:m0015"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-057",
+      "chapter_id": "c-jiutangshu-057-households",
+      "source_id": "s-jiutangshu-057-households-ws14168857",
+      "work_title": "舊唐書",
+      "chapter_ref": "data/corpus/jiutangshu/057-households.json",
+      "quote_span": [
+        0,
+        116
+      ]
+    }
+  ],
+  "table_occurrences": [
+    {
+      "table_id": "xintangshu-071a-families",
+      "cell_id": "xintangshu-071a-families-t19-r0021-c03",
+      "title": "新唐書卷71上宰相世系表（選列）",
+      "year": null,
+      "mention": {
+        "id": "xintangshu-071a-families-t19-r0021-c03-m000",
+        "person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+        "start": 0,
+        "end": 1,
+        "surface": "融",
+        "status": "contextual_provisional",
+        "interpretation_note": "據原表姓名、官爵及同支親屬互校。"
+      },
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071a",
+      "chapter_id": "table-chapter-xintangshu-071a-families",
+      "source_id": "table-witness-xintangshu-071a-families",
+      "source_revision": "14169160",
+      "quote_ref": "cell"
+    }
+  ],
+  "sources": [
+    {
+      "chapter_id": "c-jiutangshu-057-households",
+      "work_id": "w-jiutangshu",
+      "book_id": "b-jiutangshu-057",
+      "source_id": "s-jiutangshu-057-households-ws14168857",
+      "chapter_ref": "data/corpus/jiutangshu/057-households.json"
+    },
+    {
+      "chapter_id": "table-chapter-xintangshu-071a-families",
+      "work_id": "w-xintangshu",
+      "book_id": "b-xintangshu-071a",
+      "source_id": "table-witness-xintangshu-071a-families",
+      "table_source_ref": "xintangshu-071a-families"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-jiutangshu-057-households-ancestor-2",
+      "predicate": "ancestor",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAAAAAAD",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖融",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-057",
+          "source_id": "s-jiutangshu-057-households-ws14168857",
+          "chapter_id": "c-jiutangshu-057-households",
+          "paragraph_id": "c-jiutangshu-057-households:l11",
+          "subject_person_mention_id": "c-jiutangshu-057-households:l11:m0001",
+          "object_person_mention_id": "c-jiutangshu-057-households:l11:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-057-households:l11",
+            "start": 14,
+            "end": 16,
+            "surface": "祖融"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/057-households.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071a-families-t19-r0021-c03-father",
+      "predicate": "father",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "韜",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071a",
+          "chapter_id": "table-chapter-xintangshu-071a-families",
+          "source_id": "table-witness-xintangshu-071a-families",
+          "source_revision": "14169160",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071a-families-t19-r0021-c02",
+          "subject_table_cell_id": "xintangshu-071a-families-t19-r0021-c03",
+          "subject_quote": "融，後周司木大夫。",
+          "subject_mention_id": "xintangshu-071a-families-t19-r0021-c03-m000",
+          "object_mention_id": "xintangshu-071a-families-t19-r0021-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071a-families-t19-r0021-c04-father",
+      "predicate": "father",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAAAAAA",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "融",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071a",
+          "chapter_id": "table-chapter-xintangshu-071a-families",
+          "source_id": "table-witness-xintangshu-071a-families",
+          "source_revision": "14169160",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071a-families-t19-r0021-c03",
+          "subject_table_cell_id": "xintangshu-071a-families-t19-r0021-c04",
+          "subject_quote": "孝瑜，儀同大將軍。",
+          "subject_mention_id": "xintangshu-071a-families-t19-r0021-c04-m000",
+          "object_mention_id": "xintangshu-071a-families-t19-r0021-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "t4b_ak9_4nx_ABBAAAAAAAA": "裴韜",
+    "t4b_ak9_4nx_ABBAAAAAAAAA": "裴融",
+    "t4b_ak9_4nx_ABBAAAAAAAAAA": "裴孝瑜",
+    "t4b_ak9_4nx_ABBAAAAAAAAAAD": "裴寂"
+  },
+  "dates": [],
+  "name_components": [],
+  "person_ids": [
+    "t4b_ak9_4nx_ABBAAAAAAAAA"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-jiutangshu-057-households-ancestor-2",
+      "predicate": "ancestor",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAAAAAAD",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "祖融",
+        "lineage": "paternal",
+        "generation_distance": 2
+      },
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-057",
+          "source_id": "s-jiutangshu-057-households-ws14168857",
+          "chapter_id": "c-jiutangshu-057-households",
+          "paragraph_id": "c-jiutangshu-057-households:l11",
+          "subject_person_mention_id": "c-jiutangshu-057-households:l11:m0001",
+          "object_person_mention_id": "c-jiutangshu-057-households:l11:m0015",
+          "relationship_anchor": {
+            "paragraph_id": "c-jiutangshu-057-households:l11",
+            "start": 14,
+            "end": 16,
+            "surface": "祖融"
+          },
+          "quote_passage_ref": "data/corpus/jiutangshu/057-households.json"
+        }
+      ],
+      "interpretation_note": "誌傳明載世次。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071a-families-t19-r0021-c03-father",
+      "predicate": "father",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "韜",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071a",
+          "chapter_id": "table-chapter-xintangshu-071a-families",
+          "source_id": "table-witness-xintangshu-071a-families",
+          "source_revision": "14169160",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071a-families-t19-r0021-c02",
+          "subject_table_cell_id": "xintangshu-071a-families-t19-r0021-c03",
+          "subject_quote": "融，後周司木大夫。",
+          "subject_mention_id": "xintangshu-071a-families-t19-r0021-c03-m000",
+          "object_mention_id": "xintangshu-071a-families-t19-r0021-c02-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-xintangshu-071a-families-t19-r0021-c04-father",
+      "predicate": "father",
+      "subject_person_id": "t4b_ak9_4nx_ABBAAAAAAAAAA",
+      "object_person_id": "t4b_ak9_4nx_ABBAAAAAAAAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "融",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "kind": "table_cell",
+          "table_id": "xintangshu-071a-families",
+          "work_id": "w-xintangshu",
+          "book_id": "b-xintangshu-071a",
+          "chapter_id": "table-chapter-xintangshu-071a-families",
+          "source_id": "table-witness-xintangshu-071a-families",
+          "source_revision": "14169160",
+          "relationship_layout": "tang_genealogy_columns",
+          "table_cell_id": "xintangshu-071a-families-t19-r0021-c03",
+          "subject_table_cell_id": "xintangshu-071a-families-t19-r0021-c04",
+          "subject_quote": "孝瑜，儀同大將軍。",
+          "subject_mention_id": "xintangshu-071a-families-t19-r0021-c04-m000",
+          "object_mention_id": "xintangshu-071a-families-t19-r0021-c03-m000",
+          "quote_passage_ref": "data/historical-tables/xintangshu-071a-families.json"
+        }
+      ],
+      "interpretation_note": "據北宋所編世系表同支相鄰世次。原表所記，未校刻本。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

@@ -41,7 +41,7 @@ class WeiPengIdentityTests(unittest.TestCase):
 
     def test_title_reference_resolves_person_without_rewriting_received_text(self):
         p = self.paragraph('090', 'p009')
-        self.assertTrue(any(m['surface'] == '留侯' and m['person_id'] == 'ea5_zvr_hlp'
+        self.assertTrue(any(m['surface'] == '留侯' and m['person_id'] == '31t_28w_hda_A'
                             for m in p['mentions']))
         self.assertIn('碧陵', p['text'])
         self.assertIn('留侯張良者', self.paragraph('055', 'p001')['text'])
