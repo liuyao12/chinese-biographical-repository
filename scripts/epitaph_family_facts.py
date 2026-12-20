@@ -24,10 +24,10 @@ def errors(chapters,records):
  return out
 
 def _valid(c,rs,b):
- if b.get('kind') == 'northern_clans':
-  try:from .continued_epitaphs import validate_northern
-  except ImportError:from continued_epitaphs import validate_northern
-  return validate_northern(c,rs,b)
+ if b.get('kind') in ('northern_clans', 'eastern_clans'):
+  try:from .continued_epitaphs import validate_clan_reading
+  except ImportError:from continued_epitaphs import validate_clan_reading
+  return validate_clan_reading(c,rs,b)
  if b.get('kind') == 'tang_wives':
   try:from .continued_epitaphs import validate_tang_wives
   except ImportError:from continued_epitaphs import validate_tang_wives

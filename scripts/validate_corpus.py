@@ -34,6 +34,16 @@ def direct_source_age_valid(age):
     number = age.get('source_number')
     # These clauses have an unusual formula or no punctuation.
     clauses = {
+        'c-epitaph-mushao-excerpts:p001': ('春秋五十一', '春秋五十一，以大魏普泰元年九月十三日薨'),
+        'c-epitaph-muyurong-excerpts:p001': ('春秋廿七', '徂于河阴遵让里，春秋廿七'),
+        'c-epitaph-muzuan-excerpts:p001': ('春秋卅', '春秋卅，鹍大魏正光二年二月己亥朔十八日丙辰卒'),
+        'c-epitaph-muziyan-excerpts:p001': ('春秋卅有五', '春秋卅有五，遘疾卒于邺京。'),
+        'c-epitaph-lushilun-excerpts:p001': ('享年六十二', '终于洛阳县福先伽蓝，享年六十二。'),
+        'c-quantangwen-679-eastern:l2': ('享年七十七', '寢疾薨於東都宣教里第，享年七十七'),
+        'c-quantangwen-784-eastern:l2': ('壽七十九', '冬棄背，壽七十九。'),
+        'c-epitaph-wei-mu-excerpts:p001': ('春秋六十六', '春秋六十六，神龟二年十一月十日薨于洛阳'),
+        'c-epitaph-muyan-shilue-excerpts:p001': ('春秋卅一', '春秋卅一，以永安二年六月廿三日暴薨'),
+        'c-epitaph-lushunhua-excerpts:p001': ('春秋五十有九', '春秋五十有九，以武定五年歲次丁卯五月丁酉朔十一日丁未薨'),
         'c-quantangwen-393-households:l2': ('春秋五十七', '寢疾終於位，春秋五十七。'),
         'c-quantangwen-393-households:l4': ('享壽六十有四', '終於會稽，享壽六十有四。'),
         'c-quantangwen-229-households:l2': ('享年六十有五', '享年六十有五，開元十四年正月二日，薨於官舍。'),
@@ -48,10 +58,16 @@ def direct_source_age_valid(age):
     evidence = age.get('evidence') or []
     if len(evidence) == 1 and evidence[0].get('paragraph_id') in clauses:
         term, clause = clauses[evidence[0]['paragraph_id']]
-        return (age.get('source_term') == term and number == (term[1:] if term.startswith('岁') else term[2:])
+        return (age.get('source_term') == term and number == (term[1:] if term.startswith(('岁', '壽')) else term[2:])
                 and type(age.get('value')) is int and age['value'] == source_age_number(number)
                 and age.get('age_context', {}).get('kind') == 'at_death'
                 and evidence[0].get('quote', '').count(clause) == 1)
+    if len(evidence) == 1 and evidence[0].get('paragraph_id') == 'c-quantangwen-230-eastern:l2':
+        return ((age.get('source_term'), number, age.get('value')) in (
+                    ('年六十有二', '六十有二', 62), ('享年七十有六', '七十有六', 76))
+                and age.get('age_context', {}).get('kind') == 'at_death'
+                and '年六十有二，十月丁未，終於姚邨之逆旅' in evidence[0].get('quote', '')
+                and '享年七十有六，開元六年十一月丁未，終於洛陽' in evidence[0].get('quote', ''))
     if len(evidence) == 1 and evidence[0].get('paragraph_id') == 'c-quantangwen-409-households:l2':
         return (age.get('source_term') == '其壽也，五十有三年' and number == '五十有三'
                 and type(age.get('value')) is int and age['value'] == 53

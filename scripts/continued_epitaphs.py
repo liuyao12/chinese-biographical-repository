@@ -4,6 +4,108 @@ from hashlib import sha256
 
 
 # Each transcription has its own offsets. Kinship and date bindings survive CBR rekeys.
+_EASTERN = {
+    'lushilun': (
+        'c43eb391ebd4d36c3f0f1a8365868c202231185812575402497eaead27a218df',
+        None,
+        'https://www.sohu.com/a/457969478_644538',
+        [2, 19, 30, 43, 385, 390, 395, 400, 405, 410, 479],
+        [('father', 2, 43, '君即司勋之长子', 1), ('father', 30, 19, '曾祖讳泰', None), ('father', 43, 30, '祖讳景祥', None), ('father', 385, 2, '嗣子虎虎', None), ('father', 390, 2, '次子益郎', 2), ('father', 395, 2, '次子龄龄', 3), ('father', 400, 2, '长女万岁', 1), ('father', 405, 2, '次女罗三', 2), ('father', 410, 2, '次女正正', 3), ('spouse', 479, 2, '夫人逍遥韦氏', None)],
+        [(2, '陸', '士倫', [{'type': 'zi', 'value': '德彝'}]), (19, '陸', '泰', None), (30, '陸', '景祥', None), (43, '陸', '據', None), (385, '陸', '虎虎', None), (390, '陸', '益郎', None), (395, '陸', '齡齡', None), (400, '陸', '萬歲', None), (405, '陸', '羅三', None), (410, '陸', '正正', None), (479, '韋', None, None)],
+        [(2, '河南洛阳')],
+        [(2, '终于洛阳县福先伽蓝', '贞元四年正月四日', 788)],
+        [(2, '享年六十二', 62)],
+    ),
+    'lushunhua': (
+        '60bf510b77f7f7929883606baf65b352f6a98d6ba01e254dc1120d1e1a3ac738',
+        'd22267bb7f6b2a1ce8ba0ec6bfc785f353c05d31fd9443979aa89ded720e3042',
+        'https://tcmb.culture.tw/zh-tw/detail?id=14000104355&indexCode=MOCCOLLECTIONS',
+        [6, 91, 121],
+        [('ancestor', 6, 91, '祖受洛跋', None), ('father', 6, 121, '父琇', None)],
+        [(6, '陸', '順華', None), (91, '陸', '馛', None), (121, '陸', '琇', None)],
+        [(6, '河南洛陽')],
+        [(6, '薨於鄴城脩正里之第', '武定五年歲次丁卯五月丁酉朔十一日丁未', 547)],
+        [(6, '春秋五十有九', 59)],
+    ),
+    'muliang': (
+        '3c6671404ad08d058657cc726629639a52e46225e45df82e907495934b7baa8d',
+        '746c7a8776623f7a38e254d9bceda21e2c09e5a89ce2afa4bbed60b9c260cab3',
+        'https://www.qiwentop.com/ji-zang/wen-zong-ji/han-wei-nan-bei-chao-mu-zhi-hui-bian/1/',
+        [21, 27, 61, 99, 158],
+        [('father', 21, 158, '父平国', None)],
+        [(21, '穆', '亮', None), (27, '穆', '崇', None), (61, '穆', '觀', None), (99, '穆', '夀', None), (158, '穆', '平國', None)],
+        [],
+        [(21, '寝疾薨于第', '闰四月晦', 502)],
+        [],
+    ),
+    'mushao': (
+        '082543559f2637f8d35ed5f43a9da4a1b514cbfefa49badd8fb6e10d52eeb415',
+        'f08c7eee927d2cc27504d577e0fccb1adf1b9cef716c244ed204164f1dbf5f4f',
+        'https://www.qiwentop.com/ji-zang/wen-zong-ji/han-wei-nan-bei-chao-mu-zhi-hui-bian/2/',
+        [36],
+        [],
+        [(36, '穆', '紹', [{'type': 'zi', 'value': '永业'}])],
+        [(36, '河南洛阳')],
+        [(36, '九月十三日薨于洛阳', '普泰元年九月十三日', 531)],
+        [(36, '春秋五十一', 51)],
+    ),
+    'muyan-shilue': (
+        'd45c1e5ce0d41b46281835b83aa9ef17a74ff657936b4c92fe9ce4a616b92715',
+        'f08c7eee927d2cc27504d577e0fccb1adf1b9cef716c244ed204164f1dbf5f4f',
+        'https://www.qiwentop.com/ji-zang/wen-zong-ji/han-wei-nan-bei-chao-mu-zhi-hui-bian/2/',
+        [13, 84, 100, 108],
+        [('father', 13, 108, '中山太守仁之子', None), ('father', 100, 84, '文宣王寿之曾孙', None), ('father', 108, 100, '秦州刺史国之孙', None)],
+        [(13, '穆', '彥', [{'type': 'zi', 'value': '世略'}]), (84, '穆', '夀', None), (100, '穆', '國', None), (108, '穆', '仁', None)],
+        [(13, '河南洛阳')],
+        [(13, '暴薨于兖州', '永安二年六月廿三日', 529)],
+        [(13, '春秋卅一', 31)],
+    ),
+    'muyurong': (
+        '13c0ece1aa79292f8e462cc7c232c0cc810d0500806d891df47c8c065dd9c7ab',
+        '746c7a8776623f7a38e254d9bceda21e2c09e5a89ce2afa4bbed60b9c260cab3',
+        'https://www.qiwentop.com/ji-zang/wen-zong-ji/han-wei-nan-bei-chao-mu-zhi-hui-bian/1/',
+        [11, 24, 35, 47, 58],
+        [('father', 24, 58, '父如意', None), ('father', 47, 35, '曾祖堤', None), ('father', 58, 47, '祖袁', None), ('spouse', 24, 11, '元珽妻穆夫人', None)],
+        [(11, '元', '珽', None), (24, '穆', '玉容', None), (35, '穆', '堤', None), (47, '穆', '袁', None), (58, '穆', '如意', None)],
+        [(24, '河南洛阳')],
+        [(24, '徂于河阴遵让里', '神龟二年九月十九日', 519)],
+        [(24, '春秋廿七', 27)],
+    ),
+    'muziyan': (
+        '6363cc181d6df861261e62fb2389198ebfd619db78c077e560ddbcf28d02aa33',
+        '3f895cdce4b5d7dadc557e0ca553e14e777e2f9a6250f97568e832d5d999ece2',
+        'https://www.qiwentop.com/ji-zang/wen-zong-ji/han-wei-nan-bei-chao-mu-zhi-hui-bian/3/',
+        [12, 94, 105],
+        [('ancestor', 12, 94, '祖司空录尚书长乐王亮', None), ('father', 12, 105, '考太保大将军顿丘王绍', None)],
+        [(12, '穆', '子岩', None), (94, '穆', '亮', None), (105, '穆', '紹', None)],
+        [(12, '河南洛阳')],
+        [(12, '遘疾卒于邺京', '武定七年十二月十八日', 549)],
+        [(12, '春秋卅有五', 35)],
+    ),
+    'muzuan': (
+        '0a3e246fa7578efe3244651abac174b141ce8498b187cebc1524f0af1c5c969b',
+        '746c7a8776623f7a38e254d9bceda21e2c09e5a89ce2afa4bbed60b9c260cab3',
+        'https://www.qiwentop.com/ji-zang/wen-zong-ji/han-wei-nan-bei-chao-mu-zhi-hui-bian/1/',
+        [22, 58, 72, 93],
+        [('ancestor', 22, 58, '正国之孙', None), ('father', 22, 72, '司徒左长史驸马都尉长成之子', None)],
+        [(22, '穆', '纂', [{'type': 'zi', 'value': '绍业'}]), (58, '穆', '正國', None), (72, '穆', '長城', None), (93, '穆', '夀', None)],
+        [(22, '洛阳')],
+        [(22, '卒于京师宜年里宅', '正光二年二月己亥朔十八日丙辰', 521)],
+        [(22, '春秋卅', 30)],
+    ),
+    'wei-mu': (
+        '999a110f23c5b683378078fabc872d36bd26dab6ebe657febfa647f8231fd989',
+        '746c7a8776623f7a38e254d9bceda21e2c09e5a89ce2afa4bbed60b9c260cab3',
+        'https://www.qiwentop.com/ji-zang/wen-zong-ji/han-wei-nan-bei-chao-mu-zhi-hui-bian/1/',
+        [6],
+        [],
+        [(6, '尉', None, None)],
+        [(6, '河南洛阳')],
+        [(6, '薨于洛阳之安贵里第', '神龟二年十一月十日', 519)],
+        [(6, '春秋六十六', 66)],
+    ),
+}
+
 _NORTHERN = {
     'cuidoulu': (
         '7414a1607d12b16150fafef04737b8ecceb22df3d1294bb1aadf59f0c3c5f231',
@@ -96,11 +198,11 @@ _NORTHERN = {
 }
 
 
-def _northern_reading(c, records, binding):
+def _clan_reading(c, records, binding):
     p, = c['paragraphs']
     assert p['id'] == c['id'] + ':p001' and p['text_layer'] == 'epitaph_as_modernly_transcribed'
     digest = sha256(p['text'].encode()).hexdigest()
-    assert binding == dict(kind='northern_clans', source_id=c['source_id'],
+    assert binding == dict(kind=binding['kind'], source_id=c['source_id'],
                            paragraph_id=p['id'], paragraph_sha256=digest)
     witness = c['source']['transcription_witness']
     assert witness['original_stone_or_rubbing_image_verified'] is False
@@ -131,11 +233,12 @@ def _northern_reading(c, records, binding):
     )
 
 
-def validate_northern(c, records, binding):
+def validate_clan_reading(c, records, binding):
     slug = c['id'][10:-9]
     assert c['id'] == f'c-epitaph-{slug}-excerpts'
     assert c['source_id'] == f's-epitaph-{slug}-excerpts-study'
-    assert _northern_reading(c, records, binding) == _NORTHERN[slug]
+    readings = {'northern_clans': _NORTHERN, 'eastern_clans': _EASTERN}
+    assert _clan_reading(c, records, binding) == readings[binding['kind']][slug]
     for record in records:
         for name in record.get('records', []):
             if slug == 'douluqinwang':

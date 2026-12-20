@@ -494,6 +494,45 @@
         56,
         194
       ]
+    },
+    {
+      "number": 85,
+      "category": "",
+      "title": "皇甫商之死",
+      "paragraph_id": "c-zizhitongjian-085-eastern:l13",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-zizhitongjian-085-eastern:l13"
+      ],
+      "mention_ids": [
+        "c-zizhitongjian-085-eastern:l13:m0016"
+      ],
+      "mention_paragraph_ids": {
+        "c-zizhitongjian-085-eastern:l13:m0016": "c-zizhitongjian-085-eastern:l13"
+      },
+      "mention_id": "c-zizhitongjian-085-eastern:l13:m0016",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-zizhitongjian-085-eastern:l13:m0016",
+          "mention_ids": [
+            "c-zizhitongjian-085-eastern:l13:m0016"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-085",
+      "chapter_id": "c-zizhitongjian-085-eastern",
+      "source_id": "s-zizhitongjian-085-eastern-ws14174940",
+      "work_title": "資治通鑑",
+      "chapter_ref": "data/corpus/zizhitongjian/085-eastern.json",
+      "quote_span": [
+        0,
+        70
+      ]
     }
   ],
   "table_occurrences": [],
@@ -553,6 +592,13 @@
       "book_id": "b-songshu-044",
       "source_id": "s-songshu-044-wyd1739-xiehui",
       "chapter_ref": "data/corpus/songshu/044-wyd1739.json"
+    },
+    {
+      "chapter_id": "c-zizhitongjian-085-eastern",
+      "work_id": "w-zizhitongjian",
+      "book_id": "b-zizhitongjian-085",
+      "source_id": "s-zizhitongjian-085-eastern-ws14174940",
+      "chapter_ref": "data/corpus/zizhitongjian/085-eastern.json"
     }
   ],
   "relations": [
@@ -587,14 +633,69 @@
     "8er_b8z_4sn": "皇甫商〔穎書所斥者〕",
     "9w6_xk6_u69": "皇甫希之",
     "axn_a9q_vzh": "皇甫重〔秦州刺史〕",
-    "bf3_a71_80b": "皇甫謐",
+    "njf_i74_q5t_A": "皇甫嵩〔討黃巾將軍〕",
+    "njf_i74_q5t_AAAA": "皇甫謐",
+    "njf_i74_q5t_AAAAA": "皇甫方回",
     "pj5_nx0_lyq": "皇甫",
     "qql_eij_rdk": "皇父（宋司徒）",
-    "v3m_z3z_7qc": "皇甫敷",
-    "xe3_d7n_iej": "皇甫方回",
-    "ztq_qeu_ep8": "皇甫嵩〔討黃巾將軍〕"
+    "v3m_z3z_7qc": "皇甫敷"
   },
-  "dates": [],
+  "dates": [
+    {
+      "era": "CE",
+      "era_year": 303,
+      "year": 303,
+      "year_numbering": "astronomical",
+      "precision": "year",
+      "calendar": "chinese_civil",
+      "source_expression": "太安二年",
+      "status": "editorial_provisional",
+      "original_quote": "孝惠皇帝中之下太安二年\n\n乂又使皇甫商間行，繼帝手詔，命游楷等罷兵，敕皇甫重進軍討顒。商間行至新平，遇其從甥，從甥素憎商，以告顒捕商，殺之。",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-085",
+          "source_id": "s-zizhitongjian-085-eastern-ws14174940",
+          "chapter_id": "c-zizhitongjian-085-eastern",
+          "paragraph_id": "c-zizhitongjian-085-eastern:l13",
+          "person_mention_id": "c-zizhitongjian-085-eastern:l13:m0016",
+          "quote_passage_ref": "data/corpus/zizhitongjian/085-eastern.json"
+        }
+      ],
+      "references": [
+        {
+          "title": "教育部中國歷代年號表（太安）",
+          "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+          "quote": "太安",
+          "scope": "modern_era_year_equivalence_only",
+          "image_verified": false,
+          "columns": {
+            "dynasty": "西晉",
+            "era_name": "太安",
+            "first_year": "302",
+            "last_year": "303"
+          }
+        }
+      ],
+      "regnal_year_mapping": {
+        "kind": "ce_regnal_era_span",
+        "reference_index": 0,
+        "start_ce_year": 302,
+        "end_ce_year": 303,
+        "regnal_year": 2,
+        "source_number": "二",
+        "era_name": "太安",
+        "source_era_name": "太安"
+      },
+      "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "record_id": "le-zizhitongjian-085-eastern-l13-m0016",
+      "person_id": "8er_b8z_4sn",
+      "date_role": "life_event",
+      "event_type": "death"
+    }
+  ],
   "name_components": [],
   "source_reading_cases": [
     {
@@ -673,6 +774,85 @@
       "reviewer": "Codex（AI代理）",
       "model": null,
       "human_reviewed": false
+    },
+    {
+      "id": "le-zizhitongjian-085-eastern-l13-m0016",
+      "person_id": "8er_b8z_4sn",
+      "event_type": "death",
+      "source_term": "以告顒捕商，殺之",
+      "source_anchor": {
+        "paragraph_id": "c-zizhitongjian-085-eastern:l13",
+        "start": 61,
+        "end": 69,
+        "surface": "以告顒捕商，殺之"
+      },
+      "status": "source_attested",
+      "date_expression": "太安二年",
+      "evidence": [
+        {
+          "work_id": "w-zizhitongjian",
+          "book_id": "b-zizhitongjian-085",
+          "source_id": "s-zizhitongjian-085-eastern-ws14174940",
+          "chapter_id": "c-zizhitongjian-085-eastern",
+          "paragraph_id": "c-zizhitongjian-085-eastern:l13",
+          "person_mention_id": "c-zizhitongjian-085-eastern:l13:m0016",
+          "quote_passage_ref": "data/corpus/zizhitongjian/085-eastern.json"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 303,
+        "year": 303,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "太安二年",
+        "status": "editorial_provisional",
+        "original_quote": "孝惠皇帝中之下太安二年\n\n乂又使皇甫商間行，繼帝手詔，命游楷等罷兵，敕皇甫重進軍討顒。商間行至新平，遇其從甥，從甥素憎商，以告顒捕商，殺之。",
+        "evidence": [
+          {
+            "work_id": "w-zizhitongjian",
+            "book_id": "b-zizhitongjian-085",
+            "source_id": "s-zizhitongjian-085-eastern-ws14174940",
+            "chapter_id": "c-zizhitongjian-085-eastern",
+            "paragraph_id": "c-zizhitongjian-085-eastern:l13",
+            "person_mention_id": "c-zizhitongjian-085-eastern:l13:m0016",
+            "quote_passage_ref": "data/corpus/zizhitongjian/085-eastern.json"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（太安）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+            "quote": "太安",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "西晉",
+              "era_name": "太安",
+              "first_year": "302",
+              "last_year": "303"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "ce_regnal_era_span",
+          "reference_index": 0,
+          "start_ce_year": 302,
+          "end_ce_year": 303,
+          "regnal_year": 2,
+          "source_number": "二",
+          "era_name": "太安",
+          "source_era_name": "太安"
+        },
+        "rationale": "依教育部年號表換算中國曆年標籤，月日保留原曆。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
     }
   ],
   "life_event_date_decisions": [],

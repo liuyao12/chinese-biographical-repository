@@ -18,6 +18,22 @@ def read(path):
 
 
 class TangGenealogyTest(unittest.TestCase):
+    def test_lu_zizhang_former_name(self):
+        root = ROOT / 'corpus/weishu-weishou'
+        chapter = read(root / '040-eastern.json')
+        names = read(root / '040-eastern-names.json')['records']
+        name, = (n for n in names if n['ming'] == '子彰')
+        p, = (p for p in chapter['paragraphs'] if p['id'] == name['paragraph_id'])
+        self.assertIn({'type': 'former_ming', 'value': '士沈'}, name['aliases'])
+        validate_former_given_name(name, p)
+        for surface in ('子彰', '士沈'):
+            changed = deepcopy(p)
+            start = p['text'].index('子彰，字明遠，本名士沈。')
+            mention, = (m for m in changed['mentions'] if m['start'] == p['text'].index(surface, start))
+            mention['person_id'] = 'different-person'
+            with self.assertRaises(ValueError):
+                validate_former_given_name(name, changed)
+
     def test_named_care_preserves_roles(self):
         from scripts.non_parental_family import non_parental_relation_valid
         for stem in ('houhanshu/004-han-family', 'epitaph-doulu-guifei/excerpts', 'jiutangshu/095-northern'):
@@ -32,13 +48,14 @@ class TangGenealogyTest(unittest.TestCase):
             ps[care['evidence'][0]['paragraph_id']][1]['text'] += '。'
             self.assertFalse(non_parental_relation_valid(care, ps))
 
-    def test_dou_and_heba_adoptions(self):
+    def test_recorded_adoptions(self):
         from scripts.continued_adoption import valid
-        for volume in ('014', '030'):
-            stem = ROOT / 'corpus/zhoushu'
-            chapter = read(stem / f'{volume}-northern.json')
+        for book, volume in [('zhoushu', '014-northern'), ('zhoushu', '030-northern'),
+                             ('weishu-weishou', '040-eastern'), ('beishi', '080-eastern')]:
+            stem = ROOT / 'corpus' / book
+            chapter = read(stem / f'{volume}.json')
             ps = {p['id']: (chapter['id'], p) for p in chapter['paragraphs']}
-            rows = read(stem / f'{volume}-northern-assertions.json')['assertions']
+            rows = read(stem / f'{volume}-assertions.json')['assertions']
             heir, = [a for a in rows if a['predicate'] == 'adoptive_father']
             child = heir['subject_person_id']
             birth, = [a for a in rows if a['predicate'] == 'father' and a['subject_person_id'] == child]
@@ -48,29 +65,34 @@ class TangGenealogyTest(unittest.TestCase):
             heir['object_person_id'] = birth['object_person_id']
             self.assertFalse(valid(heir, ps, 'adoptive_father'))
 
-    def test_northern_inscriptions(self):
-        from scripts.continued_epitaphs import validate_northern
+    def test_clan_inscriptions(self):
+        from scripts.continued_epitaphs import validate_clan_reading
         for name in ('doulukuan', 'douluqinwang', 'doulu-guifei', 'doulu-guifei-lineage',
-                     'douhansheng', 'hebaliang', 'cuidoulu', 'lishangdan'):
+                     'douhansheng', 'hebaliang', 'cuidoulu', 'lishangdan', 'muliang', 'muziyan',
+                     'muyurong', 'muyan-shilue', 'muzuan', 'lushunhua', 'lushilun', 'mushao', 'wei-mu'):
             root = ROOT / 'corpus' / ('epitaph-' + name)
             c = read(root / 'excerpts.json')
             sets = [read(p) for p in root.glob('excerpts-*.json') if p.stem != 'excerpts-titles']
             binding = c['annotation']['epitaph_fact_binding']
-            validate_northern(c, sets, binding)
+            validate_clan_reading(c, sets, binding)
             if name == 'douluqinwang':
                 other = deepcopy(sets)
                 names, = [s['records'] for s in other if s['record_type'] == 'person_name_component_set']
                 names[0]['display_reading']['fields']['ming'] = '欽肅'
                 with self.assertRaises(AssertionError):
-                    validate_northern(c, other, binding)
+                    validate_clan_reading(c, other, binding)
             mutated = deepcopy(sets)
-            kin, = [s for s in mutated if s['record_type'] == 'person_assertion_set']
-            kin['assertions'][0]['qualifiers']['source_term'] = '子'
+            if name in ('mushao', 'wei-mu'):
+                events, = [s['events'] for s in mutated if s.get('events')]
+                events[0]['normalized_date']['year'] += 1
+            else:
+                kin, = [s for s in mutated if s['record_type'] == 'person_assertion_set']
+                kin['assertions'][0]['qualifiers']['source_term'] = '子'
             with self.assertRaises(AssertionError):
-                validate_northern(c, mutated, binding)
+                validate_clan_reading(c, mutated, binding)
             c['paragraphs'][0]['text'] += '。'
             with self.assertRaises(AssertionError):
-                validate_northern(c, sets, binding)
+                validate_clan_reading(c, sets, binding)
 
     def test_pei_fan_both_fathers(self):
         from scripts.continued_adoption import valid

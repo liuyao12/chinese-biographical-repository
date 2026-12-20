@@ -8,6 +8,12 @@ from hashlib import sha256
 # The offsets apply to the complete hashed excerpt, irrespective of CBR rekeys.
 _YU = '39247cac95bcb514357e597ecebd0361bdfbe1c9c89c49d38e1bed836106d5f2'
 _BRANCH_CASES = {'adoptive_father': {
+    'c-beishi-080-eastern:l132': (
+        14168425, '0f1c68877c29e3a4319e30e344a2650516f9b8688288717e8bc4f4af353826c8',
+        (197, '子熙'), (61, '度'), 189, '度無子，養兄集子子熙為子'),
+    'c-weishu-weishou-040-eastern:l56': (
+        14167482, 'a9501d3f4883a144d0084927429ed7a636ada945f03fce043c07c466a2b440b6',
+        (1151, '子彰'), (772, '昕之'), 1141, '以昕之從兄希道第四子子彰為後'),
     'c-zhoushu-030-northern:l44': (
         14167809, '6c960155b93c583a8ff973fa3ddd7d8a2323a63e89d6e188872d3173e3d84a57',
         (288, '德藏'), (263, '紹宣'), 275, '紹宣無子，仍以紹宣兄孝宣子德藏為嗣'),
@@ -108,7 +114,7 @@ def valid(a, paragraphs, predicate):
         book = e['book_id'][2:]
         group = chapter.rsplit('-', 1)[-1]
         revision, digest, child, senior, pos, term = (_BRANCH_CASES[predicate][p['id']]
-            if group in ('branches', 'households', 'northern') else _CASES[predicate][book])
+            if group in ('branches', 'households', 'northern', 'eastern') else _CASES[predicate][book])
         if predicate == 'adoptive_father':
             qualifiers = dict(source_term=term, adoption_basis='continued_named_heir',
                               modern_legal_status='not_inferred')

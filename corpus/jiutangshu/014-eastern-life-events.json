@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-jiutangshu-014-eastern",
+  "events": [
+    {
+      "id": "le-jiutangshu-014-eastern-l40-m0008",
+      "person_id": "ngx_fnx_tbr_AAAAAA",
+      "event_type": "death",
+      "source_term": "穆贊卒",
+      "source_anchor": {
+        "paragraph_id": "c-jiutangshu-014-eastern:l40",
+        "start": 8,
+        "end": 11,
+        "surface": "穆贊卒"
+      },
+      "status": "source_attested",
+      "date_expression": "癸巳",
+      "evidence": [
+        {
+          "work_id": "w-jiutangshu",
+          "book_id": "b-jiutangshu-014",
+          "source_id": "s-jiutangshu-014-eastern-ws14168593",
+          "chapter_id": "c-jiutangshu-014-eastern",
+          "paragraph_id": "c-jiutangshu-014-eastern:l40",
+          "quote": "癸巳，宣歙觀察使穆贊卒。",
+          "person_mention_id": "c-jiutangshu-014-eastern:l40:m0008"
+        }
+      ],
+      "interpretation_note": "月據卷一五五十一月卒。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 805,
+        "year": 805,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "癸巳",
+        "status": "editorial_provisional",
+        "original_quote": "癸巳，宣歙觀察使穆贊卒。",
+        "evidence": [
+          {
+            "work_id": "w-jiutangshu",
+            "book_id": "b-jiutangshu-014",
+            "source_id": "s-jiutangshu-014-eastern-ws14168593",
+            "chapter_id": "c-jiutangshu-014-eastern",
+            "paragraph_id": "c-jiutangshu-014-eastern:l40",
+            "quote": "癸巳，宣歙觀察使穆贊卒。",
+            "person_mention_id": "c-jiutangshu-014-eastern:l40:m0008"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（永貞）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4",
+            "quote": "永貞",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "唐",
+              "era_name": "永貞",
+              "first_year": "805",
+              "last_year": "805"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 805,
+          "end_ce_year": 805,
+          "regnal_year": 1,
+          "source_number": "元",
+          "era_name": "永貞",
+          "source_era_name": "永貞"
+        },
+        "rationale": "本卷所繫永貞元年，據原文年次或本紀月日。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

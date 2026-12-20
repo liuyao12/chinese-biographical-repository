@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "id": "o15_yzm_ndr_AAAI",
+  "canonical_person_id": "o15_yzm_ndr_AAAI",
+  "label": "陸騏驎",
+  "identity_note": "據所引原文之姓名及家屬辨識。",
+  "review": "ai_provisional",
+  "names": [
+    "騏驎"
+  ],
+  "titles": [
+    {
+      "id": "th-weishu-weishou-040-eastern-l3-m1981-1673",
+      "person_id": "o15_yzm_ndr_AAAI",
+      "title": "夏州刺史",
+      "kind": "office",
+      "mode": "attestation",
+      "effective_period": {
+        "start": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        },
+        "end": {
+          "status": "unknown",
+          "date_expression": null,
+          "evidence": []
+        }
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-040",
+          "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+          "chapter_id": "c-weishu-weishou-040-eastern",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+        }
+      ],
+      "attestations": [
+        {
+          "id": "th-weishu-weishou-040-eastern-l3-m1981-1673:a01",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "start": 1673,
+          "end": 1677,
+          "surface": "夏州刺史",
+          "person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "usage": "narrative",
+          "date_expression": null
+        }
+      ],
+      "status": "source_attested",
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "period": "未定 → 未定"
+    }
+  ],
+  "addresses": [],
+  "occurrences": [
+    {
+      "number": 40,
+      "category": "",
+      "title": "陸俟與諸子、族弟宜",
+      "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+      "count": 1,
+      "raw_count": 1,
+      "duplicate_count": 0,
+      "counting_policy": "independent_fixed_witness_occurrences",
+      "paragraph_ids": [
+        "c-weishu-weishou-040-eastern:l3"
+      ],
+      "mention_ids": [
+        "c-weishu-weishou-040-eastern:l3:m1981"
+      ],
+      "mention_paragraph_ids": {
+        "c-weishu-weishou-040-eastern:l3:m1981": "c-weishu-weishou-040-eastern:l3"
+      },
+      "mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+      "occurrence_groups": [
+        {
+          "canonical_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "mention_ids": [
+            "c-weishu-weishou-040-eastern:l3:m1981"
+          ],
+          "kind": "paragraph"
+        }
+      ],
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-040",
+      "chapter_id": "c-weishu-weishou-040-eastern",
+      "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+      "work_title": "魏書（魏收）",
+      "chapter_ref": "data/corpus/weishu-weishou/040-eastern.json",
+      "quote_span": [
+        1946,
+        2083
+      ]
+    }
+  ],
+  "table_occurrences": [],
+  "sources": [
+    {
+      "chapter_id": "c-weishu-weishou-040-eastern",
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-040",
+      "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+      "chapter_ref": "data/corpus/weishu-weishou/040-eastern.json"
+    }
+  ],
+  "relations": [
+    {
+      "id": "a-weishu-weishou-040-eastern-l3-m1981",
+      "predicate": "father",
+      "subject_person_id": "o15_yzm_ndr_AAAI",
+      "object_person_id": "o15_yzm_ndr_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "龍成季弟騏驎",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-040",
+          "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+          "chapter_id": "c-weishu-weishou-040-eastern",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "subject_person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "object_person_mention_id": "c-weishu-weishou-040-eastern:l3:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+            "start": 1977,
+            "end": 1983,
+            "surface": "龍成季弟騏驎"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+        }
+      ],
+      "interpretation_note": "兄弟相承，父據本傳上下文。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-weishu-weishou-040-eastern-l3-m2023",
+      "predicate": "father",
+      "subject_person_id": "o15_yzm_ndr_AAAIA",
+      "object_person_id": "o15_yzm_ndr_AAAI",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子高貴",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-040",
+          "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+          "chapter_id": "c-weishu-weishou-040-eastern",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "subject_person_mention_id": "c-weishu-weishou-040-eastern:l3:m2023",
+          "object_person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+            "start": 2022,
+            "end": 2025,
+            "surface": "子高貴"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-weishu-weishou-040-eastern-l3-m2063",
+      "predicate": "father",
+      "subject_person_id": "o15_yzm_ndr_AAAIB",
+      "object_person_id": "o15_yzm_ndr_AAAI",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高貴弟順宗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-040",
+          "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+          "chapter_id": "c-weishu-weishou-040-eastern",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "subject_person_mention_id": "c-weishu-weishou-040-eastern:l3:m2063",
+          "object_person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+            "start": 2060,
+            "end": 2065,
+            "surface": "高貴弟順宗"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+        }
+      ],
+      "interpretation_note": "兄弟相承，父據本傳上下文。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "related_people": {
+    "o15_yzm_ndr_AAA": "陸俟",
+    "o15_yzm_ndr_AAAI": "陸騏驎",
+    "o15_yzm_ndr_AAAIA": "陸高貴",
+    "o15_yzm_ndr_AAAIB": "陸順宗"
+  },
+  "dates": [],
+  "name_components": [
+    {
+      "id": "nc-weishu-weishou-040-eastern-l3-m1981",
+      "person_id": "o15_yzm_ndr_AAAI",
+      "surname": "陸",
+      "ming": "騏驎",
+      "title": null,
+      "chapter_id": "c-weishu-weishou-040-eastern",
+      "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+      "person_mention_ids": [
+        "c-weishu-weishou-040-eastern:l3:m1981"
+      ],
+      "status": "source_attested",
+      "human_reviewed": false,
+      "note": "據本傳及親屬稱謂分錄姓名。",
+      "work_id": "w-weishu-weishou",
+      "book_id": "b-weishu-weishou-040",
+      "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+      "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+    }
+  ],
+  "person_ids": [
+    "o15_yzm_ndr_AAAI"
+  ],
+  "preferred_relations": [
+    {
+      "id": "a-weishu-weishou-040-eastern-l3-m1981",
+      "predicate": "father",
+      "subject_person_id": "o15_yzm_ndr_AAAI",
+      "object_person_id": "o15_yzm_ndr_AAA",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "龍成季弟騏驎",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-040",
+          "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+          "chapter_id": "c-weishu-weishou-040-eastern",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "subject_person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "object_person_mention_id": "c-weishu-weishou-040-eastern:l3:m0001",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+            "start": 1977,
+            "end": 1983,
+            "surface": "龍成季弟騏驎"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+        }
+      ],
+      "interpretation_note": "兄弟相承，父據本傳上下文。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-weishu-weishou-040-eastern-l3-m2023",
+      "predicate": "father",
+      "subject_person_id": "o15_yzm_ndr_AAAIA",
+      "object_person_id": "o15_yzm_ndr_AAAI",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "子高貴",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-040",
+          "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+          "chapter_id": "c-weishu-weishou-040-eastern",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "subject_person_mention_id": "c-weishu-weishou-040-eastern:l3:m2023",
+          "object_person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+            "start": 2022,
+            "end": 2025,
+            "surface": "子高貴"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+        }
+      ],
+      "interpretation_note": null,
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    },
+    {
+      "id": "a-weishu-weishou-040-eastern-l3-m2063",
+      "predicate": "father",
+      "subject_person_id": "o15_yzm_ndr_AAAIB",
+      "object_person_id": "o15_yzm_ndr_AAAI",
+      "status": "source_attested",
+      "qualifiers": {
+        "source_term": "高貴弟順宗",
+        "lineage": "paternal"
+      },
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-040",
+          "source_id": "s-weishu-weishou-040-eastern-ws14167482",
+          "chapter_id": "c-weishu-weishou-040-eastern",
+          "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+          "subject_person_mention_id": "c-weishu-weishou-040-eastern:l3:m2063",
+          "object_person_mention_id": "c-weishu-weishou-040-eastern:l3:m1981",
+          "relationship_anchor": {
+            "paragraph_id": "c-weishu-weishou-040-eastern:l3",
+            "start": 2060,
+            "end": 2065,
+            "surface": "高貴弟順宗"
+          },
+          "quote_passage_ref": "data/corpus/weishu-weishou/040-eastern.json"
+        }
+      ],
+      "interpretation_note": "兄弟相承，父據本傳上下文。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null
+    }
+  ],
+  "age_assertions": [],
+  "life_events": [],
+  "life_event_date_decisions": [],
+  "selected_life_event_dates": []
+}

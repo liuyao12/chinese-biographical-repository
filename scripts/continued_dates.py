@@ -9,6 +9,90 @@ from hashlib import sha256
 # Each reading pins a revision, passage digest, death verb and position,
 # date, lunar year, era span and conversion reference. Offsets are codepoints.
 _READINGS = {
+    'c-zizhitongjian-150-eastern:l15@66': (
+        's-zizhitongjian-150-eastern-ws14175079', '7d180b0fd2b5999348df931c7366a3a59bfc985cf27dffbd84067f2a22496555',
+        '殺太僕卿陸延', 62, '丁酉', 524, '正光', '五', 520, 525, '丁酉',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-weishu-weishou-002-eastern:l380@26': (
+        's-weishu-weishou-002-eastern-ws14167436', '0a0288df198306a6bf65966f47ab385e940ecbdd2adb1f4afab6f43287f4b4c5',
+        '穆崇薨', 26, '秋七月', 406, '天賜', '三', 404, 408, '秋七月',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2'),
+    'c-weishu-weishou-003-eastern:l248@29': (
+        's-weishu-weishou-003-eastern-ws14167460', '0aee677dff3bb6d2a78600d129238d1451609d96e7ea89b6785f7138821b06a9',
+        '穆觀薨', 29, '六月己亥', 423, '泰常', '八', 416, 423, '六月己亥',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2'),
+    'c-weishu-weishou-004c-eastern:l155@30': (
+        's-weishu-weishou-004c-eastern-ws14167505', 'fcf555ffb42df5b97f3a30abd706aa8a21329e521386644415640adf180339f7',
+        '穆壽薨', 30, '冬十月', 447, '太平真君', '八', 440, 451, '冬十月',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-weishu-weishou-005-eastern:l96@56': (
+        's-weishu-weishou-005-eastern-ws14167507', '5e6e318f60adad4ec9d86612d135c3b9c76126f38eb5ec24dbb18f2713b8c12a',
+        '陸俟薨', 56, '乙丑', 458, '太安', '四', 455, 459, '乙丑',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-zizhitongjian-141-eastern:l15@65': (
+        's-zizhitongjian-141-eastern-ws14175058', '921356956f5eacfb424e1f3b37a24834914c5628f76cd8cad6be09a0f26e5ea0',
+        '穆泰及其親黨皆伏誅', 65, '二月', 497, '太和', '二十一', 477, 499, '二月',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-zizhitongjian-141-eastern:l15@76': (
+        's-zizhitongjian-141-eastern-ws14175058', '921356956f5eacfb424e1f3b37a24834914c5628f76cd8cad6be09a0f26e5ea0',
+        '賜陸睿死於獄', 75, '二月', 497, '太和', '二十一', 477, 499, '二月',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-zizhitongjian-144-eastern:l14@13': (
+        's-zizhitongjian-144-eastern-ws14175065', '12ffda6f9bce87bf3f88a2c866d97a5c9af1ca2f3cd1e3976e36c82295fd0404',
+        '死獄中', 51, '中興元年', 501, '景明', '二', 500, 503, '中興元年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-jiutangshu-013-eastern:l85@56': (
+        's-jiutangshu-013-eastern-ws14168570', 'ba0e79dd3983e72f75edab04f5c1091b18c247d24056fce91567fbcb3f85d1d5',
+        '穆寧卒', 56, '庚寅', 794, '貞元', '十', 785, 805, '庚寅',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4'),
+    'c-jiutangshu-014-eastern:l40@8': (
+        's-jiutangshu-014-eastern-ws14168593', '743e5d0f579811f7c98221a847f6e50fece00665f157a783bef6f0f3622ca0cc',
+        '穆贊卒', 8, '癸巳', 805, '永貞', '元', 805, 805, '癸巳',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4'),
+    'c-jiutangshu-016-eastern:l14@100': (
+        's-jiutangshu-016-eastern-ws14168639', '87abb5900181f13dbea50c2e0e0f89385108166fdd9c387e6f2a222e53985b11',
+        '嶺南奏崖州司戶參軍皇甫鎛卒', 91, '十五年', 820, '元和', '十五', 806, 820, '十五年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4'),
+    'c-weishu-weishou-027-eastern:l47@256': (
+        's-weishu-weishou-027-eastern-ws14167454', '4a9f259c5be8958fe4835b9ee7c5924ec6f644363984b1d922ef9ceca7090927',
+        '真君八年薨', 542, '真君八年', 447, '太平真君', '八', 440, 451, '真君八年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-weishu-weishou-027-eastern:l47@2462': (
+        's-weishu-weishou-027-eastern-ws14167454', '4a9f259c5be8958fe4835b9ee7c5924ec6f644363984b1d922ef9ceca7090927',
+        '多侯亦見殺', 2562, '高宗崩', 465, '和平', '六', 460, 465, '高宗崩',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-weishu-weishou-040-eastern:l56@555': (
+        's-weishu-weishou-040-eastern-ws14167482', 'a9501d3f4883a144d0084927429ed7a636ada945f03fce043c07c466a2b440b6',
+        '薨於州', 749, '八年', 484, '太和', '八', 477, 499, '八年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-weishu-weishou-040-eastern:l56@2431': (
+        's-weishu-weishou-040-eastern-ws14167482', 'a9501d3f4883a144d0084927429ed7a636ada945f03fce043c07c466a2b440b6',
+        '並於河陰遇害', 2473, '建義初', 528, '建義', '元', 528, 528, '建義初',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-weishu-weishou-040-eastern:l56@2451': (
+        's-weishu-weishou-040-eastern-ws14167482', 'a9501d3f4883a144d0084927429ed7a636ada945f03fce043c07c466a2b440b6',
+        '並於河陰遇害', 2473, '建義初', 528, '建義', '元', 528, 528, '建義初',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-weishu-weishou-040-eastern:l56@2563': (
+        's-weishu-weishou-040-eastern-ws14167482', 'a9501d3f4883a144d0084927429ed7a636ada945f03fce043c07c466a2b440b6',
+        '遇害於河陰', 2597, '遇害於河陰', 528, '建義', '元', 528, 528, '遇害於河陰',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-zhoushu-039-eastern:l35@2': (
+        's-zhoushu-039-eastern-ws14167828', 'f139f05680fa872f336f4257679b8af17467e2eb336d7ba6722e6efc7d050e46',
+        '卒於位', 263, '六年', 577, '建德', '六', 572, 578, '六年',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-muyurong-excerpts:p001@24': (
+        's-epitaph-muyurong-excerpts-study', '13c0ece1aa79292f8e462cc7c232c0cc810d0500806d891df47c8c065dd9c7ab',
+        '徂于河阴遵让里', 234, '神龟二年九月十九日', 519, '神龜', '二', 518, 520, '神龟二年九月十九日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-wei-mu-excerpts:p001@6': (
+        's-epitaph-wei-mu-excerpts-study', '999a110f23c5b683378078fabc872d36bd26dab6ebe657febfa647f8231fd989',
+        '薨于洛阳之安贵里第', 221, '神龟二年十一月十日', 519, '神龜', '二', 518, 520, '神龟二年十一月十日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=3'),
+    'c-epitaph-lushilun-excerpts:p001@2': (
+        's-epitaph-lushilun-excerpts-study', 'c43eb391ebd4d36c3f0f1a8365868c202231185812575402497eaead27a218df',
+        '终于洛阳县福先伽蓝', 344, '贞元四年正月四日', 788, '貞元', '四', 785, 805, '贞元四年正月四日',
+        'https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=4'),
     'c-houhanshu-069-northern:l24@2': (
         's-houhanshu-069-northern-ws14158234', '76ac9e6cc791c39d735db5e8c7130a1857272c91b8340ea24ec1183e13ca589c',
         '皆自殺', 11, '武、紹走', 168, '建寧', '元', 168, 172, '武、紹走',

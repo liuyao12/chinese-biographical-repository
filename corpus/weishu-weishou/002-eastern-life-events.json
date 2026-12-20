@@ -1,0 +1,86 @@
+{
+  "format_version": "0.2",
+  "record_type": "person_life_event_assertion_set",
+  "chapter_id": "c-weishu-weishou-002-eastern",
+  "events": [
+    {
+      "id": "le-weishu-weishou-002-eastern-l380-m0026",
+      "person_id": "5uk_flk_has",
+      "event_type": "death",
+      "source_term": "穆崇薨",
+      "source_anchor": {
+        "paragraph_id": "c-weishu-weishou-002-eastern:l380",
+        "start": 26,
+        "end": 29,
+        "surface": "穆崇薨"
+      },
+      "status": "source_attested",
+      "date_expression": "秋七月",
+      "evidence": [
+        {
+          "work_id": "w-weishu-weishou",
+          "book_id": "b-weishu-weishou-002",
+          "source_id": "s-weishu-weishou-002-eastern-ws14167436",
+          "chapter_id": "c-weishu-weishou-002-eastern",
+          "paragraph_id": "c-weishu-weishou-002-eastern:l380",
+          "quote": "三年春正月甲申，車駕北巡，幸犲山宮。\n\n秋七月，太尉穆崇薨。",
+          "person_mention_id": "c-weishu-weishou-002-eastern:l380:m0026"
+        }
+      ],
+      "interpretation_note": "據本段死亡用語，保留原曆。",
+      "reviewer": "Codex（AI代理）",
+      "human_reviewed": false,
+      "model": null,
+      "normalized_date": {
+        "era": "CE",
+        "era_year": 406,
+        "year": 406,
+        "year_numbering": "astronomical",
+        "precision": "year",
+        "calendar": "chinese_civil",
+        "source_expression": "秋七月",
+        "status": "editorial_provisional",
+        "original_quote": "三年春正月甲申，車駕北巡，幸犲山宮。\n\n秋七月，太尉穆崇薨。",
+        "evidence": [
+          {
+            "work_id": "w-weishu-weishou",
+            "book_id": "b-weishu-weishou-002",
+            "source_id": "s-weishu-weishou-002-eastern-ws14167436",
+            "chapter_id": "c-weishu-weishou-002-eastern",
+            "paragraph_id": "c-weishu-weishou-002-eastern:l380",
+            "quote": "三年春正月甲申，車駕北巡，幸犲山宮。\n\n秋七月，太尉穆崇薨。",
+            "person_mention_id": "c-weishu-weishou-002-eastern:l380:m0026"
+          }
+        ],
+        "references": [
+          {
+            "title": "教育部中國歷代年號表（天賜）",
+            "url": "https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&page=2",
+            "quote": "天賜",
+            "scope": "modern_era_year_equivalence_only",
+            "image_verified": false,
+            "columns": {
+              "dynasty": "北魏",
+              "era_name": "天賜",
+              "first_year": "404",
+              "last_year": "408"
+            }
+          }
+        ],
+        "regnal_year_mapping": {
+          "kind": "continued_regnal_context",
+          "reference_index": 0,
+          "start_ce_year": 404,
+          "end_ce_year": 408,
+          "regnal_year": 3,
+          "source_number": "三",
+          "era_name": "天賜",
+          "source_era_name": "天賜"
+        },
+        "rationale": "本卷所繫天賜三年，據原文年次或本紀月日。按中國曆年記。",
+        "reviewer": "Codex（AI代理）",
+        "human_reviewed": false
+      }
+    }
+  ]
+}

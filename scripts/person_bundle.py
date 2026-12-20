@@ -295,6 +295,14 @@ def validate_former_given_name(name, paragraph=None):
                 and (0, len(full), full) in named
                 and (len(prefix), len(prefix) + len(former), former) in named):
             return
+        # A courtesy name may intervene, as in 子彰，字明遠，本名士沈。
+        if name.get('zi'):
+            prefix = current + '，字' + name['zi'] + '，本名'
+            for start, end, surface in named:
+                pos = start + len(prefix)
+                if (surface == current and quote == text and text.startswith(prefix + former + '。', start)
+                        and (pos, pos + len(former), former) in named):
+                    return
         # An appended biography may omit the surname, as in 澄本名滌，玄宗改焉。
         prefix = current + '本名'
         if (quote == text and text.startswith(prefix + former + '，玄宗改焉。')

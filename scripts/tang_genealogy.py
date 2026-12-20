@@ -7,6 +7,95 @@ from hashlib import sha256
 
 # Child -> father, revision, cell digests in that order, literal headings.
 _PAIRS = {
+    # 皇甫氏。
+    'xintangshu-075c-families-t220-r0222-c01': (
+        'xintangshu-075c-families-t220-r0222-c00', '14169183',
+        '2167387f36d7c90ecc9bb2b2e780fa42e41d1025d443b273f732d1f5a60c0d60',
+        'f9b656fda383c90218b8a19ccf223510b0473a09cd15f6a437aa15fa87fa1c02', '文亮', '珍義'),
+    'xintangshu-075c-families-t220-r0222-c02': (
+        'xintangshu-075c-families-t220-r0222-c01', '14169183',
+        '1af797a089c7e3caa4d37fad48c804a7fdca7848c9bbd604c74ae17759ee8000',
+        '2167387f36d7c90ecc9bb2b2e780fa42e41d1025d443b273f732d1f5a60c0d60', '鏡幾', '文亮'),
+    'xintangshu-075c-families-t220-r0222-c03': (
+        'xintangshu-075c-families-t220-r0222-c02', '14169183',
+        '6378ac862c70daf95c3e3a8881b7e69693e472ae3f106d9f97bbd308a48b8b34',
+        '1af797a089c7e3caa4d37fad48c804a7fdca7848c9bbd604c74ae17759ee8000', '恂', '鏡幾'),
+    'xintangshu-075c-families-t220-r0222-c04': (
+        'xintangshu-075c-families-t220-r0222-c03', '14169183',
+        'a33d3a52ae09230b4775b20dc2d8f47ee1af272746a8d868a50023bf38c630e0',
+        '6378ac862c70daf95c3e3a8881b7e69693e472ae3f106d9f97bbd308a48b8b34', '岳', '恂'),
+    'xintangshu-075c-families-t220-r0224-c04': (
+        'xintangshu-075c-families-t220-r0222-c03', '14169183',
+        'a0160c786d53e3b4b2b91c7c9454b8937b786c79fe0cfe29d69cfa2002772a8a',
+        '6378ac862c70daf95c3e3a8881b7e69693e472ae3f106d9f97bbd308a48b8b34', '喦', '恂'),
+    'xintangshu-075c-families-t220-r0226-c03': (
+        'xintangshu-075c-families-t220-r0226-c02', '14169183',
+        'cb0e943b296f3260fb224dc6181cfff0a9317a7b1b75b753ca9afd0efb1974e9',
+        '3c3fe4eb72f5f32247e799103d2c112a8ec5b7e58905312fdb4c5e9edf5fb2f0', '憬', '隣幾'),
+    'xintangshu-075c-families-t220-r0228-c03': (
+        'xintangshu-075c-families-t220-r0226-c02', '14169183',
+        '8c288d596b711d2afef339b99bbd265c8950063b4c8bdd99fb05fc322a46c19f',
+        '3c3fe4eb72f5f32247e799103d2c112a8ec5b7e58905312fdb4c5e9edf5fb2f0', '悰', '隣幾'),
+    'xintangshu-075c-families-t220-r0230-c03': (
+        'xintangshu-075c-families-t220-r0226-c02', '14169183',
+        '3e6c0cc9df0446356be60522862434b7369f9337b3e3401b3e645967092532c2',
+        '3c3fe4eb72f5f32247e799103d2c112a8ec5b7e58905312fdb4c5e9edf5fb2f0', '愔', '隣幾'),
+    'xintangshu-075c-families-t220-r0232-c03': (
+        'xintangshu-075c-families-t220-r0226-c02', '14169183',
+        '8cc86738e0c503bb46fdd8f5e66e9c2fe1ead67d8469a7459d451716e51b9f8b',
+        '3c3fe4eb72f5f32247e799103d2c112a8ec5b7e58905312fdb4c5e9edf5fb2f0', '愉', '隣幾'),
+    'xintangshu-075c-families-t220-r0232-c04': (
+        'xintangshu-075c-families-t220-r0232-c03', '14169183',
+        '8e50f1f157e2baea0f0c61e12e08e85516d7557c6b8baadb1131ea1d7fcfa214',
+        '8cc86738e0c503bb46fdd8f5e66e9c2fe1ead67d8469a7459d451716e51b9f8b', '鏞', '愉'),
+    'xintangshu-075c-families-t220-r0232-c05': (
+        'xintangshu-075c-families-t220-r0232-c04', '14169183',
+        '6331bc4fd8a4dd8b6b8a0ce84e776e4745874c8645dfb5fb3c2d7647a541919a',
+        '8e50f1f157e2baea0f0c61e12e08e85516d7557c6b8baadb1131ea1d7fcfa214', '璥', '鏞'),
+    'xintangshu-075c-families-t220-r0234-c05': (
+        'xintangshu-075c-families-t220-r0232-c04', '14169183',
+        '266a1010f23c0581e6b881bca70c06d28f6b30ffb05690e3a59b0a9fc45a8236',
+        '8e50f1f157e2baea0f0c61e12e08e85516d7557c6b8baadb1131ea1d7fcfa214', '珧', '鏞'),
+    'xintangshu-075c-families-t220-r0236-c04': (
+        'xintangshu-075c-families-t220-r0232-c03', '14169183',
+        'f9255561548f2c99f7c2073ffa48a824ec155dce38e631174838b7904695d5d0',
+        '8cc86738e0c503bb46fdd8f5e66e9c2fe1ead67d8469a7459d451716e51b9f8b', '鎛', '愉'),
+    'xintangshu-075c-families-t220-r0236-c05': (
+        'xintangshu-075c-families-t220-r0236-c04', '14169183',
+        'fd925700c4e3f6cbaf5f636fed846e7ca119a278728400c379643c26a40d82c9',
+        'f9255561548f2c99f7c2073ffa48a824ec155dce38e631174838b7904695d5d0', '珪', '鎛'),
+    'xintangshu-075c-families-t220-r0236-c06': (
+        'xintangshu-075c-families-t220-r0236-c05', '14169183',
+        'bd31528636c91f5ac562b313709db989effb2500c4587651267254dde7638f65',
+        'fd925700c4e3f6cbaf5f636fed846e7ca119a278728400c379643c26a40d82c9', '蘊', '珪'),
+    'xintangshu-075c-families-t220-r0238-c02': (
+        'xintangshu-075c-families-t220-r0222-c01', '14169183',
+        '6ed281a8232427cdf61de8a021652cf75d3d153514d3d1d941ba0c22015b6466',
+        '2167387f36d7c90ecc9bb2b2e780fa42e41d1025d443b273f732d1f5a60c0d60', '知常', '文亮'),
+    'xintangshu-075c-families-t220-r0238-c03': (
+        'xintangshu-075c-families-t220-r0238-c02', '14169183',
+        'b3f86cb3064244c6ef66536e73238cccb7720dcad224ec0ac27e80507e003f77',
+        '6ed281a8232427cdf61de8a021652cf75d3d153514d3d1d941ba0c22015b6466', '懌', '知常'),
+    'xintangshu-075c-families-t220-r0240-c03': (
+        'xintangshu-075c-families-t220-r0238-c02', '14169183',
+        '622d11462d635c67e1255eb50dd93d704d2f40c0c04532a2f216fb821ffd9a99',
+        '6ed281a8232427cdf61de8a021652cf75d3d153514d3d1d941ba0c22015b6466', '悟', '知常'),
+    'xintangshu-075c-families-t220-r0242-c01': (
+        'xintangshu-075c-families-t220-r0222-c00', '14169183',
+        '09d3a09e2e127f66c9b2b0f70667543df21fd23c2e30dc3551d4f6c46c2a98d6',
+        'f9b656fda383c90218b8a19ccf223510b0473a09cd15f6a437aa15fa87fa1c02', '文房', '珍義'),
+    'xintangshu-075c-families-t220-r0242-c02': (
+        'xintangshu-075c-families-t220-r0242-c01', '14169183',
+        'a347830c87a206c88732c3f86e884a770b8a149ef81070933aacd70da5e707d0',
+        '09d3a09e2e127f66c9b2b0f70667543df21fd23c2e30dc3551d4f6c46c2a98d6', '希莊', '文房'),
+    'xintangshu-075c-families-t220-r0242-c03': (
+        'xintangshu-075c-families-t220-r0242-c02', '14169183',
+        'f2e50599f148f0c04c62e98709fcc4c80ca69185ea15b3beef4980f2c27d705a',
+        'a347830c87a206c88732c3f86e884a770b8a149ef81070933aacd70da5e707d0', '翼', '希莊'),
+    'xintangshu-075c-families-t220-r0242-c04': (
+        'xintangshu-075c-families-t220-r0242-c03', '14169183',
+        '30af109f2266a93f10510222181e69af5622ae758b89f93563c9ec20bd367332',
+        'f2e50599f148f0c04c62e98709fcc4c80ca69185ea15b3beef4980f2c27d705a', '准', '翼'),
     # 竇氏、豆盧氏。
     'xintangshu-071-xia-families-t145-r0449-c01': (
         'xintangshu-071-xia-families-t145-r0149-c00', '14169163',

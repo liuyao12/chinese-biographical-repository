@@ -7,6 +7,12 @@ import {dateDetail} from '../assets/event-date.js';
 // A month in the annal can precede several unrelated entries. Use only
 // the specific readings checked against the dated death clauses.
 const deathReadings = new Map([
+  ['le-zizhitongjian-150-eastern-l15-m0066', ['丁酉', '八月丁酉']],
+  ['le-weishu-weishou-040-eastern-l56-m1151', ['武定八年二月，除中書監。三月', '三月']],
+  ['le-weishu-weishou-005-eastern-l96-m0056', ['乙丑', '三月乙丑']],
+  ['le-epitaph-muliang-excerpts-p001-m0021', ['闰四月晦', '閏四月晦']],
+  ['le-jiutangshu-013-eastern-l85-m0056', ['庚寅', '十一月庚寅']],
+  ['le-jiutangshu-014-eastern-l40-m0008', ['癸巳', '十一月癸巳']],
   ['le-houhanshu-069-northern-l24-m0002', ['武、紹走', '九月丁亥']],
   ['le-epitaph-doulukuan-excerpts-p001-m0003', ['永徽元年六月四。日', '六月四日']],
   ['le-epitaph-doulu-guifei-excerpts-p001-m0026', ['开元廿八年夏四月', '四月甲申']],
