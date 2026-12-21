@@ -15,8 +15,12 @@ button:hover, button[aria-pressed=true],button[type=reset] { color:white; backgr
 .languages button { font-size:.85rem; padding:.3rem .6rem }
 h1 { font-size:clamp(1.9rem,4vw,2.7rem); margin:2rem 0 .3rem }
 p,footer,.meta small { color:var(--rw-muted); margin:0 }
-form { margin:1.6rem 0 1rem; gap:.65rem }
+form { flex-wrap:wrap; margin:1.6rem 0 1rem; gap:.65rem }
 input { flex:1 }
+.filters { display:grid; gap:.8rem; grid-template-columns:1fr 1fr 1.3fr 1fr; width:100%; margin-top:.4rem }
+.filters label { min-width:0; color:var(--rw-muted); font-size:.86rem }
+.filters select { width:100%; display:block; font-size:1rem; margin-top:.15rem; color:var(--rw-ink) }
+.filters select:disabled { opacity:.58 }
 .meta { justify-content:space-between; margin:1rem 0; gap:.5rem; flex-wrap:wrap }
 #count { color:var(--rw-ochre) }
 .head,article { display:grid; grid-template-columns:1.25fr 1fr 1.15fr 11.5rem; align-items:baseline; gap:1rem; border-bottom:1px solid var(--rw-rule); padding:1rem .7rem }
@@ -33,7 +37,10 @@ article.current { background:#f8edd7; box-shadow:inset 3px 0 var(--rw-ochre) }
 footer { margin:2rem 0 4rem; font-size:.9rem }
 @media (max-width:930px) {
   form { display:grid; grid-template-columns:1fr auto }
-  form input, form select:first-of-type { grid-column:1/-1; width:100% }
+  form input, .filters { grid-column:1/-1; width:100% }
+  .filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem }
+  .filters select { padding-inline:.4rem }
+  form { grid-template-columns:minmax(0,1fr) auto }
   .head { display:none }
   article { grid-template-columns:1fr; gap:.25rem; padding:.9rem .4rem }
   article :last-child:is(a) { text-align:left }

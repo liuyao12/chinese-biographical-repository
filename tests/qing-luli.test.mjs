@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {searchIndex,registration,citation} from '../assets/luli.js';
+import {searchIndex,filterRows,registration,citation} from '../assets/luli.js';
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis'.split(' '));
+  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -49,8 +49,25 @@ test('zi, hao, previous names, clan, rank and birth years do not inflate county 
   assert.equal(batch.filter(r=>!r.sheng && !r.banner).length,0);
   assert.deepEqual(lookup('浙江').filter(r=>r.group_basis).map(r=>r.name),['葉廷燦','孫燦','汪溶','吳雲錦']);
   assert.deepEqual(lookup('江南').map(r=>r.name),['莊采']);
-  assert.deepEqual(lookup('安徽').map(r=>r.name),['汪亨吉']);
+  assert.deepEqual(lookup('安徽').map(r=>r.name),['莊采','汪亨吉']);
   assert.equal(lookup('江蘇').length,6);
   assert.equal(lookup('省').length,0);
   assert.equal(lookup('山東登州府蓬萊縣').length,2);
+});
+test('regional assignments and surname facets preserve source spellings',()=>{
+  const batch=rows.filter(r=>[3,419].includes(r.volume));
+  const lookup=searchIndex(batch);
+  assert.deepEqual(lookup('Anhui'),lookup('安徽'));
+  assert.equal(lookup('安徽省徽州府').length,2);
+  const {hits,options}=filterRows(batch,{sheng:'安徽'});
+  assert.deepEqual(hits,lookup('安徽'));
+  assert.deepEqual(options.fu,[['徽州府',2]]);
+  assert.deepEqual(Object.fromEntries(options.district),{歙縣:1,休寧縣:1});
+  assert.deepEqual(Object.fromEntries(options.surname),{莊:1,汪:1});
+  assert.equal(registration(hits[0]),'江南徽州府歙縣民籍');
+  assert.equal(filterRows(batch,{sheng:'安徽',fu:'徽州府',district:'歙縣',surname:'莊'}).hits.length,1);
+  assert.deepEqual(filterRows(batch,{surname:'章佳'}).hits.map(r=>r.name),['夢吉']);
+  assert.deepEqual(filterRows(batch,{surname:'未詳'}).hits.map(r=>r.name),['福保']);
+  assert.equal(filterRows(batch,{surname:'福'}).hits.length,0);
+  assert.equal(filterRows(batch,{sheng:'浙江',fu:'金華府',district:'東陽縣'}).hits.length,4);
 });

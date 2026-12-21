@@ -18,14 +18,19 @@
   <p data-i18n="Only surviving biographies are indexed. Citations use the printed pages of the collection.">僅收存有履歷的硃卷。冊頁依《清代硃卷集成》原書頁碼。</p>
   <form role="search">
     <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字、號或籍貫" data-i18n-aria-label="Search names, courtesy names, sobriquets or registration" placeholder="姓名、字、號、府縣或旗籍" data-i18n-placeholder="Name, zi, hao, county or banner">
-    <select id="district" aria-label="籍貫／旗籍" data-i18n-aria-label="Registration or banner"><option value="" data-i18n="All counties, departments and banners">全部州縣與旗籍</option></select>
     <select id="volume" aria-label="全部冊次" data-i18n-aria-label="All volumes"><option value="" data-i18n="All volumes">全部冊次</option></select>
     <button type="reset" data-i18n="Clear filters">清除條件</button>
+    <div class="filters">
+      <label><span data-i18n="Region (sheng)">省／地域</span><select id="sheng"><option value="" data-i18n="All regions">全部地域</option></select></label>
+      <label><span data-i18n="Prefecture (fu)">府</span><select id="fu"><option value="" data-i18n="All prefectures">全部府</option></select></label>
+      <label><span data-i18n="County or department">縣／州</span><select id="district"><option value="" data-i18n="All counties and banners">全部州縣及旗籍</option></select></label>
+      <label><span data-i18n="Surname or clan">姓氏／氏族</span><select id="surname"><option value="" data-i18n="All surnames">全部姓氏</option></select></label>
+    </div>
   </form>
   <div class="meta"><strong id="count" role="status"></strong><small data-i18n="Provisional transcription · separate search terms with spaces">初錄待校 · 多個關鍵詞請用空格分開</small></div>
   <div class="head"><span data-i18n="Names and aliases">姓名與字號</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth and sibling order">生日與排行</span><span data-i18n="Printed pages">原書冊頁</span></div>
   <section id="results"></section>
-  <footer><b lang="zh-Hant">《清代硃卷集成》</b> <span data-i18n="Regional names follow each paper. Expand a supplied name to see the original registration and its source.">地域稱謂依各卷，江南、江蘇、安徽分列。展開補錄標記可查原錄和依據。</span>
+  <footer><b lang="zh-Hant">《清代硃卷集成》</b> <span data-i18n="Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.">地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。</span>
   <span data-i18n="Years in brackets identify the Chinese calendar year by its starting year CE. Months and days retain the original calendar.">方括號標示原曆年起始的西元年份，月日仍用原曆。</span></footer>
 </main>
 <script type="module" src="assets/luli-reader.js"></script>

@@ -7,15 +7,37 @@ export function registration(r,asPrinted=false) {
   return r.banner || [region,r.fu,r.zhou,r.xian,r.ji].join('');
 }
 export const district = r => r.xian || r.zhou || r.banner;
+const romanized = {安徽:'anhui',江蘇:'jiangsu',浙江:'zhejiang',山東:'shandong',廣西:'guangxi',江南:'jiangnan'};
+export const region = r=>r.group_sheng || r.sheng || (r.banner && '旗籍');
+const fields = {sheng:region,fu:r=>r.fu,district,surname:r=>r.surname || r.hala || '未詳'};
+const parents = {sheng:['surname'],fu:['sheng','surname'],district:['sheng','fu','surname'],surname:['sheng','fu','district']};
+export function filterRows(rows,state) {
+  const agrees=(r,fieldsToCheck)=>fieldsToCheck.every(k=>!state[k] || fields[k](r)===state[k]);
+  const options={};
+  for (const [field,get] of Object.entries(fields)) {
+    const counts=new Map();
+    for (const r of rows) {
+      const value=get(r);
+      if (value && agrees(r,parents[field])) counts.set(value,(counts.get(value)||0)+1);
+    }
+    if (state[field] && !counts.has(state[field])) counts.set(state[field],0);
+    options[field]=[...counts].sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
+  }
+  const keys=Object.keys(fields);
+  return {hits:rows.filter(r=>agrees(r,keys)),options};
+}
+
 export function searchIndex(rows) {
   const index = rows.map(r=>{
     const fields = [r.id, r.label, r.name, r.hala, r.hala && r.hala+'氏'+r.name,
       registration(r),r.banner && '旗籍',r.session,r.sheng,r.rank_text,r.birth_text,r.birth_year,
-      r.sheng && r.sheng+district(r),
+      r.sheng && r.sheng+district(r),romanized[r.sheng],romanized[region(r)],
+      r.group_sheng && [r.group_sheng,r.fu,r.zhou,r.xian,r.ji].join(''),
+      r.group_sheng && r.group_sheng+district(r),
       ...r.names.flatMap(({kind,form})=>[kind+form, r.surname && r.surname+form])];
     return {row:r, key:fold(fields.filter(Boolean).join('|'))};
   });
-  const regions=new Set(rows.map(r=>r.sheng && fold(r.sheng)).filter(Boolean));
+  const regions=new Set(rows.flatMap(r=>[r.group_sheng,r.sheng]).filter(Boolean).map(fold));
   return query=>{
     const terms = fold(query.trim()).split(/\s+/u).filter(Boolean).map(term=>
       regions.has(term.slice(0,2)) && term[2]==='省' ? term.slice(0,2)+term.slice(3) : term);
