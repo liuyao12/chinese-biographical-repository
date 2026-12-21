@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {searchIndex,filterRows,selectPath,geoPath,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
+import {searchIndex,filterRows,selectPath,geoPath,comparePerson,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own source locator and text-only public fields',()=>{
-  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -287,4 +287,28 @@ test('Shuntian displays without Zhili but remains in its tree and search keys',(
   assert.equal(registration(find('劉文蔚')[0],true),'順天大興縣');
   assert.equal(registration(find('李菡')[0],true),'直隸順天府寶坻縣');
   assert.equal(registration(find('李菡')[0]),'順天府寶坻縣');
+});
+test('exam type comes from the book or volume rubric, independently of dates',()=>{
+  assert.ok(inSource(rows,'dg1822').every(r=>r.session==='道光壬午'&&r.exam_type==='會試'));
+  assert.equal(byPerson(find('会试')).size,321);
+  assert.equal(byPerson(find('恩贡')).size,20);
+  assert.equal(find('鄉試').length,0);
+  assert.equal(find('卿祖培')[0].session,undefined);
+  assert.equal(find('卿祖培')[0].exam_type,'會試');
+  assert.equal(find('朱昌頤 道光丙戌会试').length,1);
+});
+test('a common profile never overwrites divergent readings',()=>{
+  const compare=name=>comparePerson(find(name),r=>registration({...r,ji:null}));
+  const gu=compare('顧元愷');
+  assert.deepEqual(gu.info.names,[{kind:'號',form:'杏樓'}]);
+  assert.equal(gu.info.place,'江蘇蘇州府長洲縣');
+  assert.equal(gu.info.rank,'行一');
+  assert.equal(gu.info.year,1792);
+  assert.deepEqual([...gu.variants.values()].map(v=>v.names[0].form),['輔虞','佐虞']);
+  assert.deepEqual([...gu.variants.values()].map(v=>v.place),['民籍','籍別未載']);
+  const xu=compare('徐棟');
+  assert.equal(xu.info.year,null);
+  assert.deepEqual([...xu.variants.values()].map(v=>v.year),[1793,1792]);
+  assert.deepEqual([...compare('吉達善').variants.values()].map(v=>v.birth),['午時','吉時']);
+  assert.equal(compare('蔡紹洛').info.rank,'');
 });

@@ -1,5 +1,5 @@
 // Search keys are local to the witness. They never create global CBR aliases.
-const pairs = '颉頡 缙縉 图圖 钰鈺 镕鎔 砺礪 韦韋 栋棟 讲講 朴樸 陆陸 韫韞 坚堅 实實 诚誠 銮鑾 抡掄 简簡 铜銅 诗詩 盘盤 铨銓 贵貴 听聽 伦倫 农農 畲畬 楼樓 栖棲 肃肅 蕲蘄 桥橋 绩績 灵靈 苍蒼 渊淵 临臨 会會 讷訥 补補 馀余 餘余 仑崙 烛燭 闫閻 谿溪 钱錢 标標 阎閻 扬揚 镳鑣 匮匱 来來 惇悙 仪儀 温溫 环環 厅廳 暗闇 训訓 伟偉 刘劉 宫宮 镇鎮 贻貽 应應 权權 陕陝 锺鍾 张張 礼禮 鹗鶚 纟糸 岩巖 禄祿 鹤鶴 维維 叙敘 浓濃 饶饒 荣榮 绣繡 绮綺 乡鄉 开開 卢盧 涛濤 静靜 皋臯 羡羨 门門 鸿鴻 辅輔 绍紹 诸諸 盐鹽 广廣 阳陽 丰豐 镜鏡 艺藝 号號 县縣 斋齋 风風 严嚴 宁寧 隶隸 顺順 镶鑲 庆慶 枫楓 监監 谦謙 寿壽 伫佇 亲親 气氣 晓曉 硃朱 编編 传傳 东東 苏蘇 历歷 济濟 龙龍 遊游 兴興 义義 蓝藍 黄黃 华華 汇匯 娄婁 贤賢 莱萊 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 丛叢 衮袞 长長 杨楊 满滿 领領 统統 泽澤 梦夢 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 阶階 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞 斓斕 昻昂 检檢 邨村 萧蕭 树樹 蕴蘊 鸟鳥 玑璣 翘翹 瑶瑤 芸蕓 灯燈 识識 别別 濒瀕 绳繩 齿齒 录錄 订訂 试試 凯凱 宾賓 恺愷 颐頤 冯馮 横橫 灶竈 赓賡 飏颺 协協 杰傑 嵘嶸 岘峴 岳嶽 郑鄭 远遠 谭譚 颛顓 忆憶 炜煒 启啟 啓啟 绎繹 诺諾 与與 赐賜 见見 驻駐 归歸 龚龔 闵閔 纳納 许許 闽閩 颍潁 潜潛 药藥 赣贛 滨濱 勋勳 抚撫 齐齊 骏駿 侠俠 缘緣 继繼 腾騰 烨燁 邹鄒 渔漁 际際 钦欽 聪聰 荫蔭 项項 缪繆 邓鄧 颂頌 邝鄺 观觀 阁閣 贞貞 纪紀 颜顏 岗崗 净淨 旧舊 洁潔 仓倉 润潤 馆館 颖穎 颢顥 晖暉 亘亙 枢樞 怀懷'.split(' ');
+const pairs = '试試 贡貢 颉頡 缙縉 图圖 钰鈺 镕鎔 砺礪 韦韋 栋棟 讲講 朴樸 陆陸 韫韞 坚堅 实實 诚誠 銮鑾 抡掄 简簡 铜銅 诗詩 盘盤 铨銓 贵貴 听聽 伦倫 农農 畲畬 楼樓 栖棲 肃肅 蕲蘄 桥橋 绩績 灵靈 苍蒼 渊淵 临臨 会會 讷訥 补補 馀余 餘余 仑崙 烛燭 闫閻 谿溪 钱錢 标標 阎閻 扬揚 镳鑣 匮匱 来來 惇悙 仪儀 温溫 环環 厅廳 暗闇 训訓 伟偉 刘劉 宫宮 镇鎮 贻貽 应應 权權 陕陝 锺鍾 张張 礼禮 鹗鶚 纟糸 岩巖 禄祿 鹤鶴 维維 叙敘 浓濃 饶饒 荣榮 绣繡 绮綺 乡鄉 开開 卢盧 涛濤 静靜 皋臯 羡羨 门門 鸿鴻 辅輔 绍紹 诸諸 盐鹽 广廣 阳陽 丰豐 镜鏡 艺藝 号號 县縣 斋齋 风風 严嚴 宁寧 隶隸 顺順 镶鑲 庆慶 枫楓 监監 谦謙 寿壽 伫佇 亲親 气氣 晓曉 硃朱 编編 传傳 东東 苏蘇 历歷 济濟 龙龍 遊游 兴興 义義 蓝藍 黄黃 华華 汇匯 娄婁 贤賢 莱萊 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 丛叢 衮袞 长長 杨楊 满滿 领領 统統 泽澤 梦夢 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 阶階 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞 斓斕 昻昂 检檢 邨村 萧蕭 树樹 蕴蘊 鸟鳥 玑璣 翘翹 瑶瑤 芸蕓 灯燈 识識 别別 濒瀕 绳繩 齿齒 录錄 订訂 试試 凯凱 宾賓 恺愷 颐頤 冯馮 横橫 灶竈 赓賡 飏颺 协協 杰傑 嵘嶸 岘峴 岳嶽 郑鄭 远遠 谭譚 颛顓 忆憶 炜煒 启啟 啓啟 绎繹 诺諾 与與 赐賜 见見 驻駐 归歸 龚龔 闵閔 纳納 许許 闽閩 颍潁 潜潛 药藥 赣贛 滨濱 勋勳 抚撫 齐齊 骏駿 侠俠 缘緣 继繼 腾騰 烨燁 邹鄒 渔漁 际際 钦欽 聪聰 荫蔭 项項 缪繆 邓鄧 颂頌 邝鄺 观觀 阁閣 贞貞 纪紀 颜顏 岗崗 净淨 旧舊 洁潔 仓倉 润潤 馆館 颖穎 颢顥 晖暉 亘亙 枢樞 怀懷'.split(' ');
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
 const fold = s => Array.from(s.normalize('NFC'), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -43,7 +43,7 @@ function rowKeys(row) {
   if (!cache.has(row)) {
     const common=keys([row.id,row.person_id,row.cbr_id,row.book,row.name,row.age_text,
       ...(row.clan_forms||[row.hala]).filter(Boolean).flatMap(form=>[form,form+row.name,form+'氏'+row.name]),
-      row.session,row.rank_text,row.birth_text,row.birth_year,
+      row.session,row.exam_type,[row.session,row.exam_type].join(''),[row.exam_type,row.session].join(''),row.rank_text,row.birth_text,row.birth_year,
       ...row.names.flatMap(({kind,form})=>[kind+form,row.surname && row.surname+form])]);
     cache.set(row,{common,places:new Map(locations(row,'all').map(p=>[p,keys(placeKeys(p))]))});
   }
@@ -219,6 +219,41 @@ export function citeBiography(r,ui) {
   if(r.locator_kind!=='scan') return ui('Vol. {volume}, pp. {first}–{last}',info);
   return info.first===info.last ? ui('Vol. {volume}, image {first} (left)',info)
     : ui('Vol. {volume}, images {first} (left)–{last} (right)',info);
+}
+// The summary is an intersection of readings, never a preferred witness.
+// Retain each spelling and any extra or conflicting details on its own line.
+export function comparePerson(rows,location) {
+  const first=rows[0];
+  const same=f=>rows.every(r=>f(r)===f(first));
+  const common=first.names.filter(n=>rows.every(r=>r.names.some(m=>m.kind===n.kind&&m.form===n.form)));
+  const sameName=same(r=>r.name), sameLabel=same(r=>r.label);
+  const rank=same(r=>r.rank_text);
+  const place=same(location);
+  const ji=place&&same(r=>r.ji);
+  const birthday=r=>(r.birth_text||'').replace('年','');
+  const date=r=>birthday(r).replace(/.時$/u,'');
+  const day=same(date)&&same(r=>r.birth_year);
+  const time=day&&same(birthday);
+  const age=same(r=>r.age_text);
+  const info={
+    title:sameLabel?first.label:sameName?first.name:'',
+    names:common,
+    place:place?location(first)+(ji&&first.ji||''):'',
+    rank:rank?first.rank_text:'',
+    year:day?first.birth_year:null,
+    birth:time?first.birth_text:day?first.birth_text?.replace(/.時$/u,''):'',
+    age:age?first.age_text:''
+  };
+  const variants=new Map(rows.map(r=>[r.id,{
+    title:sameLabel?'':r.label,
+    names:r.names.filter(n=>!common.some(m=>m.kind===n.kind&&m.form===n.form)),
+    place:place?(ji?'':r.ji||'籍別未載'):location(r)+(r.ji||''),
+    rank:rank?'':r.rank_text,
+    year:day?null:r.birth_year,
+    birth:time?'':day?r.birth_text?.match(/.時$/u)?.[0]:r.birth_text,
+    age:age?'':r.age_text
+  }]));
+  return {info,variants};
 }
 export function byPerson(rows) {
   const groups=new Map();

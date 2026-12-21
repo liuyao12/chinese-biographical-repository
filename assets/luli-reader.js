@@ -1,16 +1,33 @@
 import {escapeHTML as h} from './core.js';
 import {ui,bindText} from './i18n.js';
-import {loadLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath} from './luli.js';
+import {loadLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson} from './luli.js';
 
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
 const q=el('q'), volume=el('volume'), book=el('book');
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
-function witness(r,personRows,first) {
+function article(id,visible,all) {
+  const r=all[0];
+  const {info,variants}=comparePerson(all,x=>registration({...x,ji:null}));
+  const multi=all.length>1;
   const person='<small><a href="?q='+encodeURIComponent(r.person_id)+'">'+h(r.person_id)+
-    (personRows.length>1?' · '+ui('Compare biographies'):'')+'</a>'+
+    (multi?' · '+ui('Compare biographies'):'')+'</a>'+
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
+  function fields(data,heading,notes='',pending=false) {
+    const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+h(data.title||id)+'</a></h2>':
+      data.title?'<b>'+h(data.title)+'</b><br>':'';
+    const names=data.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、');
+    return '<div lang="zh-Hant">'+title+names+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+      '<div lang="zh-Hant">'+h(data.place)+notes+'</div>'+
+      '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+h(data.rank)+
+      (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+'</div>';
+  }
+  const summary=multi?'<div class="profile">'+fields(info,true)+'</div>':'';
+  return '<article data-person="'+h(id)+'">'+summary+
+    visible.map(row=>witness(row,multi?variants.get(row.id):info,multi,fields)).join('')+'</article>';
+}
+function witness(r,data,multi,fields) {
   const checks=r.external?'<details class="register"><summary>'+ui('Register comparisons')+'</summary>'+
     r.external.map(c=>'<p>《'+h(c.source)+'》'+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
   const anchor = '#'+encodeURIComponent(r.id);
@@ -25,13 +42,13 @@ function witness(r,personRows,first) {
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const officer=r.command?.has_comparison===false ? '<small>'+ui('No matching succession identified')+'</small>' : r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
     '#banners">'+h(r.command.officer+r.command.office)+' · '+ui('Compare successions')+'</a>' : '';
-  const title=r===first?'<h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>':r.label===first.label?'':'<b>'+h(r.label)+'</b><br>';
-  return '<div class="witness" id="'+h(r.id)+'"><div lang="zh-Hant">'+title+
-    r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+(r.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+(r===first?person:'')+'</div>'+
-    '<div lang="zh-Hant">'+h(registration(r))+supplement+grouping+places+officer+checks+'</div>'+
-    '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text||r.age_text)+'</small></div>'+
-    '<a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+
-      (r.session?'<small class="session">'+ui('Exam session')+' · '+h(r.session)+'</small>':'')+'</a></div>';
+  const notes=supplement+grouping+places+officer+checks;
+  const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
+    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
+  return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review)+
+    '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+(r.session?h(r.session):ui('Not recorded'))+
+      (r.exam_type?'<small>'+h(r.exam_type)+'</small>':'')+'</div>'+
+    '<div class="source"><a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a>'+raw+'</div></div>';
 }
 
 async function open() {
@@ -123,7 +140,7 @@ async function open() {
     };
     el('count').innerHTML=hits.length ? ui('People · {people}',{people:byPerson(hits).size}) : ui('No matching biographies.');
     el('results').innerHTML=Array.from(byPerson(hits),([id,group])=>
-      '<article data-person="'+h(id)+'">'+group.map(r=>witness(r,people.get(id),group[0])).join('')+'</article>').join('');
+      article(id,group,people.get(id))).join('');
   }
   function update(event) {
     if(!event || event.target===book) volumes();
@@ -173,7 +190,7 @@ async function open() {
     const entry=el(location.hash.slice(1));
     if (entry?.matches('#results .witness')) {
       entry.closest('article').classList.add('current');
-      entry.scrollIntoView();
+      entry.closest('article').scrollIntoView();
     }
   }
   window.addEventListener('hashchange',focusEntry);
