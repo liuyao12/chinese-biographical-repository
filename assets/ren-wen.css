@@ -46,7 +46,7 @@
 .home-source-group > h2::after { content:""; flex:1; border-bottom:1px solid #d7cfc0; }
 .home-source-group > h2 a { order:1; color:var(--rw-ink); font:13px system-ui; letter-spacing:0; }
 #home-source-catalog { display:flex; flex-direction:column; }
-#home-source-catalog .rw-collection { order:-1; }
+#home-source-catalog:has(> [hidden]) .rw-collection:not(#home-sources-bibliography) { order:-1; }
 #home-source-catalog #home-sources-bibliography { order:1; }
 .rw-scope { margin:-4px 0 16px; font-size:13px; color:var(--rw-muted); }
 .rw-tools { margin:28px 0 0; border:0; border-top:1px solid var(--rw-rule); align-items:center; gap:0 24px; padding:10px 0; }
