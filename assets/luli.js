@@ -1,5 +1,5 @@
 // Search keys are local to the witness. They never create global CBR aliases.
-const pairs = '颉頡 缙縉 图圖 钰鈺 镕鎔 砺礪 韦韋 栋棟 讲講 朴樸 陆陸 韫韞 坚堅 实實 诚誠 銮鑾 抡掄 简簡 铜銅 诗詩 盘盤 铨銓 贵貴 听聽 伦倫 农農 畲畬 楼樓 栖棲 肃肅 蕲蘄 桥橋 绩績 灵靈 苍蒼 渊淵 临臨 会會 讷訥 补補 馀余 餘余 仑崙 烛燭 闫閻 谿溪 钱錢 标標 阎閻 扬揚 镳鑣 匮匱 来來 惇悙 仪儀 温溫 环環 厅廳 暗闇 训訓 伟偉 刘劉 宫宮 镇鎮 贻貽 应應 权權 陕陝 锺鍾 张張 礼禮 鹗鶚 纟糸 岩巖 禄祿 鹤鶴 维維 叙敘 浓濃 饶饒 荣榮 绣繡 绮綺 乡鄉 开開 卢盧 涛濤 静靜 皋臯 羡羨 门門 鸿鴻 辅輔 绍紹 诸諸 盐鹽 广廣 阳陽 丰豐 镜鏡 艺藝 号號 县縣 斋齋 风風 严嚴 宁寧 隶隸 顺順 镶鑲 庆慶 枫楓 监監 谦謙 寿壽 伫佇 亲親 气氣 晓曉 硃朱 编編 传傳 东東 苏蘇 历歷 济濟 龙龍 遊游 兴興 义義 蓝藍 黄黃 华華 汇匯 娄婁 贤賢 莱萊 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 丛叢 衮袞 长長 杨楊 满滿 领領 统統 泽澤 梦夢 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 阶階 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞 斓斕 昻昂 检檢 邨村 萧蕭 树樹 蕴蘊 鸟鳥 玑璣 翘翹 瑶瑤 芸蕓 灯燈 识識 别別 濒瀕 绳繩'.split(' ');
+const pairs = '颉頡 缙縉 图圖 钰鈺 镕鎔 砺礪 韦韋 栋棟 讲講 朴樸 陆陸 韫韞 坚堅 实實 诚誠 銮鑾 抡掄 简簡 铜銅 诗詩 盘盤 铨銓 贵貴 听聽 伦倫 农農 畲畬 楼樓 栖棲 肃肅 蕲蘄 桥橋 绩績 灵靈 苍蒼 渊淵 临臨 会會 讷訥 补補 馀余 餘余 仑崙 烛燭 闫閻 谿溪 钱錢 标標 阎閻 扬揚 镳鑣 匮匱 来來 惇悙 仪儀 温溫 环環 厅廳 暗闇 训訓 伟偉 刘劉 宫宮 镇鎮 贻貽 应應 权權 陕陝 锺鍾 张張 礼禮 鹗鶚 纟糸 岩巖 禄祿 鹤鶴 维維 叙敘 浓濃 饶饒 荣榮 绣繡 绮綺 乡鄉 开開 卢盧 涛濤 静靜 皋臯 羡羨 门門 鸿鴻 辅輔 绍紹 诸諸 盐鹽 广廣 阳陽 丰豐 镜鏡 艺藝 号號 县縣 斋齋 风風 严嚴 宁寧 隶隸 顺順 镶鑲 庆慶 枫楓 监監 谦謙 寿壽 伫佇 亲親 气氣 晓曉 硃朱 编編 传傳 东東 苏蘇 历歷 济濟 龙龍 遊游 兴興 义義 蓝藍 黄黃 华華 汇匯 娄婁 贤賢 莱萊 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 丛叢 衮袞 长長 杨楊 满滿 领領 统統 泽澤 梦夢 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 阶階 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞 斓斕 昻昂 检檢 邨村 萧蕭 树樹 蕴蘊 鸟鳥 玑璣 翘翹 瑶瑤 芸蕓 灯燈 识識 别別 濒瀕 绳繩 齿齒 录錄 订訂 试試 凯凱 宾賓 恺愷 颐頤 冯馮 横橫 灶竈 赓賡 飏颺 协協 杰傑 嵘嶸 岘峴 岳嶽 郑鄭 远遠 谭譚 颛顓 忆憶 炜煒 启啟 啓啟 绎繹 诺諾 与與 赐賜 见見 驻駐 归歸 龚龔 闵閔 纳納 许許 闽閩 颍潁 潜潛 药藥 赣贛 滨濱 勋勳 抚撫 齐齊 骏駿 侠俠 缘緣 继繼 腾騰 烨燁 邹鄒 渔漁 际際 钦欽 聪聰 荫蔭 项項 缪繆 邓鄧 颂頌 邝鄺 观觀 阁閣 贞貞 纪紀 颜顏 岗崗 净淨 旧舊 洁潔 仓倉 润潤 馆館 颖穎 颢顥 晖暉 亘亙 枢樞 怀懷'.split(' ');
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
 const fold = s => Array.from(s.normalize('NFC'), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -7,9 +7,9 @@ export function registration(r,asPrinted=false) {
   return ['banner','sheng','fu','zhou','ting','xian','ji'].filter(k=>!supplied.includes(k)).map(k=>r[k]).join('');
 }
 export const district = r => r.xian || r.ting || r.zhou?.replace(/^直隸/,'') || r.banner;
-const romanized = {湖北:'hubei',貴州:'guizhou',奉天:'fengtian',雲南:'yunnan',山西:'shanxi',陝西:'shaanxi',廣東:'guangdong',直隸:'zhili',江西:'jiangxi',湖南:'hunan',安徽:'anhui',江蘇:'jiangsu',浙江:'zhejiang',山東:'shandong',廣西:'guangxi',河南:'henan',江南:'jiangnan'};
+const romanized = {湖北:'hubei',貴州:'guizhou',奉天:'fengtian',雲南:'yunnan',山西:'shanxi',陝西:'shaanxi',廣東:'guangdong',直隸:'zhili',江西:'jiangxi',四川:'sichuan',福建:'fujian',甘肅:'gansu',吉林:'jilin',湖南:'hunan',安徽:'anhui',江蘇:'jiangsu',浙江:'zhejiang',山東:'shandong',廣西:'guangxi',河南:'henan',江南:'jiangnan'};
 export const region = r=>r.group_sheng || r.sheng || (r.banner && '旗籍');
-const registrationKeys={民籍:'minji',軍籍:'junji',商籍:'shangji',旗籍:'qiji',鹽籍:'yanji'};
+const registrationKeys={民籍:'minji',軍籍:'junji',商籍:'shangji',旗籍:'qiji',鹽籍:'yanji',竈籍:'zaoji'};
 export const surnameKey=r=>r.surname||r.clan_forms?.[0]||r.hala||'未詳';
 export function clanLookup(rows) {
   const aliases=new Map(), labels=new Map();
@@ -53,16 +53,19 @@ function matchPlaces(r,scope,terms) {
 const termsFor=query=>fold(query.trim()).split(/\s+/u).filter(Boolean).map(t=>
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
 
-const fields = {sheng:p=>region(p),fu:p=>p.fu||(p.xian&&p.zhou?.startsWith("直隸")?p.zhou:null),district:p=>p.district||district(p),
+const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':p.fu||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
   surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [p.ji||'未載']};
 const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['sheng','fu','surname','ji'],
   surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
+// Keep the jurisdiction spelling of this witness and count registration types separately.
+const address=p=>p.place||registration({...p,ji:null});
 export function filterRows(rows,state,query='') {
   const terms=termsFor(query);
   if(state.surname) state={...state,surname:clanLookup(rows).canonical(state.surname)};
-  const matches=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms)}));
-  const agrees=(p,r,selected)=>selected.every(k=>!state[k] || (k==='ji'
-    ? fields.ji(p,r).includes(state.ji) : fields[k](p,r)===state[k]));
+  const types=[state.ji].flat().filter(Boolean);
+  const matches=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms).filter(p=>!state.place||address(p)===state.place)}));
+  const agrees=(p,r,selected)=>selected.every(k=>k==='ji'
+    ? !types.length || fields.ji(p,r).some(t=>types.includes(t)) : !state[k] || fields[k](p,r)===state[k]);
   const options={};
   for (const [field,get] of Object.entries(fields)) {
     const counts=new Map();
@@ -76,12 +79,33 @@ export function filterRows(rows,state,query='') {
         counts.get(value).add(r.person_id || r);
       }
     }
-    if (state[field] && !counts.has(state[field])) counts.set(state[field],new Set());
+    if (field!=='ji' && state[field] && !counts.has(state[field])) counts.set(state[field],new Set());
     options[field]=[...counts].map(([name,people])=>[name,people.size]).sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
   }
   const selected=Object.keys(fields);
-  const hits=matches.filter(({r,places})=>places.some(p=>agrees(p,r,selected))).map(({r})=>r);
-  return {hits,options};
+  const hits=[], placesByName=new Map();
+  for(const {r,places} of matches) {
+    const matching=places.filter(p=>agrees(p,r,selected));
+    if(!matching.length) continue;
+    hits.push(r);
+    for(const p of matching) {
+      const name=address(p);
+      if(!placesByName.has(name)) placesByName.set(name,{people:new Set(),records:new Set(),categories:new Map()});
+      const group=placesByName.get(name);
+      group.people.add(r.person_id);
+      group.records.add(r.id);
+      for(const ji of fields.ji(p,r)){
+        if(types.length&&!types.includes(ji)) continue;
+        if(!group.categories.has(ji)) group.categories.set(ji,new Set());
+        group.categories.get(ji).add(r.person_id);
+      }
+    }
+  }
+  const addresses=Array.from(placesByName,([name,g])=>({
+    name,people:g.people.size,count:g.records.size,
+    categories:Array.from(g.categories,([key,persons])=>[key,persons.size])
+  })).sort((a,b)=>b.people-a.people || b.count-a.count || a.name.localeCompare(b.name,'zh-Hant'));
+  return {hits,options,addresses};
 }
 
 export function searchIndex(rows) {
@@ -101,6 +125,12 @@ export function loadLuli() {
 }
 export function citation(r) {
   return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
+}
+export function citeBiography(r,ui) {
+  const info=citation(r);
+  if(r.locator_kind!=='scan') return ui('Vol. {volume}, pp. {first}–{last}',info);
+  return info.first===info.last ? ui('Vol. {volume}, image {first} (left)',info)
+    : ui('Vol. {volume}, images {first} (left)–{last} (right)',info);
 }
 export function byPerson(rows) {
   const groups=new Map();

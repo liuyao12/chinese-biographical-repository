@@ -1,5 +1,5 @@
 import {ui} from './i18n.js';
-import {loadLuli,citation,byPerson} from './luli.js';
+import {loadLuli,citeBiography,byPerson} from './luli.js';
 import {escapeHTML as h} from './core.js';
 
 function linkBiographies(input, output, total) {
@@ -9,7 +9,7 @@ function linkBiographies(input, output, total) {
     if (!term) return;
     const {find} = await loadLuli();
     if (term !== input.value.trim()) return;
-    const q = /^(清代)?[朱硃]卷(履[歷历])?$|^履[歷历]$/.test(term) ? '' : term;
+    const q = term.replace(/^(?:清代)?([朱硃]卷|[齒齿][錄录])?履[歷历]$/, '$1');
     const primary = find(q);
     const hits = primary.length ? primary : find(q,'all');
     if (!hits.length) return;
@@ -17,7 +17,7 @@ function linkBiographies(input, output, total) {
     output.innerHTML = '<a class="rw-all" href="' + h(url) + '">' +
       ui('Examination biographies · {count} matches →',{count:hits.length}) + '</a>' +
       hits.slice(0,3).map(r=>'<a class="rw-citation" href="' + h(url+'#'+r.id) + '">' +
-        h(r.label)+' · 《'+h(r.book)+'》 '+ui('Vol. {volume}, pp. {first}–{last}',citation(r))+'</a>').join('');
+        h(r.label)+' · 《'+h(r.book)+'》 '+citeBiography(r,ui)+'</a>').join('');
     if (total && !document.querySelector('.home-source-group:not([hidden]), #rw-chapters a')) {
       total.innerHTML = ui('{people} people · {count} biographies',{people:byPerson(hits).size,count:hits.length});
     }

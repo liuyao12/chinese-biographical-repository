@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>清代硃卷履歷 · 人文</title>
+<title>清代硃卷與齒錄履歷 · 人文</title>
 <link rel="stylesheet" href="assets/ren-wen.css">
 <link rel="stylesheet" href="assets/luli.css">
 </head>
@@ -15,8 +15,8 @@
   <div class="languages"><button data-set-locale="zh-Hant" lang="zh-Hant">中文</button><button data-set-locale="en" lang="en">English</button></div>
 </header>
 <main id="biographies">
-  <h1 data-i18n="Qing examination biographies">清代硃卷履歷</h1>
-  <p data-i18n="Select a person ID to see all their biographies. Citations follow each printed edition.">點選人物編號可查其全部履歷。書名、冊次、頁碼依各書原印本。</p>
+  <h1 data-i18n="Qing examination biographies">清代硃卷與齒錄履歷</h1>
+  <p data-i18n="Select a person ID to see all their biographies. Zhujuan citations use printed pages. The register uses image numbers and page sides.">點選人物編號可查其全部履歷。硃卷標原印頁碼，齒錄標影像序號與左右頁。</p>
   <form role="search">
     <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字、號或籍貫" data-i18n-aria-label="Search names, courtesy names, sobriquets or registration" placeholder="姓名、字、號、府縣或旗籍" data-i18n-placeholder="Name, zi, hao, county or banner">
     <select id="scope" aria-label="籍貫範圍" data-i18n-aria-label="Search by place role">
@@ -34,10 +34,20 @@
       <label><span data-i18n="Prefecture or independent department">府／直隸州</span><select id="fu"><option value="" data-i18n="All prefecture-level units">全部府及直隸州</option></select></label>
       <label><span data-i18n="County, department or subprefecture">縣／州／廳</span><select id="district"><option value="" data-i18n="All local units and banners">全部州縣廳及旗籍</option></select></label>
       <label><span data-i18n="Surname or clan">姓氏／氏族</span><select id="surname"><option value="" data-i18n="All surnames">全部姓氏</option></select></label>
-      <label><span data-i18n="Registration type">籍別</span><select id="ji"><option value="" data-i18n="All registration types">全部籍別</option></select></label>
     </div>
+    <fieldset id="ji"><legend data-i18n="Registration type (match any)">籍別（可複選）</legend></fieldset>
   </form>
   <div class="meta"><strong id="count" role="status"></strong><small data-i18n="Provisional transcription · separate search terms with spaces">初錄待校 · 多個關鍵詞請用空格分開</small></div>
+  <button id="remove-place" type="button" hidden></button>
+  <details id="address-counts">
+    <summary></summary>
+    <div class="address-scroll">
+      <table>
+        <thead><tr><th data-i18n="Full address or banner">完整籍貫或旗籍</th><th data-i18n="People counted">人數</th><th data-i18n="Biographies counted">履歷份數</th><th data-i18n="People by registration type">各籍別人數</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </details>
   <div class="head"><span data-i18n="Names and aliases">姓名與字號</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth and sibling order">生日與排行</span><span data-i18n="Book, volume and pages">書名、冊次與頁碼</span></div>
   <section id="results"></section>
   <footer><span data-i18n="Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.">地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。</span>

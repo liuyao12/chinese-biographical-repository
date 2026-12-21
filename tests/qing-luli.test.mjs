@@ -5,8 +5,8 @@ import {searchIndex,filterRows,registration,citation,byPerson,inSource,clanLooku
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
-test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+test('each biography has its own source locator and text-only public fields',()=>{
+  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -18,7 +18,11 @@ test('each biography has its own printed locator and text-only public fields',()
     for (const check of r.external||[]) assert.deepEqual(Object.keys(check).sort(),['locator','reading','source']);
     const prev=last.get(locator);
     assert.ok(r.printed_last>=r.printed_first);
-    if(prev && r.printed_first<=prev.printed_last){
+    if(r.locator_kind==='scan'){
+      assert.equal(r.book_id,'dg1822');
+      assert.ok(r.printed_last-r.printed_first<=1);
+      if(prev) assert.ok(prev.printed_first<r.printed_first && prev.printed_last<=r.printed_first);
+    }else if(prev && r.printed_first<=prev.printed_last){
       assert.equal(r.id,prev.id+'-2');
       assert.notEqual(r.person_id,prev.person_id);
       assert.deepEqual(citation(r),citation(prev));
@@ -83,7 +87,7 @@ test('regional assignments and surname facets preserve source spellings',()=>{
 });
 test('scope separates personal places and family origins without double counting',()=>{
   const filter=(state,term='')=>filterRows(rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume)),state,term);
-  assert.deepEqual(Object.fromEntries(filter({}).options.ji),{民籍:29,旗籍:2,未載:1,商籍:0,軍籍:0,鹽籍:0});
+  assert.deepEqual(Object.fromEntries(filter({}).options.ji),{民籍:29,旗籍:2,未載:1,商籍:0,軍籍:0,竈籍:0,鹽籍:0});
   assert.deepEqual(filter({ji:'旗籍'}).hits.map(r=>r.name),['福保','夢吉']);
   assert.equal(filter({sheng:'安徽'}).hits.length,2);
   assert.equal(filter({scope:'all',sheng:'安徽'}).hits.length,3);
@@ -218,4 +222,43 @@ test('volume 6 indexes each candidate and preserves the two shared citations',()
   assert.equal(lookup('陳輝甲')[0].birth_year,undefined);
   assert.equal(lookup('蘄州').length,0);
   assert.equal(lookup('蘄州','祖籍')[0].name,'陳鑾');
+});
+test('register and volume seven retain independent readings and join people',()=>{
+  const register=inSource(rows,'dg1822'), seven=inSource(rows,'jc',7);
+  assert.equal(register.length,231);
+  assert.equal(register.filter(r=>r.printed_first!==r.printed_last).length,41);
+  assert.equal(seven.length,24);
+  assert.equal(byPerson([...register,...seven]).size,253);
+  assert.equal(find('齿录').length,231);
+  assert.equal(find('陆我嵩')[0].book_id,'dg1822');
+  const gu=find('顾元恺');
+  assert.deepEqual(gu.map(r=>r.names[0].form),['輔虞','佐虞']);
+  assert.equal(byPerson(gu).size,1);
+  assert.equal(find('宾四 行一')[0].name,'顧元愷');
+  assert.equal(find('韦崧杰 少岘')[0].name,'韋崧杰');
+  assert.equal(find('克陞額')[0].command.office,'管領');
+  assert.equal(find('灶籍')[0].name,'朱昌頤');
+  assert.equal(find('茗圃')[0].name,'劉承本');
+  assert.equal(find('苑馝桂 貴池縣','祖籍').length,1);
+});
+test('registration checkboxes union matched types and count people once',()=>{
+  const select=ji=>filterRows(rows,{ji}).hits;
+  assert.deepEqual(select([]),rows);
+  assert.deepEqual(select(['竈籍','鹽籍','商籍']).map(r=>r.name).sort(),['朱昌頤','倪彤書','陳耀庚','趙家震'].sort());
+  assert.equal(select(['旗籍','民籍']).filter(r=>r.name==='高鶚').length,1);
+  assert.equal(select('竈籍').length,1);
+  assert.equal(select(['軍籍']).length,0);
+  assert.equal(select(['旗籍','民籍']).length,select('旗籍').length+select('民籍').length-1);
+});
+test('address counts use distinct people, separate sources, and matched places only',()=>{
+  const stats=filterRows(rows,{}).addresses;
+  const place='江蘇蘇州府長洲縣';
+  const result=filterRows(rows,{place});
+  assert.equal(result.addresses.length,1);
+  assert.equal(result.hits.length,4);
+  assert.equal(result.addresses[0].people,3);
+  assert.equal(stats.find(g=>g.name===place).count,4);
+  assert.deepEqual(Object.fromEntries(stats.find(g=>g.name==='浙江杭州府仁和縣').categories),{民籍:2,商籍:2,未載:1});
+  assert.equal(filterRows(rows,{scope:'all',sheng:'安徽'},'苑馝桂').addresses[0].name,'安徽池州府貴池縣');
+  assert.equal(filterRows(rows,{ji:['竈籍']}).addresses[0].name,'浙江嘉興府海鹽縣');
 });
