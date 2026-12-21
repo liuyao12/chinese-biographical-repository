@@ -169,7 +169,7 @@ test('volume 5 keeps registration types, local units and origins attached to the
   for(const p of [53,79,85]) assert.ok(batch.every(r=>p<r.printed_first||p>r.printed_last));
   assert.deepEqual(select({ji:'商籍'}),['倪彤書']);
   assert.deepEqual(select({ji:'鹽籍',district:'解州'}),['趙家震']);
-  assert.equal(lookup('盐籍 槑嵒')[0].label,'〔解〕趙家震');
+  assert.equal(lookup('盐籍 槑嵒')[0].label,'〔解州〕趙家震');
   assert.equal(lookup('山西解州盐籍')[0].name,'趙家震');
   assert.equal(lookup('余姚 烛溪')[0].name,'余源');
   assert.equal(lookup('shangji 仁和')[0].name,'倪彤書');
@@ -423,7 +423,7 @@ test('He Xianheng has two exam records and independent birth readings',()=>{
 });
 test('abbreviating a prefecture or subprefecture leaves its filter and original text intact',()=>{
   const find=searchIndex(corpus);
-  for(const [name,short,area] of [['于汧','寧海','寧海州'],['林芳','玉環','玉環廳'],['黃初','永北','永北直隸廳'],['何紹基','道','道州']]){
+  for(const [name,short,area] of [['于汧','寧海','寧海州'],['林芳','玉環','玉環廳'],['黃初','永北','永北直隸廳'],['何紹基','道州','道州'],['趙家震','解州','解州'],['謝濟世','全州','全州'],['何咸亨','婁縣','婁縣']]){
     const record=find(name+' '+area).find(r=>r.name===name);
     assert.equal(record.label,'〔'+short+'〕'+name);
     assert.ok(registration(record,true).includes(area));
