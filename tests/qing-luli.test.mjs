@@ -495,6 +495,37 @@ test('volume 12 indexes the biography pages, reviewed names and supplied places'
   assert.equal(geoPath(yang)[0],'安徽');
   assert.equal(lookup('嶽臣')[0].session_label,'道光二十四年甲辰科');
 });
+test('volume 13 redirects the brother and retains register types and names',()=>{
+  const records=inSource(corpus,'jc',13),lookup=searchIndex(records);
+  assert.equal(byPerson(records).size,16);
+  assert.deepEqual([...yearCounts(records).years.entries()].sort(),[['1844',12],['1845',4]]);
+  assert.equal(lookup('翕三')[0].name,'溫德宣');
+  assert.equal(lookup('憧橋')[0].name,'徐時樑');
+  assert.equal(lookup('礪餘')[0].name,'蕭玉銓');
+  assert.equal(lookup('慶朋')[0].ji,'商籍');
+  assert.equal(lookup('文起').length,0);
+  assert.equal(geoPath(lookup('王家璧')[0])[0],'湖北');
+  assert.ok(records.every(r=>[79,251,361,367].every(n=>n<r.printed_first||n>r.printed_last)));
+});
+test('volume 14 counts two brothers separately and three Gong witnesses once',()=>{
+  const records=inSource(corpus,'jc',14),lookup=searchIndex(records);
+  assert.equal(byPerson(records).size,22);
+  assert.equal(records.length,24);
+  assert.deepEqual(lookup('慶善').map(r=>r.name),['文頴','文起']);
+  assert.equal(lookup('子異')[0].name,'文頴');
+  assert.equal(lookup('景韓')[0].name,'文起');
+  assert.equal(lookup('蘊山')[0].name,'龐鍾璐');
+  assert.equal(lookup('企崖')[0].name,'張脩府');
+  assert.equal(lookup('蘊峯')[0].name,'雷封');
+  assert.equal(lookup('薩炳阿')[0].birth_text,'八月二十七日吉時');
+  assert.equal(lookup('薩炳阿')[0].birth_year,undefined);
+  const gong=lookup('貢璜');
+  assert.equal(byPerson(gong).size,1);
+  assert.deepEqual(gong.map(r=>[r.printed_first,r.birth_year,r.session_year,r.exam_type]),
+    [[135,1813,1845,'會試'],[139,1813,undefined,'會試'],[143,1806,1837,'拔貢']]);
+  assert.equal(filterRows(gong,{}).addresses[0].people,1);
+  assert.equal(yearCounts(gong).reigns.get('道光'),1);
+});
 test('He Xianheng has two exam records and independent birth readings',()=>{
   const records=corpus.filter(r=>['jc-009-351','jc-133-091'].includes(r.id));
   assert.deepEqual(records.map(r=>[r.exam_type,r.session_year,r.birth_year]),[['會試',1835,1797],['鄉試',1821,1791]]);
