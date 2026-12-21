@@ -90,10 +90,9 @@ export function filterRows(rows,state,query='') {
     hits.push(r);
     for(const p of matching) {
       const name=address(p);
-      if(!placesByName.has(name)) placesByName.set(name,{people:new Set(),records:new Set(),categories:new Map()});
+      if(!placesByName.has(name)) placesByName.set(name,{people:new Set(),categories:new Map()});
       const group=placesByName.get(name);
       group.people.add(r.person_id);
-      group.records.add(r.id);
       for(const ji of fields.ji(p,r)){
         if(types.length&&!types.includes(ji)) continue;
         if(!group.categories.has(ji)) group.categories.set(ji,new Set());
@@ -102,9 +101,9 @@ export function filterRows(rows,state,query='') {
     }
   }
   const addresses=Array.from(placesByName,([name,g])=>({
-    name,people:g.people.size,count:g.records.size,
+    name,people:g.people.size,
     categories:Array.from(g.categories,([key,persons])=>[key,persons.size])
-  })).sort((a,b)=>b.people-a.people || b.count-a.count || a.name.localeCompare(b.name,'zh-Hant'));
+  })).sort((a,b)=>b.people-a.people || a.name.localeCompare(b.name,'zh-Hant'));
   return {hits,options,addresses};
 }
 

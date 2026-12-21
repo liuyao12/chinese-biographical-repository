@@ -9,7 +9,7 @@ const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
 function article(r,personRows) {
   const person='<small><a href="?q='+encodeURIComponent(r.person_id)+'">'+h(r.person_id)+
-    (personRows.length>1?' · '+ui('{count} biographies',{count:personRows.length}):'')+'</a>'+
+    (personRows.length>1?' · '+ui('Compare biographies'):'')+'</a>'+
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
   const checks=r.external?'<details class="register"><summary>'+ui('Register comparisons')+'</summary>'+
     r.external.map(c=>'<p>《'+h(c.source)+'》'+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
@@ -78,8 +78,8 @@ async function open() {
     clearPlace.hidden=!state.place;
     clearPlace.innerHTML=ui('Clear address')+' · '+h(state.place)+' ×';
     summary.querySelector('summary').innerHTML=ui('Address counts · {count} places',{count:addresses.length});
-    summary.querySelector('tbody').innerHTML=addresses.map(({name,people,count,categories},i)=>
-      '<tr><td><button type="button" data-place="'+i+'">'+h(name)+'</button></td><td>'+people+'</td><td>'+count+'</td><td>'+
+    summary.querySelector('tbody').innerHTML=addresses.map(({name,people,categories},i)=>
+      '<tr><td><button type="button" data-place="'+i+'">'+h(name)+'</button></td><td>'+people+'</td><td>'+
       categories.map(([ji,n])=>h(ji)+' '+n).join('、')+'</td></tr>').join('');
     summary.onclick=event=>{
       const index=event.target.dataset.place;
@@ -89,7 +89,7 @@ async function open() {
       update(event);
       clearPlace.focus();
     };
-    el('count').innerHTML=hits.length ? ui('{people} people · {count} biographies',{people:byPerson(hits).size,count:hits.length}) : ui('No matching biographies.');
+    el('count').innerHTML=hits.length ? ui('People · {people}',{people:byPerson(hits).size}) : ui('No matching biographies.');
     el('results').innerHTML=hits.map(r=>article(r,people.get(r.person_id))).join('');
   }
   function update(event) {

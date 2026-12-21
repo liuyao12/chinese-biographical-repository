@@ -257,7 +257,9 @@ test('address counts use distinct people, separate sources, and matched places o
   assert.equal(result.addresses.length,1);
   assert.equal(result.hits.length,4);
   assert.equal(result.addresses[0].people,3);
-  assert.equal(stats.find(g=>g.name===place).count,4);
+  assert.ok(stats.every(g=>!Object.hasOwn(g,'count')));
+  assert.equal(byPerson(rows).size,341);
+  assert.equal(new Map(filterRows(rows,{}).options.ji).get('旗籍'),27);
   assert.deepEqual(Object.fromEntries(stats.find(g=>g.name==='浙江杭州府仁和縣').categories),{民籍:2,商籍:2,未載:1});
   assert.equal(filterRows(rows,{scope:'all',sheng:'安徽'},'苑馝桂').addresses[0].name,'安徽池州府貴池縣');
   assert.equal(filterRows(rows,{ji:['竈籍']}).addresses[0].name,'浙江嘉興府海鹽縣');

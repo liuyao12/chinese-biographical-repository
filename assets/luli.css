@@ -80,7 +80,7 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
 .address-scroll table { width:100%; border-collapse:collapse; font-size:.94rem; font-variant-numeric:tabular-nums }
 .address-scroll th { position:sticky; top:0; background:#edf0e9 }
 .address-scroll :is(th,td) { text-align:left; padding:.48rem .65rem; border-bottom:1px solid var(--rw-rule) }
-.address-scroll :is(th,td):is(:nth-child(2),:nth-child(3)) { text-align:right; white-space:nowrap }
+.address-scroll :is(th,td):nth-child(2) { text-align:right; white-space:nowrap }
 .address-scroll button { text-align:left; padding:0; border:none; background:none; color:var(--rw-ochre) }
 .address-scroll button:hover { text-decoration:underline }
 @media (max-width:600px) {

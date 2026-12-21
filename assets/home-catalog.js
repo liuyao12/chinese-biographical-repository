@@ -13,13 +13,14 @@ function linkBiographies(input, output, total) {
     const primary = find(q);
     const hits = primary.length ? primary : find(q,'all');
     if (!hits.length) return;
+    const groups=byPerson(hits);
     const url = 'luli.html?' + new URLSearchParams(primary.length ? {q} : {q,scope:'all'});
     output.innerHTML = '<a class="rw-all" href="' + h(url) + '">' +
-      ui('Examination biographies · {count} matches →',{count:hits.length}) + '</a>' +
-      hits.slice(0,3).map(r=>'<a class="rw-citation" href="' + h(url+'#'+r.id) + '">' +
+      ui('Examination biographies · people matched {count} →',{count:groups.size}) + '</a>' +
+      [...groups.values()].slice(0,3).map(([r])=>'<a class="rw-citation" href="' + h(url+'#'+r.id) + '">' +
         h(r.label)+' · 《'+h(r.book)+'》 '+citeBiography(r,ui)+'</a>').join('');
     if (total && !document.querySelector('.home-source-group:not([hidden]), #rw-chapters a')) {
-      total.innerHTML = ui('{people} people · {count} biographies',{people:byPerson(hits).size,count:hits.length});
+      total.innerHTML = ui('People · {people}',{people:groups.size});
     }
   }
   const refresh = () => update().catch(console.error);
