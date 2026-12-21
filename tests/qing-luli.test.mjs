@@ -7,6 +7,34 @@ const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.met
 // Keep comparisons of completed editions stable as later volumes arrive.
 const rows=corpus.filter(r=>r.book_id==='dg1822'||(r.book_id==='jc'&&[3,4,5,6,7,419].includes(r.volume)));
 const find=searchIndex(rows);
+test('the 1822 register preserves the roles of reviewed aliases and separates ranks from exam dates',()=>{
+  const register=inSource(rows,'dg1822');
+  const lookup=searchIndex(register);
+  for(const [name,...forms] of [
+    ['段士聰','字作謀','號樸亭'],['夏建謨','字真銓','號有橋'],
+    ['孫德升','字敘唐','號筠亭'],['陳廷杰','字德生','號豹泉','一號憩圃'],
+    ['王煦','字育軒','號渻厓'],['張霄','字軼景','號瀛洲'],
+    ['吉修孝','字彞先','號頴谷'],['梁恩照','字晝一','號曙亭'],
+    ['邵勷','字彤賓','號蓮士'],['王藻','字燕鎬','號菽原','又號靄人'],
+    ['何覲揚','字對廷','號絜人'],['周含萬','字光甫','號荔腴'],
+    ['孫家穀','榜名家棪','字樹百','號幼連'],['史念徵','字敘時','號覺葊']
+  ]){
+    const row=register.find(r=>r.name===name);
+    assert.deepEqual(row.names.map(n=>n.kind+n.form),forms,name);
+    assert.ok(!row.pending_review,name);
+    for(const n of row.names) assert.ok(lookup(n.form).includes(row),name);
+  }
+  assert.equal(lookup('周含萬')[0].rank_text,'行念五');
+  assert.equal(lookup('郭應軫')[0].rank_text,'行二');
+  assert.equal(lookup('陶士霖')[0].birth_text,'乾隆乙卯六月初六日辰時');
+  assert.ok(lookup('何覲揚')[0].external.some(x=>x.locator.includes('78885')));
+  const zhang=lookup('張寅 子畏')[0];
+  assert.equal(zhang.birth_year,1796);
+  assert.ok(zhang.external.some(x=>x.reading.includes('乾隆丙辰')&&x.reading.includes('推定')));
+  const lv=lookup('呂崇修 筠浦')[0];
+  assert.equal(lv.names.find(n=>n.form==='筠浦').kind,'號');
+  assert.ok(lv.external.some(x=>x.reading.includes('字筠浦')));
+});
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
   const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
