@@ -392,7 +392,7 @@ header > .public-nav .public-more { position:static; }
   header > .public-nav { position:static; }
   .public-nav .public-more { position:static; }
   .public-more > div { padding:.6rem; gap:.55rem; }
-  header:has(> .public-nav .language-switch) .brand > span + span { display:none; }
+  header:not(.masthead):has(> .public-nav .language-switch) .brand > span + span { display:none; }
   .public-more a { white-space:normal; }
 }
 .reading-source-links { display:flex; flex-wrap:wrap; align-items:baseline; gap:.4rem 1rem; margin:.55rem 0; }
