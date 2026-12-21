@@ -76,8 +76,8 @@ async function open() {
     const counts=new Map(options.ji);
     for(const [name,{total}] of checks) total.textContent=counts.get(name)||0;
     clearPlace.hidden=!state.place;
-    clearPlace.textContent=ui('Clear address')+' · '+state.place+' ×';
-    summary.querySelector('summary').textContent=ui('Address counts · {count} places',{count:addresses.length});
+    clearPlace.innerHTML=ui('Clear address')+' · '+h(state.place)+' ×';
+    summary.querySelector('summary').innerHTML=ui('Address counts · {count} places',{count:addresses.length});
     summary.querySelector('tbody').innerHTML=addresses.map(({name,people,count,categories},i)=>
       '<tr><td><button type="button" data-place="'+i+'">'+h(name)+'</button></td><td>'+people+'</td><td>'+count+'</td><td>'+
       categories.map(([ji,n])=>h(ji)+' '+n).join('、')+'</td></tr>').join('');
@@ -94,7 +94,7 @@ async function open() {
   }
   function update(event) {
     if(!event || event.target===book) volumes();
-    if(!event || [scope,...controls.slice(0,3),clearPlace].includes(event.target)) state.place='';
+    if(!event || [scope,...controls.slice(0,3)].includes(event.target) || event.currentTarget===clearPlace) state.place='';
     if(event?.target===scope) for(const input of controls.slice(0,3)) input.value='';
     if (event?.target===el('sheng')) el('fu').value='';
     if (event?.target===el('sheng') || event?.target===el('fu')) el('district').value='';
