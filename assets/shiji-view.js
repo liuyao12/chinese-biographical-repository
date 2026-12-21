@@ -1,6 +1,6 @@
 import {linkChapter} from './ren-wen-crossrefs.js';
 import {showNotice} from './siku.js';
-import {setReadingDirectory} from './reading-directory.js';
+import {setReadingDirectory,showChapterStart} from './reading-directory.js';
 import {revealSourceTarget} from './reading-layout.js';
 import {commentaryControls,bindCommentaryControls} from './commentary-layers.js';
 import {loadWorkTitles, bindWorkTitles} from './work-titles.js';
@@ -107,7 +107,7 @@ async function render(keepReadingState = false) {
   const passage = params.get('passage');
   if (readingState) restoreReadingState($('corpus-content'), readingState);
   else if (revealSourceTarget($('corpus-content'),chapter,params)) { /* Exact source anchor revealed. */ }
-  else window.scrollTo(0, 0);
+  else showChapterStart();
   languageReading.finish(current);
 }
 function fail(error) { $('corpus-content').innerHTML = `<p role="alert">${h(error.message)}</p>`; }

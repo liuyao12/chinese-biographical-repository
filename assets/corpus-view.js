@@ -1,7 +1,7 @@
 import {groupWorks,workURL} from './corpus-discovery.js';
 import {linkChapter} from './ren-wen-crossrefs.js';
 import {showNotice} from './siku.js';
-import {setReadingDirectory} from './reading-directory.js';
+import {setReadingDirectory,showChapterStart} from './reading-directory.js';
 import {commentaryControls,bindCommentaryControls} from './commentary-layers.js';
 import {crossChapterReferences} from './cross-chapter-references.js';
 import {chapterDirectoryMap,sourceCitation,sourceChapterTitle} from './source-caption.js';
@@ -113,7 +113,7 @@ async function render(keepScroll=false) {
   if(!readingState)commentaryController.reveal(params);
   const passage=params.get('passage');
   if(readingState)restoreReadingState($('corpus-content'),readingState);
-  else if(!revealSourceTarget($('corpus-content'),chapter,params))window.scrollTo(0,0);
+  else if(!revealSourceTarget($('corpus-content'),chapter,params))showChapterStart();
   languageReading.finish(current);
 }
 const fail=error=>{$('corpus-content').innerHTML=`<p role="alert">${h(error.message)}</p>`;};
