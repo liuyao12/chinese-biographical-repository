@@ -28,9 +28,10 @@ function witness(r,personRows,first) {
   const title=r===first?'<h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>':r.label===first.label?'':'<b>'+h(r.label)+'</b><br>';
   return '<div class="witness" id="'+h(r.id)+'"><div lang="zh-Hant">'+title+
     r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+(r.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+(r===first?person:'')+'</div>'+
-    '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small>'+supplement+grouping+places+officer+checks+'</div>'+
+    '<div lang="zh-Hant">'+h(registration(r))+supplement+grouping+places+officer+checks+'</div>'+
     '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text||r.age_text)+'</small></div>'+
-    '<a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a></div>';
+    '<a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+
+      (r.session?'<small class="session">'+ui('Exam session')+' · '+h(r.session)+'</small>':'')+'</a></div>';
 }
 
 async function open() {
