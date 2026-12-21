@@ -17,7 +17,7 @@ h1 { font-size:clamp(1.9rem,4vw,2.7rem); margin:2rem 0 .3rem }
 p,footer,.meta small { color:var(--rw-muted); margin:0 }
 form { flex-wrap:wrap; margin:1.6rem 0 1rem; gap:.65rem }
 input { flex:1 }
-.filters { display:grid; gap:.8rem; grid-template-columns:1fr 1fr 1.3fr 1fr; width:100%; margin-top:.4rem }
+.filters { display:grid; gap:.8rem; grid-template-columns:1fr 1fr 1.3fr 1fr 1fr; width:100%; margin-top:.4rem }
 .filters label { min-width:0; color:var(--rw-muted); font-size:.86rem }
 .filters select { width:100%; display:block; font-size:1rem; margin-top:.15rem; color:var(--rw-ink) }
 .filters select:disabled { opacity:.58 }
@@ -40,7 +40,10 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   form input, .filters { grid-column:1/-1; width:100% }
   .filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem }
   .filters select { padding-inline:.4rem }
-  form { grid-template-columns:minmax(0,1fr) auto }
+  form { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
+  form button[type=reset] { grid-column:1/-1; grid-row:4 }
+  header { flex-wrap:wrap; font-size:.88rem }
+  .filters label:nth-child(5) { grid-column:1/-1 }
   .head { display:none }
   article { grid-template-columns:1fr; gap:.25rem; padding:.9rem .4rem }
   article :last-child:is(a) { text-align:left }
@@ -49,3 +52,15 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   header { gap:.55rem }
   .brand small { display:none }
 }
+.officer { display:block; font: .9rem/1.7 system-ui,sans-serif }
+#banners { padding:1.5rem 0 4rem; border-top:2px solid var(--rw-ink) }
+#banners h2 { font-size:1.75rem }
+#banners>a { float:right }
+.unit-filter { display:flex; gap:.7rem; margin:1rem 0 }
+#units h3 { margin:1.6rem 0 0; font: bold 1.22rem/1.7 var(--rw-song) }
+#units ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr)); padding:0; gap:1px; background:var(--rw-rule); border:1px solid var(--rw-rule) }
+#units li { background:#fffef9; padding:.6rem; list-style-position:inside }
+#units li::marker { color:var(--rw-muted); font-size:.8rem }
+#units li.match { background:#faeac9 }
+#units small { display:block; color:var(--rw-muted) }
+@media(max-width:600px){#banners>a { float:none } #units ol { grid-template-columns:1fr 1fr }}

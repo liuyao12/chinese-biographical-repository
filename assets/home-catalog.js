@@ -10,9 +10,10 @@ function linkBiographies(input, output, total) {
     const {find} = await loadLuli();
     if (term !== input.value.trim()) return;
     const q = /^(清代)?[朱硃]卷(履[歷历]|集成)?$|^履[歷历]$/.test(term) ? '' : term;
-    const hits = find(q);
+    const primary = find(q);
+    const hits = primary.length ? primary : find(q,'all');
     if (!hits.length) return;
-    const url = 'luli.html?' + new URLSearchParams({q});
+    const url = 'luli.html?' + new URLSearchParams(primary.length ? {q} : {q,scope:'all'});
     output.innerHTML = '<a class="rw-all" href="' + h(url) + '">' +
       ui('Examination biographies · {count} matches →',{count:hits.length}) + '</a>' +
       hits.slice(0,3).map(r=>'<a class="rw-citation" href="' + h(url+'#'+r.id) + '">' +

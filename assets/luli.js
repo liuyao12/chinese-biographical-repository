@@ -1,5 +1,5 @@
 // Search keys are local to the witness. They never create global CBR aliases.
-const pairs = '县縣 东東 苏蘇 阳陽 历歷 济濟 龙龍 遊游 兴興 义義 宁寧 丰豐 蓝藍 黄黃 严嚴 华華 汇匯 娄婁 贤賢 莱萊 广廣 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 鸿鴻 丛叢 衮袞 长長 庆慶 杨楊 满滿 斋齋 号號 领領 统統 维維 泽澤 梦夢 绍紹 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 寿壽 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 乡鄉 阶階 荣榮 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 泾涇 辉輝 蓥鎣 梁樑 升陞'.split(' ');
+const pairs = '县縣 东東 苏蘇 阳陽 历歷 济濟 龙龍 遊游 兴興 义義 宁寧 丰豐 蓝藍 黄黃 严嚴 华華 汇匯 娄婁 贤賢 莱萊 广廣 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 鸿鴻 丛叢 衮袞 长長 庆慶 杨楊 满滿 斋齋 号號 领領 统統 维維 泽澤 梦夢 绍紹 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 寿壽 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 乡鄉 阶階 荣榮 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞'.split(' ');
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
 const fold = s => Array.from(s.normalize('NFC'), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -7,41 +7,74 @@ export function registration(r,asPrinted=false) {
   return r.banner || [region,r.fu,r.zhou,r.xian,r.ji].join('');
 }
 export const district = r => r.xian || r.zhou || r.banner;
-const romanized = {安徽:'anhui',江蘇:'jiangsu',浙江:'zhejiang',山東:'shandong',廣西:'guangxi',江南:'jiangnan'};
+const romanized = {安徽:'anhui',江蘇:'jiangsu',浙江:'zhejiang',山東:'shandong',廣西:'guangxi',河南:'henan',江南:'jiangnan'};
 export const region = r=>r.group_sheng || r.sheng || (r.banner && '旗籍');
-const fields = {sheng:region,fu:r=>r.fu,district,surname:r=>r.surname || r.hala || '未詳'};
-const parents = {sheng:['surname'],fu:['sheng','surname'],district:['sheng','fu','surname'],surname:['sheng','fu','district']};
-export function filterRows(rows,state) {
-  const agrees=(r,fieldsToCheck)=>fieldsToCheck.every(k=>!state[k] || fields[k](r)===state[k]);
+const registrationKeys={民籍:'minji',軍籍:'junji',商籍:'shangji',旗籍:'qiji'};
+export const registerType = r=>r.banner ? '旗籍' : r.ji || '未載';
+function locations(r,scope) {
+  const others=r.places||[];
+  if (!scope) return [r,...others.filter(p=>!['先世','祖籍','原籍'].includes(p.role))];
+  if (scope==='all') return [r,...others];
+  if (scope==='祖籍') return others.filter(p=>['祖籍','原籍'].includes(p.role));
+  return others.filter(p=>p.role===scope);
+}
+function placeKeys(p) {
+  const area=region(p), local=p.district||district(p);
+  return [p.place||registration(p),p.wording,p.role,p.ji,registrationKeys[p.ji],p.banner && '旗籍',local,
+    romanized[p.sheng],romanized[area],area && [area,p.fu,p.zhou,p.xian||p.district,p.ji].join(''),
+    area && local && area+local,p.sheng && local && p.sheng+local];
+}
+const keys = values=>fold(values.filter(Boolean).join('|'));
+const cache=new WeakMap();
+function rowKeys(row) {
+  if (!cache.has(row)) {
+    const common=keys([row.id,row.name,row.hala,row.hala && row.hala+row.name,row.hala && row.hala+'氏'+row.name,
+      registerType(row),registrationKeys[registerType(row)],row.session,row.rank_text,row.birth_text,row.birth_year,
+      ...row.names.flatMap(({kind,form})=>[kind+form,row.surname && row.surname+form])]);
+    cache.set(row,{common,places:new Map(locations(row,'all').map(p=>[p,keys(placeKeys(p))]))});
+  }
+  return cache.get(row);
+}
+function matchPlaces(r,scope,terms) {
+  const {common,places}=rowKeys(r);
+  return locations(r,scope).filter(p=>terms.every(t=>common.includes(t)||places.get(p).includes(t)));
+}
+const termsFor=query=>fold(query.trim()).split(/\s+/u).filter(Boolean).map(t=>
+  t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
+
+const fields = {sheng:p=>region(p),fu:p=>p.fu,district:p=>p.district||district(p),
+  surname:(_,r)=>r.surname||r.hala||'未詳',ji:(p,r)=>p.ji||registerType(r)};
+const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['sheng','fu','surname','ji'],
+  surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
+export function filterRows(rows,state,query='') {
+  const terms=termsFor(query);
+  const matches=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms)}));
+  const agrees=(p,r,selected)=>selected.every(k=>!state[k] || fields[k](p,r)===state[k]);
   const options={};
   for (const [field,get] of Object.entries(fields)) {
     const counts=new Map();
-    for (const r of rows) {
-      const value=get(r);
-      if (value && agrees(r,parents[field])) counts.set(value,(counts.get(value)||0)+1);
+    if(field==='ji') for (const key of [...Object.keys(registrationKeys),'未載']) counts.set(key,0);
+    for (const {r,places} of matches) {
+      const seen=new Set();
+      for (const p of places) {
+        const value=get(p,r);
+        if (!value || seen.has(value) || !agrees(p,r,parents[field])) continue;
+        seen.add(value);
+        counts.set(value,(counts.get(value)||0)+1);
+      }
     }
     if (state[field] && !counts.has(state[field])) counts.set(state[field],0);
     options[field]=[...counts].sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
   }
-  const keys=Object.keys(fields);
-  return {hits:rows.filter(r=>agrees(r,keys)),options};
+  const selected=Object.keys(fields);
+  const hits=matches.filter(({r,places})=>places.some(p=>agrees(p,r,selected))).map(({r})=>r);
+  return {hits,options};
 }
 
 export function searchIndex(rows) {
-  const index = rows.map(r=>{
-    const fields = [r.id, r.label, r.name, r.hala, r.hala && r.hala+'氏'+r.name,
-      registration(r),r.banner && '旗籍',r.session,r.sheng,r.rank_text,r.birth_text,r.birth_year,
-      r.sheng && r.sheng+district(r),romanized[r.sheng],romanized[region(r)],
-      r.group_sheng && [r.group_sheng,r.fu,r.zhou,r.xian,r.ji].join(''),
-      r.group_sheng && r.group_sheng+district(r),
-      ...r.names.flatMap(({kind,form})=>[kind+form, r.surname && r.surname+form])];
-    return {row:r, key:fold(fields.filter(Boolean).join('|'))};
-  });
-  const regions=new Set(rows.flatMap(r=>[r.group_sheng,r.sheng]).filter(Boolean).map(fold));
-  return query=>{
-    const terms = fold(query.trim()).split(/\s+/u).filter(Boolean).map(term=>
-      regions.has(term.slice(0,2)) && term[2]==='省' ? term.slice(0,2)+term.slice(3) : term);
-    return index.filter(({key})=>terms.every(term=>key.includes(term))).map(({row})=>row);
+  return (query,scope='')=>{
+    const terms=termsFor(query);
+    return rows.filter(r=>matchPlaces(r,scope,terms).length);
   };
 }
 let loaded;

@@ -13,26 +13,32 @@ function article(r) {
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷59">'+h(r.region_basis)+'</a></details>' : '';
   const supplement = r.group_basis ? '<details><summary>'+ui('Supplied {region}',{region:r.sheng})+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+'<br>'+h(r.group_basis)+'</details>' : '';
+  const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+
+    (p.ji?' '+h(p.ji):'')+'</small>').join('');
+  const officer=r.command ? '<a class="officer" href="?officer='+encodeURIComponent(r.command.officer)+
+    '#banners">'+h(r.command.officer+r.command.office)+' · '+ui('Compare successions')+'</a>' : '';
   return '<article id="'+h(r.id)+'"><div lang="zh-Hant"><h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>'+
     r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+'</div>'+
-    '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small>'+supplement+grouping+'</div>'+
+    '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small>'+supplement+grouping+places+officer+'</div>'+
     '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text)+'</small></div>'+
     '<a href="'+anchor+'">'+cite(r)+'</a></article>';
 }
 
 async function open() {
-  const {rows,find}=await loadLuli();
+  const {rows}=await loadLuli();
   for (const v of new Set(rows.map(r=>r.volume))) {
     const option=new Option('',String(v));
     bindText(option,'Vol. {volume}',{volume:v});
     volume.add(option);
   }
   for (const input of [volume,q]) input.value=params.get(input.id)||'';
-  const controls=['sheng','fu','district','surname'].map(el);
+  const scope=el('scope');
+  scope.value=params.get('scope')||'';
+  const controls=['sheng','fu','district','surname','ji'].map(el);
   const state=Object.fromEntries(controls.map(input=>[input.id,params.get(input.id)||'']));
   function render() {
-    const matched=find(q.value).filter(r=>!volume.value || r.volume===Number(volume.value));
-    const {hits,options}=filterRows(matched,state);
+    const matched=rows.filter(r=>!volume.value || r.volume===Number(volume.value));
+    const {hits,options}=filterRows(matched,{...state,scope:scope.value},q.value);
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option(name+' · '+n,name));
@@ -43,12 +49,13 @@ async function open() {
     el('results').innerHTML=hits.map(article).join('');
   }
   function update(event) {
+    if(event?.target===scope) for(const input of controls.slice(0,3)) input.value='';
     if (event?.target===el('sheng')) el('fu').value='';
     if (event?.target===el('sheng') || event?.target===el('fu')) el('district').value='';
     for(const input of controls) state[input.id]=input.value;
     const url=new URL(location.href);
     url.hash='';
-    for (const input of [q,...controls,volume]) {
+    for (const input of [q,...controls,volume,scope]) {
       if(input.value) url.searchParams.set(input.id,input.value);
       else url.searchParams.delete(input.id);
     }
@@ -59,7 +66,7 @@ async function open() {
   form.addEventListener('submit',event=>event.preventDefault());
   form.addEventListener('reset',event=>{
     event.preventDefault();
-    for(const input of [q,...controls,volume]) input.value='';
+    for(const input of [q,...controls,volume,scope]) input.value='';
     update();
   });
   render();
@@ -73,6 +80,7 @@ async function open() {
   }
   window.addEventListener('hashchange',focusEntry);
   focusEntry();
+  if(location.hash==='#banners') el('banners').scrollIntoView();
 }
 open().catch(error=>{
   el('count').innerHTML=ui('The index could not be loaded. Please reload.');

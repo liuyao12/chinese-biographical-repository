@@ -6,7 +6,7 @@ import {searchIndex,filterRows,registration,citation} from '../assets/luli.js';
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis'.split(' '));
+  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -70,4 +70,36 @@ test('regional assignments and surname facets preserve source spellings',()=>{
   assert.deepEqual(filterRows(batch,{surname:'未詳'}).hits.map(r=>r.name),['福保']);
   assert.equal(filterRows(batch,{surname:'福'}).hits.length,0);
   assert.equal(filterRows(batch,{sheng:'浙江',fu:'金華府',district:'東陽縣'}).hits.length,4);
+});
+test('scope separates personal places and family origins without double counting',()=>{
+  const filter=(state,term='')=>filterRows(rows.filter(r=>[3,419].includes(r.volume)),state,term);
+  assert.deepEqual(Object.fromEntries(filter({}).options.ji),{民籍:29,旗籍:2,未載:1,商籍:0,軍籍:0});
+  assert.deepEqual(filter({ji:'旗籍'}).hits.map(r=>r.name),['福保','夢吉']);
+  assert.equal(filter({sheng:'安徽'}).hits.length,2);
+  assert.equal(filter({scope:'all',sheng:'安徽'}).hits.length,3);
+  assert.deepEqual(filter({scope:'先世',sheng:'安徽'}).hits.map(r=>r.name),['汪長齡']);
+  assert.equal(filter({scope:'all',sheng:'山東',district:'歙縣'}).hits.length,0);
+  assert.equal(filter({scope:'all',sheng:'山東'},'歙縣').hits.length,0);
+  assert.equal(filter({scope:'all'}).hits.length,32);
+  const mock={name:'示例',names:[],sheng:'甲地',ji:'民籍',places:[
+    {role:'寄籍',place:'乙地',group_sheng:'乙地',ji:'商籍'},
+    {role:'原籍',place:'丙地',group_sheng:'丙地'}]};
+  assert.deepEqual(filterRows([mock],{scope:'寄籍',ji:'商籍'}).hits,[mock]);
+  assert.equal(filterRows([mock],{scope:'祖籍',sheng:'甲地'}).hits.length,0);
+  assert.equal(filterRows([mock],{scope:'all',sheng:'乙地',ji:'民籍'}).hits.length,0);
+});
+test('banner officers are attestations, not proven unit identifications',()=>{
+  const {units}=JSON.parse(readFileSync(new URL('../data/qing-banner-units.json',import.meta.url)));
+  for(const r of rows.filter(r=>r.command)) {
+    assert.ok(r.banner.includes(r.command.officer+r.command.office+'下'));
+    assert.ok(!r.banner.includes('旗籍'));
+  }
+  const blue=units.filter(u=>u.banner==='正藍旗' && u.division==='滿洲' && u.holders.some(x=>x.name==='六格'));
+  assert.equal(blue.length,2);
+  for(const u of units) u.holders.forEach((h,i)=>{
+    if(h.returnTo) {
+      assert.ok(h.returnTo<=i);
+      assert.equal(h.name,u.holders[h.returnTo-1].name);
+    }
+  });
 });
