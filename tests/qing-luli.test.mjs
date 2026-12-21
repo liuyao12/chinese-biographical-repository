@@ -1,0 +1,44 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {searchIndex,registration,citation} from '../assets/luli.js';
+
+const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+const find=searchIndex(rows);
+test('each biography has its own printed locator and text-only public fields',()=>{
+  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_sheng'.split(' '));
+  const last=new Map();
+  assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
+  for (const r of rows) {
+    assert.ok(Object.keys(r).every(k=>allowed.has(k)));
+    assert.match(r.id,/^jc-\d{3}-\d{3,}$/);
+    assert.ok(r.printed_first>(last.get(r.volume)||0) && r.printed_last>=r.printed_first);
+    last.set(r.volume,r.printed_last);
+    assert.ok(registration(r));
+    assert.ok(find(r.name).includes(r));
+    for(const n of r.names) {
+      assert.deepEqual(Object.keys(n).sort(),['form','kind']);
+      assert.ok(n.form && find(n.form).includes(r));
+    }
+    if (r.birth_year) {
+      const cycle='甲乙丙丁戊己庚辛壬癸'[(r.birth_year-4)%10]+'子丑寅卯辰巳午未申酉戌亥'[(r.birth_year-4)%12];
+      assert.ok(r.birth_text.includes(cycle));
+    }
+  }
+});
+test('zi, hao, previous names, clan, rank and birth years do not inflate county counts',()=>{
+  const batch=rows.filter(r=>[3,419].includes(r.volume));
+  const lookup=searchIndex(batch);
+  assert.equal(batch.length,32);
+  for(const term of ['莪田','蘭漪','莫子经','紫泉','錫疇','上海 1856']) {
+    assert.deepEqual(lookup(term).map(r=>r.name),['莫錫綸']);
+  }
+  for(const [term,n] of [['婁縣',1],['松江府',6],['东阳县',4],['嘉善縣',4],['章佳夢吉',1],['李驥元',0],['王雲誥',0]]) {
+    assert.equal(lookup(term).length,n,term);
+  }
+  assert.equal(lookup('行十三 1828')[0].rank_text,'行十三又行三');
+  assert.equal(lookup('謝濟世')[0].rank_text,undefined);
+  assert.deepEqual(citation(lookup('信芳')[0]),{volume:419,first:3,last:16});
+  assert.equal(registration(lookup('葛乃袞')[0]),'登州府蓬萊縣民籍');
+  assert.equal(lookup('山東登州府蓬萊縣').length,2);
+});

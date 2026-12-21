@@ -1,4 +1,30 @@
 import {ui} from './i18n.js';
+import {loadLuli,citation} from './luli.js';
+import {escapeHTML as h} from './core.js';
+
+function linkBiographies(input, output, total) {
+  async function update() {
+    const term = input.value.trim();
+    output.replaceChildren();
+    if (!term) return;
+    const {find} = await loadLuli();
+    if (term !== input.value.trim()) return;
+    const q = /^(清代)?[朱硃]卷(履[歷历]|集成)?$|^履[歷历]$/.test(term) ? '' : term;
+    const hits = find(q);
+    if (!hits.length) return;
+    const url = 'luli.html?' + new URLSearchParams({q});
+    output.innerHTML = '<a class="rw-all" href="' + h(url) + '">' +
+      ui('Examination biographies · {count} matches →',{count:hits.length}) + '</a>' +
+      hits.slice(0,3).map(r=>'<a class="rw-citation" href="' + h(url+'#'+r.id) + '">' +
+        h(r.label)+' · '+ui('Vol. {volume}, pp. {first}–{last}',citation(r))+'</a>').join('');
+    if (total && !document.querySelector('.home-source-group:not([hidden]), #rw-chapters a')) {
+      total.innerHTML = ui('{count} biographies',{count:hits.length});
+    }
+  }
+  const refresh = () => update().catch(console.error);
+  input.addEventListener('input', refresh);
+  refresh();
+}
 
 let installed = false;
 export function loadHomeCatalog() {
@@ -54,6 +80,8 @@ export function loadHomeCatalog() {
   }
   query.addEventListener('input', filter);
   filter();
+  linkBiographies(query,document.getElementById('luli-books'),total);
+  linkBiographies(document.getElementById('rw-name'),document.getElementById('luli-people'));
   if (section) (document.getElementById('published-' + section) ||
     document.getElementById('home-sources-' + section))?.scrollIntoView();
   import('./ren-wen-home.js').then(m => m.connectHome()).catch(console.error);

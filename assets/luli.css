@@ -1,0 +1,42 @@
+* { box-sizing:border-box }
+body { margin:0; color:#243834; font:16px/1.65 system-ui,sans-serif }
+header,main { width:min(67rem,91%); margin:auto }
+header,.meta,.languages,form { display:flex; align-items:center; gap:1rem }
+header { border-bottom:1px solid var(--rw-rule); padding:1.2rem 0 }
+a { text-decoration:none; color:var(--rw-ochre) }
+a:hover { text-decoration:underline }
+.brand,h1,h2 { font-family:var(--rw-song); color:var(--rw-ink); margin:0 }
+.brand { font-size:1.45rem; font-weight:700; margin-right:auto }
+.brand small { font-size:.8rem; letter-spacing:.07em }
+.languages { gap:0 }
+button,input,select { font:inherit; color:inherit; background:white; border:1px solid #b7c5bd; padding:.5rem .7rem; border-radius:4px; min-width:0 }
+button,select { cursor:pointer }
+button:hover, button[aria-pressed=true],button[type=reset] { color:white; background:var(--rw-ink) }
+.languages button { font-size:.85rem; padding:.3rem .6rem }
+h1 { font-size:clamp(1.9rem,4vw,2.7rem); margin:2rem 0 .3rem }
+p,footer,.meta small { color:var(--rw-muted); margin:0 }
+form { margin:1.6rem 0 1rem; gap:.65rem }
+input { flex:1 }
+.meta { justify-content:space-between; margin:1rem 0; gap:.5rem; flex-wrap:wrap }
+#count { color:var(--rw-ochre) }
+.head,article { display:grid; grid-template-columns:1.25fr 1fr 1.15fr 11.5rem; align-items:baseline; gap:1rem; border-bottom:1px solid var(--rw-rule); padding:1rem .7rem }
+.head { color:var(--rw-ink); background:#edf0e9; border-top:2px solid; padding-block:.5rem; font-size:.9rem }
+.head :last-child,article :last-child:is(a) { text-align:right }
+h2 { font-size:1.25rem }
+h2 a { color:inherit }
+article { font:1.1rem/1.65 var(--rw-song); scroll-margin-top:1rem }
+article small,article>a { font: .92rem/1.65 system-ui,sans-serif }
+article small { color:var(--rw-muted); display:block }
+article.current { background:#f8edd7; box-shadow:inset 3px 0 var(--rw-ochre) }
+footer { margin:2rem 0 4rem; font-size:.9rem }
+@media (max-width:930px) {
+  form { display:grid; grid-template-columns:1fr auto }
+  form input, form select:first-of-type { grid-column:1/-1; width:100% }
+  .head { display:none }
+  article { grid-template-columns:1fr; gap:.25rem; padding:.9rem .4rem }
+  article :last-child:is(a) { text-align:left }
+  article small { display:inline; margin-left:.7rem }
+  #results { border-top:2px solid var(--rw-ink) }
+  header { gap:.55rem }
+  .brand small { display:none }
+}
