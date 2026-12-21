@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {searchIndex,filterRows,selectPath,geoPath,comparePerson,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
+import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
@@ -346,4 +346,14 @@ test('year choices count distinct people across books and follow geography and r
   assert.equal(local.hits.length,3);
   assert.deepEqual([...filterRows(rows,{ji:['竈籍']}).years],[['1826',1]]);
   assert.equal(filterRows(rows,{year:1822,ji:['竈籍']}).hits.length,0);
+});
+test('reign totals deduplicate the same person even across exam years',()=>{
+  const {reigns,years}=filterRows(rows,{});
+  assert.deepEqual(Object.fromEntries(reigns),{康熙:1,雍正:1,乾隆:12,嘉慶:53,道光:253,咸豐:2,同治:5,光緒:13});
+  assert.equal(years.get('1822'),231);
+  const person_id='llp-99999';
+  const sample=yearCounts([{person_id,session:'道光壬午',session_year:1822},{person_id,session:'道光癸未',session_year:1823}]);
+  assert.equal(sample.reigns.get('道光'),1);
+  assert.equal(sample.years.size,2);
+  assert.equal(filterRows(rows,{ji:['竈籍']}).reigns.get('道光'),1);
 });

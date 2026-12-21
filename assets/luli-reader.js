@@ -108,7 +108,7 @@ async function open() {
   const selectedTypes=()=>[...types].filter(name=>checks.get(name).box.checked);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
-    const {hits,options,addresses,tree,years}=filterRows(matched,{...state,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value);
+    const {hits,options,addresses,tree,years,reigns}=filterRows(matched,{...state,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value);
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));
@@ -126,7 +126,7 @@ async function open() {
       };
       return button;
     }));
-    picker.update(years);
+    picker.update({years,reigns});
     for(const key of picker.selected()){
       const {box,title}=picker.boxes.get(key);
       const button=document.createElement('button');

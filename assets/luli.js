@@ -147,13 +147,17 @@ export function drawTree(container,nodes,selected,expanded) {
 }
 export const examYear=r=>String(r.session_year||'unknown');
 export function yearCounts(rows) {
-  const groups=new Map();
-  for(const row of rows) {
-    const key=examYear(row);
+  const years=new Map(),reigns=new Map();
+  function add(groups,key,id){
     if(!groups.has(key)) groups.set(key,new Set());
-    groups.get(key).add(row.person_id);
+    groups.get(key).add(id);
   }
-  return new Map(Array.from(groups,([year,ids])=>[year,ids.size]));
+  for(const row of rows) {
+    add(years,examYear(row),row.person_id);
+    if(row.session) add(reigns,row.session.slice(0,2),row.person_id);
+  }
+  const counts=groups=>new Map(Array.from(groups,([key,ids])=>[key,ids.size]));
+  return {years:counts(years),reigns:counts(reigns)};
 }
 export function yearPicker(target,rows,initial=[]) {
   const groups=new Map(),boxes=new Map();
@@ -165,6 +169,7 @@ export function yearPicker(target,rows,initial=[]) {
     if(era && !groups.has(era)){
       const section=document.createElement('details'),heading=document.createElement('summary');
       heading.textContent=era;
+      heading.append(document.createElement('small'));
       section.append(heading);
       groups.set(era,section);
       target.append(section);
@@ -187,12 +192,15 @@ export function yearPicker(target,rows,initial=[]) {
     selected:()=>Array.from(boxes,([key,{box}])=>box.checked?key:null).filter(Boolean),
     clear(){for(const {box} of boxes.values()) box.checked=false;},
     boxes,
-    update(counts){
+    update({years:counts,reigns}){
       for(const [key,{box,label,count}] of boxes){
         count.textContent=counts.get(key)||0;
         label.hidden=!box.checked&&!counts.has(key);
       }
-      for(const section of groups.values()) section.hidden=!section.querySelector('label:not([hidden])');
+      for(const [era,section] of groups){
+        section.querySelector('summary small').textContent=reigns.get(era)||0;
+        section.hidden=!section.querySelector('label:not([hidden])');
+      }
     }
   };
 }
@@ -222,7 +230,7 @@ export function filterRows(rows,state,query='') {
     options[field]=[...counts].map(([name,people])=>[name,people.size]).sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
   }
   const selected=Object.keys(fields);
-  const years=yearCounts(candidates.filter(({r,places})=>places.some(p=>agrees(p,r,selected))).map(({r})=>r));
+  const {years,reigns}=yearCounts(candidates.filter(({r,places})=>places.some(p=>agrees(p,r,selected))).map(({r})=>r));
   const hits=[], placesByName=new Map();
   for(const {r,places} of matches) {
     const matching=places.filter(p=>agrees(p,r,selected));
@@ -251,7 +259,7 @@ export function filterRows(rows,state,query='') {
       geoMatches.push({place:p,id:r.person_id});
     }
   }
-  return {hits,options,addresses,years,tree:geographyTree(geoMatches,state.geo||[])};
+  return {hits,options,addresses,years,reigns,tree:geographyTree(geoMatches,state.geo||[])};
 }
 
 export function searchIndex(rows) {
