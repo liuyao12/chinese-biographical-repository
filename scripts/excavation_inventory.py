@@ -35,7 +35,7 @@ def inventory_page(root):
             '<meta name="viewport" content="width=device-width,initial-scale=1">',
             '<title>出土銘刻目錄 · 人文</title><link rel="stylesheet" href="assets/style.css">',
             '<style>main{max-width:54rem;margin:auto;padding:2rem 1rem;line-height:1.8}section{border-top:1px solid var(--line);margin:2rem 0}li{margin:.5rem 0}h1,h2{font-family:serif}</style>',
-            '<main><nav><a href="./">人文書目</a></nav><h1>出土銘刻目錄</h1>']
+            '<main><nav><a href="./">人文</a>　／　<a href="./?section=records">碑誌與單篇</a>　／　<a href="./?section=epitaphs">墓誌</a></nav><h1>出土銘刻目錄</h1>']
     def citation(record):
         return escape(f"{record['author']}，〈{record['title']}〉，《{record['publication']}》，{record['year']}年。")
 

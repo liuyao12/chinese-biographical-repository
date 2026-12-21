@@ -36,8 +36,12 @@ async function json(path) {
 }
 function list() {
   $('corpus-work-title').textContent=chapterDirectory[work?.id]?.title || work?.title || t('Choose a work');
-  $('corpus-work-list').innerHTML=groupWorks(manifest.works).map(group => {
-    const active = group.works.some(w => w.id === work?.id);
+  const groups = groupWorks(manifest.works);
+  const current = groups.find(group => group.works.some(w => w.id === work?.id));
+  const catalogue = document.querySelector('.public-nav > a[data-catalogue]');
+  catalogue.href = './?section=' + (current?.collection || 'sources');
+  $('corpus-work-list').innerHTML=groups.map(group => {
+    const active = group === current;
     return `<details ${active ? 'open' : ''}>
       <summary>${ui(group.title)} <small>${group.works.length}</small></summary>
       ${group.works.map(w => `<a href="${h(workURL(w))}" aria-current="${w.id===work?.id?'page':'false'}">${h(chapterDirectory[w.id]?.title || w.title)}</a>`).join('')}

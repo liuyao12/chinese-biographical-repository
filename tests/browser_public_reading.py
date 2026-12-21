@@ -56,6 +56,7 @@ def check_tasks(page, base, mobile, screenshots):
     query.fill('陳壽')
     expect(page.locator('.home-source-card:visible')).to_have_count(1)
     page.get_by_role('link', name='《三國志》', exact=True).click()
+    expect(page.locator('[data-catalogue]')).to_have_attribute('href', './?section=histories')
     page.get_by_label('搜尋篇名或卷號').fill('三少帝紀')
     entry = page.locator('.volume-directory-entry').filter(has=page.locator('a[href*="c-sanguozhi-004-jin033-wangxiang"]'))
     entry.locator('.volume-entry').click()
