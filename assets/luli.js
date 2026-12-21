@@ -8,7 +8,9 @@ export function searchIndex(rows) {
   const index = rows.map(r=>{
     const fields = [r.id, r.label, r.name, r.hala, r.hala && r.hala+'氏'+r.name,
       registration(r),r.banner && '旗籍',r.session,r.group_sheng,r.rank_text,r.birth_text,r.birth_year,
-      [r.group_sheng,r.fu,r.zhou,r.xian,r.ji].join(''),[r.group_sheng,district(r)].join(''),
+      ...[r.group_sheng,r.group_sheng && r.group_sheng+'省'].filter(Boolean).flatMap(province=>[
+        [province,r.fu,r.zhou,r.xian,r.ji].join(''),province+district(r)
+      ]),
       ...r.names.flatMap(({kind,form})=>[kind+form, r.surname && r.surname+form])];
     return {row:r, key:fold(fields.filter(Boolean).join('|'))};
   });

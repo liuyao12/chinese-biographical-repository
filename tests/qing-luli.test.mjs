@@ -33,8 +33,11 @@ test('zi, hao, previous names, clan, rank and birth years do not inflate county 
   for(const term of ['莪田','蘭漪','莫子经','紫泉','錫疇','上海 1856']) {
     assert.deepEqual(lookup(term).map(r=>r.name),['莫錫綸']);
   }
-  for(const [term,n] of [['婁縣',1],['松江府',6],['东阳县',4],['嘉善縣',4],['章佳夢吉',1],['李驥元',0],['王雲誥',0]]) {
+  for(const [term,n] of [['婁縣',1],['松江府',6],['东阳县',4],['浙江省金华府东阳县民籍',4],['嘉善縣',4],['章佳夢吉',1],['李驥元',0],['王雲誥',0]]) {
     assert.equal(lookup(term).length,n,term);
+  }
+  for (const term of ['泾臣','涇臣','清泉 東陽']) {
+    assert.deepEqual(lookup(term).map(r=>r.name),['方渠']);
   }
   assert.equal(lookup('行十三 1828')[0].rank_text,'行十三又行三');
   assert.equal(lookup('謝濟世')[0].rank_text,undefined);
