@@ -1,6 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui,bindText} from './i18n.js';
-import {loadLuli,registration,filterRows,citation,byPerson,inSource} from './luli.js';
+import {loadLuli,registration,filterRows,citation,byPerson,inSource,clanLookup} from './luli.js';
 
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
@@ -18,20 +18,20 @@ function article(r,personRows) {
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷59">'+h(r.region_basis)+'</a></details>' : '';
   const supplement = r.group_basis ? '<details><summary>'+ui('Supplied {region}',{region:r.sheng})+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+'<br>'+h(r.group_basis)+'</details>' : '';
-  const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+
+  const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+' · '+ui('p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
-  const officer=r.command ? '<a class="officer" href="?officer='+encodeURIComponent(r.command.officer)+
+  const officer=r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
     '#banners">'+h(r.command.officer+r.command.office)+' · '+ui('Compare successions')+'</a>' : '';
   return '<article id="'+h(r.id)+'"><div lang="zh-Hant"><h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>'+
     r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+person+'</div>'+
     '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small>'+supplement+grouping+places+officer+checks+'</div>'+
-    '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text)+'</small></div>'+
+    '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text||r.age_text)+'</small></div>'+
     '<a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a></article>';
 }
 
 async function open() {
   const {rows}=await loadLuli();
-  const people=byPerson(rows);
+  const people=byPerson(rows),clans=clanLookup(rows);
   for (const [id,title] of new Map(rows.map(r=>[r.book_id,r.book]))) book.add(new Option('《'+title+'》',id));
   function volumes() {
     volume.length=1;
@@ -48,12 +48,13 @@ async function open() {
   scope.value=params.get('scope')||'';
   const controls=['sheng','fu','district','surname','ji'].map(el);
   const state=Object.fromEntries(controls.map(input=>[input.id,params.get(input.id)||'']));
+  state.surname=clans.canonical(state.surname);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
     const {hits,options}=filterRows(matched,{...state,scope:scope.value},q.value);
     for (const input of controls) {
       input.length=1;
-      for(const [name,n] of options[input.id]) input.add(new Option(name+' · '+n,name));
+      for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));
       input.value=state[input.id];
       input.disabled=input.length===1;
     }

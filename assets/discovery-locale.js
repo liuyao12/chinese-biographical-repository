@@ -260,6 +260,7 @@ export default {
   'No matching biographies.':'查無相符履歷。',
   'Select a person ID to see all their biographies. Citations follow each printed edition.':'點選人物編號可查其全部履歷。書名、冊次、頁碼依各書原印本。',
   'All source books':'全部書目',
+  'p. {page}':'頁{page}',
   'Book, volume and pages':'書名、冊次與頁碼',
   '{people} people · {count} biographies':'{people} 人 · {count} 份履歷',
   'Register comparisons':'名錄參校',

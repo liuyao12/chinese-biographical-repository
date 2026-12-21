@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {searchIndex,filterRows,registration,citation,byPerson,inSource} from '../assets/luli.js';
+import {searchIndex,filterRows,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id person_id book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -122,4 +122,29 @@ test('independent person IDs join witnesses across books and keep namesakes sepa
   assert.deepEqual(lookup('另編'),[b,c]);
   assert.equal(filterRows(sample,{}).options.sheng[0][1],2);
   assert.equal(filterRows(sample,{}).hits.length,3);
+});
+test('volume 4 distinguishes multiple registrations, original spellings, and age without a birth date',()=>{
+  const batch=inSource(rows,'jc',4);
+  const lookup=searchIndex(batch), selected=state=>filterRows(batch,state).hits;
+  assert.equal(batch.length,18);
+  const xiu=lookup('秀寧')[0];
+  for(const q of ['琪原','他塔喇','他他拉','他他拉氏秀宁','他塔喇秀寧','奇勒炳阿','松坪']) {
+    assert.deepEqual(lookup(q),[xiu]);
+  }
+  for(const surname of ['他塔喇','他他拉']) assert.deepEqual(selected({surname}),[xiu]);
+  assert.equal(clanLookup(batch).label('他塔喇'),'他塔喇／他他拉');
+  assert.equal(xiu.label,'〔他塔喇〕秀寧');
+  const other={...xiu,hala:'他他拉',person_id:'llp-99998'};
+  assert.deepEqual(filterRows([xiu,other],{surname:'他他拉'}).options.surname,[['他塔喇',2]]);
+  assert.equal(lookup('纚舟')[0].age_text,'年八十四歲');
+  assert.equal(lookup('纚舟')[0].birth_year,undefined);
+  const gao=lookup('高鹗')[0];
+  assert.ok(selected({ji:'旗籍'}).includes(gao) && selected({ji:'民籍'}).includes(gao));
+  assert.ok(!registration(gao).includes('旗籍'));
+  assert.equal(selected({district:'宛平縣'}).length,2);
+  assert.equal(selected({sheng:'浙江',district:'宛平縣',scope:'all'}).length,0);
+  assert.equal(selected({scope:'祖籍',sheng:'浙江',fu:'紹興府'}).length,2);
+  assert.equal(lookup('會稽縣').length,0);
+  assert.equal(lookup('會稽縣','祖籍')[0].name,'胡開益');
+  assert.equal(lookup('子臯 良士 羨門')[0].name,'瞿昂');
 });
