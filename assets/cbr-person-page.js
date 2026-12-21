@@ -82,6 +82,8 @@ function addSectionNavigation(root, person) {
 
 async function render() {
   const ticket = ++request;
+  // A source return is valid only after checking this profile’s occurrences.
+  document.getElementById('cbr-person-table-back')?.removeAttribute('href');
   const root = document.getElementById('cbr-profile');
   let id;
   try { id = decodeURIComponent(location.hash.slice(1)); } catch { id = ''; }
