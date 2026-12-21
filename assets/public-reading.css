@@ -8,8 +8,19 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 .public-more summary::-webkit-details-marker { display:none; }
 .public-more summary::after { content:""; width:.42em; height:.42em; border:solid currentColor; border-width:0 1px 1px 0; transform:translateY(-.15em) rotate(45deg); }
 .public-more[open] summary::after { transform:rotate(225deg); }
-.public-more > div { position:absolute; right:0; top:100%; z-index:50; display:grid; min-width:10rem; padding:.4rem; background:#fffdf7; border:1px solid #c7c8b8; box-shadow:0 .45rem 1.1rem #26383419; }
-.public-more a { display:block; padding:.7rem; color:#29483c; white-space:nowrap; }
+header:has(> .public-nav):not(.person-site-header) { position:relative; }
+header > .public-nav .public-more { position:static; }
+.public-more > div {
+  position:absolute; right:4vw; top:100%; z-index:1000; display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  width:min(32rem,92vw); max-height:65dvh; overflow:auto; overscroll-behavior:contain; padding:1rem; gap:1rem;
+  font:normal .93rem/1.4 system-ui,sans-serif; text-align:left; background:#fffdf7; border:1px solid #c7c8b8;
+  box-shadow:0 .45rem 1.1rem #26383419;
+}
+.public-more section { min-width:0; }
+.public-more strong { display:block; padding:.25rem .4rem; margin-bottom:.25rem; color:#94442d; border-bottom:1px solid #d7d8cc; }
+.public-more a { display:block; padding:.5rem .4rem; color:#29483c; text-decoration:none; overflow-wrap:anywhere; }
+.public-more a[aria-current=page] { background:#edf0e7; }
+.public-more > div > a { grid-column:1/-1; border-top:1px solid #d7d8cc; }
 .public-more a:hover { background:#edf0e7; }
 .reader-editor-tools { display:contents; }
 .library-home .reader-editor-tools { display:none; }
@@ -77,9 +88,9 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 .related-table h2 { font-size:1rem; }
 .related-table a { display:inline-block; padding:.4rem 0; }
 @media (max-width:540px) {
-  header > .public-nav { position:relative; }
+  header > .public-nav { position:static; }
   .public-nav .public-more { position:static; }
-  .public-more > div { max-width:100%; }
+  .public-more > div { padding:.6rem; gap:.55rem; }
   .public-more a { white-space:normal; }
 }
 .reading-source-links { display:flex; flex-wrap:wrap; align-items:baseline; gap:.4rem 1rem; margin:.55rem 0; }

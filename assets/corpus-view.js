@@ -1,3 +1,4 @@
+import {groupWorks,workURL} from './corpus-discovery.js';
 import {linkChapter} from './ren-wen-crossrefs.js';
 import {showNotice} from './siku.js';
 import {setReadingDirectory} from './reading-directory.js';
@@ -35,7 +36,13 @@ async function json(path) {
 }
 function list() {
   $('corpus-work-title').textContent=chapterDirectory[work?.id]?.title || work?.title || t('Choose a work');
-  $('corpus-work-list').innerHTML=manifest.works.map(w=>`<a href="${h(w.reader_kind==='shiji'?'shiji.html':'reader.html#'+new URLSearchParams({work:w.id}))}" aria-current="${w.id===work?.id?'page':'false'}">${h(chapterDirectory[w.id]?.title || w.title)}</a>`).join('');
+  $('corpus-work-list').innerHTML=groupWorks(manifest.works).map(group => {
+    const active = group.works.some(w => w.id === work?.id);
+    return `<details ${active ? 'open' : ''}>
+      <summary>${ui(group.title)} <small>${group.works.length}</small></summary>
+      ${group.works.map(w => `<a href="${h(workURL(w))}" aria-current="${w.id===work?.id?'page':'false'}">${h(chapterDirectory[w.id]?.title || w.title)}</a>`).join('')}
+    </details>`;
+  }).join('');
   const model=volumeModel(volumeDirectory,work?.id,index,$('chapter-search').value);
   if(model){
     const params=new URLSearchParams(location.hash.slice(1));

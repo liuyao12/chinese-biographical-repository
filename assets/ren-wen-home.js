@@ -9,7 +9,7 @@ const el = id => document.getElementById(id);
 const personLink = id => 'person.html#' + encodeURIComponent(id);
 const treeLink = id => 'timeline.html#' + encodeURIComponent(id);
 
-function chapterSearch() {
+function chapterSearch(report) {
   const input = el('book-query');
   // Single epitaphs already have direct links under the shared heading.
   const epitaphs = new Set([...document.querySelectorAll('#home-sources-epitaphs [data-work]')].map(row => row.dataset.work));
@@ -17,13 +17,12 @@ function chapterSearch() {
   async function find() {
     const term = input.value.trim();
     const output = el('rw-chapters');
-    if (!term) { output.replaceChildren(); return; }
+    output.replaceChildren();
+    if (!term) return;
     directory ||= loadVolumeDirectory().then(({works}) => works.filter(work => !epitaphs.has(work.work_id)));
     const matches = chapterMatches(await directory,term);
     if (input.value.trim() !== term) return;
-    if (matches.length && !document.querySelector('.home-source-group:not([hidden])')) {
-      el('home-source-total').innerHTML = ui('Chapter directory · {count}',{count:matches.length});
-    }
+    report(matches.length);
     output.innerHTML = matches.length ? '<h3>' + ui('Chapter directory · {count}',{count:matches.length}) +
       '</h3><div class="rw-scroll">' + matches.map(m => '<a href="' + h(m.url) + '">《' +
         h(m.title) + '》 ' + h(m.label) + '</a>').join('') + '</div>' : '';
@@ -32,8 +31,8 @@ function chapterSearch() {
   if (input.value) void find();
 }
 
-export function connectHome() {
-  chapterSearch();
+export function connectHome(reportChapters) {
+  chapterSearch(reportChapters);
   const input = el('rw-name'), panel = el('rw-concordance'), output = el('rw-witnesses');
   const examples = panel.querySelectorAll('[data-person]');
   const mobile = matchMedia('(max-width:760px)');

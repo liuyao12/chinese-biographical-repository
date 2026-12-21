@@ -306,8 +306,19 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 .public-more summary::-webkit-details-marker { display:none; }
 .public-more summary::after { content:""; width:.42em; height:.42em; border:solid currentColor; border-width:0 1px 1px 0; transform:translateY(-.15em) rotate(45deg); }
 .public-more[open] summary::after { transform:rotate(225deg); }
-.public-more > div { position:absolute; right:0; top:100%; z-index:50; display:grid; min-width:10rem; padding:.4rem; background:#fffdf7; border:1px solid #c7c8b8; box-shadow:0 .45rem 1.1rem #26383419; }
-.public-more a { display:block; padding:.7rem; color:#29483c; white-space:nowrap; }
+header:has(> .public-nav):not(.person-site-header) { position:relative; }
+header > .public-nav .public-more { position:static; }
+.public-more > div {
+  position:absolute; right:4vw; top:100%; z-index:1000; display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  width:min(32rem,92vw); max-height:65dvh; overflow:auto; overscroll-behavior:contain; padding:1rem; gap:1rem;
+  font:normal .93rem/1.4 system-ui,sans-serif; text-align:left; background:#fffdf7; border:1px solid #c7c8b8;
+  box-shadow:0 .45rem 1.1rem #26383419;
+}
+.public-more section { min-width:0; }
+.public-more strong { display:block; padding:.25rem .4rem; margin-bottom:.25rem; color:#94442d; border-bottom:1px solid #d7d8cc; }
+.public-more a { display:block; padding:.5rem .4rem; color:#29483c; text-decoration:none; overflow-wrap:anywhere; }
+.public-more a[aria-current=page] { background:#edf0e7; }
+.public-more > div > a { grid-column:1/-1; border-top:1px solid #d7d8cc; }
 .public-more a:hover { background:#edf0e7; }
 .reader-editor-tools { display:contents; }
 .library-home .reader-editor-tools { display:none; }
@@ -375,9 +386,9 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 .related-table h2 { font-size:1rem; }
 .related-table a { display:inline-block; padding:.4rem 0; }
 @media (max-width:540px) {
-  header > .public-nav { position:relative; }
+  header > .public-nav { position:static; }
   .public-nav .public-more { position:static; }
-  .public-more > div { max-width:100%; }
+  .public-more > div { padding:.6rem; gap:.55rem; }
   .public-more a { white-space:normal; }
 }
 .reading-source-links { display:flex; flex-wrap:wrap; align-items:baseline; gap:.4rem 1rem; margin:.55rem 0; }
@@ -388,6 +399,7 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 </style>
 <!-- end initial styles -->
 <link rel="stylesheet" href="assets/ren-wen.css">
+<script type="module" src="assets/site-navigation.js"></script>
 </head>
 <body class="library-home">
 <script>if (location.hash) document.body.classList.remove('library-home');</script>
@@ -395,20 +407,12 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 <header class="masthead">
 <a aria-label="人文首頁" class="brand" data-i18n-aria-label="Ren-Wen home" href="./"><span lang="zh-Hant">人文</span><span>REN-WEN<small><span data-i18n="People through texts. Texts in context.">以文識人，因人讀文。</span></small></span></a>
 <nav class="public-nav" aria-label="主要導覽" data-i18n-aria-label="Project">
-    <a href="./?section=people"><span data-i18n="People">人物</span></a>
-    <a href="./?section=sources"><span data-i18n="Texts">文獻</span></a>
-    <a href="timeline.html#qvt_eq1_lcf_AIJBAZA"><span data-i18n="Family timeline">世系圖</span></a>
-    <a href="shiji.html#category=biao"><span data-i18n="Historical tables">年表</span></a>
-    <a href="inscriptions.html"><span data-i18n="Excavated inscriptions">出土銘刻</span></a>
+    <a href="cbr.html"><span data-i18n="Person index">人物索引</span></a>
+    <a href="./?section=sources"><span data-i18n="Source collection directory">文獻目錄</span></a>
+    <a href="timeline.html"><span data-i18n="Family timeline">世系圖</span></a>
     <details class="public-more">
       <summary><span data-i18n="More indexes">更多索引</span></summary>
-      <div>
-        <a href="library.html"><span data-i18n="Qing biographies">清代人物傳記</span></a>
-        <a href="works.html"><span data-i18n="Works · 文">著作</span></a>
-        <a href="places.html"><span data-i18n="Place names">地名</span></a>
-        <a href="texts.html"><span data-i18n="Text structure">文本層次</span></a>
-        <a href="https://github.com/liuyao12/chinese-biographical-repository"><span data-i18n="Source and data repository ↗">史料與資料庫 ↗</span></a>
-      </div>
+      <div><a href="./?section=sources" data-i18n="Browse by collection">按文獻類別瀏覽</a></div>
     </details>
   <div class="reader-editor-tools"><button id="about-button"><span data-i18n="About the pilot">關於人文</span></button><button id="xml-button"><span data-i18n="Open XML">開啟 XML</span></button><button id="queue-button"><span data-i18n="Review queue">待審建議</span> <span id="queue-count">0</span></button></div>
     <div aria-label="介面語言" class="language-switch" data-i18n-aria-label="Interface language" role="group"><button aria-pressed="true" data-set-locale="zh-Hant" lang="zh-Hant" type="button">中文</button><button aria-pressed="false" data-set-locale="en" lang="en" type="button">English</button></div>
@@ -418,22 +422,21 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
 <div class="rw-columns">
   <section id="published-people" aria-labelledby="people-heading">
     <div class="rw-heading">
-      <h1 id="people-heading"><a href="cbr.html"><span lang="zh-Hant">人</span><span data-i18n="People">人物</span></a></h1>
-      <a href="cbr.html" id="rw-population" data-i18n="Person index">人物索引</a>
+      <h1 id="people-heading"><a href="cbr.html" data-i18n="People">人物</a></h1>
+      <a href="cbr.html" id="rw-population"><span data-i18n="Person index">人物索引</span></a>
     </div>
     <form class="rw-search" action="cbr.html" role="search">
       <label for="rw-name" data-i18n="Search people, names or ID">搜尋人物、異名或 ID</label>
       <input type="search" id="rw-name" name="q" autocomplete="off" placeholder="姓名、異名或 CBR ID" data-i18n-placeholder="Name, alias or CBR ID" aria-controls="rw-people">
       <button type="submit" aria-label="搜尋人物" data-i18n-aria-label="Search people">↗</button>
     </form>
-    <nav class="rw-quick">
-      <a href="timeline.html#qvt_eq1_lcf_AIJBAZA" data-i18n="Family timeline">世系圖</a>
-      <a href="tang-families.html" data-i18n="Tang family studies">唐代家族考讀</a>
-      <a href="portraits.html" data-i18n="Paintings and photographs">繪畫與照片</a>
-      <a href="library.html" data-i18n="Qing biographies">清代人物傳記</a>
-    </nav>
     <div id="rw-people" aria-live="polite"></div>
     <div id="luli-people" aria-live="polite"></div>
+    <nav class="rw-quick" aria-label="人物" data-i18n-aria-label="People">
+      <a href="timeline.html#qvt_eq1_lcf_AIJBAZA" data-i18n="Family timeline">世系圖</a>
+      <a href="portraits.html" data-i18n="Paintings and photographs">繪畫與照片</a>
+      <a href="tang-families.html" data-i18n="Tang family studies">唐代家族考讀</a>
+    </nav>
     <details id="rw-concordance">
       <summary data-i18n="People in the sources">人物與出處</summary>
       <div class="rw-examples">
@@ -447,140 +450,237 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
   </section>
   <section id="published-sources" aria-labelledby="home-title">
     <div class="rw-heading">
-      <h1 id="home-title"><a href="?section=sources"><span lang="zh-Hant">文</span><span data-i18n="Texts">文獻</span></a></h1>
-      <span id="home-source-total" role="status"></span>
+      <h1 id="home-title" data-i18n="Texts">文獻</h1>
+      <span id="home-source-total" role="status"><span data-i18n="Search across all collections">搜尋所有類別</span></span>
     </div>
     <label class="rw-search" for="book-query"><span data-i18n="Find a title or author">搜尋書名或作者</span>
       <input type="search" id="book-query" autocomplete="off" placeholder="書名、作者或篇名" data-i18n-placeholder="Work, author or chapter title" aria-controls="home-source-catalog rw-chapters">
     </label>
+    <nav class="home-topic-links" aria-label="按文獻類別瀏覽" data-i18n-aria-label="Browse by collection">
+      <a href="?section=histories" data-i18n="Histories and Tongjian">正史與通鑑</a>
+      <a href="?section=books" data-i18n="Selected works">典籍選讀</a>
+      <a href="?section=qing" data-i18n="Qing sources">清代史料</a>
+      <a href="?section=records" data-i18n="Inscriptions and documents">碑誌與單篇</a>
+    </nav>
+    <p class="rw-scope" data-i18n="Volume entries include subdivisions. Each text or excerpt counts as one unit.">卷目含分卷。收錄項數按原文或選段計，同卷可有多項。</p>
     <div id="luli-books" aria-live="polite"></div>
     <div id="rw-chapters"></div>
-  <nav class="home-topic-links" aria-label="按文獻類別瀏覽" data-i18n-aria-label="Browse by collection">
-    <a href="?section=early" data-i18n="Early histories">秦漢經史與通史</a>
-    <a href="?section=medieval" data-i18n="Three Kingdoms through the Southern and Northern Dynasties">三國兩晉南北朝</a>
-    <a href="?section=later" data-i18n="Sui, Tang and later dynastic histories">隋唐及其後正史</a>
-    <a href="chancellors.html" data-i18n="Tang chancellor genealogies">唐宰相世系表</a>
-    <a href="?section=epitaphs" data-i18n="Epitaphs">墓誌</a>
-    <a href="luli.html" data-i18n="Qing examination biographies">清代硃卷與齒錄履歷</a>
-    <a href="?section=other" data-i18n="Other works and sources">其他著作與文獻</a>
-    <a href="siku.html">四庫全書總目提要</a>
-  </nav>
-
-  <div id="home-source-catalog"><!-- published book catalogue -->
-<section class="home-source-group" id="home-sources-early">
-    <h2><span lang="zh-Hant" data-i18n="Early histories and chronological works">秦漢經史與編年通史</span></h2>
+    <div id="home-source-catalog"><!-- published book catalogue -->
+<section class="home-source-group" data-collection="histories" id="home-sources-early">
+    <h2><span lang="zh-Hant" data-i18n="Early histories">上古至兩漢</span></h2>
     <div class="home-source-grid"><article class="home-source-card" data-work="w-shiji">
       <h3><a href="shiji.html">《史記》</a></h3>
       <p class="home-source-author">司馬遷</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:130}">130 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:130}">收錄 130 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:130}">卷目 130</span></p>
     </article><article class="home-source-card" data-work="w-hanshu">
       <h3><a href="reader.html#work=w-hanshu">《漢書》</a></h3>
       <p class="home-source-author">班固</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:31}">31 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-zizhitongjian">
-      <h3><a href="reader.html#work=w-zizhitongjian">《資治通鑑》</a></h3>
-      <p class="home-source-author">司馬光</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:52}">52 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-zuozhuan-zhushu">
-      <h3><a href="reader.html#work=w-zuozhuan-zhushu">《春秋左傳注疏》</a></h3>
-      <p class="home-source-author">杜預注；陸德明音義；孔穎達疏</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:4}">4 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:31}">收錄 31 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:108}">卷目 108</span></p>
     </article><article class="home-source-card" data-work="w-houhanshu">
       <h3><a href="reader.html#work=w-houhanshu">《後漢書》</a></h3>
       <p class="home-source-author">范曄</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:44}">44 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:44}">收錄 44 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:130}">卷目 130</span></p>
     </article></div>
-  </section><section class="home-source-group" id="home-sources-medieval">
+  </section><section class="home-source-group" data-collection="histories" id="home-sources-medieval">
     <h2><span lang="zh-Hant" data-i18n="Three Kingdoms, Jin and Northern and Southern Dynasties">三國兩晉南北朝</span></h2>
     <div class="home-source-grid"><article class="home-source-card" data-work="w-sanguozhi">
       <h3><a href="reader.html#work=w-sanguozhi">《三國志》</a></h3>
       <p class="home-source-author">陳壽</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:188}">188 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:188}">收錄 188 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:65}">卷目 65</span></p>
     </article><article class="home-source-card" data-work="w-jinshu">
       <h3><a href="reader.html#work=w-jinshu">《晉書》</a></h3>
       <p class="home-source-author">房玄齡等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:447}">447 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:447}">收錄 447 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:130}">卷目 130</span></p>
     </article><article class="home-source-card" data-work="w-songshu">
       <h3><a href="reader.html#work=w-songshu">《宋書》</a></h3>
       <p class="home-source-author">沈約</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:255}">255 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:255}">收錄 255 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:100}">卷目 100</span></p>
     </article><article class="home-source-card" data-work="w-nanqishu">
       <h3><a href="reader.html#work=w-nanqishu">《南齊書》</a></h3>
       <p class="home-source-author">蕭子顯</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:233}">233 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-nanshi">
-      <h3><a href="reader.html#work=w-nanshi">《南史》</a></h3>
-      <p class="home-source-author">李延壽</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:256}">256 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-weishu-weishou">
-      <h3><a href="reader.html#work=w-weishu-weishou">《魏書》</a></h3>
-      <p class="home-source-author">魏收（傳世本題署）</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:38}">38 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-beishi">
-      <h3><a href="reader.html#work=w-beishi">《北史》</a></h3>
-      <p class="home-source-author">李延壽（傳世本題署）</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:57}">57 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:233}">收錄 233 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:59}">卷目 59</span></p>
     </article><article class="home-source-card" data-work="w-liangshu">
       <h3><a href="reader.html#work=w-liangshu">《梁書》</a></h3>
       <p class="home-source-author">姚思廉</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:139}">139 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:139}">收錄 139 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:56}">卷目 56</span></p>
     </article><article class="home-source-card" data-work="w-chenshu">
       <h3><a href="reader.html#work=w-chenshu">《陳書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:72}">72 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:72}">收錄 72 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:36}">卷目 36</span></p>
+    </article><article class="home-source-card" data-work="w-weishu-weishou">
+      <h3><a href="reader.html#work=w-weishu-weishou">《魏書》</a></h3>
+      <p class="home-source-author">魏收（傳世本題署）</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:38}">收錄 38 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:130}">卷目 130</span></p>
     </article><article class="home-source-card" data-work="w-beiqishu">
       <h3><a href="reader.html#work=w-beiqishu">《北齊書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:4}">4 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:4}">收錄 4 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:50}">卷目 50</span></p>
     </article><article class="home-source-card" data-work="w-zhoushu">
       <h3><a href="reader.html#work=w-zhoushu">《周書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:41}">41 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:41}">收錄 41 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:50}">卷目 50</span></p>
+    </article><article class="home-source-card" data-work="w-nanshi">
+      <h3><a href="reader.html#work=w-nanshi">《南史》</a></h3>
+      <p class="home-source-author">李延壽</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:256}">收錄 256 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:80}">卷目 80</span></p>
+    </article><article class="home-source-card" data-work="w-beishi">
+      <h3><a href="reader.html#work=w-beishi">《北史》</a></h3>
+      <p class="home-source-author">李延壽（傳世本題署）</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:57}">收錄 57 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:100}">卷目 100</span></p>
     </article></div>
-  </section><section class="home-source-group" id="home-sources-later">
-    <h2><span lang="zh-Hant" data-i18n="Sui, Tang and later dynastic histories">隋唐及其後正史</span></h2>
-    <div class="home-source-grid"><article class="home-source-card" data-work="w-xintangshu">
-      <h3><a href="reader.html#work=w-xintangshu">《新唐書》</a></h3>
-      <p class="home-source-author">歐陽修、宋祁等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:78}">78 項原文／選錄</span></p><a href="chancellors.html"><span lang="zh-Hant" data-i18n="Tang chancellor genealogies">唐宰相世系表</span> →</a>
-    </article><article class="home-source-card" data-work="w-suishu">
+  </section><section class="home-source-group" data-collection="histories" id="home-sources-later">
+    <h2><span lang="zh-Hant" data-i18n="Sui, Tang and later dynastic histories">隋唐及其後正史</span><a href="chancellors.html"><span lang="zh-Hant" data-i18n="Tang chancellor genealogies">唐宰相世系表</span> →</a></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-suishu">
       <h3><a href="reader.html#work=w-suishu">《隋書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:65}">65 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:65}">收錄 65 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:85}">卷目 85</span></p>
     </article><article class="home-source-card" data-work="w-jiutangshu">
       <h3><a href="reader.html#work=w-jiutangshu">《舊唐書》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:110}">110 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:110}">收錄 110 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:214}">卷目 214</span></p>
+    </article><article class="home-source-card" data-work="w-xintangshu">
+      <h3><a href="reader.html#work=w-xintangshu">《新唐書》</a></h3>
+      <p class="home-source-author">歐陽修、宋祁等</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:78}">收錄 78 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:248}">卷目 248</span></p>
     </article><article class="home-source-card" data-work="w-jiuwudaishi">
       <h3><a href="reader.html#work=w-jiuwudaishi">《舊五代史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:150}">卷目 150</span></p>
     </article><article class="home-source-card" data-work="w-xinwudaishi">
       <h3><a href="reader.html#work=w-xinwudaishi">《新五代史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:74}">卷目 74</span></p>
     </article><article class="home-source-card" data-work="w-songshi">
       <h3><a href="reader.html#work=w-songshi">《宋史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:19}">19 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:19}">收錄 19 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:496}">卷目 496</span></p>
     </article><article class="home-source-card" data-work="w-liaoshi">
       <h3><a href="reader.html#work=w-liaoshi">《遼史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="Source text not yet imported">正文尚未收錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="Directory only">僅卷目</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:116}">卷目 116</span></p>
     </article><article class="home-source-card" data-work="w-jinshi">
       <h3><a href="reader.html#work=w-jinshi">《金史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:10}">10 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:10}">收錄 10 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:135}">卷目 135</span></p>
     </article><article class="home-source-card" data-work="w-yuanshi">
       <h3><a href="reader.html#work=w-yuanshi">《元史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:13}">13 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:13}">收錄 13 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:210}">卷目 210</span></p>
     </article><article class="home-source-card" data-work="w-mingshi">
       <h3><a href="reader.html#work=w-mingshi">《明史》</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:24}">24 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:24}">收錄 24 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:332}">卷目 332</span></p>
     </article></div>
-  </section><details class="home-source-group" id="home-sources-epitaphs">
+  </section><section class="home-source-group" data-collection="histories" id="home-sources-chronicles">
+    <h2><span lang="zh-Hant" data-i18n="Chronological history">編年通史</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-zizhitongjian">
+      <h3><a href="reader.html#work=w-zizhitongjian">《資治通鑑》</a></h3>
+      <p class="home-source-author">司馬光</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:52}">收錄 52 項</span></p><p class="home-volume-count"><span lang="zh-Hant" data-i18n="{count} volume entries" data-i18n-params="{&quot;count&quot;:294}">卷目 294</span></p>
+    </article></div>
+  </section><section class="home-source-group" data-collection="books" id="home-sources-classics">
+    <h2><span lang="zh-Hant" data-i18n="Classics and commentary">經書與注疏</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-zuozhuan-zhushu">
+      <h3><a href="reader.html#work=w-zuozhuan-zhushu">《春秋左傳注疏》</a></h3>
+      <p class="home-source-author">杜預注；陸德明音義；孔穎達疏</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:4}">收錄 4 項</span></p>
+    </article></div>
+  </section><section class="home-source-group" data-collection="books" id="home-sources-historiography">
+    <h2><span lang="zh-Hant" data-i18n="Histories and institutions">史乘與典制</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-xuhouhanshu-haojing">
+      <h3><a href="reader.html#work=w-xuhouhanshu-haojing">《續後漢書》</a></h3>
+      <p class="home-source-author">郝經</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-jiankang-shilu">
+      <h3><a href="reader.html#work=w-jiankang-shilu">《建康實錄》</a></h3>
+      <p class="home-source-author">許嵩</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:3}">收錄 3 項</span></p>
+    </article><article class="home-source-card" data-work="w-nanjiangyishi">
+      <h3><a href="reader.html#work=w-nanjiangyishi">《南疆繹史勘本》</a></h3>
+      <p class="home-source-author">溫睿臨原本，李瑤勘本</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:2}">收錄 2 項</span></p>
+    </article><article class="home-source-card" data-work="w-tanghuiyao">
+      <h3><a href="reader.html#work=w-tanghuiyao">《唐會要》</a></h3>
+      <p class="home-source-author">王溥</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:6}">收錄 6 項</span></p>
+    </article><article class="home-source-card" data-work="w-wenxiantongkao">
+      <h3><a href="reader.html#work=w-wenxiantongkao">《文獻通考》</a></h3>
+      <p class="home-source-author">馬端臨</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:3}">收錄 3 項</span></p>
+    </article></div>
+  </section><section class="home-source-group" data-collection="books" id="home-sources-names">
+    <h2><span lang="zh-Hant" data-i18n="Names and lineages">名氏與譜牒</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-yuanhexingzuan">
+      <h3><a href="reader.html#work=w-yuanhexingzuan">《元和姓纂》</a></h3>
+      <p class="home-source-author">林寶</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-gujin-xingshi-shu-bianzheng">
+      <h3><a href="reader.html#work=w-gujin-xingshi-shu-bianzheng">《古今姓氏書辯證》</a></h3>
+      <p class="home-source-author">鄧名世</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:2}">收錄 2 項</span></p>
+    </article><article class="home-source-card" data-work="w-gujin-tongxingminglu">
+      <h3><a href="reader.html#work=w-gujin-tongxingminglu">《古今同姓名錄》</a></h3>
+      <p class="home-source-author">傳梁元帝撰、唐陸善經續、元葉森補（依WYG卷題，原本未校）</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:2}">收錄 2 項</span></p>
+    </article></div>
+  </section><section class="home-source-group" data-collection="books" id="home-sources-reference">
+    <h2><span lang="zh-Hant" data-i18n="Encyclopedias and specialist works">類書與專著</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-taipingyulan">
+      <h3><a href="reader.html#work=w-taipingyulan">《太平御覽》</a></h3>
+      <p class="home-source-author">李昉等編</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:14}">收錄 14 項</span></p>
+    </article><article class="home-source-card" data-work="w-cefu-yuangui">
+      <h3><a href="reader.html#work=w-cefu-yuangui">《冊府元龜》</a></h3>
+      <p class="home-source-author">王欽若等</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-jinshilu">
+      <h3><a href="reader.html#work=w-jinshilu">《金石錄》</a></h3>
+      <p class="home-source-author">趙明誠</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-shuduan">
+      <h3><a href="reader.html#work=w-shuduan">《書斷》</a></h3>
+      <p class="home-source-author">唐張懷瓘</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-liuyizhiyilu">
+      <h3><a href="reader.html#work=w-liuyizhiyilu">《六藝之一錄》</a></h3>
+      <p class="home-source-author">倪濤</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-gaosengzhuan">
+      <h3><a href="reader.html#work=w-gaosengzhuan">《高僧傳》</a></h3>
+      <p class="home-source-author">梁慧皎</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-zhengao">
+      <h3><a href="reader.html#work=w-zhengao">《真誥》</a></h3>
+      <p class="home-source-author">陶弘景編校</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article></div>
+  </section><section class="home-source-group" data-collection="books" id="home-sources-literature">
+    <h2><span lang="zh-Hant" data-i18n="Literature and anthologies">筆記與詩文集</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-shishuoxinyu">
+      <h3><a href="reader.html#work=w-shishuoxinyu">《世說新語》</a></h3>
+      <p class="home-source-author">劉義慶編，劉孝標注</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:77}">收錄 77 項</span></p>
+    </article><article class="home-source-card" data-work="w-wenxuan">
+      <h3><a href="reader.html#work=w-wenxuan">《昭明文選》</a></h3>
+      <p class="home-source-author">蕭統編</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:5}">收錄 5 項</span></p>
+    </article><article class="home-source-card" data-work="w-taoyuanmingji">
+      <h3><a href="reader.html#work=w-taoyuanmingji">《陶淵明集》</a></h3>
+      <p class="home-source-author">陶淵明</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-quantangwen">
+      <h3><a href="reader.html#work=w-quantangwen">《全唐文》</a></h3>
+      <p class="home-source-author">董誥等編</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:17}">收錄 17 項</span></p>
+    </article></div>
+  </section><section class="home-source-group" data-collection="qing" id="home-sources-draft">
+    <h2><span lang="zh-Hant" data-i18n="Dynastic history">紀傳體史書</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-qingshigao">
+      <h3><a href="reader.html#work=w-qingshigao">《清史稿》</a></h3>
+      <p class="home-source-author">趙爾巽等</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:36}">收錄 36 項</span></p>
+    </article></div>
+  </section><details class="home-source-group" data-collection="records" id="home-sources-epitaphs">
     <summary><h2><span lang="zh-Hant" data-i18n="Epitaphs">墓誌</span> <small><span lang="zh-Hant" data-i18n="{count} entries" data-i18n-params="{&quot;count&quot;:66}">66 項</span></small></h2></summary>
     <p><span lang="zh-Hant" data-i18n="Received texts and excavated inscriptions">傳世文集與出土銘刻</span></p>
     <ul class="epitaph-highlights"><li data-epitaph="epitaph-liumeizi"><details>
@@ -606,7 +706,13 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
         <small>1999 年長安縣出土，西安碑林博物館藏 · 戸崎哲彦，頁2–4，錄作「李行純」</small><span lang="zh-Hant" data-i18n="Published comparison · rubbing not checked">據研究所引，未核拓片</span>
       </div></div>
     </details></li></ul>
-    <ul><li data-work="w-epitaph-wangminzhi">
+    <ul><li data-work="w-inscription-guyuan-m3-brick">
+      <a href="reader.html#work=w-inscription-guyuan-m3-brick">戴雙受墓磚</a>
+      <small></small>
+    </li><li data-work="w-inscription-guyuan-m3-cover">
+      <a href="reader.html#work=w-inscription-guyuan-m3-cover">戴□福母塚蓋磚</a>
+      <small></small>
+    </li><li data-work="w-epitaph-wangminzhi">
       <a href="reader.html#work=w-epitaph-wangminzhi">王閩之墓誌</a>
       <small></small>
     </li><li data-work="w-epitaph-yangshu">
@@ -641,12 +747,6 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
       <small></small>
     </li><li data-work="w-epitaph-wangjianzhi">
       <a href="reader.html#work=w-epitaph-wangjianzhi">王建之墓誌</a>
-      <small></small>
-    </li><li data-work="w-inscription-guyuan-m3-brick">
-      <a href="reader.html#work=w-inscription-guyuan-m3-brick">戴雙受墓磚</a>
-      <small></small>
-    </li><li data-work="w-inscription-guyuan-m3-cover">
-      <a href="reader.html#work=w-inscription-guyuan-m3-cover">戴□福母塚蓋磚</a>
       <small></small>
     </li><li data-work="w-inscription-dengcun-shangguan">
       <a href="reader.html#work=w-inscription-dengcun-shangguan">上官氏墓誌</a>
@@ -799,124 +899,72 @@ header > .public-nav { display:flex; flex-wrap:wrap; align-items:center; gap:.2r
       <a href="reader.html#work=w-quantangwen&amp;chapter=c-quantangwen-396-lanling">大唐濟度寺故大德比邱尼惠源和尚神空誌銘</a>
       <small>楊休烈 《全唐文》卷三九六</small>
     </li></ul>
-  </details><section class="home-source-group" id="home-sources-other">
-    <h2><span lang="zh-Hant" data-i18n="Other works and sources">其他著作與文獻</span></h2>
-    <div class="home-source-grid"><article class="home-source-card" data-work="w-gujin-tongxingminglu">
-      <h3><a href="reader.html#work=w-gujin-tongxingminglu">《古今同姓名錄》</a></h3>
-      <p class="home-source-author">傳梁元帝撰、唐陸善經續、元葉森補（依WYG卷題，原本未校）</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:2}">2 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-cefu-yuangui">
-      <h3><a href="reader.html#work=w-cefu-yuangui">《冊府元龜》</a></h3>
-      <p class="home-source-author">王欽若等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-shishuoxinyu">
-      <h3><a href="reader.html#work=w-shishuoxinyu">《世說新語》</a></h3>
-      <p class="home-source-author">劉義慶編，劉孝標注</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:77}">77 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-taipingyulan">
-      <h3><a href="reader.html#work=w-taipingyulan">《太平御覽》</a></h3>
-      <p class="home-source-author">李昉等編</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:14}">14 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-zhengao">
-      <h3><a href="reader.html#work=w-zhengao">《真誥》</a></h3>
-      <p class="home-source-author">陶弘景編校</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-wenxiantongkao">
-      <h3><a href="reader.html#work=w-wenxiantongkao">《文獻通考》</a></h3>
-      <p class="home-source-author">馬端臨</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:3}">3 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-shuduan">
-      <h3><a href="reader.html#work=w-shuduan">《書斷》</a></h3>
-      <p class="home-source-author">唐張懷瓘</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-gaosengzhuan">
-      <h3><a href="reader.html#work=w-gaosengzhuan">《高僧傳》</a></h3>
-      <p class="home-source-author">梁慧皎</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-taoyuanmingji">
-      <h3><a href="reader.html#work=w-taoyuanmingji">《陶淵明集》</a></h3>
-      <p class="home-source-author">陶淵明</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-gujin-xingshi-shu-bianzheng">
-      <h3><a href="reader.html#work=w-gujin-xingshi-shu-bianzheng">《古今姓氏書辯證》</a></h3>
-      <p class="home-source-author">鄧名世</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:2}">2 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-wenxuan">
-      <h3><a href="reader.html#work=w-wenxuan">《昭明文選》</a></h3>
-      <p class="home-source-author">蕭統編</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:5}">5 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-jiankang-shilu">
-      <h3><a href="reader.html#work=w-jiankang-shilu">《建康實錄》</a></h3>
-      <p class="home-source-author">許嵩</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:3}">3 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-inscription-xianshu-m5-deed">
-      <h3><a href="reader.html#work=w-inscription-xianshu-m5-deed">《羅道訓買地券》</a></h3>
+  </details><section class="home-source-group" data-collection="records" id="home-sources-inscriptions">
+    <h2><span lang="zh-Hant" data-i18n="Other inscriptions">碑刻、題刻與買地券</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-inscription-xianshu-m5-deed">
+      <h3><a href="reader.html#work=w-inscription-xianshu-m5-deed">〈羅道訓買地券〉</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
     </article><article class="home-source-card" data-work="w-inscription-liangjiazhuang-coffin">
-      <h3><a href="reader.html#work=w-inscription-liangjiazhuang-coffin">《李靜訓石棺題刻》</a></h3>
+      <h3><a href="reader.html#work=w-inscription-liangjiazhuang-coffin">〈李靜訓石棺題刻〉</a></h3>
       <p class="home-source-author"></p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-qingshigao">
-      <h3><a href="reader.html#work=w-qingshigao">《清史稿》</a></h3>
-      <p class="home-source-author">趙爾巽等</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:36}">36 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-nanjiangyishi">
-      <h3><a href="reader.html#work=w-nanjiangyishi">《南疆繹史勘本》</a></h3>
-      <p class="home-source-author">溫睿臨原本，李瑤勘本</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:2}">2 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-qing-qingwang-edict-1917">
-      <h3><a href="reader.html#work=w-qing-qingwang-edict-1917">《慶親王載振承襲冊頁》</a></h3>
-      <p class="home-source-author">中華民國大總統黎元洪</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-xuhouhanshu-haojing">
-      <h3><a href="reader.html#work=w-xuhouhanshu-haojing">《續後漢書》</a></h3>
-      <p class="home-source-author">郝經</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-tanghuiyao">
-      <h3><a href="reader.html#work=w-tanghuiyao">《唐會要》</a></h3>
-      <p class="home-source-author">王溥</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:6}">6 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-quantangwen">
-      <h3><a href="reader.html#work=w-quantangwen">《全唐文》</a></h3>
-      <p class="home-source-author">董誥等編</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:17}">17 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-liuyizhiyilu">
-      <h3><a href="reader.html#work=w-liuyizhiyilu">《六藝之一錄》</a></h3>
-      <p class="home-source-author">倪濤</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-jinshilu">
-      <h3><a href="reader.html#work=w-jinshilu">《金石錄》</a></h3>
-      <p class="home-source-author">趙明誠</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
     </article><article class="home-source-card" data-work="w-douluen-inscription">
-      <h3><a href="reader.html#work=w-douluen-inscription">《周少保幽州刺史豆盧公之碑》</a></h3>
+      <h3><a href="reader.html#work=w-douluen-inscription">〈周少保幽州刺史豆盧公之碑〉</a></h3>
       <p class="home-source-author">庾信</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-yuanhexingzuan">
-      <h3><a href="reader.html#work=w-yuanhexingzuan">《元和姓纂》</a></h3>
-      <p class="home-source-author">林寶</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
-    </article><article class="home-source-card" data-work="w-huangfuran-ji-xu">
-      <h3><a href="reader.html#work=w-huangfuran-ji-xu">《唐故左補闕安定皇甫公集序》</a></h3>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article></div>
+  </section><section class="home-source-group" data-collection="records" id="home-sources-documents">
+    <h2><span lang="zh-Hant" data-i18n="Individual documents">序文與冊頁</span></h2>
+    <div class="home-source-grid"><article class="home-source-card" data-work="w-huangfuran-ji-xu">
+      <h3><a href="reader.html#work=w-huangfuran-ji-xu">〈唐故左補闕安定皇甫公集序〉</a></h3>
       <p class="home-source-author">獨孤及</p>
-      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} reading units" data-i18n-params="{&quot;count&quot;:1}">1 項原文／選錄</span></p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
+    </article><article class="home-source-card" data-work="w-qing-qingwang-edict-1917">
+      <h3><a href="reader.html#work=w-qing-qingwang-edict-1917">〈慶親王載振承襲冊頁〉</a></h3>
+      <p class="home-source-author">中華民國大總統黎元洪</p>
+      <p class="home-source-count"><span lang="zh-Hant" data-i18n="{count} units" data-i18n-params="{&quot;count&quot;:1}">收錄 1 項</span></p>
     </article></div>
   </section>
 <!-- end published book catalogue -->
-<section class="home-source-group" id="home-sources-bibliography">
+      <section class="home-source-group rw-collection" data-collection="qing" id="home-sources-biographies">
+        <h2 data-i18n="Biographies and examination records">傳記與科舉履歷</h2>
+        <article class="home-source-card" data-source="eccp">
+          <h3><a href="library.html">《清代名人傳略》 ECCP</a></h3>
+          <p class="home-source-author"><span data-i18n="Complete biographies · {count}" data-i18n-params='{"count":809}'>完整傳記 809 篇</span> · <span data-i18n="Example">選讀</span> <a href="./#eccp-zeng-guofan">曾國藩</a></p>
+        </article>
+        <article class="home-source-card" data-source="luli">
+          <h3><a href="luli.html" data-i18n="Qing examination biographies">清代硃卷與齒錄履歷</a></h3>
+          <p class="home-source-author" data-i18n="Examination records by person and volume">按卷主、籍貫與原書冊頁檢索</p>
+        </article>
+      </section>
+      <section class="home-source-group rw-collection" data-collection="records" id="home-sources-excavations">
+        <h2 data-i18n="Dig reports and inventory">發掘報告與著錄</h2>
+        <article class="home-source-card" data-source="excavations">
+          <h3><a href="inscriptions.html" data-i18n="Excavated inscriptions">出土銘刻</a></h3>
+        </article>
+      </section>
+
+<section class="home-source-group rw-collection" data-collection="books" id="home-sources-bibliography">
   <h2 data-i18n="Bibliographies">目錄學</h2>
   <article class="home-source-card" data-source="w-siku-zongmu">
     <h3><a href="siku.html">《欽定四庫全書總目提要》</a></h3>
     <p class="home-source-author">永瑢、紀昀等 · 浙本 · 史部正史類 · 卷四十五、四十六</p>
   </article>
 </section></div>
-<p><a href="inscriptions.html">出土銘刻與發掘報告目錄</a></p>
   </section>
 </div>
-<section class="home-qing"><div><h2 data-i18n="Qing biographies">清代人物傳記</h2><p data-i18n="Browse ECCP biographies and linked Qing materials. This collection has its own biography catalog.">瀏覽《清代名人傳略》（ECCP）及相關清代史料，另有獨立傳記目錄。</p></div><a href="library.html" data-i18n="Browse all biographies">傳記目錄</a><a href="./#eccp-zeng-guofan">曾國藩</a></section>
-
-<footer class="home-footer"><p data-i18n="A reading unit may be a complete biography or a cited excerpt. The catalog states its exact scope.">各項可能是完整本傳或引用選段；具體範圍以篇目說明為準。</p><p data-i18n="Text editions are being migrated to the Wuyingdian editions. Existing witnesses retain their actual edition labels; migration is not yet complete.">傳世史書正改採武英殿本。現存見證仍依實際版本標示，底本遷移尚未完成。</p><p data-i18n="Imported text and provisional identification do not mean completed scholarly review.">已匯入文本與暫定身份，不表示學術覆核已完成。</p></footer>
+<nav class="rw-tools" aria-label="研究工具" data-i18n-aria-label="Research tools">
+  <strong data-i18n="Research tools">研究工具</strong>
+  <a href="shiji.html#category=biao" data-i18n="Shiji tables">《史記》年表</a>
+  <a href="calendar.html" data-i18n="Historical calendar">歷史日曆</a>
+  <a href="collections.html" data-i18n="Family examples">家譜史例</a>
+  <a href="places.html" data-i18n="Place names">地名</a>
+  <a href="profiles.html" data-i18n="Qing profiles">清代人物資料</a>
+  <a href="works.html" data-i18n="Works · 文">著作</a>
+  <a href="texts.html" data-i18n="Text structure">文本層次</a>
+</nav>
+<footer class="home-footer"><a href="https://github.com/liuyao12/chinese-biographical-repository" data-i18n="Source and data repository ↗">史料與資料庫 ↗</a><p data-i18n="A reading unit may be a complete biography or a cited excerpt. The catalog states its exact scope.">各項可能是完整本傳或引用選段；具體範圍以篇目說明為準。</p><p data-i18n="Text editions are being migrated to the Wuyingdian editions. Existing witnesses retain their actual edition labels; migration is not yet complete.">傳世史書正改採武英殿本。現存見證仍依實際版本標示，底本遷移尚未完成。</p><p data-i18n="Imported text and provisional identification do not mean completed scholarly review.">已匯入文本與暫定身份，不表示學術覆核已完成。</p></footer>
 </main>
 <div class="context-bar"><span class="pilot-badge"><span data-i18n="RESEARCH PREVIEW">研究試用版</span></span><span aria-live="polite" id="reading-context"><span data-i18n="Loading sources…">正在載入文獻…</span></span><label><input checked="" id="follow" type="checkbox"/> <span data-i18n="Follow reading">隨文聯動</span></label></div>
 <main class="workspace" id="workspace">

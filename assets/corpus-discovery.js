@@ -1,22 +1,44 @@
 import {princelyLabelParts} from './jiapu/layout/contextual-dynasty-title.js';
 import {summarizeNameComponents,displayPersonalName} from './name-components.js';
 /** Discovery uses published indexes only; aliases never become extra people. */
+// Each work has one shelf. Coverage describes the imported selections, never
+// the scale of the original book. Keep the order independent of ingestion.
 export const WORK_GROUPS = [
-  {key:'early',title:'Early histories and chronological works',ids:['w-shiji','w-hanshu','w-houhanshu','w-zizhitongjian','w-zuozhuan-zhushu']},
-  {key:'medieval',title:'Three Kingdoms, Jin and Northern and Southern Dynasties',ids:['w-sanguozhi','w-jinshu','w-songshu','w-nanqishu','w-liangshu','w-chenshu','w-beiqishu','w-zhoushu','w-weishu-weishou','w-beishi','w-nanshi']},
-  {key:'later',title:'Sui, Tang and later dynastic histories',ids:['w-suishu','w-jiutangshu','w-xintangshu','w-jiuwudaishi','w-xinwudaishi','w-songshi','w-liaoshi','w-jinshi','w-yuanshi','w-mingshi']},
-  {key:'epitaphs',title:'Epitaphs',ids:['w-inscription-guyuan-m3-brick','w-inscription-guyuan-m3-cover']},
-  {key:'other',title:'Other works and sources',ids:[]}
+  {collection:'histories', key:'early', title:'Early histories', ids:['w-shiji','w-hanshu','w-houhanshu']},
+  {collection:'histories', key:'medieval', title:'Three Kingdoms, Jin and Northern and Southern Dynasties',
+    ids:['w-sanguozhi','w-jinshu','w-songshu','w-nanqishu','w-liangshu','w-chenshu','w-weishu-weishou','w-beiqishu','w-zhoushu','w-nanshi','w-beishi']},
+  {collection:'histories', key:'later', title:'Sui, Tang and later dynastic histories',
+    ids:['w-suishu','w-jiutangshu','w-xintangshu','w-jiuwudaishi','w-xinwudaishi','w-songshi','w-liaoshi','w-jinshi','w-yuanshi','w-mingshi']},
+  {collection:'histories', key:'chronicles', title:'Chronological history', ids:['w-zizhitongjian']},
+  {collection:'books', key:'classics', title:'Classics and commentary', ids:['w-zuozhuan-zhushu']},
+  {collection:'books', key:'historiography', title:'Histories and institutions',
+    ids:['w-xuhouhanshu-haojing','w-jiankang-shilu','w-nanjiangyishi','w-tanghuiyao','w-wenxiantongkao']},
+  {collection:'books', key:'names', title:'Names and lineages', ids:['w-yuanhexingzuan','w-gujin-xingshi-shu-bianzheng','w-gujin-tongxingminglu']},
+  {collection:'books', key:'reference', title:'Encyclopedias and specialist works',
+    ids:['w-taipingyulan','w-cefu-yuangui','w-jinshilu','w-shuduan','w-liuyizhiyilu','w-gaosengzhuan','w-zhengao']},
+  {collection:'books', key:'literature', title:'Literature and anthologies',
+    ids:['w-shishuoxinyu','w-wenxuan','w-taoyuanmingji','w-quantangwen']},
+  {collection:'qing', key:'draft', title:'Dynastic history', ids:['w-qingshigao']},
+  {collection:'records', key:'epitaphs', title:'Epitaphs', ids:['w-inscription-guyuan-m3-brick','w-inscription-guyuan-m3-cover']},
+  {collection:'records', key:'inscriptions', title:'Other inscriptions',
+    ids:['w-inscription-xianshu-m5-deed','w-inscription-liangjiazhuang-coffin','w-douluen-inscription']},
+  {collection:'records', key:'documents', title:'Individual documents', ids:['w-huangfuran-ji-xu','w-qing-qingwang-edict-1917']},
+  {collection:'books', key:'other', title:'Other works and sources', ids:[]}
 ];
 export function groupWorks(works) {
-  const assigned=new Set();
-  return WORK_GROUPS.map(group=>({...group,works:works.filter(w=>{
-    if (assigned.has(w.id)) return false;
-    const match = group.key === 'other' || group.ids.includes(w.id) ||
-      (group.key === 'epitaphs' && (w.genre === 'epitaph' || /-epitaph(?:-|$)/.test(w.id) ||
-        /[墓壙][誌志]/.test(w.title)));
-    if(match)assigned.add(w.id);return match;
-  })})).filter(g=>g.works.length);
+  const remaining = new Map(works.map(w => [w.id,w]));
+  return WORK_GROUPS.map(group => {
+    const rows = group.ids.map(id => remaining.get(id)).filter(Boolean);
+    for (const w of rows) remaining.delete(w.id);
+    for (const w of remaining.values()) {
+      if (group.key === 'other' || (group.key === 'epitaphs' && (w.genre === 'epitaph' ||
+          /-epitaph(?:-|$)/.test(w.id) || /[墓壙][誌志]/.test(w.title)))) {
+        rows.push(w);
+        remaining.delete(w.id);
+      }
+    }
+    return {...group,works:rows};
+  }).filter(g=>g.works.length);
 }
 export function workURL(work) {
   return work.reader_kind==='shiji'?'shiji.html':'reader.html#'+new URLSearchParams({work:work.id});

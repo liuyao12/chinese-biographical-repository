@@ -52,7 +52,7 @@ function epitaphHTML(group) {
   const chapters = collected_chapters.map(row => ({...row, id:row.chapter_id,
     href:'reader.html#' + new URLSearchParams({work:row.work_id,chapter:row.chapter_id})}));
   const entries = epitaphTexts(group.works.concat(chapters), texts);
-  return `<details class="home-source-group" id="home-sources-epitaphs">
+  return `<details class="home-source-group" data-collection="records" id="home-sources-epitaphs">
     <summary><h2>${ui(group.title)} <small>${ui('{count} entries', {count:entries.length})}</small></h2></summary>
     <p>${ui('Received texts and excavated inscriptions')}</p>
     <ul class="epitaph-highlights">${entries.filter(w => w.witnesses).map(epitaphEntry).join('')}</ul>
@@ -61,18 +61,27 @@ function epitaphHTML(group) {
 }
 
 function catalogueHTML(works) {
+  const directory = JSON.parse(readFileSync(new URL('../data/corpus/chapter-directory.json', import.meta.url)));
+  const volumes = new Map(directory.works.map(w => [w.work_id, w.books.length]));
   const entries = works.map(w => ({...w, title:w.display_title || w.title, href:undefined}));
   const groups = groupWorks(entries.concat(additionalEpitaphs()));
-  return groups.map(group => group.key === 'epitaphs' ? epitaphHTML(group) : `<section class="home-source-group" id="home-sources-${h(group.key)}">
-    <h2>${ui(group.title)}</h2>
+  return groups.map(group => {
+    if (group.key === 'epitaphs') return epitaphHTML(group);
+    const single = group.collection === 'records';
+    const heading = group.key === 'later'
+      ? `<a href="chancellors.html">${ui('Tang chancellor genealogies')} →</a>` : '';
+    return `<section class="home-source-group" data-collection="${h(group.collection)}" id="home-sources-${h(group.key)}">
+    <h2>${ui(group.title)}${heading}</h2>
     <div class="home-source-grid">${group.works.map(w => `<article class="home-source-card" data-work="${h(w.id)}">
-      <h3><a href="${h(workURL(w))}">《${h(w.title)}》</a></h3>
+      <h3><a href="${h(workURL(w))}">${single ? '〈'+h(w.title)+'〉' : '《'+h(w.title)+'》'}</a></h3>
       <p class="home-source-author">${h(w.author || '')}</p>
       <p class="home-source-count">${Number.isInteger(w.reading_unit_count)
-        ? (w.reading_unit_count ? ui('{count} reading units', {count:w.reading_unit_count}) : ui('Source text not yet imported'))
-        : ui('Browse volume directory →')}</p>${w.id === 'w-xintangshu' ? `<a href="chancellors.html">${ui('Tang chancellor genealogies')} →</a>` : ''}
+        ? (w.reading_unit_count ? ui('{count} units', {count:w.reading_unit_count}) : ui('Directory only'))
+        : ui('Browse volume directory →')}</p>${group.collection === 'histories' && volumes.has(w.id) ?
+        `<p class="home-volume-count">${ui('{count} volume entries',{count:volumes.get(w.id)})}</p>` : ''}
     </article>`).join('')}</div>
-  </section>`).join('');
+  </section>`;
+  }).join('');
 }
 
 const manifest = JSON.parse(readFileSync(0, 'utf8'));
