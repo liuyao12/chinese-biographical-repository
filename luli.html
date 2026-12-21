@@ -15,9 +15,11 @@
   <div class="languages"><button data-set-locale="zh-Hant" lang="zh-Hant">中文</button><button data-set-locale="en" lang="en">English</button></div>
 </header>
 <main id="biographies">
-  <h1 data-i18n="Qing examination biographies">清代硃卷與齒錄履歷</h1>
-  <p data-i18n="Select a person ID to see all their biographies. Zhujuan citations use printed pages. The register uses image numbers and page sides.">點選人物編號可查其全部履歷。硃卷標原印頁碼，齒錄標影像序號與左右頁。</p>
-  <form role="search">
+  <div class="catalog">
+  <aside>
+    <button type="button" id="toggle-filters" aria-controls="filters" aria-expanded="false" data-i18n="Search and filter">搜尋與篩選</button>
+    <form role="search" id="filters">
+      <div class="filter-title"><h2 data-i18n="Search and filter">搜尋與篩選</h2><button type="reset" data-i18n="Clear filters">清除條件</button></div>
     <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字、號或籍貫" data-i18n-aria-label="Search names, courtesy names, sobriquets or registration" placeholder="姓名、字、號、府縣或旗籍" data-i18n-placeholder="Name, zi, hao, county or banner">
     <select id="scope" aria-label="籍貫範圍" data-i18n-aria-label="Search by place role">
       <option value="" data-i18n="Candidate registration">本人籍貫</option>
@@ -26,18 +28,26 @@
       <option value="寄籍" data-i18n="Temporary registration">寄籍</option>
       <option value="先世" data-i18n="Ancestral references">先世籍居</option>
     </select>
-    <select id="book" aria-label="全部書目" data-i18n-aria-label="All source books"><option value="" data-i18n="All source books">全部書目</option></select>
-    <select id="volume" aria-label="全部冊次" data-i18n-aria-label="All volumes"><option value="" data-i18n="All volumes">全部冊次</option></select>
-    <button type="reset" data-i18n="Clear filters">清除條件</button>
+    <fieldset class="geography"><legend data-i18n="Region, prefecture and county">省、府、州縣</legend>
+      <div id="geo"></div>
+    </fieldset>
     <div class="filters">
-      <label><span data-i18n="Region (sheng)">省／地域</span><select id="sheng"><option value="" data-i18n="All regions">全部地域</option></select></label>
-      <label><span data-i18n="Prefecture or independent department">府／直隸州</span><select id="fu"><option value="" data-i18n="All prefecture-level units">全部府及直隸州</option></select></label>
-      <label><span data-i18n="County, department or subprefecture">縣／州／廳</span><select id="district"><option value="" data-i18n="All local units and banners">全部州縣廳及旗籍</option></select></label>
       <label><span data-i18n="Surname or clan">姓氏／氏族</span><select id="surname"><option value="" data-i18n="All surnames">全部姓氏</option></select></label>
     </div>
     <fieldset id="ji"><legend data-i18n="Registration type (match any)">籍別（可複選）</legend></fieldset>
-  </form>
-  <div class="meta"><strong id="count" role="status"></strong><small data-i18n="Provisional transcription · separate search terms with spaces">初錄待校 · 多個關鍵詞請用空格分開</small></div>
+      <fieldset class="sources"><legend data-i18n="Books and volumes">書目與冊次</legend>
+    <select id="book" aria-label="全部書目" data-i18n-aria-label="All source books"><option value="" data-i18n="All source books">全部書目</option></select>
+    <select id="volume" aria-label="全部冊次" data-i18n-aria-label="All volumes"><option value="" data-i18n="All volumes">全部冊次</option></select>
+      </fieldset>
+    </form>
+  </aside>
+  <div class="entries">
+  <div class="meta">
+    <h1 data-i18n="Qing examination biographies">清代硃卷與齒錄履歷</h1>
+    <strong id="count" role="status"></strong>
+  </div>
+  <div class="subhead"><small data-i18n="Provisional transcription · separate search terms with spaces">初錄待校 · 多個關鍵詞請用空格分開</small></div>
+  <div id="chosen"></div>
   <button id="remove-place" type="button" hidden></button>
   <details id="address-counts">
     <summary></summary>
@@ -50,7 +60,11 @@
   </details>
   <div class="head"><span data-i18n="Names and aliases">姓名與字號</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth and sibling order">生日與排行</span><span data-i18n="Book, volume and pages">書名、冊次與頁碼</span></div>
   <section id="results"></section>
-  <footer><span data-i18n="Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.">地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。</span>
+  </div>
+  </div>
+  <footer>
+  <p data-i18n="Select a person ID to see all their biographies. Zhujuan citations use printed pages. The register uses image numbers and page sides.">點選人物編號可查其全部履歷。硃卷標原印頁碼，齒錄標影像序號與左右頁。</p>
+  <span data-i18n="Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.">地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。</span>
   <span data-i18n="Years in brackets identify the Chinese calendar year by its starting year CE. Months and days retain the original calendar.">方括號標示原曆年起始的西元年份，月日仍用原曆。</span><span data-i18n="Banner affiliation is a filter category. The record retains the officer and command as printed.">旗籍為檢索分類。履歷照錄所隸佐領或管領。</span>
   <span data-i18n="Ancestral places are selected. Filter counts refer to distinct people.">先世籍居為選錄。篩選選項按人計數。</span></footer>
   <section id="banners">

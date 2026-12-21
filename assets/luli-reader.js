@@ -1,13 +1,13 @@
 import {escapeHTML as h} from './core.js';
 import {ui,bindText} from './i18n.js';
-import {loadLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup} from './luli.js';
+import {loadLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath} from './luli.js';
 
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
 const q=el('q'), volume=el('volume'), book=el('book');
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
-function article(r,personRows) {
+function witness(r,personRows,first) {
   const person='<small><a href="?q='+encodeURIComponent(r.person_id)+'">'+h(r.person_id)+
     (personRows.length>1?' · '+ui('Compare biographies'):'')+'</a>'+
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
@@ -22,11 +22,12 @@ function article(r,personRows) {
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const officer=r.command?.has_comparison===false ? '<small>'+ui('No matching succession identified')+'</small>' : r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
     '#banners">'+h(r.command.officer+r.command.office)+' · '+ui('Compare successions')+'</a>' : '';
-  return '<article id="'+h(r.id)+'"><div lang="zh-Hant"><h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>'+
-    r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+(r.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+person+'</div>'+
+  const title=r===first?'<h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>':r.label===first.label?'':'<b>'+h(r.label)+'</b><br>';
+  return '<div class="witness" id="'+h(r.id)+'"><div lang="zh-Hant">'+title+
+    r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+(r.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+(r===first?person:'')+'</div>'+
     '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small>'+supplement+grouping+places+officer+checks+'</div>'+
     '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text||r.age_text)+'</small></div>'+
-    '<a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a></article>';
+    '<a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a></div>';
 }
 
 async function open() {
@@ -46,9 +47,25 @@ async function open() {
   for (const input of [volume,q]) input.value=params.get(input.id)||'';
   const scope=el('scope');
   scope.value=params.get('scope')||'';
-  const controls=['sheng','fu','district','surname'].map(el);
+  const controls=[el('surname')];
   const state=Object.fromEntries(controls.map(input=>[input.id,params.get(input.id)||'']));
   state.surname=clans.canonical(state.surname);
+  state.geo=params.getAll('geo').filter(Boolean);
+  const legacy=['sheng','fu','district'].filter(k=>params.get(k));
+  if(!state.geo.length && legacy.length) {
+    const matches=filterRows(rows,Object.fromEntries(legacy.map(k=>[k,params.get(k)]))).hits;
+    const last=params.get(legacy.at(-1)).replace(/^直隸(?=.+州$)/,'');
+    state.geo=[...new Set(matches.map(p=>{
+      const path=geoPath(p),index=path.indexOf(last);
+      return path.slice(0,index<0?path.length:index+1).join('/');
+    }))];
+    if(!state.geo.length) state.geo=[legacy.map(k=>params.get(k)).join('/')];
+  }
+  const expanded=new Set();
+  for(const key of state.geo) {
+    const path=key.split('/');
+    for(let i=1;i<path.length;i++) expanded.add(path.slice(0,i).join('/'));
+  }
   state.place=params.get('place')||'';
   const summary=el('address-counts'), clearPlace=el('remove-place');
   const types=new Set(filterRows(rows,{scope:'all'}).options.ji.map(([name])=>name));
@@ -66,13 +83,24 @@ async function open() {
   const selectedTypes=()=>[...types].filter(name=>checks.get(name).box.checked);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
-    const {hits,options,addresses}=filterRows(matched,{...state,ji:selectedTypes(),scope:scope.value},q.value);
+    const {hits,options,addresses,tree}=filterRows(matched,{...state,ji:selectedTypes(),scope:scope.value},q.value);
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));
       input.value=state[input.id];
       input.disabled=input.length===1;
     }
+    drawTree(el('geo'),tree,state.geo,expanded);
+    el('chosen').replaceChildren(...state.geo.map(key=>{
+      const button=document.createElement('button');
+      button.type='button';
+      button.textContent=key.split('/').join(' › ');
+      button.onclick=event=>{
+        state.geo=selectPath(state.geo,key,false);
+        update(event);
+      };
+      return button;
+    }));
     const counts=new Map(options.ji);
     for(const [name,{total}] of checks) total.textContent=counts.get(name)||0;
     clearPlace.hidden=!state.place;
@@ -90,20 +118,25 @@ async function open() {
       clearPlace.focus();
     };
     el('count').innerHTML=hits.length ? ui('People · {people}',{people:byPerson(hits).size}) : ui('No matching biographies.');
-    el('results').innerHTML=hits.map(r=>article(r,people.get(r.person_id))).join('');
+    el('results').innerHTML=Array.from(byPerson(hits),([id,group])=>
+      '<article data-person="'+h(id)+'">'+group.map(r=>witness(r,people.get(id),group[0])).join('')+'</article>').join('');
   }
   function update(event) {
     if(!event || event.target===book) volumes();
-    if(!event || [scope,...controls.slice(0,3)].includes(event.target) || event.currentTarget===clearPlace) state.place='';
-    if(event?.target===scope) for(const input of controls.slice(0,3)) input.value='';
-    if (event?.target===el('sheng')) el('fu').value='';
-    if (event?.target===el('sheng') || event?.target===el('fu')) el('district').value='';
+    const key=event?.target.dataset.geo;
+    if(!event || event.target===scope || key || event.currentTarget===clearPlace) state.place='';
+    if(!event || event.target===scope) {
+      state.geo=[];
+      expanded.clear();
+    }
+    if(key) state.geo=selectPath(state.geo,key,event.target.checked);
     for(const input of controls) state[input.id]=input.value;
     const url=new URL(location.href);
     url.hash='';
     if(state.place) url.searchParams.set('place',state.place);
     else url.searchParams.delete('place');
-    url.searchParams.delete('ji');
+    for(const k of ['geo','sheng','fu','district','ji']) url.searchParams.delete(k);
+    for(const key of state.geo) url.searchParams.append('geo',key);
     for(const name of selectedTypes()) url.searchParams.append('ji',name);
     for (const input of [q,...controls,book,volume,scope]) {
       if(input.value) url.searchParams.set(input.id,input.value);
@@ -113,20 +146,29 @@ async function open() {
     render();
   }
   clearPlace.addEventListener('click',update);
-  form.addEventListener('input',update);
-  form.addEventListener('submit',event=>event.preventDefault());
+  const toggle=el('toggle-filters');
+  toggle.addEventListener('click',()=>{
+    toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'));
+  });
+  form.addEventListener('input',event=>{
+    update(event);
+    if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
+  });
+  form.addEventListener('submit',event=>{event.preventDefault();toggle.setAttribute('aria-expanded','false');});
   form.addEventListener('reset',event=>{
     event.preventDefault();
     for(const input of [q,...controls,book,volume,scope]) input.value='';
     for(const {box} of checks.values()) box.checked=false;
     update();
+    el('geo').scrollTop=0;
+    if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
   });
   render();
   function focusEntry() {
     el('results').querySelector('.current')?.classList.remove('current');
     const entry=el(location.hash.slice(1));
-    if (entry?.matches('#results article')) {
-      entry.classList.add('current');
+    if (entry?.matches('#results .witness')) {
+      entry.closest('article').classList.add('current');
       entry.scrollIntoView();
     }
   }

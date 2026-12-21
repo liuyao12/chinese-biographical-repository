@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {searchIndex,filterRows,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
+import {searchIndex,filterRows,selectPath,geoPath,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
@@ -263,4 +263,17 @@ test('address counts use distinct people, separate sources, and matched places o
   assert.deepEqual(Object.fromEntries(stats.find(g=>g.name==='浙江杭州府仁和縣').categories),{民籍:2,商籍:2,未載:1});
   assert.equal(filterRows(rows,{scope:'all',sheng:'安徽'},'苑馝桂').addresses[0].name,'安徽池州府貴池縣');
   assert.equal(filterRows(rows,{ji:['竈籍']}).addresses[0].name,'浙江嘉興府海鹽縣');
+});
+test('geography tree expands by jurisdiction and filters whole paths',()=>{
+  const {tree}=filterRows(rows,{});
+  const branch=(nodes,name)=>nodes.find(node=>node.name===name);
+  const zj=branch(tree,'浙江'), jh=branch(zj.children,'金華府');
+  assert.equal(branch(jh.children,'東陽縣').n,9);
+  assert.equal(branch(branch(tree,'旗籍').children,'鑲藍旗').children.find(g=>g.name.includes('和倫')).n,2);
+  const geo=selectPath(['浙江','直隸/順天府/大興縣'],'浙江/金華府/東陽縣',true);
+  assert.equal(byPerson(filterRows(rows,{geo}).hits).size,15);
+  assert.deepEqual(selectPath(geo,'浙江',true),['直隸/順天府/大興縣','浙江']);
+  assert.deepEqual(geoPath({sheng:'山西',zhou:'直隸霍州',xian:'靈石縣'}),['山西','霍州','靈石縣']);
+  assert.equal(filterRows(rows,{geo:['安徽/池州府/貴池縣'],scope:'祖籍'},'苑馝桂').hits.length,1);
+  assert.equal(filterRows(rows,{geo:['安徽/池州府/貴池縣'],scope:'all',ji:['民籍']},'苑馝桂').hits.length,0);
 });

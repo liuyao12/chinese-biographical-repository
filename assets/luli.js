@@ -59,12 +59,91 @@ const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['s
   surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
 // Keep the jurisdiction spelling of this witness and count registration types separately.
 const address=p=>p.place||registration({...p,ji:null});
+// Region paths are built from each single attested place. An ancestor's
+// province never supplies a missing component of the candidate's location.
+export function geoPath(p) {
+  if(p.banner) return ['旗籍',p.banner.match(/^.[黃白紅藍]旗/)?.[0],p.banner].filter(Boolean);
+  const local=p.district||p.xian||p.ting;
+  const fu=p.fu==='順天'?'順天府':p.fu;
+  const zhou=p.zhou?.replace(/^直隸/,'');
+  return [...new Set([p.group_sheng||p.sheng||'地域未詳',fu,zhou,local||(!fu&&!zhou&&p.place)].filter(Boolean))];
+}
+export function within(p,choices) {
+  if(!choices?.length) return true;
+  const key=geoPath(p).join('/');
+  return choices.some(path=>key===path||key.startsWith(path+'/'));
+}
+export function selectPath(paths,key,on) {
+  const other=paths.filter(v=>v!==key&&!v.startsWith(key+'/')&&!key.startsWith(v+'/'));
+  return on?[...other,key]:other;
+}
+export function geographyTree(matches,selected) {
+  const root=new Map();
+  function insert(path,id) {
+    let level=root,key='';
+    for(const name of path) {
+      key=key?key+'/'+name:name;
+      if(!level.has(name)) level.set(name,{name,key,ids:new Set(),children:new Map()});
+      const node=level.get(name);
+      if(id) node.ids.add(id);
+      level=node.children;
+    }
+  }
+  for(const {place,id} of matches) insert(geoPath(place),id);
+  for(const key of selected) insert(key.split('/'));
+  function sorted(level) {
+    return [...level.values()].sort((a,b)=>b.ids.size-a.ids.size||a.name.localeCompare(b.name,'zh-Hant'))
+      .map(({name,key,ids,children})=>({name,key,n:ids.size,children:sorted(children)}));
+  }
+  return sorted(root);
+}
+export function drawTree(container,nodes,selected,expanded) {
+  const scroll=container.scrollTop, focus=document.activeElement?.dataset?.geo;
+  function branch(items) {
+    const ul=document.createElement('ul');
+    for(const {key,name,n,children} of items) {
+      const li=document.createElement('li'),row=document.createElement('div');
+      const box=document.createElement('input'),count=document.createElement('small');
+      box.type='checkbox';
+      box.dataset.geo=key;
+      box.setAttribute('aria-label',key.split('/').join(' '));
+      box.checked=selected.includes(key);
+      box.indeterminate=selected.some(v=>v.startsWith(key+'/'));
+      const label=document.createElement(children.length?'button':'label');
+      label.textContent=name;
+      count.textContent=n;
+      if(children.length) {
+        label.type='button';
+        const sub=branch(children);
+        function expand(value) {
+          sub.hidden=!value;
+          label.setAttribute('aria-expanded',String(value));
+          if(value) expanded.add(key);
+          else expanded.delete(key);
+        }
+        expand(expanded.has(key));
+        label.onclick=()=>expand(sub.hidden);
+        row.append(box,label,count);
+        li.append(row,sub);
+      } else {
+        label.prepend(box);
+        row.append(label,count);
+        li.append(row);
+      }
+      ul.append(li);
+    }
+    return ul;
+  }
+  container.replaceChildren(branch(nodes));
+  if(focus) Array.from(container.querySelectorAll('input')).find(b=>b.dataset.geo===focus)?.focus({preventScroll:true});
+  container.scrollTop=scroll;
+}
 export function filterRows(rows,state,query='') {
   const terms=termsFor(query);
   if(state.surname) state={...state,surname:clanLookup(rows).canonical(state.surname)};
   const types=[state.ji].flat().filter(Boolean);
   const matches=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms).filter(p=>!state.place||address(p)===state.place)}));
-  const agrees=(p,r,selected)=>selected.every(k=>k==='ji'
+  const agrees=(p,r,selected)=>within(p,state.geo)&&selected.every(k=>k==='ji'
     ? !types.length || fields.ji(p,r).some(t=>types.includes(t)) : !state[k] || fields[k](p,r)===state[k]);
   const options={};
   for (const [field,get] of Object.entries(fields)) {
@@ -104,7 +183,14 @@ export function filterRows(rows,state,query='') {
     name,people:g.people.size,
     categories:Array.from(g.categories,([key,persons])=>[key,persons.size])
   })).sort((a,b)=>b.people-a.people || a.name.localeCompare(b.name,'zh-Hant'));
-  return {hits,options,addresses};
+  const geoMatches=[];
+  for(const {r,places} of matches) {
+    if(state.surname&&surnameKey(r)!==state.surname) continue;
+    for(const p of places) if(!types.length||fields.ji(p,r).some(t=>types.includes(t))) {
+      geoMatches.push({place:p,id:r.person_id});
+    }
+  }
+  return {hits,options,addresses,tree:geographyTree(geoMatches,state.geo||[])};
 }
 
 export function searchIndex(rows) {
