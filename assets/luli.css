@@ -143,6 +143,8 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   .address-scroll th:last-child { min-width:4.2rem }
 }
 #years { font: .91rem/1.65 system-ui,sans-serif; border-block:1px solid #d4ded5; padding:.4rem 0; max-height:19rem; overflow:auto }
+.born div { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:.45rem; align-items:center }
+.born input { width:100%; box-sizing:border-box; font: .94rem system-ui,sans-serif; padding:.35rem .45rem }
 #years summary { cursor:pointer; color:#233f37; padding:.1rem .2rem }
 #years>summary { font-weight:600 }
 #years details { margin-left:.55rem }

@@ -6,6 +6,7 @@ import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSour
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
 const q=el('q'), volume=el('volume'), book=el('book');
+const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
 function article(id,visible,all) {
@@ -22,7 +23,7 @@ function article(id,visible,all) {
     return '<div lang="zh-Hant">'+title+names+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+h(data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+h(data.rank)+
-      (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+'</div>';
+      (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
   }
   const summary=multi?'<div class="profile">'+fields(info,true)+'</div>':'';
   return '<article data-person="'+h(id)+'">'+summary+
@@ -96,7 +97,7 @@ async function open() {
   }
   book.value=params.get('book')||'';
   volumes();
-  for (const input of [volume,q]) input.value=params.get(input.id)||'';
+  for (const input of [volume,q,...bounds]) input.value=params.get(input.id)||'';
   const scope=el('scope');
   scope.value=params.get('scope')||'';
   const controls=[el('surname')];
@@ -141,7 +142,7 @@ async function open() {
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
-    const {hits,options,addresses,tree,years,reigns}=filterRows(matched,{...state,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value);
+    const {hits,options,addresses,tree,years,reigns}=filterRows(matched,{...state,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value);
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));
@@ -207,7 +208,7 @@ async function open() {
     for(const key of picker.selected()) url.searchParams.append('year',key);
     for(const key of state.geo) url.searchParams.append('geo',key);
     for(const name of selectedTypes()) url.searchParams.append('ji',name);
-    for (const input of [q,...controls,book,volume,scope]) {
+    for (const input of [q,...controls,book,volume,scope,...bounds]) {
       if(input.value) url.searchParams.set(input.id,input.value);
       else url.searchParams.delete(input.id);
     }
@@ -226,7 +227,7 @@ async function open() {
   form.addEventListener('submit',event=>{event.preventDefault();toggle.setAttribute('aria-expanded','false');});
   form.addEventListener('reset',event=>{
     event.preventDefault();
-    for(const input of [q,...controls,book,volume,scope]) input.value='';
+    for(const input of [q,...controls,book,volume,scope,...bounds]) input.value='';
     for(const {box} of checks.values()) box.checked=false;
     picker.clear();
     update();

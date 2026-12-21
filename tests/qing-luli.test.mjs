@@ -38,7 +38,7 @@ test('the 1822 register preserves the roles of reviewed aliases and separates ra
 });
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
-  const allowed=new Set('id person_id book_volumes volume_reviewed age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id book_volumes volume_reviewed age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -66,7 +66,9 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.deepEqual(Object.keys(n).sort(),['form','kind']);
       assert.ok(n.form && find(n.form).includes(r));
     }
-    if (r.birth_year) {
+    if (r.age_text && r.birth_year) {
+      assert.equal(r.birth_basis,'按科年及虛歲推算');
+    } else if (r.birth_year) {
       const cycle='甲乙丙丁戊己庚辛壬癸'[(r.birth_year-4)%10]+'子丑寅卯辰巳午未申酉戌亥'[(r.birth_year-4)%12];
       assert.ok(r.birth_text.includes(cycle));
     }
@@ -179,7 +181,7 @@ test('volume 4 distinguishes multiple registrations, original spellings, and age
   const other={...xiu,hala:'他他拉',person_id:'llp-99998'};
   assert.deepEqual(filterRows([xiu,other],{surname:'他他拉'}).options.surname,[['他塔喇',2]]);
   assert.equal(lookup('纚舟')[0].age_text,'年八十四歲');
-  assert.equal(lookup('纚舟')[0].birth_year,undefined);
+  assert.equal(lookup('纚舟')[0].birth_year,1712);
   const gao=lookup('高鹗')[0];
   assert.ok(selected({ji:'旗籍'}).includes(gao) && selected({ji:'民籍'}).includes(gao));
   assert.ok(!registration(gao).includes('旗籍'));
@@ -251,7 +253,7 @@ test('volume 6 indexes each candidate and preserves the two shared citations',()
     assert.equal(lookup(term)[0].name,name);
   }
   assert.equal(lookup('陳輝甲')[0].age_text,'年三十六歲');
-  assert.equal(lookup('陳輝甲')[0].birth_year,undefined);
+  assert.equal(lookup('陳輝甲')[0].birth_year,1785);
   assert.equal(lookup('蘄州').length,0);
   assert.equal(lookup('蘄州','祖籍')[0].name,'陳鑾');
 });
@@ -420,7 +422,7 @@ test('new volumes retain printed forms, supplied geography and distinct registra
   assert.deepEqual(lookup('卫籍').map(r=>r.name),['金儲英','王璪']);
   assert.deepEqual(filterRows(batch,{ji:'衛籍'}).hits,lookup('weiji'));
   assert.equal(lookup('金儲英')[0].age_text,'年三十四歲');
-  assert.equal(lookup('金儲英')[0].birth_year,undefined);
+  assert.equal(lookup('金儲英')[0].birth_year,1796);
   assert.equal(lookup('欥聲 夝舫')[0].name,'吳鍾駿');
   assert.equal(lookup('蒹塘 楸園')[0].name,'吳運樞');
   assert.equal(lookup('何鳴章 文舫')[0].volume,9);
@@ -463,7 +465,7 @@ test('volume 11 separates the 1841 special session, printed forms and ancestral 
   assert.equal(lookup('蘧盦')[0].session_label,'道光二十一年辛丑恩科');
   assert.equal(lookup('姚光发 蘅塘')[0].label,'〔婁縣〕姚光發');
   assert.equal(lookup('徐相')[0].command.officer,'文瑾');
-  assert.equal(lookup('健農')[0].birth_year,undefined);
+  assert.equal(lookup('健農')[0].birth_year,1809);
   assert.equal(lookup('健農')[0].age_text,'年三十二歲');
   assert.equal(lookup('伯鸾')[0].label,'〔高郵〕高鴻飛');
   assert.equal(lookup('高本仁')[0].xian,undefined);
@@ -506,6 +508,30 @@ test('volume 13 redirects the brother and retains register types and names',()=>
   assert.equal(lookup('文起').length,0);
   assert.equal(geoPath(lookup('王家璧')[0])[0],'湖北');
   assert.ok(records.every(r=>[79,251,361,367].every(n=>n<r.printed_first||n>r.printed_last)));
+});
+test('volume 15 has 21 biographies and excludes Lu’s essay',()=>{
+  const records=inSource(corpus,'jc',15),lookup=searchIndex(records);
+  assert.equal(byPerson(records).size,21);
+  assert.deepEqual([...yearCounts(records).years.entries()].sort(),[['1847',18],['1850',3]]);
+  assert.ok(records.every(r=>r.volume_reviewed&&r.exam_type==='會試'&&(r.printed_last<371||r.printed_first>371)));
+  for(const [query,name] of [['時菴','曹鴻舉'],['學庭','唐壬森'],['鉢堂 薌溪','曹登庸'],['贊國','王肇𢋆'],['春笙','鄒溥霖'],['小黁 筱䑳','李德儀']])
+    assert.equal(lookup(query)[0].name,name);
+});
+test('birth bounds include both endpoints, count people, and preserve source variants',()=>{
+  const rows=corpus.filter(r=>r.book_id==='jc'&&[416,369,417,121,358,15].includes(r.volume));
+  const tang=filterRows(rows,{surname:'湯'}).hits;
+  assert.equal(byPerson(tang).size,4);
+  assert.ok(tang.every(r=>!r.volume_reviewed));
+  const oldest=filterRows(rows,{bornTo:'1793'},'汤衡').hits;
+  assert.equal(oldest[0].birth_year,1793);
+  assert.match(oldest[0].birth_basis,/嘉慶無癸丑/);
+  assert.equal(filterRows(tang,{bornFrom:1794,bornTo:1838}).hits.length,2);
+  const son=filterRows(rows,{bornFrom:1865,bornTo:1865},'汤复荪');
+  assert.equal(byPerson(son.hits).size,1);
+  assert.equal(son.addresses[0].people,1);
+  assert.deepEqual(son.hits.map(r=>r.session_year),[1889,1879]);
+  assert.equal(new Set(son.hits.map(r=>r.birth_text)).size,2);
+  assert.ok(!filterRows(rows,{bornTo:'1900'}).hits.some(r=>!r.birth_year));
 });
 test('volume 14 counts two brothers separately and three Gong witnesses once',()=>{
   const records=inSource(corpus,'jc',14),lookup=searchIndex(records);
