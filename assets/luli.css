@@ -27,6 +27,8 @@ h2 a { color:inherit }
 article { font:1.1rem/1.65 var(--rw-song); scroll-margin-top:1rem }
 article small,article>a { font: .92rem/1.65 system-ui,sans-serif }
 article small { color:var(--rw-muted); display:block }
+article details { font: .84rem/1.7 system-ui,sans-serif; color:var(--rw-muted) }
+article summary { cursor:pointer; color:var(--rw-ochre) }
 article.current { background:#f8edd7; box-shadow:inset 3px 0 var(--rw-ochre) }
 footer { margin:2rem 0 4rem; font-size:.9rem }
 @media (max-width:930px) {

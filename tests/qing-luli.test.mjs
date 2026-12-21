@@ -6,7 +6,7 @@ import {searchIndex,registration,citation} from '../assets/luli.js';
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_sheng'.split(' '));
+  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -42,6 +42,15 @@ test('zi, hao, previous names, clan, rank and birth years do not inflate county 
   assert.equal(lookup('行十三 1828')[0].rank_text,'行十三又行三');
   assert.equal(lookup('謝濟世')[0].rank_text,undefined);
   assert.deepEqual(citation(lookup('信芳')[0]),{volume:419,first:3,last:16});
-  assert.equal(registration(lookup('葛乃袞')[0]),'登州府蓬萊縣民籍');
+  const ge=lookup('葛乃袞')[0];
+  assert.equal(registration(ge,true),'登州府蓬萊縣民籍');
+  assert.equal(registration(ge),'山東登州府蓬萊縣民籍');
+  assert.equal(batch.filter(r=>r.group_basis).length,5);
+  assert.equal(batch.filter(r=>!r.sheng && !r.banner).length,0);
+  assert.deepEqual(lookup('浙江').filter(r=>r.group_basis).map(r=>r.name),['葉廷燦','孫燦','汪溶','吳雲錦']);
+  assert.deepEqual(lookup('江南').map(r=>r.name),['莊采']);
+  assert.deepEqual(lookup('安徽').map(r=>r.name),['汪亨吉']);
+  assert.equal(lookup('江蘇').length,6);
+  assert.equal(lookup('省').length,0);
   assert.equal(lookup('山東登州府蓬萊縣').length,2);
 });

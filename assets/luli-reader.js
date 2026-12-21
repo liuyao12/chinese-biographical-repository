@@ -9,9 +9,11 @@ const params = new URLSearchParams(location.search);
 const cite = r=>ui('Vol. {volume}, pp. {first}–{last}',citation(r));
 function article(r) {
   const anchor = '#'+encodeURIComponent(r.id);
+  const supplement = r.group_basis ? '<details><summary>'+ui('Supplied {region}',{region:r.sheng})+
+    '</summary>'+ui('As printed')+' · '+h(registration(r,true))+'<br>'+h(r.group_basis)+'</details>' : '';
   return '<article id="'+h(r.id)+'"><div lang="zh-Hant"><h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>'+
     r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+'</div>'+
-    '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small></div>'+
+    '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small>'+supplement+'</div>'+
     '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text)+'</small></div>'+
     '<a href="'+anchor+'">'+cite(r)+'</a></article>';
 }
