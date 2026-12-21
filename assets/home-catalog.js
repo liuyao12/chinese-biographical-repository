@@ -1,5 +1,5 @@
 import {ui} from './i18n.js';
-import {loadLuli,citeBiography,byPerson} from './luli.js';
+import {loadLuli,watchLuli,citeBiography,byPerson} from './luli.js';
 import {escapeHTML as h} from './core.js';
 
 function linkBiographies(input, output, total) {
@@ -25,6 +25,7 @@ function linkBiographies(input, output, total) {
   }
   const refresh = () => update().catch(console.error);
   input.addEventListener('input', refresh);
+  watchLuli(refresh);
   refresh();
 }
 

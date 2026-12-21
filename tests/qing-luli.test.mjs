@@ -3,10 +3,13 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
-const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+// Keep comparisons of completed editions stable as later volumes arrive.
+const rows=corpus.filter(r=>r.book_id==='dg1822'||(r.book_id==='jc'&&[3,4,5,6,7,419].includes(r.volume)));
 const find=searchIndex(rows);
 test('each biography has its own source locator and text-only public fields',()=>{
-  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+  const rows=corpus,find=searchIndex(rows);
+  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -87,7 +90,7 @@ test('regional assignments and surname facets preserve source spellings',()=>{
 });
 test('scope separates personal places and family origins without double counting',()=>{
   const filter=(state,term='')=>filterRows(rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume)),state,term);
-  assert.deepEqual(Object.fromEntries(filter({}).options.ji),{民籍:29,旗籍:2,未載:1,商籍:0,軍籍:0,竈籍:0,鹽籍:0});
+  assert.deepEqual(Object.fromEntries(filter({}).options.ji.filter(([,count])=>count)),{民籍:29,旗籍:2,未載:1});
   assert.deepEqual(filter({ji:'旗籍'}).hits.map(r=>r.name),['福保','夢吉']);
   assert.equal(filter({sheng:'安徽'}).hits.length,2);
   assert.equal(filter({scope:'all',sheng:'安徽'}).hits.length,3);
@@ -104,7 +107,7 @@ test('scope separates personal places and family origins without double counting
 });
 test('banner officers are attestations, not proven unit identifications',()=>{
   const {units}=JSON.parse(readFileSync(new URL('../data/qing-banner-units.json',import.meta.url)));
-  for(const r of rows.filter(r=>r.command)) {
+  for(const r of corpus.filter(r=>r.command)) {
     assert.ok(r.banner.includes(r.command.officer+r.command.office+'下'));
     assert.ok(!r.banner.includes('旗籍'));
   }
@@ -258,7 +261,7 @@ test('address counts use distinct people, separate sources, and matched places o
   assert.equal(result.hits.length,4);
   assert.equal(result.addresses[0].people,3);
   assert.ok(stats.every(g=>!Object.hasOwn(g,'count')));
-  assert.equal(byPerson(rows).size,341);
+  assert.equal(byPerson(corpus).size,new Set(corpus.map(r=>r.person_id)).size);
   assert.equal(new Map(filterRows(rows,{}).options.ji).get('旗籍'),27);
   assert.deepEqual(Object.fromEntries(stats.find(g=>g.name==='浙江杭州府仁和縣').categories),{民籍:2,商籍:2,未載:1});
   assert.equal(filterRows(rows,{scope:'all',sheng:'安徽'},'苑馝桂').addresses[0].name,'安徽池州府貴池縣');
@@ -314,9 +317,8 @@ test('a common profile never overwrites divergent readings',()=>{
 });
 test('regnal years, CE dates and examination designations belong to each dated source',()=>{
   const starts={康熙:1662,雍正:1723,乾隆:1736,嘉慶:1796,道光:1821,咸豐:1851,同治:1862,光緒:1875};
-  for(const r of rows){
+  for(const r of corpus){
     if(!r.session){
-      assert.equal(r.name,'卿祖培');
       assert.ok(!r.session_year&&!r.session_kind&&!r.regnal_year&&!r.session_label);
       continue;
     }
@@ -348,12 +350,74 @@ test('year choices count distinct people across books and follow geography and r
   assert.equal(filterRows(rows,{year:1822,ji:['竈籍']}).hits.length,0);
 });
 test('reign totals deduplicate the same person even across exam years',()=>{
-  const {reigns,years}=filterRows(rows,{});
-  assert.deepEqual(Object.fromEntries(reigns),{康熙:1,雍正:1,乾隆:12,嘉慶:53,道光:253,咸豐:2,同治:5,光緒:13});
-  assert.equal(years.get('1822'),231);
+  const {reigns,years}=filterRows(corpus,{});
+  for(const [group,key] of [[reigns,r=>r.session?.slice(0,2)],[years,r=>String(r.session_year||'unknown')]]){
+    const keys=new Set(corpus.map(key).filter(Boolean));
+    assert.deepEqual(new Set(group.keys()),keys);
+    for(const k of keys)
+      assert.equal(group.get(k),new Set(corpus.filter(r=>key(r)===k).map(r=>r.person_id)).size);
+  }
   const person_id='llp-99999';
   const sample=yearCounts([{person_id,session:'道光壬午',session_year:1822},{person_id,session:'道光癸未',session_year:1823}]);
   assert.equal(sample.reigns.get('道光'),1);
   assert.equal(sample.years.size,2);
   assert.equal(filterRows(rows,{ji:['竈籍']}).reigns.get('道光'),1);
+});
+test('new people and additional witnesses update the index without manual counts',async t=>{
+  const {loadLuli}=await import('../assets/luli.js');
+  const seed=corpus.find(r=>r.name==='朱昌頤');
+  const copy={...seed,id:'extra-001-001'};
+  const added={...copy,id:'extra-001-002',person_id:'llp-99999',name:'試錄'};
+  let data=[seed];
+  t.mock.method(globalThis,'fetch',async()=>new Response(JSON.stringify(data)));
+  const initial=await loadLuli();
+  assert.equal(await loadLuli(true),initial);
+  data.push(copy,added);
+  const next=await loadLuli(true);
+  assert.equal(next.find('試錄').length,1);
+  const {addresses,years,reigns,options}=filterRows(next.rows,{});
+  assert.equal(addresses[0].people,2);
+  assert.equal(new Map(options.ji).get('竈籍'),2);
+  assert.equal(years.get('1826'),2);
+  assert.equal(reigns.get('道光'),2);
+  data=[];
+  await assert.rejects(loadLuli(true));
+  assert.equal(await loadLuli(),next);
+});
+test('new volumes retain printed forms, supplied geography and distinct registrations',()=>{
+  const batch=corpus.filter(r=>r.book_id==='jc'&&[8,9,10].includes(r.volume));
+  const lookup=searchIndex(batch);
+  assert.deepEqual([8,9,10].map(v=>inSource(batch,'jc',v).length),[21,24,23]);
+  assert.deepEqual(lookup('卫籍').map(r=>r.name),['金儲英','王璪']);
+  assert.deepEqual(filterRows(batch,{ji:'衛籍'}).hits,lookup('weiji'));
+  assert.equal(lookup('金儲英')[0].age_text,'年三十四歲');
+  assert.equal(lookup('金儲英')[0].birth_year,undefined);
+  assert.equal(lookup('欥聲 夝舫')[0].name,'吳鍾駿');
+  assert.equal(lookup('蒹塘 楸園')[0].name,'吳運樞');
+  assert.equal(lookup('何鳴章 文舫')[0].volume,9);
+  assert.equal(lookup('派名立材')[0].name,'郭沛霖');
+  assert.equal(lookup('遵素 印溪')[0].label,'〔尚〕延恒');
+  assert.equal(lookup('慧成 秋穀')[0].birth_year,undefined);
+  assert.equal(lookup('慶祥')[0].command.office,'署佐領');
+  assert.equal(lookup('昌祿')[0].command.has_comparison,true);
+  assert.deepEqual(geoPath(lookup('昌祿')[0]).slice(0,2),['旗籍','正黃旗']);
+  assert.deepEqual(filterRows(batch,{surname:'他他拉'}).hits.map(r=>r.name),['毓科','廣勇','毓檢']);
+  const wang=lookup('王啟曾')[0];
+  assert.equal(registration(wang,true),'山東登州府蓬萊民籍');
+  assert.equal(registration(wang),'山東登州府蓬萊縣民籍');
+  assert.equal(lookup('長沙省垣').length,0);
+  assert.equal(lookup('長沙省垣','寓居')[0].name,'陳源兗');
+});
+test('He Xianheng has two exam records and independent birth readings',()=>{
+  const records=corpus.filter(r=>['jc-009-351','jc-133-091'].includes(r.id));
+  assert.deepEqual(records.map(r=>[r.exam_type,r.session_year,r.birth_year]),[['會試',1835,1797],['鄉試',1821,1791]]);
+  assert.equal(byPerson(records).size,1);
+  const {info,variants}=comparePerson(records,registration);
+  assert.equal(info.title,'〔婁縣〕何咸亨');
+  assert.equal(info.year,null);
+  assert.deepEqual([...variants.values()].map(r=>r.birth.slice(-2)),['午時','巳時']);
+  const {reigns,years,addresses}=filterRows(records,{});
+  assert.equal(reigns.get('道光'),1);
+  assert.equal(years.size,2);
+  assert.equal(addresses[0].people,1);
 });

@@ -220,6 +220,7 @@ export default {
   'Include ancestors':'全部（含先世）',
   'Original or ancestral registration':'原籍／祖籍',
   'Temporary registration':'寄籍',
+  'Temporary residence':'寓居',
   'Ancestral references':'先世籍居',
   'Registration type':'籍別',
   'Registration type (match any)':'籍別（可複選）',

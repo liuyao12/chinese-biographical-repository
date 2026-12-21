@@ -16,8 +16,8 @@ async function open() {
     const matches=units.filter(unit=>terms.every(t=>fold([unit.title,...unit.holders.flatMap(x=>[x.name,x.kin])].join('|')).includes(t)));
     output.innerHTML=matches.map(unit=>{
       const original='https://zh.wikisource.org/w/index.php?oldid='+Number(unit.revision||revision)+'#:~:text='+
-        encodeURIComponent(unit.title.replace(/^.*?(?=第)/,'').replace('參',unit.id==='bq-28-2-6'?'𠫵':'㕘')+
-          ({'bq-28-2-6':'係天聰年間','bq-3-5-5':'亦係','bq-14-2-7':'係天聰八年','bq-7-1-2':'亦係','bq-14-3-10':'亦係','bq-15-5-1':'係於布爾海','bq-15-4-1':'初令佟保貴'}[unit.id]||''));
+        encodeURIComponent(unit.title.replace(/^.*?(?=第)/,'').replace('參',unit.id==='bq-28-2-6'?'𠫵':unit.id==='bq-5-1-3'?'叅':'㕘')+
+          ({'bq-5-1-3':'係康熙三十四年分立','bq-28-2-6':'係天聰年間','bq-3-5-5':'亦係','bq-14-2-7':'係天聰八年','bq-7-1-2':'亦係','bq-14-3-10':'亦係','bq-15-5-1':'係於布爾海','bq-15-4-1':'初令佟保貴'}[unit.id]||''));
       return '<section><h3>'+h(unit.title)+'</h3><a href="'+h(original)+'">'+h(source)+
         ui('Vol. {volume} · register',{volume:unit.volume})+' ↗</a><ol>'+
         unit.holders.map(x=>'<li'+(terms.some(t=>fold(x.name).includes(t))?' class="match"':'')+'>'+

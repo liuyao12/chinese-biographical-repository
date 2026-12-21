@@ -1,6 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui,bindText} from './i18n.js';
-import {loadLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
+import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
@@ -34,7 +34,7 @@ function witness(r,data,multi,fields) {
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
   const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
-  const supplied=(r.supplied||[]).filter(k=>!(short&&k==='sheng')).map(k=>r[k]).join('');
+  const supplied=(r.supplied||[]).filter(k=>!(short&&k==='sheng')).map(k=>r[k]).join('')+(r.xian_printed?r.xian:'');
   const supplement = r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
     (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
@@ -55,9 +55,13 @@ function witness(r,data,multi,fields) {
 }
 
 async function open() {
-  const {rows}=await loadLuli();
-  const people=byPerson(rows),clans=clanLookup(rows);
-  for (const [id,title] of new Map(rows.map(r=>[r.book_id,r.book]))) book.add(new Option('《'+title+'》',id));
+  let {rows}=await loadLuli();
+  let people=byPerson(rows),clans=clanLookup(rows);
+  function books() {
+    book.length=1;
+    for (const [id,title] of new Map(rows.map(r=>[r.book_id,r.book]))) book.add(new Option('《'+title+'》',id));
+  }
+  books();
   function volumes() {
     volume.length=1;
     for (const v of [...new Set(inSource(rows,book.value).map(r=>r.volume))].sort((a,b)=>a-b)) {
@@ -92,20 +96,25 @@ async function open() {
   }
   state.place=(params.get('place')||'').replace(/^直隸順天府?/,'順天府');
   const summary=el('address-counts'), clearPlace=el('remove-place');
-  const types=new Set(filterRows(rows,{scope:'all'}).options.ji.map(([name])=>name));
   const checks=new Map();
-  for(const name of types) {
-    const label=document.createElement('label'), box=document.createElement('input'), total=document.createElement('small');
-    box.type='checkbox';
-    box.name='ji';
-    box.value=name;
-    label.append(box,name,total);
-    box.checked=params.getAll('ji').includes(name);
-    el('ji').append(label);
-    checks.set(name,{box,total});
+  function registrationChoices(selected) {
+    checks.clear();
+    el('ji').querySelectorAll('label').forEach(node=>node.remove());
+    for(const [name] of filterRows(rows,{scope:'all'}).options.ji) {
+      const label=document.createElement('label'), box=document.createElement('input'), total=document.createElement('small');
+      box.type='checkbox';
+      box.name='ji';
+      box.value=name;
+      label.append(box,name,total);
+      box.checked=selected.includes(name);
+      el('ji').append(label);
+      checks.set(name,{box,total});
+    }
   }
-  const picker=yearPicker(el('years'),rows,params.getAll('year'));
-  const selectedTypes=()=>[...types].filter(name=>checks.get(name).box.checked);
+  registrationChoices(params.getAll('ji'));
+  const yearsPanel=el('years');
+  let picker=yearPicker(yearsPanel,rows,params.getAll('year'));
+  const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
     const {hits,options,addresses,tree,years,reigns}=filterRows(matched,{...state,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value);
@@ -201,6 +210,27 @@ async function open() {
     if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
   });
   render();
+  watchLuli(snapshot=>{
+    const source=book.value,number=volume.value,years=picker.selected();
+    const open=yearsPanel.open;
+    const expandedReigns=new Set(Array.from(yearsPanel.querySelectorAll('details[open] summary'),n=>n.firstChild.textContent));
+    rows=snapshot.rows;
+    people=byPerson(rows);
+    clans=clanLookup(rows);
+    state.surname=clans.canonical(state.surname);
+    books();
+    book.value=source;
+    volumes();
+    volume.value=number;
+    registrationChoices(selectedTypes());
+    yearsPanel.querySelectorAll(':scope > details,:scope > label').forEach(node=>node.remove());
+    picker=yearPicker(yearsPanel,rows,years);
+    yearsPanel.open=open;
+    for(const section of yearsPanel.querySelectorAll('details'))
+      section.open=expandedReigns.has(section.querySelector('summary').firstChild.textContent);
+    render();
+    el(location.hash.slice(1))?.closest('#results article')?.classList.add('current');
+  });
   function focusEntry() {
     el('results').querySelector('.current')?.classList.remove('current');
     const entry=el(location.hash.slice(1));
