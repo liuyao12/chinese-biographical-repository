@@ -6,18 +6,24 @@ import {searchIndex,filterRows,registration,citation,byPerson,inSource,clanLooku
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
     assert.ok(Object.keys(r).every(k=>allowed.has(k)));
-    assert.match(r.id,/^[a-z0-9-]+-\d{3,}-\d{3,}$/);
+    assert.match(r.id,/^[a-z0-9-]+-\d{3,}-\d{3,}(?:-\d+)?$/);
     assert.match(r.person_id,/^llp-\d{5,}$/);
     assert.ok(r.book && r.id.startsWith(r.book_id+'-'));
     const locator=r.book_id+'/'+r.volume;
     for (const check of r.external||[]) assert.deepEqual(Object.keys(check).sort(),['locator','reading','source']);
-    assert.ok(r.printed_first>(last.get(locator)||0) && r.printed_last>=r.printed_first);
-    last.set(locator,r.printed_last);
+    const prev=last.get(locator);
+    assert.ok(r.printed_last>=r.printed_first);
+    if(prev && r.printed_first<=prev.printed_last){
+      assert.equal(r.id,prev.id+'-2');
+      assert.notEqual(r.person_id,prev.person_id);
+      assert.deepEqual(citation(r),citation(prev));
+    }
+    last.set(locator,r);
     assert.ok(registration(r));
     assert.ok(find(r.name).includes(r));
     for(const n of r.names) {
@@ -177,4 +183,34 @@ test('volume 5 keeps registration types, local units and origins attached to the
   assert.equal(registration(lookup('江苏 讷人')[0]),'江南蘇州府吳縣民籍');
   assert.equal(lookup('安徽').length,0);
   assert.equal(lookup('安徽','all').length,2);
+});
+test('volume 6 indexes each candidate and preserves the two shared citations',()=>{
+  const batch=inSource(rows,'jc',6), lookup=searchIndex(batch);
+  const select=state=>filterRows(batch,state).hits.map(r=>r.name);
+  assert.equal(batch.length,21);
+  const spans=new Map(batch.map(r=>[r.printed_first,r.printed_last]));
+  assert.equal(spans.size,19);
+  assert.equal([...spans].reduce((total,[a,b])=>total+b-a+1,0),83);
+  for(const p of [73,115,131,265,367]) assert.ok(batch.every(r=>p<r.printed_first||p>r.printed_last));
+  assert.deepEqual(lookup('陸我嵩'),[]);
+  const shao=lookup('榆南 橘泉')[0];
+  assert.equal(registration(shao,true),'大興縣民籍');
+  assert.equal(registration(shao),'直隸順天府大興縣民籍');
+  assert.deepEqual(shao.supplied,['sheng','fu']);
+  assert.deepEqual(select({sheng:'直隸',fu:'順天府',district:'大興縣'}),['邵曰誠']);
+  assert.deepEqual(select({scope:'祖籍',sheng:'江蘇',fu:'蘇州府',district:'常熟縣'}),['邵曰誠']);
+  assert.deepEqual(select({scope:'all',sheng:'直隸',district:'常熟縣'}),[]);
+  assert.deepEqual(select({surname:'鄂卓'}),['吉達善','吉年']);
+  assert.deepEqual(select({sheng:'山西',fu:'直隸霍州',district:'靈石縣'}),['何熙績','何耿繩']);
+  assert.deepEqual(select({ji:'旗籍'}),['全鈺','吉達善','吉年']);
+  assert.equal(lookup('韦俊栋 子镕')[0].name,'全鈺');
+  for(const r of lookup('旗籍')) assert.equal(r.command.has_comparison,false);
+  assert.equal(lookup('和伦').length,2);
+  for(const [name,term] of [['張頡雲','缙卿 图南'],['沈巍皆','朴斋'],['徐汝鑾','徐三宝'],['宋應文','简庵'],['張祥河','張公璠'],['吳光錦','液池 西渠']]){
+    assert.equal(lookup(term)[0].name,name);
+  }
+  assert.equal(lookup('陳輝甲')[0].age_text,'年三十六歲');
+  assert.equal(lookup('陳輝甲')[0].birth_year,undefined);
+  assert.equal(lookup('蘄州').length,0);
+  assert.equal(lookup('蘄州','祖籍')[0].name,'陳鑾');
 });

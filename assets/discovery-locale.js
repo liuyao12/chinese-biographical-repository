@@ -221,6 +221,8 @@ export default {
   'Registration type':'籍別',
   'All registration types':'全部籍別',
   'Compare successions':'對讀承接次序',
+  'No matching succession identified':'尚未比定承接次序',
+  'Reading under review':'讀字待核',
   'Banner officers and succession':'佐領與管領承接表',
   'Find a holder or unit':'查姓名、旗分、參領或所屬',
   'Show all units':'全部單位',

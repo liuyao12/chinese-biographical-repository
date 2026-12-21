@@ -16,14 +16,14 @@ function article(r,personRows) {
   const anchor = '#'+encodeURIComponent(r.id);
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
-  const supplement = r.group_basis ? '<details><summary>'+ui('Supplied {region}',{region:r.sheng})+
+  const supplement = r.group_basis ? '<details><summary>'+ui('Supplied {region}',{region:(r.supplied||['sheng']).map(k=>r[k]).join('')})+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+'<br>'+h(r.group_basis)+'</details>' : '';
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+' · '+ui('p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
-  const officer=r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
+  const officer=r.command?.has_comparison===false ? '<small>'+ui('No matching succession identified')+'</small>' : r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
     '#banners">'+h(r.command.officer+r.command.office)+' · '+ui('Compare successions')+'</a>' : '';
   return '<article id="'+h(r.id)+'"><div lang="zh-Hant"><h2><a href="'+anchor+'">'+h(r.label)+'</a></h2>'+
-    r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+person+'</div>'+
+    r.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、')+(r.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+person+'</div>'+
     '<div lang="zh-Hant">'+h(registration(r))+'<small>'+h(r.session)+'</small>'+supplement+grouping+places+officer+checks+'</div>'+
     '<div lang="zh-Hant">'+(r.birth_year?'['+h(r.birth_year)+'] ':'')+h(r.rank_text)+'<small>'+h(r.birth_text||r.age_text)+'</small></div>'+
     '<a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a></article>';
