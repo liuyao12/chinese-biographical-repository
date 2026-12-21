@@ -206,6 +206,11 @@ test('volume 6 indexes each candidate and preserves the two shared citations',()
   assert.equal(lookup('韦俊栋 子镕')[0].name,'全鈺');
   for(const r of lookup('旗籍')) assert.equal(r.command.has_comparison,false);
   assert.equal(lookup('和伦').length,2);
+  const jinian=lookup('鄂卓 秋畬 碧棲')[0];
+  assert.equal(jinian.id,'jc-006-327-2');
+  assert.equal(jinian.pending_review,undefined);
+  assert.deepEqual(lookup('碧栖'),[jinian]);
+  assert.deepEqual(lookup('吉年 碧樓'),[]);
   for(const [name,term] of [['張頡雲','缙卿 图南'],['沈巍皆','朴斋'],['徐汝鑾','徐三宝'],['宋應文','简庵'],['張祥河','張公璠'],['吳光錦','液池 西渠']]){
     assert.equal(lookup(term)[0].name,name);
   }
