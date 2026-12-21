@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {volumeCoverage,volumeRanges} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
@@ -37,7 +38,7 @@ test('the 1822 register preserves the roles of reviewed aliases and separates ra
 });
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
-  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id book_volumes volume_reviewed age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -435,6 +436,45 @@ test('new volumes retain printed forms, supplied geography and distinct registra
   assert.equal(registration(wang),'山東登州府蓬萊縣民籍');
   assert.equal(lookup('長沙省垣').length,0);
   assert.equal(lookup('長沙省垣','寓居')[0].name,'陳源兗');
+});
+test('coverage groups volumes by title, excludes samples and counts both brothers',()=>{
+  const sample=corpus.filter(r=>r.book_id==='jc'&&[6,11,133].includes(r.volume)||r.book_id==='dg1822');
+  const [jc,register]=volumeCoverage(sample);
+  assert.equal(jc.total,420);
+  assert.equal(jc.complete,false);
+  assert.deepEqual(volumeRanges(jc.reviewed),['6','11']);
+  assert.deepEqual(volumeRanges(jc.selected),['133']);
+  assert.equal(jc.reviewed[0].people.size,21);
+  assert.equal(jc.people,41);
+  assert.ok(register.complete);
+  assert.equal(register.people,231);
+  const extra={...sample[0],volume:7};
+  const updated=volumeCoverage([...sample,extra])[0];
+  assert.deepEqual(volumeRanges(updated.reviewed),['6–7','11']);
+  assert.equal(updated.people,jc.people);
+  assert.equal(volumeCoverage([{...extra,volume_reviewed:undefined}])[0].reviewed.length,0);
+});
+test('volume 11 separates the 1841 special session, printed forms and ancestral places',()=>{
+  const records=inSource(corpus,'jc',11),lookup=searchIndex(records);
+  assert.equal(byPerson(records).size,20);
+  assert.deepEqual([...yearCounts(records).years.entries()].sort(),[['1838',2],['1840',12],['1841',6]]);
+  assert.ok(records.every(r=>r.exam_type==='會試'&&r.session_kind===(r.session_year===1841?'恩科':'科')));
+  assert.ok(!records.some(r=>[43,133,329].includes(r.printed_first)));
+  assert.equal(lookup('蘧盦')[0].session_label,'道光二十一年辛丑恩科');
+  assert.equal(lookup('姚光发 蘅塘')[0].label,'〔婁縣〕姚光發');
+  assert.equal(lookup('徐相')[0].command.officer,'文瑾');
+  assert.equal(lookup('健農')[0].birth_year,undefined);
+  assert.equal(lookup('健農')[0].age_text,'年三十二歲');
+  assert.equal(lookup('伯鸾')[0].label,'〔高郵〕高鴻飛');
+  assert.equal(lookup('高本仁')[0].xian,undefined);
+  assert.equal(lookup('高本仁')[0].label,'〔雲南府〕高本仁');
+  assert.equal(lookup('山陰縣').length,0);
+  assert.equal(lookup('山陰縣','祖籍')[0].name,'王瑞慶');
+  assert.equal(registration(lookup('馮桂芬')[0],true),'江南蘇州府吳縣民籍');
+  assert.equal(geoPath(lookup('馮桂芬')[0])[0],'江蘇');
+  assert.equal(registration(lookup('吳台朗')[0]),'順天府宛平縣民籍');
+  assert.equal(lookup('茬平縣')[0].xian,'茌平縣');
+  assert.equal(registration(lookup('茌平縣')[0],true),'山東東昌府茬平縣民籍');
 });
 test('He Xianheng has two exam records and independent birth readings',()=>{
   const records=corpus.filter(r=>['jc-009-351','jc-133-091'].includes(r.id));

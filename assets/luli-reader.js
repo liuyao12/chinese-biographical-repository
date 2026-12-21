@@ -1,5 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui,bindText} from './i18n.js';
+import {volumeCoverage,volumeRanges} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -54,10 +55,33 @@ function witness(r,data,multi,fields) {
     '<div class="source"><a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a>'+raw+'</div></div>';
 }
 
+function showCoverage(rows) {
+  const panel=el('coverage');
+  const opened=new Set([...panel.querySelectorAll('details[open]')].map(d=>d.dataset.book));
+  panel.innerHTML=volumeCoverage(rows).map(({id,title,total,reviewed,selected,people,complete})=>{
+    const url='?book='+encodeURIComponent(id);
+    const name='<b lang="zh-Hant">《'+h(title)+'》</b>';
+    const count=ui('People · {people}',{people});
+    if(complete) return '<a class="complete" href="'+url+'">'+name+' '+count+'</a>';
+    const progress=total ? ui('Reviewed {count} of {total} volumes',{count:reviewed.length,total}) :
+      ui('Reviewed volumes · {count}',{count:reviewed.length});
+    const ranges=reviewed.length?' · '+ui('Vols. {ranges}',{ranges:volumeRanges(reviewed).join('、')}):'';
+    const extra=selected.length?' · '+ui('Selected · vol. {ranges}',{ranges:volumeRanges(selected).join('、')}):'';
+    const links=[...reviewed,...selected].map(v=>
+      '<a href="'+url+'&amp;volume='+v.number+'">'+ui('Vol. {volume}',{volume:v.number})+
+      (v.reviewed?'':' · '+ui('Selected entries'))+'<small>'+ui('People · {people}',{people:v.people.size})+'</small></a>');
+    return '<details data-book="'+h(id)+'"'+(opened.has(id)?' open':'')+'><summary>'+name+' '+progress+
+      (reviewed.length?' · '+count:'')+ranges+extra+'</summary><div><p>'+
+      ui('Full review means checking each entry in the contents. Only surviving biographies are indexed. Select a volume to see its people.')+
+      '</p><nav>'+links.join('')+'</nav></div></details>';
+  }).join('');
+}
+
 async function open() {
   let {rows}=await loadLuli();
   let people=byPerson(rows),clans=clanLookup(rows);
   function books() {
+    showCoverage(rows);
     book.length=1;
     for (const [id,title] of new Map(rows.map(r=>[r.book_id,r.book]))) book.add(new Option('《'+title+'》',id));
   }
