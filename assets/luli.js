@@ -43,7 +43,11 @@ function rowKeys(row) {
   if (!cache.has(row)) {
     const common=keys([row.id,row.person_id,row.cbr_id,row.book,row.name,row.age_text,
       ...(row.clan_forms||[row.hala]).filter(Boolean).flatMap(form=>[form,form+row.name,form+'氏'+row.name]),
-      row.session,row.exam_type,[row.session,row.exam_type].join(''),[row.exam_type,row.session].join(''),row.rank_text,row.birth_text,row.birth_year,
+      row.session,row.exam_type,row.session_year,row.session_label,
+      row.session_label&&row.session_label+row.exam_type,
+      row.session_label&&row.session+row.session_kind+row.exam_type,
+      row.regnal_year&&row.session.slice(0,2)+row.regnal_year+'年'+row.session.slice(2)+row.session_kind,
+      row.session_year&&row.session_year+row.exam_type,[row.session,row.exam_type].join(''),[row.exam_type,row.session].join(''),row.rank_text,row.birth_text,row.birth_year,
       ...row.names.flatMap(({kind,form})=>[kind+form,row.surname && row.surname+form])]);
     cache.set(row,{common,places:new Map(locations(row,'all').map(p=>[p,keys(placeKeys(p))]))});
   }

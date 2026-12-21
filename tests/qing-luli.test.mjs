@@ -6,7 +6,7 @@ import {searchIndex,filterRows,selectPath,geoPath,comparePerson,registration,cit
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own source locator and text-only public fields',()=>{
-  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -311,4 +311,24 @@ test('a common profile never overwrites divergent readings',()=>{
   assert.deepEqual([...xu.variants.values()].map(v=>v.year),[1793,1792]);
   assert.deepEqual([...compare('吉達善').variants.values()].map(v=>v.birth),['午時','吉時']);
   assert.equal(compare('蔡紹洛').info.rank,'');
+});
+test('regnal years, CE dates and examination designations belong to each dated source',()=>{
+  const starts={康熙:1662,雍正:1723,乾隆:1736,嘉慶:1796,道光:1821,咸豐:1851,同治:1862,光緒:1875};
+  for(const r of rows){
+    if(!r.session){
+      assert.equal(r.name,'卿祖培');
+      assert.ok(!r.session_year&&!r.session_kind&&!r.regnal_year&&!r.session_label);
+      continue;
+    }
+    assert.equal(r.session_year,starts[r.session.slice(0,2)]+r.regnal_year-1);
+    assert.ok(r.session_label.endsWith(r.session.slice(2)+r.session_kind));
+    assert.ok(['科','恩科'].includes(r.session_kind));
+  }
+  assert.equal(byPerson(find('道光二年壬午恩科會試')).size,231);
+  assert.equal(byPerson(find('道光2年 1822 会试')).size,231);
+  assert.equal(find('于汧')[0].session_label,'雍正元年癸卯恩科');
+  assert.equal(find('高鶚')[0].session_label,'乾隆六十年乙卯恩科');
+  assert.equal(find('朱昌頤')[0].session_label,'道光六年丙戌科');
+  assert.equal(find('顧鍾泰')[0].session_label,'光緒十六年庚寅科');
+  assert.equal(find('恩科 恩貢').length,0);
 });

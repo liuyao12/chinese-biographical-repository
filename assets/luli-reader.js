@@ -43,11 +43,14 @@ function witness(r,data,multi,fields) {
   const officer=r.command?.has_comparison===false ? '<small>'+ui('No matching succession identified')+'</small>' : r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
     '#banners">'+h(r.command.officer+r.command.office)+' · '+ui('Compare successions')+'</a>' : '';
   const notes=supplement+grouping+places+officer+checks;
+  const session=r.session_label?
+    '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
+    r.session?h(r.session):ui('Not recorded');
   const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review)+
-    '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+(r.session?h(r.session):ui('Not recorded'))+
-      (r.exam_type?'<small>'+h(r.exam_type)+'</small>':'')+'</div>'+
+    '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
+      (r.exam_type?'<small>'+h([r.session_year,r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+'</div>'+
     '<div class="source"><a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a>'+raw+'</div></div>';
 }
 

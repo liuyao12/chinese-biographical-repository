@@ -45,11 +45,12 @@ form legend,.filters span { display:block; font-size:.85rem; color:var(--rw-mute
 h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 .subhead { color:var(--rw-muted); margin:.35rem 0 .6rem }
 #count { color:var(--rw-ochre); font-size:1.15rem; font-variant-numeric:tabular-nums }
-.head,.witness,.profile { display:grid; grid-template-columns:1.14fr 1.16fr 1fr 5.1rem 1.03fr; align-items:baseline; gap:.85rem; padding:.9rem .65rem }
+.head,.witness,.profile { display:grid; grid-template-columns:1.14fr 1.16fr 1fr 6.35rem 1.03fr; align-items:baseline; gap:.85rem; padding:.9rem .65rem }
 .profile { padding-bottom:.55rem }
 .profile+.witness,.witness+.witness { border-top:1px dashed var(--rw-rule); background:rgba(224,234,225,.25); padding-block:.55rem }
 .session { white-space:nowrap; font-size:1rem }
-.session small { display:block }
+.session small,.session>span:not(.mobile-label) { display:block }
+.session small { font-variant-numeric:tabular-nums; font-size:.85rem }
 .mobile-label { display:none }
 .source { font:.88rem/1.55 system-ui,sans-serif }
 .original[open] { text-align:left }
@@ -79,7 +80,8 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   .witness>div:first-child,.profile>div:first-child { grid-column:1/-1 }
   .witness>div:empty,.profile>div:empty { display:none }
   .session { grid-column:1; font-family:system-ui,sans-serif; font-size:.9rem; color:var(--rw-muted) }
-  .mobile-label { display:inline }
+  .mobile-label,.session>span:not(.mobile-label) { display:inline }
+  .session { white-space:normal }
   .session small { display:inline; margin-left:.6rem }
   .source { text-align:left }
   .source br { display:none }
