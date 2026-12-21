@@ -330,6 +330,8 @@ test('exam type comes from the book or volume rubric, independently of dates',()
   assert.equal(find('卿祖培')[0].session,undefined);
   assert.equal(find('卿祖培')[0].exam_type,'會試');
   assert.equal(find('朱昌頤 道光丙戌会试').length,1);
+  assert.equal(find('朱逢辛 道光己丑會試').length,1);
+  assert.equal(find('朱逢辛 道光丙戌會試').length,0);
 });
 test('a common profile never overwrites divergent readings',()=>{
   const compare=name=>comparePerson(find(name),r=>registration({...r,ji:null}));
