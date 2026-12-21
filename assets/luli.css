@@ -17,6 +17,9 @@ h1 { font-size:clamp(1.9rem,4vw,2.7rem); margin:2rem 0 .3rem }
 p,footer,.meta small { color:var(--rw-muted); margin:0 }
 form { flex-wrap:wrap; margin:1.6rem 0 1rem; gap:.65rem }
 input { flex:1 }
+#book { max-width:17rem }
+.register p { margin:.45rem 0 1rem }
+article h2 ~ small { display:block; margin:0; font-size:.82rem }
 .filters { display:grid; gap:.8rem; grid-template-columns:1fr 1fr 1.3fr 1fr 1fr; width:100%; margin-top:.4rem }
 .filters label { min-width:0; color:var(--rw-muted); font-size:.86rem }
 .filters select { width:100%; display:block; font-size:1rem; margin-top:.15rem; color:var(--rw-ink) }
@@ -41,7 +44,7 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   .filters { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.55rem }
   .filters select { padding-inline:.4rem }
   form { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
-  form button[type=reset] { grid-column:1/-1; grid-row:4 }
+  form button[type=reset] { grid-column:2; grid-row:3 }
   header { flex-wrap:wrap; font-size:.88rem }
   .filters label:nth-child(5) { grid-column:1/-1 }
   .head { display:none }

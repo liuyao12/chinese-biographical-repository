@@ -16,7 +16,7 @@
 </header>
 <main id="biographies">
   <h1 data-i18n="Qing examination biographies">清代硃卷履歷</h1>
-  <p data-i18n="Only surviving biographies are indexed. Citations use the printed pages of the collection.">僅收存有履歷的硃卷。冊頁依《清代硃卷集成》原書頁碼。</p>
+  <p data-i18n="Select a person ID to see all their biographies. Citations follow each printed edition.">點選人物編號可查其全部履歷。書名、冊次、頁碼依各書原印本。</p>
   <form role="search">
     <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字、號或籍貫" data-i18n-aria-label="Search names, courtesy names, sobriquets or registration" placeholder="姓名、字、號、府縣或旗籍" data-i18n-placeholder="Name, zi, hao, county or banner">
     <select id="scope" aria-label="籍貫範圍" data-i18n-aria-label="Search by place role">
@@ -26,6 +26,7 @@
       <option value="寄籍" data-i18n="Temporary registration">寄籍</option>
       <option value="先世" data-i18n="Ancestral references">先世籍居</option>
     </select>
+    <select id="book" aria-label="全部書目" data-i18n-aria-label="All source books"><option value="" data-i18n="All source books">全部書目</option></select>
     <select id="volume" aria-label="全部冊次" data-i18n-aria-label="All volumes"><option value="" data-i18n="All volumes">全部冊次</option></select>
     <button type="reset" data-i18n="Clear filters">清除條件</button>
     <div class="filters">
@@ -37,11 +38,11 @@
     </div>
   </form>
   <div class="meta"><strong id="count" role="status"></strong><small data-i18n="Provisional transcription · separate search terms with spaces">初錄待校 · 多個關鍵詞請用空格分開</small></div>
-  <div class="head"><span data-i18n="Names and aliases">姓名與字號</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth and sibling order">生日與排行</span><span data-i18n="Printed pages">原書冊頁</span></div>
+  <div class="head"><span data-i18n="Names and aliases">姓名與字號</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth and sibling order">生日與排行</span><span data-i18n="Book, volume and pages">書名、冊次與頁碼</span></div>
   <section id="results"></section>
-  <footer><b lang="zh-Hant">《清代硃卷集成》</b> <span data-i18n="Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.">地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。</span>
+  <footer><span data-i18n="Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.">地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。</span>
   <span data-i18n="Years in brackets identify the Chinese calendar year by its starting year CE. Months and days retain the original calendar.">方括號標示原曆年起始的西元年份，月日仍用原曆。</span><span data-i18n="Banner affiliation is a filter category. The record retains the officer and command as printed.">旗籍為檢索分類。履歷照錄所隸佐領或管領。</span>
-  <span data-i18n="Ancestral places are indexed selectively. Counts refer to distinct papers.">先世籍居為選錄，同一卷只計一次。</span></footer>
+  <span data-i18n="Ancestral places are selected. Filter counts refer to distinct people.">先世籍居為選錄。篩選選項按人計數。</span></footer>
   <section id="banners">
     <a href="#biographies" data-i18n="Return to biographies">返回履歷</a>
     <h2 data-i18n="Banner officers and succession">佐領與管領承接表</h2>

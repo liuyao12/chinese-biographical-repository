@@ -1,5 +1,5 @@
 // Search keys are local to the witness. They never create global CBR aliases.
-const pairs = '县縣 东東 苏蘇 阳陽 历歷 济濟 龙龍 遊游 兴興 义義 宁寧 丰豐 蓝藍 黄黃 严嚴 华華 汇匯 娄婁 贤賢 莱萊 广廣 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 鸿鴻 丛叢 衮袞 长長 庆慶 杨楊 满滿 斋齋 号號 领領 统統 维維 泽澤 梦夢 绍紹 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 寿壽 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 乡鄉 阶階 荣榮 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞'.split(' ');
+const pairs = '硃朱 编編 传傳 县縣 东東 苏蘇 阳陽 历歷 济濟 龙龍 遊游 兴興 义義 宁寧 丰豐 蓝藍 黄黃 严嚴 华華 汇匯 娄婁 贤賢 莱萊 广廣 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 鸿鴻 丛叢 衮袞 长長 庆慶 杨楊 满滿 斋齋 号號 领領 统統 维維 泽澤 梦夢 绍紹 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 寿壽 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 乡鄉 阶階 荣榮 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞'.split(' ');
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
 const fold = s => Array.from(s.normalize('NFC'), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -28,7 +28,7 @@ const keys = values=>fold(values.filter(Boolean).join('|'));
 const cache=new WeakMap();
 function rowKeys(row) {
   if (!cache.has(row)) {
-    const common=keys([row.id,row.name,row.hala,row.hala && row.hala+row.name,row.hala && row.hala+'氏'+row.name,
+    const common=keys([row.id,row.person_id,row.cbr_id,row.book,row.name,row.hala,row.hala && row.hala+row.name,row.hala && row.hala+'氏'+row.name,
       registerType(row),registrationKeys[registerType(row)],row.session,row.rank_text,row.birth_text,row.birth_year,
       ...row.names.flatMap(({kind,form})=>[kind+form,row.surname && row.surname+form])]);
     cache.set(row,{common,places:new Map(locations(row,'all').map(p=>[p,keys(placeKeys(p))]))});
@@ -53,18 +53,19 @@ export function filterRows(rows,state,query='') {
   const options={};
   for (const [field,get] of Object.entries(fields)) {
     const counts=new Map();
-    if(field==='ji') for (const key of [...Object.keys(registrationKeys),'未載']) counts.set(key,0);
+    if(field==='ji') for (const key of [...Object.keys(registrationKeys),'未載']) counts.set(key,new Set());
     for (const {r,places} of matches) {
       const seen=new Set();
       for (const p of places) {
         const value=get(p,r);
         if (!value || seen.has(value) || !agrees(p,r,parents[field])) continue;
         seen.add(value);
-        counts.set(value,(counts.get(value)||0)+1);
+        if (!counts.has(value)) counts.set(value,new Set());
+        counts.get(value).add(r.person_id || r);
       }
     }
-    if (state[field] && !counts.has(state[field])) counts.set(state[field],0);
-    options[field]=[...counts].sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
+    if (state[field] && !counts.has(state[field])) counts.set(state[field],new Set());
+    options[field]=[...counts].map(([name,people])=>[name,people.size]).sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
   }
   const selected=Object.keys(fields);
   const hits=matches.filter(({r,places})=>places.some(p=>agrees(p,r,selected))).map(({r})=>r);
@@ -87,5 +88,16 @@ export function loadLuli() {
   return loaded;
 }
 export function citation(r) {
-  return {volume:r.volume,first:r.printed_first,last:r.printed_last};
+  return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
+}
+export function byPerson(rows) {
+  const groups=new Map();
+  for(const r of rows) {
+    if(!groups.has(r.person_id)) groups.set(r.person_id,[]);
+    groups.get(r.person_id).push(r);
+  }
+  return groups;
+}
+export function inSource(rows,book,volume) {
+  return rows.filter(r=>(!book||r.book_id===book) && (!volume||r.volume===Number(volume)));
 }

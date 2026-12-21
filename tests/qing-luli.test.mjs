@@ -1,19 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {searchIndex,filterRows,registration,citation} from '../assets/luli.js';
+import {searchIndex,filterRows,registration,citation,byPerson,inSource} from '../assets/luli.js';
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
     assert.ok(Object.keys(r).every(k=>allowed.has(k)));
-    assert.match(r.id,/^jc-\d{3}-\d{3,}$/);
-    assert.ok(r.printed_first>(last.get(r.volume)||0) && r.printed_last>=r.printed_first);
-    last.set(r.volume,r.printed_last);
+    assert.match(r.id,/^[a-z0-9-]+-\d{3,}-\d{3,}$/);
+    assert.match(r.person_id,/^llp-\d{5,}$/);
+    assert.ok(r.book && r.id.startsWith(r.book_id+'-'));
+    const locator=r.book_id+'/'+r.volume;
+    for (const check of r.external||[]) assert.deepEqual(Object.keys(check).sort(),['locator','reading','source']);
+    assert.ok(r.printed_first>(last.get(locator)||0) && r.printed_last>=r.printed_first);
+    last.set(locator,r.printed_last);
     assert.ok(registration(r));
     assert.ok(find(r.name).includes(r));
     for(const n of r.names) {
@@ -27,7 +31,7 @@ test('each biography has its own printed locator and text-only public fields',()
   }
 });
 test('zi, hao, previous names, clan, rank and birth years do not inflate county counts',()=>{
-  const batch=rows.filter(r=>[3,419].includes(r.volume));
+  const batch=rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume));
   const lookup=searchIndex(batch);
   assert.equal(batch.length,32);
   for(const term of ['莪田','蘭漪','莫子经','紫泉','錫疇','上海 1856']) {
@@ -41,7 +45,7 @@ test('zi, hao, previous names, clan, rank and birth years do not inflate county 
   }
   assert.equal(lookup('行十三 1828')[0].rank_text,'行十三又行三');
   assert.equal(lookup('謝濟世')[0].rank_text,undefined);
-  assert.deepEqual(citation(lookup('信芳')[0]),{volume:419,first:3,last:16});
+  assert.deepEqual(citation(lookup('信芳')[0]),{book:"清代硃卷集成",volume:419,first:3,last:16});
   const ge=lookup('葛乃袞')[0];
   assert.equal(registration(ge,true),'登州府蓬萊縣民籍');
   assert.equal(registration(ge),'山東登州府蓬萊縣民籍');
@@ -55,7 +59,7 @@ test('zi, hao, previous names, clan, rank and birth years do not inflate county 
   assert.equal(lookup('山東登州府蓬萊縣').length,2);
 });
 test('regional assignments and surname facets preserve source spellings',()=>{
-  const batch=rows.filter(r=>[3,419].includes(r.volume));
+  const batch=rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume));
   const lookup=searchIndex(batch);
   assert.deepEqual(lookup('Anhui'),lookup('安徽'));
   assert.equal(lookup('安徽省徽州府').length,2);
@@ -72,7 +76,7 @@ test('regional assignments and surname facets preserve source spellings',()=>{
   assert.equal(filterRows(batch,{sheng:'浙江',fu:'金華府',district:'東陽縣'}).hits.length,4);
 });
 test('scope separates personal places and family origins without double counting',()=>{
-  const filter=(state,term='')=>filterRows(rows.filter(r=>[3,419].includes(r.volume)),state,term);
+  const filter=(state,term='')=>filterRows(rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume)),state,term);
   assert.deepEqual(Object.fromEntries(filter({}).options.ji),{民籍:29,旗籍:2,未載:1,商籍:0,軍籍:0});
   assert.deepEqual(filter({ji:'旗籍'}).hits.map(r=>r.name),['福保','夢吉']);
   assert.equal(filter({sheng:'安徽'}).hits.length,2);
@@ -102,4 +106,20 @@ test('banner officers are attestations, not proven unit identifications',()=>{
       assert.equal(h.name,u.holders[h.returnTo-1].name);
     }
   });
+});
+test('independent person IDs join witnesses across books and keep namesakes separate',()=>{
+  const a=rows[0];
+  const b={...a,id:'other-003-035',book:'另編',book_id:'other',names:[{kind:'字',form:'別字'}]};
+  const c={...a,id:'other-003-060',book:b.book,book_id:b.book_id,person_id:'llp-99999',cbr_id:'example'};
+  const sample=[a,b,c], groups=byPerson(sample), lookup=searchIndex(sample);
+  assert.deepEqual(groups.get(a.person_id),[a,b]);
+  assert.equal(groups.size,2);
+  assert.deepEqual(lookup(a.person_id),[a,b]);
+  assert.deepEqual(lookup('別字'),[b]);
+  assert.deepEqual(lookup('example'),[c]);
+  assert.deepEqual(inSource(sample,'other','3'),[b,c]);
+  assert.deepEqual(inSource(sample,'jc','3'),[a]);
+  assert.deepEqual(lookup('另編'),[b,c]);
+  assert.equal(filterRows(sample,{}).options.sheng[0][1],2);
+  assert.equal(filterRows(sample,{}).hits.length,3);
 });
