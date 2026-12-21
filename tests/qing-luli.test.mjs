@@ -6,7 +6,7 @@ import {searchIndex,filterRows,registration,citation,byPerson,inSource,clanLooku
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const find=searchIndex(rows);
 test('each biography has its own printed locator and text-only public fields',()=>{
-  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id age_text clan_forms book book_id cbr_id external volume printed_first printed_last name names label surname session rank_text birth_text birth_year sheng fu zhou ting xian ji banner hala group_basis group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -77,7 +77,7 @@ test('regional assignments and surname facets preserve source spellings',()=>{
 });
 test('scope separates personal places and family origins without double counting',()=>{
   const filter=(state,term='')=>filterRows(rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume)),state,term);
-  assert.deepEqual(Object.fromEntries(filter({}).options.ji),{民籍:29,旗籍:2,未載:1,商籍:0,軍籍:0});
+  assert.deepEqual(Object.fromEntries(filter({}).options.ji),{民籍:29,旗籍:2,未載:1,商籍:0,軍籍:0,鹽籍:0});
   assert.deepEqual(filter({ji:'旗籍'}).hits.map(r=>r.name),['福保','夢吉']);
   assert.equal(filter({sheng:'安徽'}).hits.length,2);
   assert.equal(filter({scope:'all',sheng:'安徽'}).hits.length,3);
@@ -147,4 +147,34 @@ test('volume 4 distinguishes multiple registrations, original spellings, and age
   assert.equal(lookup('會稽縣').length,0);
   assert.equal(lookup('會稽縣','祖籍')[0].name,'胡開益');
   assert.equal(lookup('子臯 良士 羨門')[0].name,'瞿昂');
+});
+test('volume 5 keeps registration types, local units and origins attached to their own places',()=>{
+  const batch=inSource(rows,'jc',5), lookup=searchIndex(batch);
+  const select=state=>filterRows(batch,state).hits.map(r=>r.name);
+  assert.equal(batch.length,23);
+  assert.equal(batch.reduce((n,r)=>n+r.printed_last-r.printed_first+1,0),80);
+  for(const p of [53,79,85]) assert.ok(batch.every(r=>p<r.printed_first||p>r.printed_last));
+  assert.deepEqual(select({ji:'商籍'}),['倪彤書']);
+  assert.deepEqual(select({ji:'鹽籍',district:'解州'}),['趙家震']);
+  assert.equal(lookup('盐籍 槑嵒')[0].label,'〔解州〕趙家震');
+  assert.equal(lookup('山西解州盐籍')[0].name,'趙家震');
+  assert.equal(lookup('余姚 烛溪')[0].name,'余源');
+  assert.equal(lookup('shangji 仁和')[0].name,'倪彤書');
+  assert.equal(lookup('浙江省温州府玉环厅')[0].ting,'玉環廳');
+  assert.equal(lookup('玉環廳')[0].xian,undefined);
+  assert.equal(lookup('张惇训')[0].name,'張悙訓');
+  assert.equal(lookup('秉渊 素峰')[0].name,'黃揚鑣');
+  assert.equal(lookup('王贻桂 1784')[0].birth_text,'乾隆甲辰年十月十二日戌時');
+  assert.equal(lookup('乂耡')[0].name,'倪彤書');
+  assert.equal(lookup('燮堂 竹笑')[0].name,'劉禮奎');
+  assert.equal(lookup('趙家震')[0].birth_year,1768);
+  assert.equal(lookup('子冶')[0].ji,undefined);
+  assert.deepEqual(select({sheng:'直隸',ji:'民籍'}),['劉禮奎','王貽桂']);
+  assert.deepEqual(select({scope:'祖籍',sheng:'安徽',ji:'民籍'}),['閻善慶']);
+  assert.deepEqual(select({scope:'祖籍',sheng:'安徽',ji:'未載'}),['黃揚鑣']);
+  assert.deepEqual(select({scope:'all',sheng:'安徽',district:'宛平縣'}),[]);
+  assert.deepEqual(select({sheng:'江蘇',fu:'蘇州府',district:'吳縣'}),['吳恩韶']);
+  assert.equal(registration(lookup('江苏 讷人')[0]),'江南蘇州府吳縣民籍');
+  assert.equal(lookup('安徽').length,0);
+  assert.equal(lookup('安徽','all').length,2);
 });

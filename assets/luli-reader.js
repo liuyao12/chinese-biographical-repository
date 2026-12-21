@@ -15,7 +15,7 @@ function article(r,personRows) {
     r.external.map(c=>'<p>《'+h(c.source)+'》'+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
   const anchor = '#'+encodeURIComponent(r.id);
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
-    '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷59">'+h(r.region_basis)+'</a></details>' : '';
+    '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
   const supplement = r.group_basis ? '<details><summary>'+ui('Supplied {region}',{region:r.sheng})+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+'<br>'+h(r.group_basis)+'</details>' : '';
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+' · '+ui('p. {page}',{page:p.page})+
