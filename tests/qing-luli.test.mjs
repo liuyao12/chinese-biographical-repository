@@ -476,6 +476,25 @@ test('volume 11 separates the 1841 special session, printed forms and ancestral 
   assert.equal(lookup('茬平縣')[0].xian,'茌平縣');
   assert.equal(registration(lookup('茌平縣')[0],true),'山東東昌府茬平縣民籍');
 });
+test('volume 12 indexes the biography pages, reviewed names and supplied places',()=>{
+  const records=inSource(corpus,'jc',12),lookup=searchIndex(records);
+  assert.equal(byPerson(records).size,17);
+  assert.deepEqual([...yearCounts(records).years.entries()].sort(),[['1841',14],['1844',3]]);
+  assert.ok(records.every(r=>r.printed_last<189||r.printed_first>203));
+  assert.equal(lookup('藹卿')[0].printed_first,3);
+  assert.equal(lookup('菜香')[0].name,'張兆辰');
+  assert.equal(lookup('六颿')[0].name,'冼倬邦');
+  const wu=lookup('子萊 次平 耘石')[0];
+  assert.equal(wu.name,'吳若準');
+  assert.equal(registration(wu,true),'浙江錢塘縣民籍');
+  assert.equal(registration(wu),'浙江杭州府錢塘縣民籍');
+  assert.equal(lookup('夔達')[0].command.officer,'業布冲額');
+  const yang=lookup('心如 莘畬 惺予')[0];
+  assert.equal(yang.birth_text,'嘉慶丁巳年三月初四日吉時');
+  assert.equal(yang.birth_year,1797);
+  assert.equal(geoPath(yang)[0],'安徽');
+  assert.equal(lookup('嶽臣')[0].session_label,'道光二十四年甲辰科');
+});
 test('He Xianheng has two exam records and independent birth readings',()=>{
   const records=corpus.filter(r=>['jc-009-351','jc-133-091'].includes(r.id));
   assert.deepEqual(records.map(r=>[r.exam_type,r.session_year,r.birth_year]),[['會試',1835,1797],['鄉試',1821,1791]]);
