@@ -133,3 +133,11 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   .address-scroll :is(th,td) { padding:.4rem .25rem; font-size:.87rem }
   .address-scroll th:last-child { min-width:4.2rem }
 }
+#years { font: .91rem/1.65 system-ui,sans-serif; border-block:1px solid #d4ded5; padding:.4rem 0; max-height:19rem; overflow:auto }
+#years summary { cursor:pointer; color:#233f37; padding:.1rem .2rem }
+#years>summary { font-weight:600 }
+#years details { margin-left:.55rem }
+#years label:not([hidden]) { display:flex; gap:.35rem; align-items:center; font-size:.85rem; padding:.25rem .2rem; cursor:pointer }
+#years label:hover,#years label:has(:checked) { background:#e2ede4 }
+#years input { margin:0; flex:none; width:1rem; height:1rem; accent-color:#24483e }
+#years small { margin-left:auto; font-size:.8rem; color:#53685f; font-variant-numeric:tabular-nums }

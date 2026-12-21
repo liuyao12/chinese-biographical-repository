@@ -145,13 +145,66 @@ export function drawTree(container,nodes,selected,expanded) {
   if(focus) Array.from(container.querySelectorAll('input')).find(b=>b.dataset.geo===focus)?.focus({preventScroll:true});
   container.scrollTop=scroll;
 }
+export const examYear=r=>String(r.session_year||'unknown');
+export function yearCounts(rows) {
+  const groups=new Map();
+  for(const row of rows) {
+    const key=examYear(row);
+    if(!groups.has(key)) groups.set(key,new Set());
+    groups.get(key).add(row.person_id);
+  }
+  return new Map(Array.from(groups,([year,ids])=>[year,ids.size]));
+}
+export function yearPicker(target,rows,initial=[]) {
+  const groups=new Map(),boxes=new Map();
+  const sorted=[...rows].sort((a,b)=>(a.session_year||Infinity)-(b.session_year||Infinity));
+  for(const row of sorted) {
+    const key=examYear(row);
+    if(boxes.has(key)) continue;
+    const era=row.session?.slice(0,2);
+    if(era && !groups.has(era)){
+      const section=document.createElement('details'),heading=document.createElement('summary');
+      heading.textContent=era;
+      section.append(heading);
+      groups.set(era,section);
+      target.append(section);
+    }
+    const label=document.createElement('label'),box=document.createElement('input'),count=document.createElement('small');
+    box.type='checkbox';
+    box.name='year';
+    box.value=key;
+    box.checked=initial.includes(key);
+    const title=row.session_label?row.session_label+' · '+key:'科年未載';
+    if(box.checked){
+      target.open=true;
+      if(era) groups.get(era).open=true;
+    }
+    label.append(box,title,count);
+    (groups.get(era)||target).append(label);
+    boxes.set(key,{box,label,title,count});
+  }
+  return {
+    selected:()=>Array.from(boxes,([key,{box}])=>box.checked?key:null).filter(Boolean),
+    clear(){for(const {box} of boxes.values()) box.checked=false;},
+    boxes,
+    update(counts){
+      for(const [key,{box,label,count}] of boxes){
+        count.textContent=counts.get(key)||0;
+        label.hidden=!box.checked&&!counts.has(key);
+      }
+      for(const section of groups.values()) section.hidden=!section.querySelector('label:not([hidden])');
+    }
+  };
+}
 export function filterRows(rows,state,query='') {
   const terms=termsFor(query);
   if(state.surname) state={...state,surname:clanLookup(rows).canonical(state.surname)};
   const types=[state.ji].flat().filter(Boolean);
-  const matches=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms).filter(p=>!state.place||address(p)===state.place)}));
+  const choices=[state.year].flat().filter(Boolean).map(String);
+  const candidates=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms).filter(p=>!state.place||address(p)===state.place)}));
   const agrees=(p,r,selected)=>within(p,state.geo)&&selected.every(k=>k==='ji'
     ? !types.length || fields.ji(p,r).some(t=>types.includes(t)) : !state[k] || fields[k](p,r)===state[k]);
+  const matches=choices.length?candidates.filter(({r})=>choices.includes(examYear(r))):candidates;
   const options={};
   for (const [field,get] of Object.entries(fields)) {
     const counts=new Map();
@@ -169,6 +222,7 @@ export function filterRows(rows,state,query='') {
     options[field]=[...counts].map(([name,people])=>[name,people.size]).sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
   }
   const selected=Object.keys(fields);
+  const years=yearCounts(candidates.filter(({r,places})=>places.some(p=>agrees(p,r,selected))).map(({r})=>r));
   const hits=[], placesByName=new Map();
   for(const {r,places} of matches) {
     const matching=places.filter(p=>agrees(p,r,selected));
@@ -197,7 +251,7 @@ export function filterRows(rows,state,query='') {
       geoMatches.push({place:p,id:r.person_id});
     }
   }
-  return {hits,options,addresses,tree:geographyTree(geoMatches,state.geo||[])};
+  return {hits,options,addresses,years,tree:geographyTree(geoMatches,state.geo||[])};
 }
 
 export function searchIndex(rows) {

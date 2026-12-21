@@ -280,6 +280,7 @@ export default {
   'Source reading':'本錄',
   'Show all readings':'對照原錄',
   'Exam session':'科年',
+  'Exam year (match any)':'科年（可複選）',
   'People · {people}':'{people} 人',
   'Register comparisons':'名錄參校',
   'Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.':'地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。',

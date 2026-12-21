@@ -1,6 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui,bindText} from './i18n.js';
-import {loadLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson} from './luli.js';
+import {loadLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
@@ -104,10 +104,11 @@ async function open() {
     el('ji').append(label);
     checks.set(name,{box,total});
   }
+  const picker=yearPicker(el('years'),rows,params.getAll('year'));
   const selectedTypes=()=>[...types].filter(name=>checks.get(name).box.checked);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
-    const {hits,options,addresses,tree}=filterRows(matched,{...state,ji:selectedTypes(),scope:scope.value},q.value);
+    const {hits,options,addresses,tree,years}=filterRows(matched,{...state,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value);
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));
@@ -125,6 +126,15 @@ async function open() {
       };
       return button;
     }));
+    picker.update(years);
+    for(const key of picker.selected()){
+      const {box,title}=picker.boxes.get(key);
+      const button=document.createElement('button');
+      button.type='button';
+      button.textContent=title;
+      button.onclick=event=>{box.checked=false;update(event);};
+      el('chosen').append(button);
+    }
     const counts=new Map(options.ji);
     for(const [name,{total}] of checks) total.textContent=counts.get(name)||0;
     clearPlace.hidden=!state.place;
@@ -160,6 +170,8 @@ async function open() {
     if(state.place) url.searchParams.set('place',state.place);
     else url.searchParams.delete('place');
     for(const k of ['geo','sheng','fu','district','ji']) url.searchParams.delete(k);
+    url.searchParams.delete('year');
+    for(const key of picker.selected()) url.searchParams.append('year',key);
     for(const key of state.geo) url.searchParams.append('geo',key);
     for(const name of selectedTypes()) url.searchParams.append('ji',name);
     for (const input of [q,...controls,book,volume,scope]) {
@@ -183,6 +195,7 @@ async function open() {
     event.preventDefault();
     for(const input of [q,...controls,book,volume,scope]) input.value='';
     for(const {box} of checks.values()) box.checked=false;
+    picker.clear();
     update();
     el('geo').scrollTop=0;
     if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();

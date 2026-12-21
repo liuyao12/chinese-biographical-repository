@@ -332,3 +332,18 @@ test('regnal years, CE dates and examination designations belong to each dated s
   assert.equal(find('顧鍾泰')[0].session_label,'光緒十六年庚寅科');
   assert.equal(find('恩科 恩貢').length,0);
 });
+test('year choices count distinct people across books and follow geography and registration',()=>{
+  const {hits,years}=filterRows(rows,{year:'1822'});
+  assert.equal(byPerson(hits).size,231);
+  assert.equal(years.get('1822'),231);
+  assert.equal(years.size,38);
+  assert.equal(years.get('unknown'),1);
+  assert.equal(filterRows(rows,{year:'unknown'}).hits[0].name,'卿祖培');
+  const merged=filterRows(rows,{year:[1822,1823]});
+  assert.equal(byPerson(merged.hits).size,240);
+  const local=filterRows(rows,{geo:['浙江/金華府/東陽縣'],year:[1823]});
+  assert.equal(local.years.get('1823'),3);
+  assert.equal(local.hits.length,3);
+  assert.deepEqual([...filterRows(rows,{ji:['竈籍']}).years],[['1826',1]]);
+  assert.equal(filterRows(rows,{year:1822,ji:['竈籍']}).hits.length,0);
+});
