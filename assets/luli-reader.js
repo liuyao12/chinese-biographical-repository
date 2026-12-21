@@ -16,8 +16,11 @@ function witness(r,personRows,first) {
   const anchor = '#'+encodeURIComponent(r.id);
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
-  const supplement = r.group_basis ? '<details><summary>'+ui('Supplied {region}',{region:(r.supplied||['sheng']).map(k=>r[k]).join('')})+
-    '</summary>'+ui('As printed')+' · '+h(registration(r,true))+'<br>'+h(r.group_basis)+'</details>' : '';
+  const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
+  const supplied=(r.supplied||[]).filter(k=>!(short&&k==='sheng')).map(k=>r[k]).join('');
+  const supplement = r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
+    (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
+    '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const officer=r.command?.has_comparison===false ? '<small>'+ui('No matching succession identified')+'</small>' : r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
@@ -66,7 +69,7 @@ async function open() {
     const path=key.split('/');
     for(let i=1;i<path.length;i++) expanded.add(path.slice(0,i).join('/'));
   }
-  state.place=params.get('place')||'';
+  state.place=(params.get('place')||'').replace(/^直隸順天府?/,'順天府');
   const summary=el('address-counts'), clearPlace=el('remove-place');
   const types=new Set(filterRows(rows,{scope:'all'}).options.ji.map(([name])=>name));
   const checks=new Map();

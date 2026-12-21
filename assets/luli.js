@@ -3,6 +3,9 @@ const pairs = '颉頡 缙縉 图圖 钰鈺 镕鎔 砺礪 韦韋 栋棟 讲講 �
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
 const fold = s => Array.from(s.normalize('NFC'), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
+  if(!asPrinted && r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天')) {
+    return ['順天府',r.zhou,r.ting,r.xian,r.ji].join('');
+  }
   const supplied=asPrinted ? r.supplied || (r.group_basis ? ['sheng'] : []) : [];
   return ['banner','sheng','fu','zhou','ting','xian','ji'].filter(k=>!supplied.includes(k)).map(k=>r[k]).join('');
 }
@@ -30,9 +33,9 @@ function locations(r,scope) {
 }
 function placeKeys(p) {
   const area=region(p), local=p.district||district(p);
-  return [p.place||registration(p),p.supplied&&registration(p,true),p.wording,p.role,p.ji||(!p.banner&&'未載'),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
+  return [p.place||registration(p),registration(p,true),p.wording,p.role,p.ji||(!p.banner&&'未載'),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
     romanized[p.sheng],romanized[area],area && [area,p.fu,p.zhou,p.ting,p.xian||p.district,p.ji].join(''),
-    area && local && area+local,p.sheng && local && p.sheng+local,area && local && [area,p.fu,local,p.ji].join('')];
+    area && local && area+local,p.sheng && local && p.sheng+local,area && local && [area,p.fu==='順天'?'順天府':p.fu,local,p.ji].join('')];
 }
 const keys = values=>fold(values.filter(Boolean).join('|'));
 const cache=new WeakMap();

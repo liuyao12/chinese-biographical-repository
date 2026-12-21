@@ -199,7 +199,7 @@ test('volume 6 indexes each candidate and preserves the two shared citations',()
   assert.deepEqual(lookup('陸我嵩'),[]);
   const shao=lookup('榆南 橘泉')[0];
   assert.equal(registration(shao,true),'大興縣民籍');
-  assert.equal(registration(shao),'直隸順天府大興縣民籍');
+  assert.equal(registration(shao),'順天府大興縣民籍');
   assert.deepEqual(shao.supplied,['sheng','fu']);
   assert.deepEqual(select({sheng:'直隸',fu:'順天府',district:'大興縣'}),['邵曰誠']);
   assert.deepEqual(select({scope:'祖籍',sheng:'江蘇',fu:'蘇州府',district:'常熟縣'}),['邵曰誠']);
@@ -276,4 +276,15 @@ test('geography tree expands by jurisdiction and filters whole paths',()=>{
   assert.deepEqual(geoPath({sheng:'山西',zhou:'直隸霍州',xian:'靈石縣'}),['山西','霍州','靈石縣']);
   assert.equal(filterRows(rows,{geo:['安徽/池州府/貴池縣'],scope:'祖籍'},'苑馝桂').hits.length,1);
   assert.equal(filterRows(rows,{geo:['安徽/池州府/貴池縣'],scope:'all',ji:['民籍']},'苑馝桂').hits.length,0);
+});
+test('Shuntian displays without Zhili but remains in its tree and search keys',()=>{
+  const {hits,addresses}=filterRows(rows,{geo:['直隸/順天府']});
+  assert.equal(byPerson(hits).size,19);
+  assert.ok(hits.every(r=>registration(r).startsWith('順天府')));
+  assert.ok(addresses.every(a=>a.name.startsWith('順天府')));
+  assert.equal(addresses.find(a=>a.name==='順天府大興縣').people,6);
+  assert.equal(find('直隸順天府大興縣').length,6);
+  assert.equal(registration(find('劉文蔚')[0],true),'順天大興縣');
+  assert.equal(registration(find('李菡')[0],true),'直隸順天府寶坻縣');
+  assert.equal(registration(find('李菡')[0]),'順天府寶坻縣');
 });
