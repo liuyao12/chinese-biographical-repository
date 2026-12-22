@@ -17,15 +17,18 @@ body :is(.rw-proper, .cbr-person-link, .table-person-link, .directory-name,
           #reader [data-entity^="person-"]:not(a[data-person-link] *),
           .rw-examples [data-person], .rw-identity > a:first-child, #list a[href^="#"],
           .home-source-author a[href^="./#eccp-"], .member strong a, .geo-pick,
-          .contribution-list a, .place-card strong) {
+          .contribution-list a, .place-card strong, .text .linked) {
   text-decoration:underline solid currentColor 1px;
   text-decoration-skip-ink:none;
   text-underline-offset:.19em;
 }
 body :is(.rw-proper,.rw-title,.cbr-person-link,.table-person-link,.cbr-work-mention,
           .sk-unit cite,.sk-history-body cite,#reader [data-person-link],#reader [data-entity]:not([data-person-link] *)) {
-  margin-inline:.09em;
+  margin-inline:.11em;
 }
+/* Slightly longer pause at a work/chapter boundary, also at small sizes. */
+.rw-title + .rw-delimiter + .rw-title, .rw-marked + .rw-marked { margin-inline-start:.23em }
+.text .linked + .linked { margin-inline-start:.22em }
 body :is(.rw-marked,.rw-title,.rw-proper) { white-space:inherit }
 body :is(a,button):has(.rw-marked):hover { text-decoration:none }
 body #home-sources-epitaphs li a:hover { text-decoration-style:wavy }

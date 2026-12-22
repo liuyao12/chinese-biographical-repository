@@ -1,6 +1,7 @@
 """Exercise public reader tasks against either a staged site or the deployed URL."""
 import argparse
 import os
+import re
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
@@ -23,6 +24,9 @@ def check_tasks(page, base, mobile, screenshots):
     query = page.get_by_label('搜尋書名或作者')
     expect(page.locator('.home-source-card').first).to_be_visible()
     first_book = page.locator('.home-source-card h3 a').first
+    expect(first_book.locator('cite')).to_have_text('史記')
+    assert first_book.inner_text() == '史記'
+    assert first_book.locator('cite').evaluate("e => getComputedStyle(e).textDecorationStyle") == 'wavy'
     assert first_book.evaluate('node => node.getBoundingClientRect().bottom <= innerHeight')
     capture('catalogue')
     epitaphs = page.locator('#home-sources-epitaphs')
@@ -40,6 +44,9 @@ def check_tasks(page, base, mobile, screenshots):
     query.fill('秦始皇')
     expect(banners).to_be_hidden()
     expect(page.locator('#rw-chapters a').first).to_be_visible()
+    titles = page.locator('#rw-chapters a').first.locator('cite')
+    expect(titles).to_have_text(['史記', '秦始皇本紀'])
+    assert titles.evaluate_all('([a,b]) => b.getBoundingClientRect().left - a.getBoundingClientRect().right >= 3')
     query.fill('謝濟世')
     expect(page.locator('#luli-books a').first).to_be_visible()
     expect(page.locator('#home-source-total')).to_contain_text('人')
@@ -129,7 +136,7 @@ def check_tasks(page, base, mobile, screenshots):
     capture('chapter')
 
     page.locator('.public-more summary').click()
-    page.locator('.public-nav').get_by_role('link', name='史記年表', exact=True).click()
+    page.locator('.public-nav').get_by_role('link', name=re.compile(r'^史記\s*年表$')).click()
     other = page.locator('.related-table a')
     other.click()
     expect(page.locator('[data-native-table] .source-cell').first).to_be_visible()
