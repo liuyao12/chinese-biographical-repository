@@ -1,4 +1,4 @@
-import {escapeHTML as h} from './core.js';
+import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText} from './i18n.js';
 import {volumeCoverage,volumeRanges,bannerURL} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
@@ -18,10 +18,10 @@ function article(id,visible,all) {
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
   function fields(data,heading,notes='',pending=false,comparisons=[]) {
     const rank=data.rank?'<span class="sibling-order">'+h(data.rank)+'</span>':'';
-    const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+h(data.title||id)+'</a>'+rank+'</h2>':
-      (data.title?'<b>'+h(data.title)+'</b>':'')+rank+(data.title||rank?'<br>':'');
-    const names=data.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、');
-    const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+h(c.later_name)+' · '+h(c.source)+'</small>').join('');
+    const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+(data.title?properNameHTML(data.title):h(id))+'</a>'+rank+'</h2>':
+      (data.title?'<b>'+properNameHTML(data.title)+'</b>':'')+rank+(data.title||rank?'<br>':'');
+    const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
+    const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
     return '<div lang="zh-Hant">'+title+names+later+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+h(data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
@@ -45,7 +45,7 @@ function witness(r,data,multi,fields) {
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const officer=r.command ? '<a class="officer" href="'+h(bannerURL(r.command))+'">'+
-    h(r.command.officer+r.command.office)+' · '+ui(r.command.has_comparison?'Compare successions':'View members')+'</a>' : '';
+    properNameHTML(r.command.officer)+h(r.command.office)+' · '+ui(r.command.has_comparison?'Compare successions':'View members')+'</a>' : '';
   const notes=supplement+grouping+places+officer+checks;
   const session=r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':

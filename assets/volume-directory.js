@@ -29,12 +29,12 @@ export function volumeModel(directory,workId,index,query='') {
   .filter(b=>!term || [b.title,b.citation_title,b.category,b.book_id,String(b.number),...b.entries.map(e=>e.title)].some(s=>typeof s==='string'&&s.includes(term)));
  return {work,books,volume_count:work.books.length,imported_count:entries.length};
 }
-const bookLabel=b=>[b.title || (Number.isInteger(b.number)?`卷${b.number}`:''),b.citation_title].filter(x=>typeof x==='string'&&x).join(' · ') || b.book_id;
+const bookLabelHTML=b=>[h(b.title || (Number.isInteger(b.number)?'卷'+b.number:'')),b.citation_title && '<cite class="rw-title">'+h(b.citation_title)+'</cite>'].filter(Boolean).join(' · ') || h(b.book_id);
 const citation=(model,book)=>sourceCitation({work_id:model.work.work_id,book_id:book.book_id,work_title:model.work.title,book_title:book.title || (Number.isInteger(book.number)?`卷${book.number}`:'')},chapterDirectoryMap({schema_version:1,works:[model.work]}));
 const selection=(entry,number)=>`<small class="volume-selection-scope">${ui('Imported section {number}',{number})}${typeof entry.title==='string'&&entry.title?` · ${ui('Selected scope')}: ${h(entry.title)}`:''}</small>`;
 export function volumeNavigation(model,selectedBook='',selectedChapter='') {
  if(!model)return '';
- return model.books.map(b=>`<section class="volume-directory-entry"><a class="chapter-entry volume-entry" href="${h(volumeURL(model.work.work_id,b.book_id))}" aria-current="${b.book_id===selectedBook&&!selectedChapter?'page':'false'}">${h(bookLabel(b))}</a>${b.entries.map((e,i)=>`<a class="chapter-entry volume-subchapter" href="${h(sourcePassageURL(e))}" aria-current="${e.chapter_id===selectedChapter?'page':'false'}">${h(citation(model,b))}${selection(e,i+1)}${e.text_scope?.startsWith('partial')?` <small>${ui('Partial chapter')}</small>`:''}</a>`).join('')}</section>`).join('');
+ return model.books.map(b=>`<section class="volume-directory-entry"><a class="chapter-entry volume-entry" href="${h(volumeURL(model.work.work_id,b.book_id))}" aria-current="${b.book_id===selectedBook&&!selectedChapter?'page':'false'}"><span>${bookLabelHTML(b)}</span></a>${b.entries.map((e,i)=>`<a class="chapter-entry volume-subchapter" href="${h(sourcePassageURL(e))}" aria-current="${e.chapter_id===selectedChapter?'page':'false'}">${h(citation(model,b))}${selection(e,i+1)}${e.text_scope?.startsWith('partial')?` <small>${ui('Partial chapter')}</small>`:''}</a>`).join('')}</section>`).join('');
 }
 export function volumeLanding(model,bookId) {
  const book=model?.books?.find(b=>b.book_id===bookId);

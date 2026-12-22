@@ -1,4 +1,4 @@
-import {escapeHTML as h} from './core.js';
+import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,t,bindText} from './i18n.js';
 import {loadLuli,watchLuli,bannerMembers,bannerURL,citeBiography} from './luli.js';
 
@@ -32,7 +32,9 @@ function memberHTML(records) {
 function affiliationHTML({banner,command,people}) {
   const comparison=command.has_comparison ?
     '<a href="'+h(bannerURL(command))+'">'+ui('Compare names in the register')+' →</a>' : '';
-  return '<section class="affiliation"><div><h3>'+h(banner)+'</h3>'+comparison+'</div><div>'+
+  const start=banner.indexOf(command.officer+command.office+'下');
+  const marked=h(banner.slice(0,start))+properNameHTML(command.officer)+h(banner.slice(start+command.officer.length));
+  return '<section class="affiliation"><div><h3>'+marked+'</h3>'+comparison+'</div><div>'+
     [...people.values()].map(memberHTML).join('')+'</div></section>';
 }
 // Mirror the lüli comparison by banner, office and name only. No numbered
@@ -70,7 +72,7 @@ async function open() {
       return '<section><h3>'+h(unit.title)+'</h3><a href="'+h(original)+'">'+h(source)+
         ui('Vol. {volume} · register',{volume:unit.volume})+' ↗</a>'+compareNames(unit,rows||[])+'<ol>'+
         unit.holders.map(x=>'<li'+(terms.some(t=>fold(x.name).includes(t))?' class="match"':'')+'>'+
-          h(x.name)+(x.kin?'<small>'+h(x.kin)+'</small>':'')+
+          properNameHTML(x.name)+(x.kin?'<small>'+h(x.kin)+'</small>':'')+
           (x.returnTo?'<small>'+ui('Resumes position {n}',{n:x.returnTo})+'</small>':'')+'</li>').join('')+'</ol></section>';
     }).join('')||ui('No matching units.');
   }

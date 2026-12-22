@@ -62,7 +62,7 @@ async function render(keepReadingState = false) {
       ? `<nav class="table-directory" aria-label="${h(title)}">${index.chapters.filter(c => c.category === 'biao').map(c =>
           `<a href="${h(chapterURL(c.number, 'biao'))}">${h(c.title)}</a>`).join('')}</nav>`
       : `<p><a href="${chapterURL(6, 'benji')}">${ui('Read the Qin Shihuang chapter')} →</a></p>`;
-    $('corpus-content').innerHTML = `<div class="chapter-intro"><p class="eyebrow">史記</p><h1>${h(title)}</h1>
+    $('corpus-content').innerHTML = `<div class="chapter-intro"><p class="eyebrow"><cite class="rw-title">史記</cite></p><h1>${h(title)}</h1>
       <p>${ui(tables ? 'Open a table to follow a year or inspect the original cells.' : 'Choose a chapter from the categorized contents to read the received text and its linked people.')}</p>
       ${links}<p>${ext(index.contents_source.revision_url, 'Contents source')}</p></div>
       ${tables ? `<aside class="related-table"><h2>${ui('Tables in other histories')}</h2>
@@ -75,7 +75,7 @@ async function render(keepReadingState = false) {
   const choices = excerpts.some(row => row.chapter_id === volume.chapter_id) ? excerpts : [volume, ...excerpts];
   const links = choices.length > 1 ? '<nav class="chapter-pagination">' + choices.map(row =>
     `<a href="${h(chapterURL(number,category,'',row === volume ? '' : row.chapter_id))}" aria-current="${row.chapter_id === entry.chapter_id}">${h(row.title)}</a>`).join(' ') + '</nav>' : '';
-  const heading = navigation(entry) + `<p class="eyebrow">史記 · ${h(entry.category_label)} · ${entry.number}</p><h1>${h(volume.title)}</h1>`
+  const heading = navigation(entry) + `<p class="eyebrow"><cite class="rw-title">史記</cite> · ${h(entry.category_label)} · ${entry.number}</p><h1><cite class="rw-title">${h(volume.title)}</cite></h1>`
     + links + (inExcerpt ? `<h2>${h(inExcerpt.title)}</h2><p data-original>${h(inExcerpt.scope_note)}</p>` : '');
   if (entry.available !== 'marked_text') {
     $('corpus-content').innerHTML = heading + (entry.available === 'table' ? `<div id="chapter-table-reader">${historicalTableMarkup}</div>` : `<p>${ui('This chapter has not been imported. The source text is available externally.')}</p><p>${ext('https://zh.wikisource.org/wiki/史記/卷' + String(entry.number).padStart(3, '0'), 'Read source text')}</p>`);

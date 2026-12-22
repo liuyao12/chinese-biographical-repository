@@ -11,7 +11,8 @@ compact.addEventListener('change', fit);
 
 function row(entry) {
   const href = historyURL(entry);
-  const title = href ? '<a href="' + h(href) + '">' + h(entry.title) + '</a>' : h(entry.title);
+  const name = entry.kind==='notice' ? '<cite class="rw-title">'+h(entry.title)+'</cite>' : h(entry.title);
+  const title = href ? '<a href="' + h(href) + '">' + name + '</a>' : name;
   const line = entry.kind === 'heading' ? h(entry.volume.title) : headingLine(entry);
   return '<section id="' + entry.id + '" class="sk-unit sk-' + entry.kind + '">' +
     '<div class="sk-sticky"><div class="sk-meta">' + line + '</div>' +

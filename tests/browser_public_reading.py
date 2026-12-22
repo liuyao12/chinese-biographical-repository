@@ -84,7 +84,7 @@ def check_tasks(page, base, mobile, screenshots):
     expect(page.locator('#home-source-total')).to_contain_text('沒有相符')
     query.fill('陳壽')
     expect(page.locator('.home-source-card:visible')).to_have_count(1)
-    page.get_by_role('link', name='《三國志》', exact=True).click()
+    page.get_by_role('link', name='三國志', exact=True).click()
     expect(page.locator('[data-catalogue]')).to_have_attribute('href', './?section=histories')
     page.get_by_label('搜尋篇名或卷號').fill('三少帝紀')
     entry = page.locator('.volume-directory-entry').filter(has=page.locator('a[href*="c-sanguozhi-004-jin033-wangxiang"]'))
@@ -103,7 +103,7 @@ def check_tasks(page, base, mobile, screenshots):
     capture('volume')
 
     page.locator('.public-nav').get_by_role('link', name='文獻目錄').click()
-    page.get_by_role('link', name='《史記》', exact=True).click()
+    page.get_by_role('link', name='史記', exact=True).click()
     page.get_by_label('搜尋篇名或卷號').fill('秦始皇')
     page.locator('.chapter-entry').filter(has_text='秦始皇').click()
     person = page.locator('.corpus-text .cbr-person-link').first
@@ -129,7 +129,7 @@ def check_tasks(page, base, mobile, screenshots):
     capture('chapter')
 
     page.locator('.public-more summary').click()
-    page.locator('.public-nav').get_by_role('link', name='《史記》年表', exact=True).click()
+    page.locator('.public-nav').get_by_role('link', name='史記年表', exact=True).click()
     other = page.locator('.related-table a')
     other.click()
     expect(page.locator('[data-native-table] .source-cell').first).to_be_visible()
