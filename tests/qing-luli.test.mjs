@@ -5,6 +5,14 @@ import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('陸慶勳 has an explicit county and registration on the final exam page',()=>{
+  const lu=searchIndex(corpus)('陆庆勋 上海县 顺天乡试第152名')[0];
+  assert.equal(lu.id,'jc-094-113');
+  assert.equal(registration(lu,true),'江蘇松江府上海縣民籍');
+  assert.deepEqual(geoPath(lu),['江蘇','松江府','上海縣']);
+  assert.deepEqual([lu.printed_last,lu.exam_ranks[0].page,lu.session_year],[117,117,1816]);
+  assert.match(lu.group_basis,/上海縣附監生民籍/);
+});
 test('banner identities preserve distinct witnesses and separate namesakes and brothers',()=>{
   const get=id=>corpus.find(r=>r.id===id);
   const tong=['jc-083-257','jc-192-201'].map(get);
