@@ -77,14 +77,17 @@ function witness(r,data,multi,fields) {
   const notes=supplement+grouping+places+officer+checks;
   const session=r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
-    r.session?h(r.session):r.short_place?ui('Year pending'):ui('Not recorded');
+    r.session?h(r.session):r.kenian?'科份不詳':ui('Not recorded');
+  const ref=r.kenian;
+  const directory=ref?'<small lang="zh-Hant">科年目錄 · 第一冊頁'+h(ref.page)+' 人名第'+h(ref.column)+'欄'+
+    (ref.year&&ref.year!==r.session_year?'（目錄列'+h(ref.year)+'）':'')+'</small>':'';
   const ranks=rankDetails(r);
   const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,r.short_place||registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
-      ranks.labels+'</div>'+
+      directory+ranks.labels+'</div>'+
     '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+'</div>'+ranks.details+'</div>';
 }
 

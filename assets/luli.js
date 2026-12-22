@@ -46,6 +46,7 @@ function rowKeys(row) {
     const common=keys([row.id,row.person_id,row.cbr_id,row.book,row.name,row.age_text,
       ...(row.clan_forms||[row.hala]).filter(Boolean).flatMap(form=>[form,form+row.name,form+'氏'+row.name]),
       row.session,row.exam_type,row.session_year,row.session_label,row.short_place,
+      row.kenian&&!row.session_year?'科份不詳':'',
       row.exam_district&&row.exam_district+row.exam_type,
       ...(row.exam_ranks||[]).flatMap(x=>[
         x.label,x.reading,x.stage+'第'+x.position+'名',x.stage+x.division+'第'+x.position+'名',
@@ -206,7 +207,7 @@ export function drawTree(container,nodes,selected,expanded) {
   if(focus) Array.from(container.querySelectorAll('input')).find(b=>b.dataset.geo===focus)?.focus({preventScroll:true});
   container.scrollTop=scroll;
 }
-export const examYear=r=>String(r.session_year||(r.short_place?'pending':'unknown'));
+export const examYear=r=>String(r.session_year||(r.kenian?'unspecified':'unknown'));
 export function yearCounts(rows) {
   const years=new Map(),reigns=new Map();
   function add(groups,key,id){
@@ -248,7 +249,7 @@ export function yearPicker(target,rows,initial=[]) {
     box.name='year';
     box.value=key;
     box.checked=initial.includes(key);
-    const title=row.session_label?labels.get(row.session_year)+' · '+key:key==='pending'?'科年待錄':'科年未載';
+    const title=row.session_label?labels.get(row.session_year)+' · '+key:key==='unspecified'?'科份不詳':'科年未載';
     if(box.checked){
       target.open=true;
       if(era) groups.get(era).open=true;

@@ -125,6 +125,15 @@ test('each biography has its own source locator and text-only public fields',()=
   const rows=corpus,find=searchIndex(rows);
   const allowed=new Set('id person_id book_volumes volume_reviewed short_place exam_district age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text exam_ranks birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   allowed.add('supplement_pages');
+  allowed.add('kenian');
+  for(const r of corpus.filter(r=>r.kenian)){
+    assert.equal(r.book_id,'jc');
+    const {page,column,year}=r.kenian;
+    assert.deepEqual(Object.keys(r.kenian).sort(),['column','page','year']);
+    assert.ok(Number.isInteger(page)&&page>=23&&page<=384);
+    assert.ok(Number.isInteger(column)&&column>=1&&column<=24);
+    assert.equal(year,r.id==='jc-417-327'?1865:(r.session_year??null));
+  }
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -569,6 +578,11 @@ test('volume-one headings follow each individual, including shared and deferred 
     [['馮汝騤',1883,'會試'],['馮汝蹊',1882,'鄉試']]);
   assert.deepEqual(filterRows(pair,{year:1882}).hits.map(r=>r.name),['馮汝蹊']);
   assert.ok(lookup('潘祖蔭 咸豐二年 會試').some(r=>r.id==='jc-017-129'));
+  assert.deepEqual(jc.find(r=>r.id==='jc-017-129').kenian,{page:37,column:5,year:1852});
+  assert.equal(jc.filter(r=>r.kenian).length,7750);
+  assert.deepEqual(lookup('科份不詳').map(r=>r.name),['武傳習','劉寶書','程嘉勛','毛振揚']);
+  assert.equal(filterRows(jc,{year:'unspecified'}).hits.length,4);
+  assert.equal(filterRows(jc,{year:'unknown'}).hits.length,2);
   assert.ok(lookup('吳縣 道光 會試').some(r=>r.name==='吳鍾駿'));
   assert.ok(lookup('宣統二年 1910 恩貢').some(r=>r.id==='jc-420-197'));
   assert.ok(lookup('補行 庚子 辛丑').some(r=>r.session_year===1902));
@@ -592,7 +606,7 @@ test('year choices count distinct people across books and follow geography and r
 });
 test('reign totals deduplicate the same person even across exam years',()=>{
   const {reigns,years}=filterRows(corpus,{});
-  for(const [group,key] of [[reigns,r=>r.session?.slice(0,2)],[years,r=>String(r.session_year||(r.short_place?'pending':'unknown'))]]){
+  for(const [group,key] of [[reigns,r=>r.session?.slice(0,2)],[years,r=>String(r.session_year||(r.kenian?'unspecified':'unknown'))]]){
     const keys=new Set(corpus.map(key).filter(Boolean));
     assert.deepEqual(new Set(group.keys()),keys);
     for(const k of keys)
