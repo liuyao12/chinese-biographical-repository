@@ -10,7 +10,12 @@ test('exam ranks retain source, list, individual and stage',()=>{
   const record=id=>corpus.find(r=>r.id===id);
   for(const r of corpus) for(const x of r.exam_ranks||[]) {
     assert.ok(x.position>0&&Number.isInteger(x.position)&&x.stage&&x.division);
-    assert.ok(x.witness_volume>0&&x.page>0&&x.reading);
+    assert.ok(x.page>0&&x.reading);
+    if(x.supplement){
+      assert.equal(x.supplement,'增校清朝進士題名碑錄');
+      assert.equal(x.supplement_scan,x.page+30);
+      assert.equal(x.witness_volume,undefined);
+    } else assert.ok(x.witness_volume>0);
     assert.ok(!JSON.stringify(x).includes('.pdf'));
   }
   assert.equal(lookup('湯復蓀 順天鄉試第52名')[0].id,'jc-121-365');
@@ -21,6 +26,8 @@ test('exam ranks retain source, list, individual and stage',()=>{
   assert.deepEqual(record('jc-013-087').exam_ranks.filter(x=>x.stage==='覆試').map(x=>x.position),[13,7]);
   assert.equal(record('jc-014-139').exam_ranks.some(x=>x.stage==='會試'),false);
   assert.equal(record('dg1822-002-053').exam_ranks.find(x=>x.stage==='會試').year,1820);
+  assert.deepEqual(record('dg1822-002-011').exam_ranks.map(x=>x.year),[1822,1826]);
+  assert.equal(lookup('俞日灴 鄉試第60名')[0].exam_ranks[0].year,1788);
 });
 // Keep comparisons of completed editions stable as later volumes arrive.
 const rows=corpus.filter(r=>r.book_id==='dg1822'||(r.book_id==='jc'&&[3,4,5,6,7,419].includes(r.volume)));

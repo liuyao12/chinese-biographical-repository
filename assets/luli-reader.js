@@ -15,10 +15,11 @@ function rankDetails(r) {
   const brief=list.filter(x=>['鄉試','會試','殿試'].includes(x.stage)||x.stage===r.exam_type);
   const labels=(brief.length?brief:list).map(x=>{
     const year=x.year&&x.year!==r.session_year?x.year+' ':'';
-    return '<span>'+h(year+x.label)+'</span>';
+    return '<span>'+h(year+x.label)+(x.supplement?' 〔碑錄補〕':'')+'</span>';
   }).join('');
   const evidence=list.map(x=>{
-    const ref='第'+x.witness_volume+'冊'+(r.locator_kind==='scan'?'影像':'頁')+x.page;
+    const ref=x.supplement?'《'+x.supplement+'》頁'+x.page+'（影像'+x.supplement_scan+'）':
+      '第'+x.witness_volume+'冊'+(r.locator_kind==='scan'?'影像':'頁')+x.page;
     return '<li><b>'+h([x.year,x.label].filter(Boolean).join(' '))+'</b>　'+h(ref)+
       '<br>'+h(x.reading)+(x.note?'<br>'+h(x.note):'')+'</li>';
   }).join('');
