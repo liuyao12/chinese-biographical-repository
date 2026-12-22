@@ -5,6 +5,19 @@ import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('banner identities preserve distinct witnesses and separate namesakes and brothers',()=>{
+  const get=id=>corpus.find(r=>r.id===id);
+  const tong=['jc-083-257','jc-192-201'].map(get);
+  assert.equal(tong[0].person_id,tong[1].person_id);
+  assert.ok(tong.every(r=>r.banner==='京口鑲黃旗蒙古' && !r.xian));
+  assert.equal(new Map(filterRows(tong,{}).options.ji).get('旗籍'),1);
+  assert.equal(new Set(['jc-052-279','jc-093-125','jc-381-199'].map(id=>get(id).person_id)).size,3);
+  assert.equal(get('jc-099-001-2').person_id,get('jc-017-109').person_id);
+  assert.notEqual(get('jc-099-001-2').person_id,get('jc-099-001').person_id);
+  assert.equal(get('jc-179-365').fu,'常州府');
+  assert.equal(get('jc-179-365').person_id,get('jc-386-383').person_id);
+  assert.equal(get('jc-267-045'),undefined);
+});
 test('preliminary native places distinguish counties, prefectures and banner postings',()=>{
   const lookup=searchIndex(corpus);
   const jiang=lookup('蒋敬时 富阳').find(r=>r.id==='jc-285-213');
