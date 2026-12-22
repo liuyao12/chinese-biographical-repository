@@ -5,6 +5,20 @@ import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('preliminary native places distinguish counties, prefectures and banner postings',()=>{
+  const lookup=searchIndex(corpus);
+  const jiang=lookup('蒋敬时 富阳').find(r=>r.id==='jc-285-213');
+  assert.equal(registration(jiang),'浙江杭州府富陽縣民籍');
+  assert.deepEqual(geoPath(jiang),['浙江','杭州府','富陽縣']);
+  const rui=lookup('瑞恒 正藍旗蒙古').find(r=>r.id==='jc-292-295');
+  assert.deepEqual(geoPath(rui),['旗籍','正藍旗','杭州正藍旗蒙古']);
+  assert.equal(filterRows([rui],{sheng:'浙江'}).hits.length,0);
+  const zhang=lookup('張元善 吉安府').find(r=>r.id==='jc-415-135');
+  assert.deepEqual(geoPath(zhang),['江西','吉安府']);
+  assert.equal(zhang.pending_review,true);
+  assert.equal(lookup('管志馨 江西吉安府安福縣')[0].id,'jc-415-173');
+  assert.equal(lookup('鄧渭璜 黃岡')[0].id,'jc-026-107');
+});
 test('catalogued heads retain the source and district, with separate preliminary facets',()=>{
   const lookup=searchIndex(corpus);
   assert.equal(lookup('張曰銜 仁和')[0].volume,18);
