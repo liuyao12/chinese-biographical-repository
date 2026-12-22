@@ -59,18 +59,22 @@ export function bodyHTML(entry, annotate=false) {
   let n = 0;
   return entry.paragraphs.map(p => {
     let content = '';
-    if (annotate) {
+    if (annotate || p.marks?.length) {
       const chars = Array.from(p.text);
-      const marks = p.marks.filter(m => m.kind === 'WavyBookMark');
+      const marks = p.marks.filter(m => m.kind === 'WavyBookMark' || m.kind === 'ProperNoun');
       const events = new Map();
       function add(i,html) { events.set(i,(events.get(i) || '') + html); }
-      for (const m of marks) {add(m.start,'<cite>');add(m.end,'</cite>');}
-      const reading = entry.yu?.reading;
+      for (const m of marks) {
+        const book=m.kind==='WavyBookMark';
+        add(m.start,book?'<cite class="rw-title">':'<span class="rw-proper">');
+        add(m.end,book?'</cite>':'</span>');
+      }
+      const reading = annotate && entry.yu?.reading;
       if (reading?.paragraph_id === p.id) {
         add(reading.start,'<a class="sk-anchor" id="' + entry.id + '-passage" href="#' + entry.id + '-yu">');
         add(reading.end,'</a>');
       }
-      for (const note of p.notes) {
+      for (const note of annotate ? p.notes : []) {
         n++;
         add(note.offset,'<a class="sk-mark" href="#' + entry.id + '-n' + n + '" id="' +
           entry.id + '-m' + n + '"><sup>〔' + n + '〕</sup></a>');
@@ -249,7 +253,7 @@ export async function showNotice(workId) {
   panel.id = 'sk-history';
   panel.open = matchMedia('(min-width: 1100px)').matches;
   const link = 'siku.html#' + entry.id;
-  panel.innerHTML = '<summary>四庫全書總目提要 · ' + h(entry.title) + '</summary>' +
+  panel.innerHTML = '<summary><cite class="rw-title">四庫全書總目提要</cite> · <cite class="rw-title">' + h(entry.title) + '</cite></summary>' +
     '<div class="sk-history-body" lang="zh-Hant"><div class="sk-meta">浙本　' + headingLine(entry) +
     '</div><a class="sk-route" href="' + link + '">' + ui('Open in the catalogue') +
     ' ↗</a><div class="sk-meta">' + edition(entry) + '</div>' + yuHTML(entry,true) + bodyHTML(entry) +

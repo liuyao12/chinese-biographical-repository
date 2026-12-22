@@ -32,10 +32,12 @@ def witness_errors(chapter, root):
 def inventory_page(root):
     data = json.loads((root / 'source-evidence/excavated-inscriptions/inventory.json').read_text())
     html = ['<!doctype html><html lang="zh-Hant"><meta charset="utf-8">',
+            '<link rel="stylesheet" href="assets/reading-marks.css">',
+            '<script type="module" src="assets/reading-marks.js"></script>',
             '<meta name="viewport" content="width=device-width,initial-scale=1">',
             '<title>出土銘刻目錄 · 人文</title><link rel="stylesheet" href="assets/style.css">',
             '<style>main{max-width:54rem;margin:auto;padding:2rem 1rem;line-height:1.8}section{border-top:1px solid var(--line);margin:2rem 0}li{margin:.5rem 0}h1,h2{font-family:serif}</style>',
-            '<main><nav><a href="./">人文書目</a></nav><h1>出土銘刻目錄</h1>']
+            '<main class="inscription-inventory"><nav><a href="./">人文</a>　／　<a href="./?section=records">碑誌與單篇</a>　／　<a href="./?section=epitaphs">墓誌</a></nav><h1>出土銘刻目錄</h1>']
     def citation(record):
         return escape(f"{record['author']}，〈{record['title']}〉，《{record['publication']}》，{record['year']}年。")
 

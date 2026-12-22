@@ -1,6 +1,6 @@
 import {readFileSync, readdirSync} from 'node:fs';
 import {groupWorks, workURL} from '../assets/corpus-discovery.js';
-import {escapeHTML as h, safeURL} from '../assets/core.js';
+import {escapeHTML as h, properNameHTML, safeURL} from '../assets/core.js';
 import {ui} from '../assets/i18n.js';
 import {epitaphTexts, versionLabels} from './epitaph_texts.mjs';
 
@@ -30,14 +30,23 @@ function additionalEpitaphs() {
   return entries;
 }
 
+function authors(value='') {
+  // Credit lines also contain roles and edition notes. Keep those outside the name.
+  const [credit,...notes]=value.split('（');
+  const names=credit.split(/([、，；])/u).map(part=>{
+    const match=part.match(/^(中華民國大總統|傳梁|唐|元|梁)?(\p{Script=Han}{2,}?)(等編|等|編校|編|撰|續|補|注|音義|疏|原本|勘本)?$/u);
+    return match ? h(match[1])+properNameHTML(match[2])+h(match[3]) : h(part);
+  });
+  return names.join('')+notes.map(note=>'（'+h(note)).join('');
+}
 function epitaphEntry(w) {
   if (!w.witnesses) return `<li ${w.href ? 'data-source' : 'data-work'}="${h(w.id)}">
       <a href="${h(w.href || workURL(w))}">${h(w.title)}${w.collection && !w.chapter_id ? ' ↗' : ''}</a>
-      <small>${h([w.author,w.collection].filter(Boolean).join(' '))}${w.catalogueOnly ? ui('Catalogue only') : ''}</small>
+      <small>${[authors(w.author||''),h(w.collection)].filter(Boolean).join(' ')}${w.catalogueOnly ? ui('Catalogue only') : ''}</small>
     </li>`;
   return `<li data-epitaph="${h(w.id)}"><details>
-      <summary>${h(w.title)} <small class="version-count">${ui('{count} versions', {count:w.witnesses.length})}</small>
-        <small class="version-types">${w.author ? h(w.author)+' · ' : ''}${w.witnesses.map(v => ui(versionLabels[v.kind])).join(' · ')}</small>
+      <summary><cite class="rw-title">${h(w.title)}</cite> <small class="version-count">${ui('{count} versions', {count:w.witnesses.length})}</small>
+        <small class="version-types">${w.author ? authors(w.author)+' · ' : ''}${w.witnesses.map(v => ui(versionLabels[v.kind])).join(' · ')}</small>
       </summary>
       <div class="epitaph-versions">${w.witnesses.map(v => `<div ${v.local ? 'data-work' : 'data-source'}="${h(v.id)}">
         <a href="${h(v.href)}">${h(v.title)}${v.local ? '' : ' ↗'}</a>
@@ -52,27 +61,36 @@ function epitaphHTML(group) {
   const chapters = collected_chapters.map(row => ({...row, id:row.chapter_id,
     href:'reader.html#' + new URLSearchParams({work:row.work_id,chapter:row.chapter_id})}));
   const entries = epitaphTexts(group.works.concat(chapters), texts);
-  return `<details class="home-source-group" id="home-sources-epitaphs">
+  return `<details class="home-source-group" data-collection="records" id="home-sources-epitaphs" open>
     <summary><h2>${ui(group.title)} <small>${ui('{count} entries', {count:entries.length})}</small></h2></summary>
     <p>${ui('Received texts and excavated inscriptions')}</p>
     <ul class="epitaph-highlights">${entries.filter(w => w.witnesses).map(epitaphEntry).join('')}</ul>
-    <ul>${entries.filter(w => !w.witnesses).map(epitaphEntry).join('')}</ul>
+    <ul id="epitaph-entries">${entries.filter(w => !w.witnesses).map(epitaphEntry).join('')}</ul>
   </details>`;
 }
 
 function catalogueHTML(works) {
+  const directory = JSON.parse(readFileSync(new URL('../data/corpus/chapter-directory.json', import.meta.url)));
+  const volumes = new Map(directory.works.map(w => [w.work_id, w.books.length]));
   const entries = works.map(w => ({...w, title:w.display_title || w.title, href:undefined}));
   const groups = groupWorks(entries.concat(additionalEpitaphs()));
-  return groups.map(group => group.key === 'epitaphs' ? epitaphHTML(group) : `<section class="home-source-group" id="home-sources-${h(group.key)}">
-    <h2>${ui(group.title)}</h2>
+  return groups.map(group => {
+    if (group.key === 'epitaphs') return epitaphHTML(group);
+    const single = group.collection === 'records';
+    const heading = group.key === 'later'
+      ? `<a href="chancellors.html">${ui('Tang chancellor genealogies')} →</a>` : '';
+    return `<section class="home-source-group" data-collection="${h(group.collection)}" id="home-sources-${h(group.key)}">
+    <h2>${ui(group.title)}${heading}</h2>
     <div class="home-source-grid">${group.works.map(w => `<article class="home-source-card" data-work="${h(w.id)}">
-      <h3><a href="${h(workURL(w))}">《${h(w.title)}》</a></h3>
-      <p class="home-source-author">${h(w.author || '')}</p>
+      <h3><a href="${h(workURL(w))}">${single ? '〈'+h(w.title)+'〉' : '《'+h(w.title)+'》'}</a></h3>
+      <p class="home-source-author">${authors(w.author || '')}</p>
       <p class="home-source-count">${Number.isInteger(w.reading_unit_count)
-        ? (w.reading_unit_count ? ui('{count} reading units', {count:w.reading_unit_count}) : ui('Source text not yet imported'))
-        : ui('Browse volume directory →')}</p>${w.id === 'w-xintangshu' ? `<a href="chancellors.html">${ui('Tang chancellor genealogies')} →</a>` : ''}
+        ? (w.reading_unit_count ? ui('{count} units', {count:w.reading_unit_count}) : ui('Directory only'))
+        : ui('Browse volume directory →')}</p>${group.collection === 'histories' && volumes.has(w.id) ?
+        `<p class="home-volume-count">${ui('{count} volume entries',{count:volumes.get(w.id)})}</p>` : ''}
     </article>`).join('')}</div>
-  </section>`).join('');
+  </section>`;
+  }).join('');
 }
 
 const manifest = JSON.parse(readFileSync(0, 'utf8'));

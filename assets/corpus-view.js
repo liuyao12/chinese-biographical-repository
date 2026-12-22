@@ -1,6 +1,7 @@
+import {groupWorks,workURL} from './corpus-discovery.js';
 import {linkChapter} from './ren-wen-crossrefs.js';
 import {showNotice} from './siku.js';
-import {setReadingDirectory} from './reading-directory.js';
+import {setReadingDirectory,showChapterStart} from './reading-directory.js';
 import {commentaryControls,bindCommentaryControls} from './commentary-layers.js';
 import {crossChapterReferences} from './cross-chapter-references.js';
 import {chapterDirectoryMap,sourceCitation,sourceChapterTitle} from './source-caption.js';
@@ -35,7 +36,17 @@ async function json(path) {
 }
 function list() {
   $('corpus-work-title').textContent=chapterDirectory[work?.id]?.title || work?.title || t('Choose a work');
-  $('corpus-work-list').innerHTML=manifest.works.map(w=>`<a href="${h(w.reader_kind==='shiji'?'shiji.html':'reader.html#'+new URLSearchParams({work:w.id}))}" aria-current="${w.id===work?.id?'page':'false'}">${h(chapterDirectory[w.id]?.title || w.title)}</a>`).join('');
+  const groups = groupWorks(manifest.works);
+  const current = groups.find(group => group.works.some(w => w.id === work?.id));
+  const catalogue = document.querySelector('.public-nav > a[data-catalogue]');
+  catalogue.href = './?section=' + (current?.collection || 'sources');
+  $('corpus-work-list').innerHTML=groups.map(group => {
+    const active = group === current;
+    return `<details ${active ? 'open' : ''}>
+      <summary>${ui(group.title)} <small>${group.works.length}</small></summary>
+      ${group.works.map(w => `<a href="${h(workURL(w))}" aria-current="${w.id===work?.id?'page':'false'}">${h(chapterDirectory[w.id]?.title || w.title)}</a>`).join('')}
+    </details>`;
+  }).join('');
   const model=volumeModel(volumeDirectory,work?.id,index,$('chapter-search').value);
   if(model){
     const params=new URLSearchParams(location.hash.slice(1));
@@ -74,12 +85,12 @@ async function render(keepScroll=false) {
   }
   if (!selected) {
     document.title=work.title+' · 人文';
-    $('corpus-content').innerHTML=`<div class="chapter-intro"><h1>${h(work.title)}</h1><p>${ui('Choose a volume or imported section.')}</p><p>${ui('Only the listed passages have been imported.')}</p><p>${h(index.policy)}</p></div>`;return;
+    $('corpus-content').innerHTML=`<div class="chapter-intro"><h1 data-work-title>${h(work.title)}</h1><p>${ui('Choose a volume or imported section.')}</p><p>${ui('Only the listed passages have been imported.')}</p><p>${h(index.policy)}</p></div>`;return;
   }
   if(selected.available==='table') {
     if(!/^[a-z][a-z0-9-]*-\d{3}[a-z]?$/.test(selected.table_id))throw Error(t('Table data could not be loaded.'));
     document.title=sourceCitation(selected,chapterDirectory,workTitles)+' · 人文';
-    $('corpus-content').innerHTML=`<p class="eyebrow">${h(work.title)} · ${h(selected.book_title)}</p><h1>${h(sourceCitation(selected,chapterDirectory,workTitles))}</h1><p class="corpus-note" data-source-scope>${h(selected.scope_note)}</p><p class="corpus-note">${ui('Source text and identity review remain in progress.')}</p><section data-native-table>${historicalTableMarkup}</section>`;
+    $('corpus-content').innerHTML=`<p class="eyebrow"><cite class="rw-title">${h(work.title)}</cite> · ${h(selected.book_title)}</p><h1>${h(sourceCitation(selected,chapterDirectory,workTitles))}</h1><p class="corpus-note" data-source-scope>${h(selected.scope_note)}</p><p class="corpus-note">${ui('Source text and identity review remain in progress.')}</p><section data-native-table>${historicalTableMarkup}</section>`;
     tableView=mountHistoricalTable($('corpus-content').querySelector('[data-native-table]'),selected.table_id);
     await tableView.ready;
     return;
@@ -94,7 +105,7 @@ async function render(keepScroll=false) {
   const paragraphHTML=p=>chapterParagraph(p,{},context,workTitles,
     facsimilePageLinks(chapter.source,p.source_position)+referentInterpretations(chapter,p.id)+crossChapterReferences(chapter,p.id,volumeDirectory));
   const readingHTML=layout.primary.map(paragraphHTML).join('')+layout.archival.map(({entry,paragraph})=>`<details class="corpus-archival-excerpt" data-archival-excerpt><summary>${h(entry.label)}</summary><p class="corpus-note">這是同一固定底本的歷史節引；主文已按原行展開，原錨點與引用保留。</p>${paragraphHTML(paragraph)}</details>`).join('');
-  $('corpus-content').innerHTML=`<p class="eyebrow">${h(work.title)} · ${h(selected.book_title)}</p><h1>${h(sourceCitation(selected,chapterDirectory,workTitles))}</h1><p class="corpus-note volume-selection-scope">${ui('Selected scope')}: ${h(chapter.title)}</p><p class="corpus-note" data-source-scope>${h(chapter.source.extent)}</p><p class="corpus-note">${ui(chapter.paragraphs.every(p=>p.annotation_status==='pending') ? 'Person annotation is pending for this text.' : 'Select an underlined name to see its profile and sources.')}</p><div class="reading-source-links"><p class="witness-link">${external(chapter.source.permalink,'Fixed source version')}</p><details class="corpus-sources"><summary>${ui('Source & edition')}</summary><p class="corpus-note">${ui('Source text and identity review remain in progress.')}</p><nav class="chapter-pagination"><a href="${h(selected.path)}">${ui('Download chapter JSON')}</a></nav><p>${h(chapter.source.rights)}</p><p>${h(chapter.source.normalization?.note || '')}</p><p>${h(chapter.source.normalization?.extraction_note || '')}</p><p><code>${h(chapter.id)}</code> · <code>${h(chapter.work_id)}</code> · <code>${h(chapter.book_id)}</code></p></details></div>${commentaryControls(chapter)}<article class="corpus-text" data-chapter-id="${h(chapter.id)}">${readingHTML}</article>`;
+  $('corpus-content').innerHTML=`<p class="eyebrow"><cite class="rw-title">${h(work.title)}</cite> · ${h(selected.book_title)}</p><h1>${h(sourceCitation(selected,chapterDirectory,workTitles))}</h1><p class="corpus-note volume-selection-scope">${ui('Selected scope')}: ${h(chapter.title)}</p><p class="corpus-note" data-source-scope>${h(chapter.source.extent)}</p><p class="corpus-note">${ui(chapter.paragraphs.every(p=>p.annotation_status==='pending') ? 'Person annotation is pending for this text.' : 'Select an underlined name to see its profile and sources.')}</p><div class="reading-source-links"><p class="witness-link">${external(chapter.source.permalink,'Fixed source version')}</p><details class="corpus-sources"><summary>${ui('Source & edition')}</summary><p class="corpus-note">${ui('Source text and identity review remain in progress.')}</p><nav class="chapter-pagination"><a href="${h(selected.path)}">${ui('Download chapter JSON')}</a></nav><p>${h(chapter.source.rights)}</p><p>${h(chapter.source.normalization?.note || '')}</p><p>${h(chapter.source.normalization?.extraction_note || '')}</p><p><code>${h(chapter.id)}</code> · <code>${h(chapter.work_id)}</code> · <code>${h(chapter.book_id)}</code></p></details></div>${commentaryControls(chapter)}<article class="corpus-text" data-chapter-id="${h(chapter.id)}">${readingHTML}</article>`;
   linkChapter($('corpus-content'),chapter,layout.primary);
   removeCards=bindPersonCards($('corpus-content'));
   removeWorkTitles=bindWorkTitles($('corpus-content'));
@@ -102,7 +113,7 @@ async function render(keepScroll=false) {
   if(!readingState)commentaryController.reveal(params);
   const passage=params.get('passage');
   if(readingState)restoreReadingState($('corpus-content'),readingState);
-  else if(!revealSourceTarget($('corpus-content'),chapter,params))window.scrollTo(0,0);
+  else if(!revealSourceTarget($('corpus-content'),chapter,params))showChapterStart();
   languageReading.finish(current);
 }
 const fail=error=>{$('corpus-content').innerHTML=`<p role="alert">${h(error.message)}</p>`;};

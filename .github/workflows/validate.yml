@@ -4,6 +4,16 @@ on:
   pull_request:
 permissions:
   contents: read
+# Keep all three Lüli checks independent. Other branches and manual runs keep unique groups.
+concurrency:
+  group: >-
+    ${{ github.workflow }}-${{ github.event_name }}-${{
+      github.run_attempt == 1 &&
+      ((github.event_name == 'push' && github.ref == 'refs/heads/codex/qing-luli-index') ||
+       (github.event_name == 'pull_request' && github.head_ref == 'codex/qing-luli-index' &&
+        github.event.pull_request.head.repo.full_name == github.repository)) &&
+      github.ref || github.run_id }}
+  cancel-in-progress: true
 jobs:
   validate:
     runs-on: ubuntu-latest

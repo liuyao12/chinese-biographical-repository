@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="assets/reading-marks.css">
+<script type="module" src="assets/reading-marks.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>清代硃卷與齒錄履歷 · 人文</title>
+<link rel="stylesheet" href="assets/ren-wen.css">
+<link rel="stylesheet" href="assets/luli.css">
+</head>
+<body class="library-home">
+<header>
+  <a href="./" class="brand">人文 <small>Ren-Wen</small></a>
+  <a href="./?section=qing" data-i18n="Qing sources">清代史料</a>
+  <a href="#banners" data-i18n="Eight Banners Zuoling Database">八旗佐領數據庫</a>
+  <a href="#biographies" data-i18n="Return to biographies">返回履歷</a>
+  <div class="languages"><button data-set-locale="zh-Hant" lang="zh-Hant">中文</button><button data-set-locale="en" lang="en">English</button></div>
+</header>
+<main id="biographies">
+  <div class="catalog">
+  <aside>
+    <button type="button" id="toggle-filters" aria-controls="filters" aria-expanded="false" data-i18n="Search and filter">搜尋與篩選</button>
+    <form role="search" id="filters">
+      <div class="filter-title"><h2 data-i18n="Search and filter">搜尋與篩選</h2><button type="reset" data-i18n="Clear filters">清除條件</button></div>
+    <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字、號或籍貫" data-i18n-aria-label="Search names, courtesy names, sobriquets or registration" placeholder="姓名、字、號、府縣或旗籍" data-i18n-placeholder="Name, zi, hao, county or banner">
+    <select id="scope" aria-label="籍貫範圍" data-i18n-aria-label="Search by place role">
+      <option value="" data-i18n="Candidate registration">本人籍貫</option>
+      <option value="all" data-i18n="Include ancestors">全部（含先世）</option>
+      <option value="祖籍" data-i18n="Original or ancestral registration">原籍／祖籍</option>
+      <option value="寄籍" data-i18n="Temporary registration">寄籍</option>
+      <option value="寓居" data-i18n="Temporary residence">寓居</option>
+      <option value="先世" data-i18n="Ancestral references">先世籍居</option>
+    </select>
+    <fieldset class="geography"><legend data-i18n="Region, prefecture and county">省、府、州縣</legend>
+      <div id="geo"></div>
+    </fieldset>
+    <details id="years"><summary data-i18n="Exam year (match any)">科年（可複選）</summary></details>
+    <fieldset class="born"><legend data-i18n="Birth year (CE)">生年（西元）</legend>
+      <div><input id="bornFrom" type="number" inputmode="numeric" aria-label="最早生年" data-i18n-aria-label="Earliest birth year" placeholder="起" data-i18n-placeholder="From">–<input id="bornTo" type="number" inputmode="numeric" aria-label="最晚生年" data-i18n-aria-label="Latest birth year" placeholder="迄" data-i18n-placeholder="To"></div>
+    </fieldset>
+    <div class="filters">
+      <label><span data-i18n="Surname or clan">姓氏／氏族</span><select id="surname"><option value="" data-i18n="All surnames">全部姓氏</option></select></label>
+    </div>
+    <fieldset id="ji"><legend data-i18n="Registration type (match any)">籍別（可複選）</legend></fieldset>
+      <fieldset class="sources"><legend data-i18n="Books and volumes">書目與冊次</legend>
+    <select id="book" aria-label="全部書目" data-i18n-aria-label="All source books"><option value="" data-i18n="All source books">全部書目</option></select>
+    <select id="volume" aria-label="全部冊次" data-i18n-aria-label="All volumes"><option value="" data-i18n="All volumes">全部冊次</option></select>
+      </fieldset>
+    </form>
+  </aside>
+  <div class="entries">
+  <div class="meta">
+    <h1 data-i18n="Qing examination biographies">清代硃卷與齒錄履歷</h1>
+    <div><small data-i18n="Matching people">符合條件</small> <strong id="count" role="status"></strong></div>
+  </div>
+  <div class="subhead"><small data-i18n="Provisional transcription · separate search terms with spaces">初錄待校 · 多個關鍵詞請用空格分開</small></div>
+  <div id="coverage"></div>
+  <small data-i18n="Preliminary records include abbreviated origins. Regional groupings and links across volumes are provisional.">簡籍初錄以姓名、簡籍及冊頁為主。省府歸類及跨卷同人比定待覆核。</small>
+  <div id="chosen"></div>
+  <button id="remove-place" type="button" hidden></button>
+  <details id="address-counts">
+    <summary></summary>
+    <div class="address-scroll">
+      <table>
+        <thead><tr><th data-i18n="Full address or banner">完整籍貫或旗籍</th><th data-i18n="People counted">人數</th><th data-i18n="People by registration type">各籍別人數</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </details>
+  <div class="head"><span data-i18n="Names, aliases and sibling order">姓名、字號與排行</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth date">出生日期</span><span data-i18n="Exam session and ranks">科年與名次</span><span data-i18n="Biography source">履歷出處</span></div>
+  <section id="results"></section>
+  <nav id="pager" hidden></nav>
+  </div>
+  </div>
+  <footer>
+  <p data-i18n="Select a person ID to see all their biographies. Zhujuan citations use printed pages. The register uses image numbers and page sides.">點選人物編號可查其全部履歷。硃卷標原印頁碼，齒錄標影像序號與左右頁。</p>
+  <span data-i18n="Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.">地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。</span>
+  <span data-i18n="Years in brackets identify the Chinese calendar year by its starting year CE. Months and days retain the original calendar.">方括號標示原曆年起始的西元年份，月日仍用原曆。</span><span data-i18n="Banner affiliation is a filter category. The record retains the officer and command as printed.">旗籍為檢索分類。履歷照錄所隸佐領或管領。</span>
+  <span data-i18n="Ancestral places are selected. Filter counts refer to distinct people.">先世籍居為選錄。篩選選項按人計數。</span></footer>
+  <section id="banners">
+    <h1 data-i18n="Eight Banners Zuoling Database">八旗佐領數據庫</h1>
+    <div class="unit-filter">
+      <input id="holder" type="search" data-i18n-aria-label="Find a holder or unit" aria-label="查姓名、旗分、參領或所屬" placeholder="查姓名、旗分、參領或所屬" data-i18n-placeholder="Find a holder or unit">
+      <button id="all-units" data-i18n="Show all units">全部單位</button>
+    </div>
+    <div class="banner-views">
+      <button id="show-members" aria-controls="banner-members"></button>
+      <button id="show-units" aria-controls="units"></button>
+    </div>
+    <div id="member-panel">
+      <p data-i18n="Grouped by the affiliation recorded in each biography. Select a citation to read the entry. Matching officer names alone cannot establish a numbered unit.">按履歷所載佐領、署佐領或管領分列。點選冊頁可查履歷。僅憑官員同名，尚不能確定所隸第幾佐領或管領。</p>
+      <div id="banner-members" aria-live="polite"></div>
+    </div>
+    <div id="unit-panel" hidden>
+      <p data-i18n="Order follows the register. Kinship is shown only where stated. A matching name alone does not identify an officer.">依志書所載管理先後排列。親屬關係只列明文。同名者尚待比定。</p>
+      <div id="units" aria-live="polite"></div>
+    </div>
+  </section>
+</main>
+<script type="module" src="assets/luli-reader.js"></script>
+<script type="module" src="assets/banner-units.js"></script>
+</body>
+</html>

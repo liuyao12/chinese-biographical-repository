@@ -56,3 +56,25 @@ test('published CBR index exposes every canonical person once and all current wo
  const result=canonicalProfiles(people,index);assert.equal(result.length,Object.keys(people).length);assert.equal(new Set(result.map(p=>p.id)).size,result.length);
  const works=JSON.parse(fs.readFileSync(new URL('../data/corpus/works.json',import.meta.url))).works;assert.equal(groupWorks(works).flatMap(g=>g.works).length,works.length);assert.ok(works.some(w=>w.id==='w-sanguozhi'));assert.ok(works.some(w=>w.id==='w-jinshu'));assert.ok(works.some(w=>w.id==='w-epitaph-yangshu'));
 });
+
+test('the published catalogue retains every work and distinguishes volume entries from extracts', () => {
+ const read = path => fs.readFileSync(new URL('../'+path,import.meta.url),'utf8');
+ const {works} = JSON.parse(read('data/corpus/works.json'));
+ const {works:directory} = JSON.parse(read('data/corpus/chapter-directory.json'));
+ const home = read('index.html');
+ const groups = groupWorks(works);
+ assert.equal(groups.filter(g=>g.collection==='histories').flatMap(g=>g.works).length,25);
+ for (const group of groups) {
+   for (const w of group.works) {
+     assert.ok(home.includes('href="'+workURL(w)+'"'),w.id);
+     if (group.collection !== 'histories') continue;
+     const html = home.split('data-work="'+w.id+'"')[1].split('</article>')[0];
+     assert.ok(html.includes('卷目 '+directory.find(d=>d.work_id===w.id).books.length),w.id);
+     assert.ok(html.includes(w.reading_unit_count ? '收錄 '+w.reading_unit_count+' 項' : '僅卷目'),w.id);
+   }
+ }
+ const shelf = id => groups.find(g=>g.works.some(w=>w.id===id)).collection;
+ assert.equal(shelf('w-inscription-xianshu-m5-deed'),'records');
+ assert.equal(shelf('w-qingshigao'),'qing');
+ assert.equal(shelf('w-quantangwen'),'books');
+});
