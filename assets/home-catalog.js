@@ -27,6 +27,50 @@ function linkBiographies(input, output, report) {
   refresh();
 }
 
+// Count rendered rows across the two grids. A paired edition occupies a
+// single entry, even when its individual witness links are visible.
+function epitaphPreview(section, query) {
+  const entries = [...section.querySelectorAll(':scope > ul > li')];
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'epitaph-more';
+  button.setAttribute('aria-controls','epitaph-entries');
+  section.append(button);
+  let expanded = false;
+  let firstExtra;
+  function refresh() {
+    // When searching, the catalogue filter owns visibility for every entry.
+    if (query.value.trim() || section.hidden || !section.open || !section.clientWidth) {
+      button.hidden = true;
+      return;
+    }
+    for (const entry of entries) entry.hidden = false;
+    const rows = new Set();
+    firstExtra = entries.findIndex(entry => rows.add(entry.offsetTop).size > 10);
+    button.hidden = firstExtra < 0;
+    if (button.hidden) return;
+    if (!expanded) {
+      for (const entry of entries.slice(firstExtra)) entry.hidden = true;
+    }
+    button.setAttribute('aria-expanded',String(expanded));
+    button.innerHTML = ui(expanded ? 'Show fewer' : 'Show more');
+  }
+  button.addEventListener('click', () => {
+    expanded = !expanded;
+    refresh();
+    if (expanded) entries[firstExtra]?.querySelector('summary, a')?.focus({preventScroll:true});
+    else button.scrollIntoView({block:'nearest'});
+  });
+  section.addEventListener('toggle', refresh, true);
+  let width;
+  new ResizeObserver(([entry]) => {
+    if (width === entry.contentRect.width) return;
+    width = entry.contentRect.width;
+    refresh();
+  }).observe(section);
+  return refresh;
+}
+
 let installed = false;
 export function loadHomeCatalog() {
   if (installed) return;
@@ -35,6 +79,7 @@ export function loadHomeCatalog() {
   const query = document.getElementById('book-query');
   const total = document.getElementById('home-source-total');
   const epitaphs = document.getElementById('home-sources-epitaphs');
+  const refreshEpitaphs = epitaphPreview(epitaphs, query);
   const links = [...document.querySelectorAll('.home-topic-links a')];
   const key = link => new URL(link.href).searchParams.get('section');
   let active;
@@ -99,6 +144,7 @@ export function loadHomeCatalog() {
     }
     titles = count;
     summarize();
+    refreshEpitaphs();
   }
   function navigate(scroll) {
     const section = new URLSearchParams(location.search).get('section');

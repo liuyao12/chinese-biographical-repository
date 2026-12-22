@@ -66,6 +66,17 @@
 #home-sources-epitaphs li a { display: block; color: var(--rw-ink); font: 17px/1.55 var(--rw-song); }
 #home-sources-epitaphs li a:hover { color: var(--rw-ochre); text-decoration: underline; }
 #home-sources-epitaphs li small:empty { display: none; }
+#home-sources-epitaphs .epitaph-more {
+  display:block; width:100%; min-height:44px; margin:0 0 16px;
+  background:#f4ece0; color:var(--rw-ochre); border:1px solid #d7c5b2;
+  font:600 16px/1.45 var(--rw-song); letter-spacing:.04em;
+}
+#home-sources-epitaphs .epitaph-more::after {
+  content:""; display:inline-block; margin-left:.7em; width:.48em; height:.48em;
+  border:solid currentColor; border-width:0 1px 1px 0; transform:translateY(-.18em) rotate(45deg);
+}
+#home-sources-epitaphs .epitaph-more[aria-expanded=true]::after { transform:rotate(225deg); }
+#home-sources-epitaphs .epitaph-more:hover { background:#ebdfcd; }
 #home-sources-epitaphs .epitaph-highlights {
   grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr));
   gap: 12px; margin: 12px 0 20px;

@@ -52,11 +52,11 @@ function epitaphHTML(group) {
   const chapters = collected_chapters.map(row => ({...row, id:row.chapter_id,
     href:'reader.html#' + new URLSearchParams({work:row.work_id,chapter:row.chapter_id})}));
   const entries = epitaphTexts(group.works.concat(chapters), texts);
-  return `<details class="home-source-group" data-collection="records" id="home-sources-epitaphs">
+  return `<details class="home-source-group" data-collection="records" id="home-sources-epitaphs" open>
     <summary><h2>${ui(group.title)} <small>${ui('{count} entries', {count:entries.length})}</small></h2></summary>
     <p>${ui('Received texts and excavated inscriptions')}</p>
     <ul class="epitaph-highlights">${entries.filter(w => w.witnesses).map(epitaphEntry).join('')}</ul>
-    <ul>${entries.filter(w => !w.witnesses).map(epitaphEntry).join('')}</ul>
+    <ul id="epitaph-entries">${entries.filter(w => !w.witnesses).map(epitaphEntry).join('')}</ul>
   </details>`;
 }
 

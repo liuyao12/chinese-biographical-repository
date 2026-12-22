@@ -244,6 +244,8 @@ export default {
   'Source collection directory':'文獻目錄', 'Early histories and chronological works':'秦漢經史與編年通史',
   'Three Kingdoms, Jin and Northern and Southern Dynasties':'三國兩晉南北朝',
   'Epitaphs':'墓誌',
+  'Show more':'顯示更多',
+  'Show fewer':'收起列表',
   'Search by place role':'籍貫範圍',
   'Search and filter':'搜尋與篩選',
   'Region, prefecture and county':'省、府、州縣',
