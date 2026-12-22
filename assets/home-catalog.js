@@ -91,6 +91,7 @@ export function loadHomeCatalog() {
       terms: [...card.querySelectorAll('a, summary, small, .home-source-author')]
         .flatMap(node => node.dataset.i18n
           ? [node.dataset.i18n,t(node.dataset.i18n,{},'zh-Hant')] : [node.textContent])
+        .concat(card.dataset.search || [])
         .map(text => text.toLocaleLowerCase())
     }))
   }));

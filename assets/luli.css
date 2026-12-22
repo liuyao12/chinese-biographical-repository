@@ -119,9 +119,26 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   #ji { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
 .officer { display:block; font: .9rem/1.7 system-ui,sans-serif }
-#banners { padding:1.5rem 0 4rem; border-top:2px solid var(--rw-ink) }
-#banners h2 { font-size:1.75rem }
-#banners>a { float:right }
+#banners:not(:target), body:has(#banners:target) :is(.catalog,main>footer,header a[href="#banners"]),
+body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
+#banners { padding:1.5rem 0 4rem; max-width:70rem; margin:auto; scroll-margin-top:12rem }
+#banners h1 { font-size:1.9rem }
+.banner-views { display:flex; gap:.4rem; margin-bottom:.85rem; border-bottom:1px solid var(--rw-rule) }
+.banner-views button { border-radius:4px 4px 0 0; font-size:.95rem; padding:.55rem .75rem }
+#banner-members { margin-top:1.2rem }
+.affiliation { display:grid; grid-template-columns:minmax(14rem,1fr) 2fr; gap:.5rem 2rem; padding:1rem 0; border-top:1px solid var(--rw-rule) }
+.affiliation h3 { font:600 1.13rem/1.55 var(--rw-song); margin:0; color:var(--rw-ink) }
+.affiliation a { font-size:.92rem }
+.affiliation .member { display:grid; grid-template-columns:8rem 1fr; gap:.3rem .6rem }
+.affiliation .member+.member { margin-top:.65rem }
+.affiliation .member strong a { color:var(--rw-ink); font:600 1.12rem/1.55 var(--rw-song) }
+.member small { display:block; color:var(--rw-muted) }
+.member div a { display:block }
+@media(max-width:760px) {
+  .affiliation { grid-template-columns:1fr }
+  .affiliation .member { grid-template-columns:5rem 1fr }
+  .banner-views button { font-size:.9rem; padding:.5rem; flex:auto }
+}
 .unit-filter { display:flex; gap:.7rem; margin:1rem 0 }
 #units h3 { margin:1.6rem 0 0; font: bold 1.22rem/1.7 var(--rw-song) }
 #units ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr)); padding:0; gap:1px; background:var(--rw-rule); border:1px solid var(--rw-rule) }

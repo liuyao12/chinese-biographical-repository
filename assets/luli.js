@@ -406,6 +406,32 @@ export function byPerson(rows) {
   }
   return groups;
 }
+
+// An officer's name is not a numbered unit ID. Group only the exact
+// affiliation as recorded, retaining each person's separate witnesses.
+export function bannerMembers(rows,query='') {
+  const groups=new Map();
+  const matches=searchIndex(rows.filter(r=>{
+    const c=r.command;
+    return c?.banner_name && c.office && c.officer && r.banner?.includes(c.banner_name)
+      && r.banner.includes(c.officer+c.office+'下');
+  }))(query);
+  for(const row of matches) {
+    if(!groups.has(row.banner)) groups.set(row.banner,[]);
+    groups.get(row.banner).push(row);
+  }
+  const order='正黃旗 鑲黃旗 正白旗 鑲白旗 正紅旗 鑲紅旗 正藍旗 鑲藍旗'.split(' ');
+  const rank=group=>order.indexOf(group[0].command.banner_name);
+  return {
+    count:byPerson(matches).size,
+    groups:[...groups.values()].sort((a,b)=>rank(a)-rank(b))
+      .map(group=>({banner:group[0].banner,command:group[0].command,people:byPerson(group)}))
+  };
+}
+export function bannerURL(command) {
+  return '?'+new URLSearchParams({officer:[command.banner_name,command.office,command.officer].join(' '),
+    view:command.has_comparison?'units':'members'})+'#banners';
+}
 export function inSource(rows,book,volume) {
   return rows.filter(r=>(!book||r.book_id===book) && (!volume||r.volume===Number(volume)));
 }

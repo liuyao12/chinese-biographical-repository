@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {volumeCoverage,volumeRanges} from '../assets/luli.js';
+import {volumeCoverage,volumeRanges,bannerMembers,bannerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
@@ -139,6 +139,22 @@ test('scope separates personal places and family origins without double counting
   assert.deepEqual(filterRows([mock],{scope:'寄籍',ji:'商籍'}).hits,[mock]);
   assert.equal(filterRows([mock],{scope:'祖籍',sheng:'甲地'}).hits.length,0);
   assert.equal(filterRows([mock],{scope:'all',sheng:'乙地',ji:'民籍'}).hits.length,0);
+});
+test('banner membership preserves every explicit command, person and source independently',()=>{
+  const members=bannerMembers(corpus);
+  const expected=corpus.filter(r=>r.command);
+  const listed=members.groups.flatMap(group=>[...group.people.values()].flat());
+  assert.equal(members.count,byPerson(expected).size);
+  assert.deepEqual(listed.map(r=>r.id).sort(),expected.map(r=>r.id).sort());
+  assert.ok(!listed.some(r=>r.id==='dg1822-001-046'));
+  const helun=bannerMembers(corpus,'和伦').groups.find(g=>g.banner==='鑲藍旗滿洲和倫佐領下');
+  assert.deepEqual([...helun.people.values()].map(rows=>rows.map(r=>r.id)),[
+    ['jc-006-327','dg1822-002-028'],['jc-006-327-2','dg1822-002-090']]);
+  assert.match(bannerURL(helun.command),/view=members#banners$/);
+  const mengji=bannerMembers(corpus,'夢吉 六格').groups[0];
+  assert.equal(mengji.banner,'正藍旗滿洲六格佐領下');
+  assert.match(bannerURL(mengji.command),/view=units#banners$/);
+  assert.equal(bannerMembers(corpus,'慶祥 慧成').groups[0].command.office,'署佐領');
 });
 test('banner officers are attestations, not proven unit identifications',()=>{
   const {units}=JSON.parse(readFileSync(new URL('../data/qing-banner-units.json',import.meta.url)));

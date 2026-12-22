@@ -1,6 +1,6 @@
 import {escapeHTML as h} from './core.js';
 import {ui,bindText} from './i18n.js';
-import {volumeCoverage,volumeRanges} from './luli.js';
+import {volumeCoverage,volumeRanges,bannerURL} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -44,8 +44,8 @@ function witness(r,data,multi,fields) {
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
-  const officer=r.command?.has_comparison===false ? '<small>'+ui('No matching succession identified')+'</small>' : r.command ? '<a class="officer" href="?officer='+encodeURIComponent([r.command.banner_name,r.command.office,r.command.officer].join(' '))+
-    '#banners">'+h(r.command.officer+r.command.office)+' · '+ui('Compare successions')+'</a>' : '';
+  const officer=r.command ? '<a class="officer" href="'+h(bannerURL(r.command))+'">'+
+    h(r.command.officer+r.command.office)+' · '+ui(r.command.has_comparison?'Compare successions':'View members')+'</a>' : '';
   const notes=supplement+grouping+places+officer+checks;
   const session=r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
