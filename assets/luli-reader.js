@@ -34,7 +34,6 @@ function article(id,visible,all) {
 function witness(r,data,multi,fields) {
   const checks=r.external?'<details class="register"><summary>'+ui('Register comparisons')+'</summary>'+
     r.external.map(c=>'<p>《'+h(c.source)+'》'+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
-  const anchor = '#'+encodeURIComponent(r.id);
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
   const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
@@ -55,7 +54,7 @@ function witness(r,data,multi,fields) {
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r.external)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+'</div>'+
-    '<div class="source"><a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a>'+raw+'</div></div>';
+    '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+'</div></div>';
 }
 
 function showCoverage(rows) {
