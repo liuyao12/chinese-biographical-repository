@@ -332,6 +332,8 @@ export default {
   'Source reading':'本錄',
   'Show all readings':'對照原錄',
   'Exam session':'科年',
+  'Rank evidence':'名次依據',
+  'Exam session and ranks':'科年與名次',
   'Exam year (match any)':'科年（可複選）',
   'Birth year (CE)':'生年（西元）',
   'Earliest birth year':'最早生年',

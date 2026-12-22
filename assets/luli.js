@@ -45,6 +45,10 @@ function rowKeys(row) {
     const common=keys([row.id,row.person_id,row.cbr_id,row.book,row.name,row.age_text,
       ...(row.clan_forms||[row.hala]).filter(Boolean).flatMap(form=>[form,form+row.name,form+'氏'+row.name]),
       row.session,row.exam_type,row.session_year,row.session_label,
+      ...(row.exam_ranks||[]).flatMap(x=>[
+        x.label,x.reading,x.stage+'第'+x.position+'名',x.stage+x.division+'第'+x.position+'名',
+        x.district&&x.district+x.stage,x.year&&x.year+x.stage
+      ]),
       row.session_label&&row.session_label+row.exam_type,
       row.session_label&&row.session+row.session_kind+row.exam_type,
       row.regnal_year&&row.session.slice(0,2)+row.regnal_year+'年'+row.session.slice(2)+row.session_kind,
@@ -81,6 +85,8 @@ function identityNames(r) {
 function matchPlaces(r,scope,terms,people) {
   const {common,places}=rowKeys(r);
   const names=terms.length ? keys((people.get(r.person_id)||[r]).flatMap(identityNames)) : '';
+  // A stage on its own selects the source rubric. More specific terms can match earlier results.
+  if(terms.length===1 && ['鄉試','會試'].includes(terms[0]) && r.exam_type!==terms[0])return [];
   return locations(r,scope).filter(p=>terms.every(t=>common.includes(t)||names.includes(t)||places.get(p).includes(t)));
 }
 const termsFor=query=>fold(query.trim()).split(/\s+/u).filter(Boolean).map(t=>

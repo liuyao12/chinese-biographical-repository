@@ -9,6 +9,23 @@ const q=el('q'), volume=el('volume'), book=el('book');
 const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
+function rankDetails(r) {
+  const list=r.exam_ranks||[];
+  if(!list.length)return {labels:'',details:''};
+  const brief=list.filter(x=>['鄉試','會試','殿試'].includes(x.stage)||x.stage===r.exam_type);
+  const labels=(brief.length?brief:list).map(x=>{
+    const year=x.year&&x.year!==r.session_year?x.year+' ':'';
+    return '<span>'+h(year+x.label)+'</span>';
+  }).join('');
+  const evidence=list.map(x=>{
+    const ref='第'+x.witness_volume+'冊'+(r.locator_kind==='scan'?'影像':'頁')+x.page;
+    return '<li><b>'+h([x.year,x.label].filter(Boolean).join(' '))+'</b>　'+h(ref)+
+      '<br>'+h(x.reading)+(x.note?'<br>'+h(x.note):'')+'</li>';
+  }).join('');
+  return {labels:'<div class="rank-list">'+labels+'</div>',
+    details:'<details class="rank-notes"><summary>'+ui('Rank evidence')+
+      ' ('+list.length+')</summary><ul>'+evidence+'</ul></details>'};
+}
 function placeButtons(p,text) {
   const scope=p.role==='原籍'?'祖籍':p.role||'';
   return registrationParts(p,text).map(part=>{
@@ -59,12 +76,14 @@ function witness(r,data,multi,fields) {
   const session=r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
     r.session?h(r.session):ui('Not recorded');
+  const ranks=rankDetails(r);
   const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
-      (r.exam_type?'<small>'+h([r.session_year,r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+'</div>'+
-    '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+'</div></div>';
+      (r.exam_type?'<small>'+h([r.session_year,r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
+      ranks.labels+'</div>'+
+    '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+'</div>'+ranks.details+'</div>';
 }
 
 function showCoverage(rows) {

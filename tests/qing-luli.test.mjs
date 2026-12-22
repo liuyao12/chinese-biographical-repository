@@ -5,6 +5,23 @@ import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('exam ranks retain source, list, individual and stage',()=>{
+  const lookup=searchIndex(corpus);
+  const record=id=>corpus.find(r=>r.id===id);
+  for(const r of corpus) for(const x of r.exam_ranks||[]) {
+    assert.ok(x.position>0&&Number.isInteger(x.position)&&x.stage&&x.division);
+    assert.ok(x.witness_volume>0&&x.page>0&&x.reading);
+    assert.ok(!JSON.stringify(x).includes('.pdf'));
+  }
+  assert.equal(lookup('湯復蓀 順天鄉試第52名')[0].id,'jc-121-365');
+  assert.equal(lookup('湯復蓀 江南鄉試副榜第21名').length,2);
+  assert.equal(lookup('戴蘭芬 殿試一甲第1名')[0].id,'dg1822-002-038');
+  assert.equal(record('dg1822-002-038').exam_ranks.find(x=>x.stage==='殿試').witness_volume,1);
+  assert.deepEqual(['jc-014-001','jc-014-001-2'].map(id=>record(id).exam_ranks.find(x=>x.stage==='會試').position),[68,31]);
+  assert.deepEqual(record('jc-013-087').exam_ranks.filter(x=>x.stage==='覆試').map(x=>x.position),[13,7]);
+  assert.equal(record('jc-014-139').exam_ranks.some(x=>x.stage==='會試'),false);
+  assert.equal(record('dg1822-002-053').exam_ranks.find(x=>x.stage==='會試').year,1820);
+});
 // Keep comparisons of completed editions stable as later volumes arrive.
 const rows=corpus.filter(r=>r.book_id==='dg1822'||(r.book_id==='jc'&&[3,4,5,6,7,419].includes(r.volume)));
 const find=searchIndex(rows);
@@ -38,7 +55,7 @@ test('the 1822 register preserves the roles of reviewed aliases and separates ra
 });
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
-  const allowed=new Set('id person_id book_volumes volume_reviewed age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+  const allowed=new Set('id person_id book_volumes volume_reviewed age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text exam_ranks birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {

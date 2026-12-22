@@ -75,6 +75,18 @@ h2 { font-size:1.25rem }
 h2 a { color:inherit }
 article { font:1.08rem/1.65 var(--rw-song); border-bottom:1px solid var(--rw-rule) }
 .witness { scroll-margin-top:1rem; text-wrap:pretty }
+.rank-list { margin-top:.32rem; white-space:normal; font: .87rem/1.55 system-ui,sans-serif; font-variant-numeric:tabular-nums }
+.rank-notes { grid-column:1/-1; white-space:normal }
+.rank-notes summary { width:fit-content; cursor:pointer }
+.rank-list span { display:block; overflow-wrap:anywhere }
+.rank-notes ul { margin:.35rem 0 0; padding:0; list-style:none; white-space:normal }
+.rank-notes li+li { margin-top:.45rem; padding-top:.45rem; border-top:1px solid var(--rw-rule) }
+.rank-notes b { color:inherit; font-weight:600 }
+@media(min-width:1001px) {
+  .head,.witness,.profile {grid-template-columns:1.26fr 1.1fr .83fr minmax(8.3rem,1fr) 1fr}
+  .rank-notes ul { columns:2; column-gap:2rem }
+  .rank-notes li { break-inside:avoid }
+}
 :is(.witness,.profile)>div:first-child>span { display:inline-block }
 #chosen { display:flex; gap:.35rem; flex-wrap:wrap }
 #chosen button { padding:.18rem .52rem; font-size:.87rem; margin-bottom:.7rem; border-radius:3px }
