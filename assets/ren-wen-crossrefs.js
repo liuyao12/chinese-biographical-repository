@@ -1,4 +1,4 @@
-import {escapeHTML as h} from './core.js';
+import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui} from './i18n.js';
 import {chapterPeople, peopleIndex, personSources} from './ren-wen-links.js';
 import {sourcePassageURL} from './corpus-reader.js';
@@ -77,7 +77,7 @@ export function linkChapter(root, chapter, paragraphs) {
         const first = document.getElementById(locations[0].id);
         const profile = first?.getAttribute('href') || 'person.html#' + encodeURIComponent(row.id);
         return '<div class="rw-reference"><a class="rw-profile" href="' + h(profile) + '">' + h(label) +
-          '</a><small>' + h(forms.filter(x => x !== label).join('、')) + '</small>' +
+          '</a><small>' + forms.filter(x => x !== label).map(properNameHTML).join('、') + '</small>' +
           '<a href="' + h(timelineURL(row.id)) + '">' + ui('Family timeline') + '</a>' +
           '<a href="' + h(locations[0].url) + '">' + ui('In text') + ' ↓</a>' +
           numberedLinks(locations) + '</div>';

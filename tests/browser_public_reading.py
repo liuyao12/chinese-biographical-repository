@@ -115,6 +115,15 @@ def check_tasks(page, base, mobile, screenshots):
     page.locator('.chapter-entry').filter(has_text='秦始皇').click()
     person = page.locator('.corpus-text .cbr-person-link').first
     expect(person).to_be_visible()
+    adjacent = page.locator('[id="c-shiji-006-shihuang:p046"] .cbr-person-link').filter(has_text=re.compile('^(侯生|盧生)$'))
+    assert adjacent.evaluate_all("""links => links.some(a => {
+        const b = a.nextSibling;
+        if (a.textContent !== '侯生' || b?.textContent !== '盧生') return false;
+        const left = a.getClientRects()[a.getClientRects().length-1], right = b.getClientRects()[0];
+        return [a,b].every(e => getComputedStyle(e).textDecorationStyle === 'solid'
+          && getComputedStyle(e).textDecorationLine === 'underline')
+          && (right.top > left.top + 5 || right.left - left.right >= 3);
+    })""")
     if mobile:
         assert not page.locator('#chapter-directory').evaluate('node => node.open')
         assert person.evaluate('node => node.getBoundingClientRect().top < innerHeight')

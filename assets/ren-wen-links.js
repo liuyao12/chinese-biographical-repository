@@ -25,7 +25,10 @@ export function personSources(person) {
   }
   for (const row of person.table_occurrences || []) {
     const url = nativeTableURL(row);
-    if (url) links.push({url,title:row.title,witness:row.table_id,id:row.cell_id || row.table_id,work:row.work_id || 'w-shiji'});
+    if (url) {
+      const title=row.title?.replace(/^([^《〈卷]+)(卷[〇一二三四五六七八九十百千零\d]+[上中下]?)([^（(]+表)/u,'《$1》$2〈$3〉');
+      links.push({url,title,witness:row.table_id,id:row.cell_id || row.table_id,work:row.work_id || 'w-shiji'});
+    }
   }
   return links;
 }
