@@ -58,7 +58,12 @@ function rowKeys(row) {
 // Courtesy names, sobriquets and other readings stay with their witness.
 function identityNames(r) {
   const out=[r.name];
-  for(const {kind,form} of r.names) {
+  const formsToIndex=[...r.names];
+  for(const {later_name} of r.external||[]) if(later_name) {
+    const given=name=>r.surname&&name.startsWith(r.surname)?name.slice(r.surname.length):name;
+    formsToIndex.push({kind:'原名',form:given(r.name)},{kind:'更名',form:given(later_name)});
+  }
+  for(const {kind,form} of formsToIndex) {
     if(!['原名','改名','更名'].includes(kind)) continue;
     const forms=[form];
     if(r.surname) forms.push(r.surname+form);

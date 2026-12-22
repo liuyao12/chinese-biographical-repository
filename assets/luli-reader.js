@@ -16,12 +16,13 @@ function article(id,visible,all) {
   const person='<small><a href="?q='+encodeURIComponent(r.person_id)+'">'+h(r.person_id)+
     (multi?' · '+ui('Compare biographies'):'')+'</a>'+
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
-  function fields(data,heading,notes='',pending=false) {
+  function fields(data,heading,notes='',pending=false,comparisons=[]) {
     const rank=data.rank?'<span class="sibling-order">'+h(data.rank)+'</span>':'';
     const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+h(data.title||id)+'</a>'+rank+'</h2>':
       (data.title?'<b>'+h(data.title)+'</b>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、');
-    return '<div lang="zh-Hant">'+title+names+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+    const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+h(c.later_name)+' · '+h(c.source)+'</small>').join('');
+    return '<div lang="zh-Hant">'+title+names+later+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+h(data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
@@ -51,7 +52,7 @@ function witness(r,data,multi,fields) {
     r.session?h(r.session):ui('Not recorded');
   const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
-  return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review)+
+  return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r.external)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+'</div>'+
     '<div class="source"><a href="'+anchor+'">《'+h(r.book)+'》<br>'+cite(r)+'</a>'+raw+'</div></div>';

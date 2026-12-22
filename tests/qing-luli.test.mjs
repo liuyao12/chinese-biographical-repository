@@ -47,7 +47,11 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.match(r.person_id,/^llp-\d{5,}$/);
     assert.ok(r.book && r.id.startsWith(r.book_id+'-'));
     const locator=r.book_id+'/'+r.volume;
-    for (const check of r.external||[]) assert.deepEqual(Object.keys(check).sort(),['locator','reading','source']);
+    for (const check of r.external||[]) {
+      const {later_name,...citation}=check;
+      assert.deepEqual(Object.keys(citation).sort(),['locator','reading','source']);
+      if(later_name) assert.ok(check.reading.includes(later_name)&&check.reading.includes('原名'));
+    }
     const prev=last.get(locator);
     assert.ok(r.printed_last>=r.printed_first);
     if(r.locator_kind==='scan'){
@@ -347,6 +351,18 @@ test('former names retrieve every linked source without joining namesakes',()=>{
   assert.equal(byPerson(lookup('王藻')).size,2);
   assert.deepEqual(lookup('王藻 懷寧').map(r=>r.name),['王璪']);
   assert.deepEqual(lookup('王藻 通州').map(r=>r.name),['王藻']);
+});
+test('later names from cited comparisons are searchable but separate from the printed heading',()=>{
+  const lookup=searchIndex(corpus);
+  for(const [name,later,source] of [['秀寧','秀堃','大連圖書館'],['冼倬邦','冼斌','南海縣志']]){
+    for(const q of [later,'更名'+later,'原名'+name]){
+      const hits=lookup(q);
+      assert.deepEqual(hits.map(r=>r.name),[name]);
+      assert.ok(hits[0].external.some(c=>c.later_name===later&&c.source.includes(source)));
+      assert.ok(!hits[0].names.some(n=>n.kind==='更名'));
+    }
+  }
+  assert.equal(lookup('他他拉氏秀堃')[0].name,'秀寧');
 });
 test('different headwords stay attached to the relevant witnesses',()=>{
   const [a,b]=searchIndex(corpus)('湯祖壽');
