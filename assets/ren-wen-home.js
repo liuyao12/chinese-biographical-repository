@@ -25,7 +25,7 @@ function chapterSearch(report) {
     report(matches.length);
     output.innerHTML = matches.length ? '<h3>' + ui('Chapter directory · {count}',{count:matches.length}) +
       '</h3><div class="rw-scroll">' + matches.map(m => '<a href="' + h(m.url) + '">《' +
-        h(m.title) + '》 ' + h(m.label) + '</a>').join('') + '</div>' : '';
+        h(m.title) + (m.chapter ? '・'+h(m.chapter) : '') + '》 ' + h(m.volume) + '</a>').join('') + '</div>' : '';
   }
   input.addEventListener('input',find);
   if (input.value) void find();
@@ -69,7 +69,7 @@ export function connectHome(reportChapters) {
     if (!people) { results.innerHTML = ui('Loading sources…'); return; }
     const rows = searchPeople(people,term);
     const items = rows.slice(0,7).map(row => '<div class="rw-match"><a href="' + personLink(row.id) + '">' +
-      h(titleFirstLabel(row.label)) + '<small>' + h(row.id) + '</small></a><button type="button" data-person="' +
+      '<span class="rw-proper">'+h(titleFirstLabel(row.label)) + '</span><small>' + h(row.id) + '</small></a><button type="button" data-person="' +
       h(row.id) + '">' + ui('Sources') + ' ↓</button></div>');
     results.innerHTML = items.join('') + '<a class="rw-all" href="cbr.html?' + h(new URLSearchParams({q:term}).toString()) +
       '">' + ui('Person index · {count} matches →',{count:rows.length}) + '</a>';

@@ -1,6 +1,7 @@
 """Exercise public reader tasks against either a staged site or the deployed URL."""
 import argparse
 import os
+import re
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
@@ -23,6 +24,9 @@ def check_tasks(page, base, mobile, screenshots):
     query = page.get_by_label('搜尋書名或作者')
     expect(page.locator('.home-source-card').first).to_be_visible()
     first_book = page.locator('.home-source-card h3 a').first
+    expect(first_book.locator('cite')).to_have_text('史記')
+    assert first_book.inner_text() == '史記'
+    assert first_book.locator('cite').evaluate("e => getComputedStyle(e).textDecorationStyle") == 'wavy'
     assert first_book.evaluate('node => node.getBoundingClientRect().bottom <= innerHeight')
     capture('catalogue')
     epitaphs = page.locator('#home-sources-epitaphs')
@@ -40,6 +44,9 @@ def check_tasks(page, base, mobile, screenshots):
     query.fill('秦始皇')
     expect(banners).to_be_hidden()
     expect(page.locator('#rw-chapters a').first).to_be_visible()
+    titles = page.locator('#rw-chapters a').first.locator('cite')
+    expect(titles).to_have_text(['史記', '秦始皇本紀'])
+    assert titles.evaluate_all('([a,b]) => b.getBoundingClientRect().left - a.getBoundingClientRect().right >= 3')
     query.fill('謝濟世')
     expect(page.locator('#luli-books a').first).to_be_visible()
     expect(page.locator('#home-source-total')).to_contain_text('人')
@@ -84,7 +91,7 @@ def check_tasks(page, base, mobile, screenshots):
     expect(page.locator('#home-source-total')).to_contain_text('沒有相符')
     query.fill('陳壽')
     expect(page.locator('.home-source-card:visible')).to_have_count(1)
-    page.get_by_role('link', name='《三國志》', exact=True).click()
+    page.get_by_role('link', name='三國志', exact=True).click()
     expect(page.locator('[data-catalogue]')).to_have_attribute('href', './?section=histories')
     page.get_by_label('搜尋篇名或卷號').fill('三少帝紀')
     entry = page.locator('.volume-directory-entry').filter(has=page.locator('a[href*="c-sanguozhi-004-jin033-wangxiang"]'))
@@ -103,11 +110,20 @@ def check_tasks(page, base, mobile, screenshots):
     capture('volume')
 
     page.locator('.public-nav').get_by_role('link', name='文獻目錄').click()
-    page.get_by_role('link', name='《史記》', exact=True).click()
+    page.get_by_role('link', name='史記', exact=True).click()
     page.get_by_label('搜尋篇名或卷號').fill('秦始皇')
     page.locator('.chapter-entry').filter(has_text='秦始皇').click()
     person = page.locator('.corpus-text .cbr-person-link').first
     expect(person).to_be_visible()
+    adjacent = page.locator('[id="c-shiji-006-shihuang:p046"] .cbr-person-link').filter(has_text=re.compile('^(侯生|盧生)$'))
+    assert adjacent.evaluate_all("""links => links.some(a => {
+        const b = a.nextSibling;
+        if (a.textContent !== '侯生' || b?.textContent !== '盧生') return false;
+        const left = a.getClientRects()[a.getClientRects().length-1], right = b.getClientRects()[0];
+        return [a,b].every(e => getComputedStyle(e).textDecorationStyle === 'solid'
+          && getComputedStyle(e).textDecorationLine === 'underline')
+          && (right.top > left.top + 5 || right.left - left.right >= 3);
+    })""")
     if mobile:
         assert not page.locator('#chapter-directory').evaluate('node => node.open')
         assert person.evaluate('node => node.getBoundingClientRect().top < innerHeight')
@@ -129,7 +145,7 @@ def check_tasks(page, base, mobile, screenshots):
     capture('chapter')
 
     page.locator('.public-more summary').click()
-    page.locator('.public-nav').get_by_role('link', name='《史記》年表', exact=True).click()
+    page.locator('.public-nav').get_by_role('link', name=re.compile(r'^史記\s*年表$')).click()
     other = page.locator('.related-table a')
     other.click()
     expect(page.locator('[data-native-table] .source-cell').first).to_be_visible()
