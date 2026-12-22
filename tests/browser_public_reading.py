@@ -172,9 +172,10 @@ def check_tasks(page, base, mobile, screenshots):
     expect(page.locator('#units h3').first).to_be_visible()
     expect(page.locator('#units')).to_contain_text('正藍旗滿洲第三參領第十佐領')
     expect(page.locator('#units')).to_contain_text('正藍旗滿洲第五參領第一佐領')
+    expect(page.locator('#units a[href*="view=members"]').first).to_contain_text('六格')
     page.locator('#show-members').click()
     page.locator('.member a[href$="#jc-003-315"]').click()
-    expect(page.locator('#jc-003-315.current')).to_be_visible()
+    expect(page.locator('article.current #jc-003-315')).to_be_visible()
     assert not errors, errors
 
 

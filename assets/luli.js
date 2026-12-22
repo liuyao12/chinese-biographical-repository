@@ -428,9 +428,9 @@ export function bannerMembers(rows,query='') {
       .map(group=>({banner:group[0].banner,command:group[0].command,people:byPerson(group)}))
   };
 }
-export function bannerURL(command) {
+export function bannerURL(command,view=command.has_comparison?'units':'members') {
   return '?'+new URLSearchParams({officer:[command.banner_name,command.office,command.officer].join(' '),
-    view:command.has_comparison?'units':'members'})+'#banners';
+    view})+'#banners';
 }
 export function inSource(rows,book,volume) {
   return rows.filter(r=>(!book||r.book_id===book) && (!volume||r.volume===Number(volume)));

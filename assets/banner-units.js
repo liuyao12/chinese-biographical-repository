@@ -10,6 +10,7 @@ const showUnits=document.getElementById('show-units');
 const url=new URL(location.href);
 holder.value=url.searchParams.get('officer')||'';
 let view=url.searchParams.get('view')||(holder.value?'units':'members');
+if(view!=='units') view='members';
 function title() {
   document.title=t(location.hash==='#banners'?'Eight Banners Zuoling Database':'Qing examination biographies')+' · 人文';
 }
@@ -34,6 +35,18 @@ function affiliationHTML({banner,command,people}) {
   return '<section class="affiliation"><div><h3>'+h(banner)+'</h3>'+comparison+'</div><div>'+
     [...people.values()].map(memberHTML).join('')+'</div></section>';
 }
+// Mirror the lüli comparison by banner, office and name only. No numbered
+// unit is assigned to a member through this cross-reference.
+function compareNames(unit,rows) {
+  const officers=new Map();
+  for(const {command:c} of rows) {
+    if(c?.has_comparison && c.banner_name===unit.banner && c.office===unit.office &&
+      unit.holders.some(holder=>holder.name===c.officer)) officers.set(c.officer,c);
+  }
+  if(!officers.size) return '';
+  return '<p>'+ui('Same officer name in biographies')+' · '+[...officers.values()].map(c=>
+    '<a href="'+h(bannerURL(c,'members'))+'">'+h(c.officer)+' →</a>').join('、')+'</p>';
+}
 async function open() {
   let rows;
   let register;
@@ -55,7 +68,7 @@ async function open() {
         encodeURIComponent(unit.title.replace(/^.*?(?=第)/,'').replace('參',unit.id==='bq-28-2-6'?'𠫵':unit.id==='bq-5-1-3'?'叅':'㕘')+
           ({'bq-5-1-3':'係康熙三十四年分立','bq-28-2-6':'係天聰年間','bq-3-5-5':'亦係','bq-14-2-7':'係天聰八年','bq-7-1-2':'亦係','bq-14-3-10':'亦係','bq-15-5-1':'係於布爾海','bq-15-4-1':'初令佟保貴'}[unit.id]||''));
       return '<section><h3>'+h(unit.title)+'</h3><a href="'+h(original)+'">'+h(source)+
-        ui('Vol. {volume} · register',{volume:unit.volume})+' ↗</a><ol>'+
+        ui('Vol. {volume} · register',{volume:unit.volume})+' ↗</a>'+compareNames(unit,rows||[])+'<ol>'+
         unit.holders.map(x=>'<li'+(terms.some(t=>fold(x.name).includes(t))?' class="match"':'')+'>'+
           h(x.name)+(x.kin?'<small>'+h(x.kin)+'</small>':'')+
           (x.returnTo?'<small>'+ui('Resumes position {n}',{n:x.returnTo})+'</small>':'')+'</li>').join('')+'</ol></section>';

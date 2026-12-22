@@ -275,6 +275,7 @@ export default {
   'Successions · {count}':'承接表 · {count} 組',
   'Grouped by the affiliation recorded in each biography. Select a citation to read the entry. Matching officer names alone cannot establish a numbered unit.':'按履歷所載佐領、署佐領或管領分列。點選冊頁可查履歷。僅憑官員同名，尚不能確定所隸第幾佐領或管領。',
   'Compare names in the register':'對讀志書同名官員',
+  'Same officer name in biographies':'履歷所見同名官員',
   'No matching members.':'未見相符的旗人。',
   'View members':'查所屬旗人',
   'Find a holder or unit':'查姓名、旗分、參領或所屬',

@@ -132,7 +132,7 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .affiliation .member { display:grid; grid-template-columns:8rem 1fr; gap:.3rem .6rem }
 .affiliation .member+.member { margin-top:.65rem }
 .affiliation .member strong a { color:var(--rw-ink); font:600 1.12rem/1.55 var(--rw-song) }
-.member small { display:block; color:var(--rw-muted) }
+.member small { display:block; color:var(--rw-muted); font-weight:400 }
 .member div a { display:block }
 @media(max-width:760px) {
   .affiliation { grid-template-columns:1fr }
@@ -146,7 +146,7 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #units li::marker { color:var(--rw-muted); font-size:.8rem }
 #units li.match { background:#faeac9 }
 #units small { display:block; color:var(--rw-muted) }
-@media(max-width:600px){#banners>a { float:none } #units ol { grid-template-columns:1fr 1fr }}
+@media(max-width:600px){#units ol { grid-template-columns:1fr 1fr }}
 #remove-place { margin:0 0 .7rem; font-size:.92rem }
 #address-counts { margin-bottom:1rem }
 #address-counts summary { cursor:pointer; color:var(--rw-ochre); width:fit-content }
