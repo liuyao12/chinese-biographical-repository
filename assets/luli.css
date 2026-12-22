@@ -57,8 +57,10 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 .head,.witness,.profile { display:grid; grid-template-columns:1.29fr 1.16fr .85fr 6.35rem 1.03fr; align-items:baseline; gap:.85rem; padding:.9rem .65rem }
 .sibling-order { display:inline-block; font-size:.95rem; font-weight:400; color:var(--rw-muted) }
 .sibling-order:not(:first-child) { margin-inline-start:.5em }
-.geo-pick { padding:0; border:0; border-radius:2px; background:none; color:var(--rw-ink); font:inherit; text-decoration:underline dotted #8aa69d; text-underline-offset:.22em; vertical-align:baseline }
-.geo-pick:hover,.geo-pick:focus-visible { background:#dcebe4; color:#163e35; text-decoration:underline }
+.geo-pick { display:inline-block; padding:0 .18em; margin-inline-end:.12em; border:0; border-radius:3px; background:#e8e8e8; color:#333; font:inherit; text-decoration:none; vertical-align:baseline; cursor:pointer; white-space:nowrap }
+.geo-pick .geo-name { text-decoration:underline dotted #777; text-underline-offset:.22em }
+.geo-pick:hover,.geo-pick:focus-visible { background:#d5d5d5; color:#222; text-decoration:none }
+.geo-pick:hover .geo-name,.geo-pick:focus-visible .geo-name { text-decoration-style:solid }
 .geo-pick:focus-visible { outline:2px solid currentColor }
 .profile { padding-bottom:.55rem }
 .profile+.witness,.witness+.witness { border-top:1px dashed var(--rw-rule); background:rgba(224,234,225,.25); padding-block:.55rem }
