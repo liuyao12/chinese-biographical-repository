@@ -223,6 +223,14 @@ export function yearCounts(rows) {
 export function yearPicker(target,rows,initial=[]) {
   const groups=new Map(),boxes=new Map();
   const sorted=[...rows].sort((a,b)=>(a.session_year||Infinity)-(b.session_year||Infinity));
+  // A single year can include regular, special and deferred examinations.
+  const labels=new Map();
+  for(const r of sorted) {
+    if(!r.session_year) continue;
+    const first=labels.get(r.session_year);
+    labels.set(r.session_year,first && first!==r.session_label
+      ? r.session_label.split('年')[0]+'年'+r.session.slice(2) : r.session_label);
+  }
   for(const row of sorted) {
     const key=examYear(row);
     if(boxes.has(key)) continue;
@@ -240,7 +248,7 @@ export function yearPicker(target,rows,initial=[]) {
     box.name='year';
     box.value=key;
     box.checked=initial.includes(key);
-    const title=row.session_label?row.session_label+' · '+key:key==='pending'?'科年待錄':'科年未載';
+    const title=row.session_label?labels.get(row.session_year)+' · '+key:key==='pending'?'科年待錄':'科年未載';
     if(box.checked){
       target.open=true;
       if(era) groups.get(era).open=true;

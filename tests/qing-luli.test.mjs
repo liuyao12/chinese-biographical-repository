@@ -53,7 +53,8 @@ test('catalogued heads retain the source and district, with separate preliminary
   assert.deepEqual(citation(brothers[0]),citation(brothers[1]));
   assert.equal(byPerson(lookup('王治 三原縣').filter(r=>r.name==='王治')).size,1);
   assert.equal(filterRows(brothers,{ji:['未載']}).hits.length,0);
-  assert.equal(filterRows(brothers,{ji:['民籍'],year:'pending'}).hits.length,2);
+  assert.equal(filterRows(brothers,{ji:['民籍'],year:'1852'}).hits.length,2);
+  assert.equal(filterRows(brothers,{year:'pending'}).hits.length,0);
   assert.match(brothers[0].group_basis,/第45頁科份載民籍/);
   assert.match(brothers[1].group_basis,/第29頁科份載民籍/);
   assert.equal(citeBiography(brothers[0],(_,v)=>v.first+'–'+v.last),'21–29、45');
@@ -435,7 +436,7 @@ test('exam type comes from the book or volume rubric, independently of dates',()
   assert.equal(byPerson(find('会试')).size,321);
   assert.equal(byPerson(find('恩贡')).size,20);
   assert.equal(find('鄉試').length,0);
-  assert.equal(find('卿祖培')[0].session,undefined);
+  assert.equal(find('卿祖培')[0].session_label,'嘉慶七年壬戌科');
   assert.equal(find('卿祖培')[0].exam_type,'會試');
   assert.equal(find('朱昌頤 道光丙戌会试').length,1);
   assert.equal(find('朱逢辛 道光己丑會試').length,1);
@@ -542,7 +543,7 @@ test('a common profile never overwrites divergent readings',()=>{
   assert.equal(compare('蔡紹洛').info.rank,'');
 });
 test('regnal years, CE dates and examination designations belong to each dated source',()=>{
-  const starts={康熙:1662,雍正:1723,乾隆:1736,嘉慶:1796,道光:1821,咸豐:1851,同治:1862,光緒:1875};
+  const starts={康熙:1662,雍正:1723,乾隆:1736,嘉慶:1796,道光:1821,咸豐:1851,同治:1862,光緒:1875,宣統:1909};
   for(const r of corpus){
     if(!r.session){
       assert.ok(!r.session_year&&!r.session_kind&&!r.regnal_year&&!r.session_label);
@@ -550,7 +551,8 @@ test('regnal years, CE dates and examination designations belong to each dated s
     }
     assert.equal(r.session_year,starts[r.session.slice(0,2)]+r.regnal_year-1);
     assert.ok(r.session_label.endsWith(r.session.slice(2)+r.session_kind));
-    assert.ok(['科','恩科'].includes(r.session_kind));
+    assert.match(r.session_kind,/科$/);
+    assert.equal(r.session.slice(2),'甲乙丙丁戊己庚辛壬癸'[(r.session_year-4)%10]+'子丑寅卯辰巳午未申酉戌亥'[(r.session_year-4)%12]);
   }
   assert.equal(byPerson(find('道光二年壬午恩科會試')).size,231);
   assert.equal(byPerson(find('道光2年 1822 会试')).size,231);
@@ -560,13 +562,26 @@ test('regnal years, CE dates and examination designations belong to each dated s
   assert.equal(find('顧鍾泰')[0].session_label,'光緒十六年庚寅科');
   assert.equal(find('恩科 恩貢').length,0);
 });
+test('volume-one headings follow each individual, including shared and deferred sittings',()=>{
+  const jc=inSource(corpus,'jc'), lookup=searchIndex(jc);
+  const pair=jc.filter(r=>r.id.startsWith('jc-053-105'));
+  assert.deepEqual(pair.map(r=>[r.name,r.session_year,r.exam_type]),
+    [['馮汝騤',1883,'會試'],['馮汝蹊',1882,'鄉試']]);
+  assert.deepEqual(filterRows(pair,{year:1882}).hits.map(r=>r.name),['馮汝蹊']);
+  assert.ok(lookup('潘祖蔭 咸豐二年 會試').some(r=>r.id==='jc-017-129'));
+  assert.ok(lookup('吳縣 道光 會試').some(r=>r.name==='吳鍾駿'));
+  assert.ok(lookup('宣統二年 1910 恩貢').some(r=>r.id==='jc-420-197'));
+  assert.ok(lookup('補行 庚子 辛丑').some(r=>r.session_year===1902));
+  assert.deepEqual(jc.filter(r=>!r.session).map(r=>r.id),
+    ['jc-014-139','jc-060-057-2','jc-383-073','jc-383-079','jc-412-131','jc-414-325']);
+});
 test('year choices count distinct people across books and follow geography and registration',()=>{
   const {hits,years}=filterRows(rows,{year:'1822'});
   assert.equal(byPerson(hits).size,231);
   assert.equal(years.get('1822'),231);
-  assert.equal(years.size,38);
-  assert.equal(years.get('unknown'),1);
-  assert.equal(filterRows(rows,{year:'unknown'}).hits[0].name,'卿祖培');
+  assert.equal(years.size,37);
+  assert.equal(years.has('unknown'),false);
+  assert.ok(filterRows(rows,{year:'1802'}).hits.some(r=>r.name==='卿祖培'));
   const merged=filterRows(rows,{year:[1822,1823]});
   assert.equal(byPerson(merged.hits).size,240);
   const local=filterRows(rows,{geo:['浙江/金華府/東陽縣'],year:[1823]});
