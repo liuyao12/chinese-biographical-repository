@@ -24,7 +24,7 @@ export function clanLookup(rows) {
   }
   return {canonical:value=>aliases.get(value)||value,label:value=>labels.get(value)||value};
 }
-export const registerType = r=>r.banner ? '旗籍' : r.ji || '未載';
+export const registerType = r=>r.banner ? '旗籍' : r.ji || (r.short_place?'待錄':'未載');
 function locations(r,scope) {
   const others=r.places||[];
   if (!scope) return [r,...others.filter(p=>!['先世','祖籍','原籍','寓居'].includes(p.role))];
@@ -34,7 +34,7 @@ function locations(r,scope) {
 }
 function placeKeys(p) {
   const area=region(p), local=p.district||district(p);
-  return [p.place||registration(p),registration(p,true),p.wording,p.role,p.ji||(!p.banner&&'未載'),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
+  return [p.place||registration(p),registration(p,true),p.wording,p.role,registerType(p),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
     romanized[p.sheng],romanized[area],area && [area,p.fu,p.zhou,p.ting,p.xian||p.district,p.ji].join(''),
     area && local && area+local,p.sheng && local && p.sheng+local,area && local && [area,p.fu==='順天'?'順天府':p.fu,local,p.ji].join('')];
 }
@@ -44,7 +44,8 @@ function rowKeys(row) {
   if (!cache.has(row)) {
     const common=keys([row.id,row.person_id,row.cbr_id,row.book,row.name,row.age_text,
       ...(row.clan_forms||[row.hala]).filter(Boolean).flatMap(form=>[form,form+row.name,form+'氏'+row.name]),
-      row.session,row.exam_type,row.session_year,row.session_label,
+      row.session,row.exam_type,row.session_year,row.session_label,row.short_place,
+      row.exam_district&&row.exam_district+row.exam_type,
       ...(row.exam_ranks||[]).flatMap(x=>[
         x.label,x.reading,x.stage+'第'+x.position+'名',x.stage+x.division+'第'+x.position+'名',
         x.district&&x.district+x.stage,x.year&&x.year+x.stage
@@ -82,9 +83,12 @@ function identityNames(r) {
   }
   return out;
 }
+const identityCache=new WeakMap();
 function matchPlaces(r,scope,terms,people) {
   const {common,places}=rowKeys(r);
-  const names=terms.length ? keys((people.get(r.person_id)||[r]).flatMap(identityNames)) : '';
+  const group=people.get(r.person_id)||[r];
+  if(terms.length && !identityCache.has(group)) identityCache.set(group,keys(group.flatMap(identityNames)));
+  const names=identityCache.get(group)||'';
   // A stage on its own selects the source rubric. More specific terms can match earlier results.
   if(terms.length===1 && ['鄉試','會試'].includes(terms[0]) && r.exam_type!==terms[0])return [];
   return locations(r,scope).filter(p=>terms.every(t=>common.includes(t)||names.includes(t)||places.get(p).includes(t)));
@@ -93,7 +97,7 @@ const termsFor=query=>fold(query.trim()).split(/\s+/u).filter(Boolean).map(t=>
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
 
 const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':p.fu||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
-  surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [p.ji||'未載']};
+  surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [registerType(p)]};
 const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['sheng','fu','surname','ji'],
   surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
 // Keep the jurisdiction spelling of this witness and count registration types separately.
@@ -201,7 +205,7 @@ export function drawTree(container,nodes,selected,expanded) {
   if(focus) Array.from(container.querySelectorAll('input')).find(b=>b.dataset.geo===focus)?.focus({preventScroll:true});
   container.scrollTop=scroll;
 }
-export const examYear=r=>String(r.session_year||'unknown');
+export const examYear=r=>String(r.session_year||(r.short_place?'pending':'unknown'));
 export function yearCounts(rows) {
   const years=new Map(),reigns=new Map();
   function add(groups,key,id){
@@ -235,7 +239,7 @@ export function yearPicker(target,rows,initial=[]) {
     box.name='year';
     box.value=key;
     box.checked=initial.includes(key);
-    const title=row.session_label?row.session_label+' · '+key:'科年未載';
+    const title=row.session_label?row.session_label+' · '+key:key==='pending'?'科年待錄':'科年未載';
     if(box.checked){
       target.open=true;
       if(era) groups.get(era).open=true;
@@ -394,7 +398,7 @@ export function comparePerson(rows,location) {
   const variants=new Map(rows.map(r=>[r.id,{
     title:sameLabel?'':r.label,
     names:r.names.filter(n=>!common.some(m=>m.kind===n.kind&&m.form===n.form)),
-    place:place?(ji?'':r.ji||'籍別未載'):location(r)+(r.ji||''),
+    place:place?(ji?'':r.ji||(r.short_place?'籍別待錄':'籍別未載')):location(r)+(r.ji||''),
     rank:rank?'':r.rank_text,
     year:day?null:r.birth_year,basis:day?null:r.birth_basis,
     birth:time?'':day?r.birth_text?.match(/.時$/u)?.[0]:r.birth_text,

@@ -66,7 +66,8 @@ function witness(r,data,multi,fields) {
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
   const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
   const supplied=(r.supplied||[]).filter(k=>!(short&&k==='sheng')).map(k=>r[k]).join('')+(r.xian_printed?r.xian:'');
-  const supplement = r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
+  const supplement = r.short_place ? '<details><summary>'+ui('Preliminary · name and place')+'</summary>〔'+h(r.short_place)+'〕 '+h(r.group_basis)+'</details>' :
+    r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
     (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
@@ -76,13 +77,13 @@ function witness(r,data,multi,fields) {
   const notes=supplement+grouping+places+officer+checks;
   const session=r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
-    r.session?h(r.session):ui('Not recorded');
+    r.session?h(r.session):r.short_place?ui('Year pending'):ui('Not recorded');
   const ranks=rankDetails(r);
   const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
-    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
+    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,r.short_place||registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
-      (r.exam_type?'<small>'+h([r.session_year,r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
+      (r.exam_type?'<small>'+h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
       ranks.labels+'</div>'+
     '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+'</div>'+ranks.details+'</div>';
 }
@@ -93,7 +94,10 @@ function showCoverage(rows) {
   panel.innerHTML=volumeCoverage(rows).map(({id,title,total,reviewed,selected,people,complete})=>{
     const url='?book='+encodeURIComponent(id);
     const name='<b lang="zh-Hant">《'+h(title)+'》</b>';
-    const count=ui('People · {people}',{people});
+    const count=ui(complete?'People · {people}':'Fully reviewed · {people} people',{people});
+    const indexed=ui('Indexed {count} volumes · {people} people',{
+      count:reviewed.length+selected.length,people:byPerson(inSource(rows,id)).size
+    });
     if(complete) return '<a class="complete" href="'+url+'">'+name+' '+count+'</a>';
     const progress=total ? ui('Reviewed {count} of {total} volumes',{count:reviewed.length,total}) :
       ui('Reviewed volumes · {count}',{count:reviewed.length});
@@ -102,8 +106,8 @@ function showCoverage(rows) {
     const links=[...reviewed,...selected].map(v=>
       '<a href="'+url+'&amp;volume='+v.number+'">'+ui('Vol. {volume}',{volume:v.number})+
       (v.reviewed?'':' · '+ui('Selected entries'))+'<small>'+ui('People · {people}',{people:v.people.size})+'</small></a>');
-    return '<details data-book="'+h(id)+'"'+(opened.has(id)?' open':'')+'><summary>'+name+' '+progress+
-      (reviewed.length?' · '+count:'')+ranges+extra+'</summary><div><p>'+
+    return '<details data-book="'+h(id)+'"'+(opened.has(id)?' open':'')+'><summary>'+name+' '+indexed+' · '+progress+
+      '</summary><div><p>'+(reviewed.length?count:'')+ranges+extra+'</p><p>'+
       ui('Full review means checking each entry in the contents. Only surviving biographies are indexed. Select a volume to see its people.')+
       '</p><nav>'+links.join('')+'</nav></div></details>';
   }).join('');
@@ -170,6 +174,31 @@ async function open() {
   registrationChoices(params.getAll('ji'));
   const yearsPanel=el('years');
   let picker=yearPicker(yearsPanel,rows,params.getAll('year'));
+  const pageSize=100;
+  let groups=[],page=0;
+  function showPage(index){
+    const pages=Math.ceil(groups.length/pageSize);
+    page=Math.max(0,Math.min(index,pages-1));
+    el('results').innerHTML=groups.slice(page*pageSize,(page+1)*pageSize)
+      .map(([id,group])=>article(id,group,people.get(id))).join('');
+    const pager=el('pager');
+    pager.hidden=pages<2;
+    pager.replaceChildren();
+    if(pager.hidden)return;
+    const back=document.createElement('button'),next=document.createElement('button');
+    back.innerHTML=ui('Previous page');
+    next.innerHTML=ui('Next page');
+    back.disabled=!page;
+    next.disabled=page+1>=pages;
+    function turn(delta){
+      history.replaceState(null,'',location.pathname+location.search);
+      showPage(page+delta);
+      el('count').scrollIntoView({block:'start'});
+    }
+    back.onclick=()=>turn(-1);
+    next.onclick=()=>turn(1);
+    pager.append(back,'　'+(page+1)+' / '+pages+'　',next);
+  }
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
@@ -216,9 +245,11 @@ async function open() {
       update(event);
       clearPlace.focus();
     };
-    el('count').innerHTML=hits.length ? ui('People · {people}',{people:byPerson(hits).size}) : ui('No matching biographies.');
-    el('results').innerHTML=Array.from(byPerson(hits),([id,group])=>
-      article(id,group,people.get(id))).join('');
+    groups=[...byPerson(hits)];
+    el('count').innerHTML=groups.length ? ui('People · {people}',{people:groups.length}) : ui('No matching biographies.');
+    const target=location.hash.slice(1);
+    const idx=target?groups.findIndex(([,group])=>group.some(r=>r.id===target)):-1;
+    showPage(idx<0?0:Math.floor(idx/pageSize));
   }
   function update(event) {
     if(!event || event.target===book) volumes();
@@ -304,6 +335,11 @@ async function open() {
     el(location.hash.slice(1))?.closest('#results article')?.classList.add('current');
   });
   function focusEntry() {
+    const target=location.hash.slice(1);
+    if(target&&!el(target)){
+      const idx=groups.findIndex(([,group])=>group.some(r=>r.id===target));
+      if(idx>=0)showPage(Math.floor(idx/pageSize));
+    }
     el('results').querySelector('.current')?.classList.remove('current');
     const entry=el(location.hash.slice(1));
     if (entry?.matches('#results .witness')) {
