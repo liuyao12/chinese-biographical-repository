@@ -98,6 +98,30 @@ export function geoPath(p) {
   const zhou=p.zhou?.replace(/^直隸/,'');
   return [...new Set([p.group_sheng||p.sheng||'地域未詳',fu,zhou,local||(!fu&&!zhou&&p.place)].filter(Boolean))];
 }
+// Walk the existing geographic tree while preserving the visible spelling.
+// A supplied middle level can be absent from the text but must remain in the key.
+export function registrationParts(p,text) {
+  if(!text||p.banner) return [{text}];
+  const path=geoPath(p), parts=[];
+  let rest=text;
+  for(const [i,level] of path.entries()) {
+    const forms=[level];
+    if(i===0) {
+      if(p.sheng) forms.push(p.sheng);
+      if(p.role && ['江蘇','安徽'].includes(level)) forms.push('南直隸','江南');
+      if(p.role && level==='江蘇' && rest.startsWith('蘇鎮江府')) forms.push('蘇');
+    }
+    if(i>0 && level.endsWith('州')) forms.push('直隸'+level);
+    if(p.role && i>0 && /[府州縣廳]$/u.test(level)) forms.push(level.slice(0,-1));
+    const label=forms.find(form=>form&&rest.startsWith(form));
+    if(!label) continue;
+    parts.push({text:label,key:path.slice(0,i+1).join('/')});
+    rest=rest.slice(label.length);
+  }
+  if(!parts.length && p.role && text===p.place) return [{text,key:path.join('/')}];
+  if(rest) parts.push({text:rest});
+  return parts;
+}
 export function within(p,choices) {
   if(!choices?.length) return true;
   const key=geoPath(p).join('/');

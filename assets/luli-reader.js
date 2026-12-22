@@ -1,6 +1,6 @@
 import {escapeHTML as h} from './core.js';
-import {ui,bindText} from './i18n.js';
-import {volumeCoverage,volumeRanges,bannerURL} from './luli.js';
+import {ui,bindText,t} from './i18n.js';
+import {volumeCoverage,volumeRanges,bannerURL,registrationParts} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -9,6 +9,15 @@ const q=el('q'), volume=el('volume'), book=el('book');
 const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
+function placeButtons(p,text) {
+  const scope=p.role==='原籍'?'祖籍':p.role||'';
+  return registrationParts(p,text).map(part=>{
+    if(!part.key) return h(part.text);
+    const path=part.key.split('/').join(' › ');
+    const params={place:path.endsWith(part.text)?path:part.text+' · '+path};
+    return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+h(part.text)+'</button>';
+  }).join('');
+}
 function article(id,visible,all) {
   const r=all[0];
   const {info,variants}=comparePerson(all,x=>registration({...x,ji:null}));
@@ -16,14 +25,15 @@ function article(id,visible,all) {
   const person='<small><a href="?q='+encodeURIComponent(r.person_id)+'">'+h(r.person_id)+
     (multi?' · '+ui('Compare biographies'):'')+'</a>'+
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
-  function fields(data,heading,notes='',pending=false,comparisons=[]) {
+  function fields(data,heading,notes='',pending=false,row=r) {
+    const comparisons=row.external||[];
     const rank=data.rank?'<span class="sibling-order">'+h(data.rank)+'</span>':'';
     const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+h(data.title||id)+'</a>'+rank+'</h2>':
       (data.title?'<b>'+h(data.title)+'</b>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+h(c.later_name)+' · '+h(c.source)+'</small>').join('');
     return '<div lang="zh-Hant">'+title+names+later+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
-      '<div lang="zh-Hant">'+h(data.place)+notes+'</div>'+
+      '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
   }
@@ -41,7 +51,7 @@ function witness(r,data,multi,fields) {
   const supplement = r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
     (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
-  const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+h(p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
+  const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const officer=r.command ? '<a class="officer" href="'+h(bannerURL(r.command))+'">'+
     h(r.command.officer+r.command.office)+' · '+ui(r.command.has_comparison?'Compare successions':'View members')+'</a>' : '';
@@ -51,7 +61,7 @@ function witness(r,data,multi,fields) {
     r.session?h(r.session):ui('Not recorded');
   const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
-  return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r.external)+
+  return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+'</div>'+
     '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+'</div></div>';
@@ -217,6 +227,22 @@ async function open() {
     render();
   }
   clearPlace.addEventListener('click',update);
+  el('results').addEventListener('click',event=>{
+    const pick=event.target.closest('button.geo-pick');
+    if(!pick) return;
+    const key=pick.dataset.path, levels=key.split('/');
+    state.place='';
+    state.geo=[key];
+    if(scope.value!=='all') scope.value=pick.dataset.scope;
+    for(let i=1;i<=levels.length;i++) expanded.add(levels.slice(0,i).join('/'));
+    update(event);
+    const tree=el('geo');
+    const selected=tree.querySelector('input:checked');
+    if(selected) tree.scrollTop+=selected.getBoundingClientRect().top-tree.getBoundingClientRect().top-tree.clientHeight/2;
+    const active=el('chosen').querySelector('button');
+    active?.focus({preventScroll:true});
+    el('count').scrollIntoView({block:'nearest'});
+  });
   const toggle=el('toggle-filters');
   toggle.addEventListener('click',()=>{
     toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'));

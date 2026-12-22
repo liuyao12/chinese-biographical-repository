@@ -304,6 +304,7 @@ export default {
   'Name, zi, hao, county or banner':'姓名、字、號、府縣或旗籍',
   'Printed pages':'原書冊頁',
   'Registration or banner':'籍貫／旗籍',
+  'Filter by {place}':'按「{place}」篩選',
   'Later name':'後名',
   'Names, aliases and sibling order':'姓名、字號與排行',
   'Years in brackets identify the Chinese calendar year by its starting year CE. Months and days retain the original calendar.':'方括號標示原曆年起始的西元年份，月日仍用原曆。',

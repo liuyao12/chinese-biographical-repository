@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {volumeCoverage,volumeRanges,bannerMembers,bannerURL} from '../assets/luli.js';
+import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
@@ -395,6 +395,28 @@ test('Yan Heng’s Shuntian comparison is distinct from his 1838 metropolitan ex
   assert.equal(r.session_year,1838);
   assert.equal(r.birth_year,1813);
   assert.match(r.external.find(e=>e.source.includes('壬辰科直省')).reading,/第二百三十一名.*1832.*原刻壬午/);
+});
+test('each visible place level selects a prefix of the same indexed address',()=>{
+  for(const r of corpus){
+    const parts=registrationParts(r,registration(r));
+    assert.equal(parts.map(part=>part.text).join(''),registration(r));
+    const path=geoPath(r);
+    const levels=path.map((_,i)=>path.slice(0,i+1).join('/'));
+    if(path[0]==='直隸'&&path[1]==='順天府') levels.shift();
+    assert.deepEqual(parts.filter(p=>p.key).map(p=>p.key),r.banner?[]:levels);
+    for(const p of r.places||[]){
+      const labels=registrationParts(p,p.place);
+      assert.equal(labels.map(l=>l.text).join(''),p.place);
+      const geo=geoPath(p).join('/');
+      assert.ok(labels.some(l=>l.key));
+      for(const l of labels) if(l.key) assert.ok(geo===l.key||geo.startsWith(l.key+'/'));
+    }
+  }
+  const origin=corpus.find(r=>r.id==='jc-003-337').places.find(p=>p.place==='浙江義烏縣');
+  assert.deepEqual(registrationParts(origin,origin.place).map(p=>p.key),['浙江','浙江/金華府/義烏縣']);
+  const jiangnan=corpus.find(r=>r.name==='莊采');
+  assert.deepEqual(registrationParts(jiangnan,registration(jiangnan))[0],{text:'江南',key:'安徽'});
+  assert.deepEqual(registrationParts(jiangnan,'籍別未載'),[{text:'籍別未載'}]);
 });
 test('distinguish missing registration types, school status, and a separately recorded ancestral type',()=>{
   const get=id=>corpus.find(r=>r.id===id);
