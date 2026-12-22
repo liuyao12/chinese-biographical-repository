@@ -562,6 +562,24 @@ test('coverage groups volumes by title, excludes samples and counts both brother
   assert.equal(updated.people,jc.people);
   assert.equal(volumeCoverage([{...extra,volume_reviewed:undefined}])[0].reviewed.length,0);
 });
+test('volume 16 indexes rank and name variants, excluding entries without biographies',()=>{
+  const records=inSource(corpus,'jc',16), lookup=searchIndex(records);
+  assert.equal(byPerson(records).size,16);
+  assert.equal(records.reduce((sum,r)=>sum+r.printed_last-r.printed_first+1,0),134);
+  assert.ok(records.every(r=>r.exam_type==='會試'&&r.session_year===1850&&r.session_kind==='科'));
+  for(const name of ['徐光第','李信芳']) assert.equal(lookup(name).length,0);
+  assert.equal(lookup('原名鋑').length,0);
+  for(const name of ['錢鋑','更名鋑','原名寶衡','錢寶衡','錢寶廉','更名寶廉'])
+    assert.deepEqual(lookup(name).map(r=>r.name),['錢鋑']);
+  for(const q of ['本名方壶','原名壺','方壺','字葆珊','保三'])
+    assert.deepEqual(lookup(q).map(r=>r.name),['方葆珊']);
+  for(const q of ['縵庭 序十','谢庆云 行十','缦庭'])
+    assert.deepEqual(lookup(q).map(r=>[r.name,r.rank_text]),[['謝慶雲','序十']]);
+  assert.equal(lookup('庭芷')[0].name,'呂耀斗');
+  assert.equal(lookup('爽亭')[0].name,'高欽中');
+  assert.equal(lookup('岳世仁')[0].ji,'民籍');
+  assert.equal(lookup('完顏氏崇實')[0].command.officer,'積慶');
+});
 test('volume 11 separates the 1841 special session, printed forms and ancestral places',()=>{
   const records=inSource(corpus,'jc',11),lookup=searchIndex(records);
   assert.equal(byPerson(records).size,20);
@@ -570,6 +588,8 @@ test('volume 11 separates the 1841 special session, printed forms and ancestral 
   assert.ok(!records.some(r=>[43,133,329].includes(r.printed_first)));
   assert.equal(lookup('蘧盦')[0].session_label,'道光二十一年辛丑恩科');
   assert.equal(lookup('姚光发 蘅塘')[0].label,'〔婁縣〕姚光發');
+  assert.equal(lookup('姚光發')[0].ji,'民籍');
+  assert.ok(lookup('姚光發')[0].external.some(c=>c.locator.includes('頁177')));
   assert.equal(lookup('徐相')[0].command.officer,'文瑾');
   assert.equal(lookup('健農')[0].birth_year,1809);
   assert.equal(lookup('健農')[0].age_text,'年三十二歲');
