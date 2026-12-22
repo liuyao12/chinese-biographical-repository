@@ -107,13 +107,16 @@
           <option value="dated" data-i18n="Dated changes">有紀年的任免</option>
           <option value="start" data-i18n="Dated appointments">接管有年</option>
           <option value="end" data-i18n="Dated departures or vacancies">離任或出缺有年</option>
+          <option value="sources" data-i18n="All archival evidence">實錄與檔目考證</option>
+          <option value="transfer" data-i18n="Related appointments">陞調新職有年</option>
           <option value="context" data-i18n="All dates in the text">條內所有紀年</option>
         </select>
         <input id="unit-year" type="search" placeholder="西元年或原紀年" aria-label="西元年或原紀年" data-i18n-placeholder="CE or reign year" data-i18n-aria-label="CE or reign year">
         <button id="download-register" disabled data-i18n="Download all rows (CSV)">下載全表 CSV</button>
+        <button id="download-evidence" disabled data-i18n="Download archival evidence (CSV)">下載考證 CSV</button>
       </div>
       <p class="unit-key" data-i18n="Year searches cover dated changes by default. Other dates include unit formation and transfers. CE labels mark the start of the Chinese year. Unknown years are left open.">年份預設查任免。查編立、改隸等請選「條內所有紀年」。西元年取原曆年起始年。未詳者不據前後任推年。</p>
-      <p class="unit-key" data-i18n="Preliminary AI readings of the Wikisource transcription. Check each entry against its text. Page images have not been verified.">據維基文庫數位轉錄，由 AI 初步分讀，未核書影。可展開各條核對原文及按語。</p>
+      <p class="unit-key" data-i18n="Expand a source note to check the evidence. Nominations, vacancy reports, related appointments and uncertain matches appear only under archival evidence. AI readings of digital texts and catalogue abstracts await image verification.">展開考證可查出處。擬補、報缺、陞調新職及存疑比定另列於「實錄與檔目考證」，不據以補任免年。AI 初讀數位本及檔案目錄摘要，未核書影。</p>
       <div id="units" aria-live="polite"></div>
       <button id="more-units" hidden data-i18n="Show more units">顯示更多條目</button>
     </div>

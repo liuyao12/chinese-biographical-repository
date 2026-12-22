@@ -1,7 +1,7 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,t,bindText} from './i18n.js';
 import {loadLuli,watchLuli,bannerMembers,bannerURL,citeBiography} from './luli.js';
-import {catalogueCSV,dateLabel} from './banner-catalogue.js';
+import {catalogueCSV,dateLabel,evidenceCSV,evidenceKinds,termDate} from './banner-catalogue.js';
 
 const holder=document.getElementById('holder');
 const output=document.getElementById('units');
@@ -19,6 +19,7 @@ title();
 window.addEventListener('hashchange',title);
 window.addEventListener('renwen:languagechange',title);
 const variants=new Map('镶鑲 黄黃 庆慶 蓝藍 领領 参參 叅參 㕘參 𠫵參 𠫭參 满滿 乌烏 尔爾 达達 纳納 禅禪 继繼 顺順 图圖 温溫 枢樞 双雙 长長 汉漢 军軍 䝉蒙 𫎇蒙 徳德 熈熙 竒奇 禄祿 来來 彦彥 高髙 录錄 聪聰 乾乾 隆隆 额額 马馬'.split(' ').map(([a,b])=>[a,b]));
+variants.set('㤗','泰');
 const fold=s=>Array.from(s,c=>variants.get(c)||c).join('');
 const controls=Object.fromEntries(['banner','division','office','event','year'].map(key=>{
   const field=document.getElementById('unit-'+key);
@@ -36,7 +37,7 @@ function yearMatches(d,value) {
   return d && (!value||String(d.year??'').startsWith(value)||fold(d.text).includes(value)||
     fold(dateLabel(d).replace(/[〔〕]/gu,'')).includes(value));
 }
-function matchingRows(unit,terms,scope,year) {
+function matchingRows(unit,terms,scope,year,references) {
   const title=fold(unit.title+'|'+unit.id);
   const rest=terms.filter(s=>!title.includes(s));
   const dated=scope==='context'?false:Boolean(scope||year);
@@ -45,9 +46,11 @@ function matchingRows(unit,terms,scope,year) {
   if(scope==='context'&&unit.annotations?.some(a=>rest.every(s=>fold(a.name+a.action).includes(s))&&
     yearMatches(unit.dates[a.date],year))) return [];
   const match=unit.holders.map(x=>{
-    const fields=fold([x.name,x.surface,dated?'':x.kin,x.reason,x.acting].join('|'));
+    const fields=fold([x.name,x.surface,dated?'':x.kin,x.reason,x.acting,...(x.evidence||[]).map(e=>e.alias)].join('|'));
     if(!rest.every(s=>fields.includes(s))) return false;
-    return !dated || ['start','end'].some(k=>(!scope||scope==='dated'||scope===k)&&yearMatches(unit.dates[x[k]],year));
+    if(scope==='sources'||scope==='transfer') return x.evidence?.some(e=>
+      (scope==='sources'||e.kind==='transfer')&&yearMatches(references[e.ref],year));
+    return !dated || ['start','end'].some(k=>(!scope||scope==='dated'||scope===k)&&yearMatches(termDate(unit,x,k,references),year));
   });
   if(!match.some(Boolean)) return null;
   return dated||rest.length?match:[];
@@ -63,7 +66,14 @@ function evidenceHTML(unit) {
   return '<details><summary>'+ui('Register text and notes')+'</summary><p data-source-text lang="zh-Hant">'+
     parts.join('')+h(chars.slice(last).join(''))+'</p></details>';
 }
-function entryHTML(unit,match,source,rows) {
+function sourceNotes(x,references) {
+  return (x.evidence||[]).map(e=>{
+    const r=references[e.ref];
+    return '<details class="source-note"><summary>'+ui(evidenceKinds[e.kind])+' · '+dateHTML(r)+
+      '</summary><p>'+h(e.note)+' <a href="'+h(r.url)+'">'+h(r.title)+' ↗</a></p></details>';
+  }).join('');
+}
+function entryHTML(unit,match,{source,references},rows) {
   const original='https://zh.wikisource.org/w/index.php?oldid='+unit.revision+'#:~:text='+
     encodeURIComponent(Array.from(unit.text).slice(0,22).join(''));
   const dates=unit.dates.map((d,i)=>({d,i})).filter(({i})=>
@@ -74,14 +84,14 @@ function entryHTML(unit,match,source,rows) {
   return '<section id="'+h(unit.id)+'"><h3>'+h(unit.title)+'</h3><a href="'+h(original)+'">'+h(source)+
     ui('Vol. {volume} · register',{volume:unit.volume})+' ↗</a>'+compareNames(unit,rows)+context+
     '<ol>'+unit.holders.map((x,i)=>{
-      const start=unit.dates[x.start], end=unit.dates[x.end];
-      const exit=h(x.reason) || (i<unit.holders.length-1?ui('Departure'):'');
+      const start=termDate(unit,x,'start',references), end=termDate(unit,x,'end',references);
+      const exit=h(x.reason) || (end||i<unit.holders.length-1?ui('Departure'):'');
       return '<li'+(match[i]?' class="match"':'')+'>'+properNameHTML(x.name)+
         (x.acting?' · '+h(x.acting):'')+(x.kin?'<small>'+h(x.kin)+'</small>':'')+
         (x.returnTo?'<small>'+ui('Resumes position {n}',{n:x.returnTo})+'</small>':'')+
         '<small>'+ui('Took charge')+' · '+(start?dateHTML(start):ui('Year unknown'))+'</small>'+
         (x.precedingEvent!=null?'<small>'+ui('Preceding event')+' · '+dateHTML(unit.dates[x.precedingEvent])+'</small>':'')+
-        (exit?'<small>'+exit+' · '+(end?dateHTML(end):ui('Year unknown'))+'</small>':'')+'</li>';
+        (exit?'<small>'+exit+' · '+(end?dateHTML(end):ui('Year unknown'))+'</small>':'')+sourceNotes(x,references)+'</li>';
     }).join('')+'</ol>'+notes+(unit.note?'<p>'+h(unit.note)+'</p>':'')+evidenceHTML(unit)+'</section>';
 }
 
@@ -119,13 +129,13 @@ async function open() {
   let register;
   function render() {
     const members=bannerMembers(rows||[],holder.value);
-    const {source,units=[]}=register||{};
+    const {references,units=[]}=register||{};
     const terms=fold(holder.value.trim()).split(/\s+/u).filter(Boolean);
     const matches=[];
     const year=fold(controls.year.value.trim());
     for(const unit of units) {
       if(['banner','office','division'].some(k=>controls[k].value&&unit[k]!==controls[k].value)) continue;
-      const match=matchingRows(unit,terms,controls.event.value,year);
+      const match=matchingRows(unit,terms,controls.event.value,year,references);
       if(match) matches.push({unit,match});
     }
     bindText(showMembers,'Members · {count}',{count:members.count});
@@ -138,7 +148,7 @@ async function open() {
     roster.innerHTML=!rows ? failure : members.groups.map(affiliationHTML).join('')||ui('No matching members.');
     more.hidden=matches.length<=limit;
     if(view==='units') output.innerHTML=!register ? failure : matches.slice(0,limit)
-      .map(({unit,match})=>entryHTML(unit,match,source,rows||[])).join('')||ui('No matching units.');
+      .map(({unit,match})=>entryHTML(unit,match,register,rows||[])).join('')||ui('No matching units.');
   }
   function update() {
     limit=batch;
@@ -169,16 +179,19 @@ async function open() {
   })]);
   rows=index.value?.rows;
   register=book.value;
-  const download=document.getElementById('download-register');
-  download.disabled=!register;
-  download.addEventListener('click',()=>{
-    const blob=new Blob([catalogueCSV(register.units)],{type:'text/csv;charset=utf-8'});
-    const link=document.createElement('a');
-    link.href=URL.createObjectURL(blob);
-    link.download='baqi-zuoling.csv';
-    link.click();
-    setTimeout(()=>URL.revokeObjectURL(link.href),30000);
-  });
+  for(const [id,exportCSV,filename] of [['download-register',catalogueCSV,'baqi-zuoling.csv'],
+    ['download-evidence',evidenceCSV,'baqi-archival-evidence.csv']]) {
+    const download=document.getElementById(id);
+    download.disabled=!register;
+    download.addEventListener('click',()=>{
+      const blob=new Blob([exportCSV(register)],{type:'text/csv;charset=utf-8'});
+      const link=document.createElement('a');
+      link.href=URL.createObjectURL(blob);
+      link.download=filename;
+      link.click();
+      setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+    });
+  }
   for(const [k,field] of Object.entries(controls)) {
     if(['banner','office','division'].includes(k)) {
       for(const label of new Set(register?.units.map(u=>u[k]))) field.add(new Option(label,label));
