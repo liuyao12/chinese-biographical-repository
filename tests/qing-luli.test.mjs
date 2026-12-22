@@ -396,6 +396,25 @@ test('Yan Heng’s Shuntian comparison is distinct from his 1838 metropolitan ex
   assert.equal(r.birth_year,1813);
   assert.match(r.external.find(e=>e.source.includes('壬辰科直省')).reading,/第二百三十一名.*1832.*原刻壬午/);
 });
+test('distinguish missing registration types, school status, and a separately recorded ancestral type',()=>{
+  const get=id=>corpus.find(r=>r.id===id);
+  const xia=get('dg1822-001-105');
+  assert.equal(registration(xia),'貴州遵義府');
+  assert.equal(xia.label,'〔遵義府〕夏國琦');
+  assert.ok(!xia.xian&&!xia.ji);
+  const hu=get('jc-011-215').places.find(p=>p.place==='餘姚滸山衛');
+  assert.equal(hu.ji,null);
+  for(const id of ['jc-005-133','jc-006-297']){
+    const r=get(id);
+    assert.ok(!r.ji);
+    assert.equal(r.places.find(p=>p.role==='原籍').ji,'民籍');
+    assert.equal(filterRows([r],{ji:'民籍'}).hits.length,0);
+    assert.equal(filterRows([r],{ji:'民籍',scope:'原籍'}).hits.length,1);
+  }
+  const zhao=get('jc-012-337');
+  assert.equal(zhao.ji,'民籍');
+  assert.equal(zhao.places.find(p=>p.place==='直隸天津').ji,null);
+});
 test('a common profile never overwrites divergent readings',()=>{
   const compare=name=>comparePerson(find(name),r=>registration({...r,ji:null}));
   const gu=compare('顧元愷');
@@ -607,7 +626,8 @@ test('volume 14 counts two brothers separately and three Gong witnesses once',()
   assert.equal(lookup('景韓')[0].name,'文起');
   assert.equal(lookup('蘊山')[0].name,'龐鍾璐');
   assert.equal(lookup('企崖')[0].name,'張脩府');
-  assert.equal(lookup('蘊峯')[0].name,'雷封');
+  assert.equal(lookup('蘊峯')[0].name,'雷崶');
+  assert.equal(lookup('雷崶')[0].places.find(p=>p.role==='先世').place,'江西南昌府豐城縣');
   assert.equal(lookup('薩炳阿')[0].birth_text,'八月二十七日吉時');
   assert.equal(lookup('薩炳阿')[0].birth_year,undefined);
   const gong=lookup('貢璜');
