@@ -1,6 +1,7 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,t,bindText} from './i18n.js';
 import {loadLuli,watchLuli,bannerMembers,bannerURL,citeBiography} from './luli.js';
+import {catalogueCSV,dateLabel,evidenceCSV,evidenceKinds,termDate} from './banner-catalogue.js';
 
 const holder=document.getElementById('holder');
 const output=document.getElementById('units');
@@ -17,8 +18,82 @@ function title() {
 title();
 window.addEventListener('hashchange',title);
 window.addEventListener('renwen:languagechange',title);
-const variants=new Map('镶鑲 黄黃 庆慶 蓝藍 领領 参參 叅參 㕘參 满滿 乌烏 尔爾 达達 纳納 禅禪 继繼 顺順 图圖 温溫 枢樞 双雙 长長'.split(' ').map(([a,b])=>[a,b]));
+const variants=new Map('镶鑲 黄黃 庆慶 蓝藍 领領 参參 叅參 㕘參 𠫵參 𠫭參 满滿 乌烏 尔爾 达達 纳納 禅禪 继繼 顺順 图圖 温溫 枢樞 双雙 长長 汉漢 军軍 䝉蒙 𫎇蒙 徳德 熈熙 竒奇 禄祿 来來 彦彥 高髙 录錄 聪聰 乾乾 隆隆 额額 马馬'.split(' ').map(([a,b])=>[a,b]));
+variants.set('㤗','泰');
 const fold=s=>Array.from(s,c=>variants.get(c)||c).join('');
+const controls=Object.fromEntries(['banner','division','office','event','year'].map(key=>{
+  const field=document.getElementById('unit-'+key);
+  return [key,field];
+}));
+const more=document.getElementById('more-units');
+const batch=12;
+let limit=batch;
+
+function dateHTML(d) {
+  return '<span class="register-date">'+h(dateLabel(d))+
+    (d.year?' ['+d.year+']':' · '+h(d.issue))+'</span>';
+}
+function yearMatches(d,value) {
+  return d && (!value||String(d.year??'').startsWith(value)||fold(d.text).includes(value)||
+    fold(dateLabel(d).replace(/[〔〕]/gu,'')).includes(value));
+}
+function matchingRows(unit,terms,scope,year,references) {
+  const title=fold(unit.title+'|'+unit.id);
+  const rest=terms.filter(s=>!title.includes(s));
+  const dated=scope==='context'?false:Boolean(scope||year);
+  if(scope==='context'&&!unit.dates.some(d=>yearMatches(d,year))) return null;
+  if(!rest.length&&!dated) return [];
+  if(scope==='context'&&unit.annotations?.some(a=>rest.every(s=>fold(a.name+a.action).includes(s))&&
+    yearMatches(unit.dates[a.date],year))) return [];
+  const match=unit.holders.map(x=>{
+    const fields=fold([x.name,x.surface,dated?'':x.kin,x.reason,x.acting,...(x.evidence||[]).map(e=>e.alias)].join('|'));
+    if(!rest.every(s=>fields.includes(s))) return false;
+    if(scope==='sources'||scope==='transfer') return x.evidence?.some(e=>
+      (scope==='sources'||e.kind==='transfer')&&yearMatches(references[e.ref],year));
+    return !dated || ['start','end'].some(k=>(!scope||scope==='dated'||scope===k)&&yearMatches(termDate(unit,x,k,references),year));
+  });
+  if(!match.some(Boolean)) return null;
+  return dated||rest.length?match:[];
+}
+function evidenceHTML(unit) {
+  const chars=Array.from(unit.text);
+  let last=0;
+  const parts=unit.dates.map(d=>{
+    const before=chars.slice(last,d.at).join('');
+    last=d.at+Array.from(d.text).length;
+    return h(before)+'<mark>'+h(d.text)+'</mark>';
+  });
+  return '<details><summary>'+ui('Register text and notes')+'</summary><p data-source-text lang="zh-Hant">'+
+    parts.join('')+h(chars.slice(last).join(''))+'</p></details>';
+}
+function sourceNotes(x,references) {
+  return (x.evidence||[]).map(e=>{
+    const r=references[e.ref];
+    return '<details class="source-note"><summary>'+ui(evidenceKinds[e.kind])+' · '+dateHTML(r)+
+      '</summary><p>'+h(e.note)+' <a href="'+h(r.url)+'">'+h(r.title)+' ↗</a></p></details>';
+  }).join('');
+}
+function entryHTML(unit,match,{source,references},rows) {
+  const original='https://zh.wikisource.org/w/index.php?oldid='+unit.revision+'#:~:text='+
+    encodeURIComponent(Array.from(unit.text).slice(0,22).join(''));
+  const dates=unit.dates.map((d,i)=>({d,i})).filter(({i})=>
+    !unit.holders.some(x=>x.start===i||x.end===i)&&!unit.annotations?.some(a=>a.date===i));
+  const context=dates.length?'<p class="register-context">'+ui('Other dates in this entry')+' · '+
+    dates.map(({d,i})=>(i===unit.formation?ui('Formation')+' ':'')+dateHTML(d)).join('、')+'</p>':'';
+  const notes=(unit.annotations||[]).map(a=>'<p>'+ui('Register note')+' · '+h(a.name)+' '+h(a.action)+' '+dateHTML(unit.dates[a.date])+'</p>').join('');
+  return '<section id="'+h(unit.id)+'"><h3>'+h(unit.title)+'</h3><a href="'+h(original)+'">'+h(source)+
+    ui('Vol. {volume} · register',{volume:unit.volume})+' ↗</a>'+compareNames(unit,rows)+context+
+    '<ol>'+unit.holders.map((x,i)=>{
+      const start=termDate(unit,x,'start',references), end=termDate(unit,x,'end',references);
+      const exit=h(x.reason) || (end||i<unit.holders.length-1?ui('Departure'):'');
+      return '<li'+(match[i]?' class="match"':'')+'>'+properNameHTML(x.name)+
+        (x.acting?' · '+h(x.acting):'')+(x.kin?'<small>'+h(x.kin)+'</small>':'')+
+        (x.returnTo?'<small>'+ui('Resumes position {n}',{n:x.returnTo})+'</small>':'')+
+        '<small>'+ui('Took charge')+' · '+(start?dateHTML(start):ui('Year unknown'))+'</small>'+
+        (x.precedingEvent!=null?'<small>'+ui('Preceding event')+' · '+dateHTML(unit.dates[x.precedingEvent])+'</small>':'')+
+        (exit?'<small>'+exit+' · '+(end?dateHTML(end):ui('Year unknown'))+'</small>':'')+sourceNotes(x,references)+'</li>';
+    }).join('')+'</ol>'+notes+(unit.note?'<p>'+h(unit.note)+'</p>':'')+evidenceHTML(unit)+'</section>';
+}
 
 function memberHTML(records) {
   const first=records[0];
@@ -54,9 +129,15 @@ async function open() {
   let register;
   function render() {
     const members=bannerMembers(rows||[],holder.value);
-    const {source,revision,units=[]}=register||{};
+    const {references,units=[]}=register||{};
     const terms=fold(holder.value.trim()).split(/\s+/u).filter(Boolean);
-    const matches=units.filter(unit=>terms.every(t=>fold([unit.title,...unit.holders.flatMap(x=>[x.name,x.kin])].join('|')).includes(t)));
+    const matches=[];
+    const year=fold(controls.year.value.trim());
+    for(const unit of units) {
+      if(['banner','office','division'].some(k=>controls[k].value&&unit[k]!==controls[k].value)) continue;
+      const match=matchingRows(unit,terms,controls.event.value,year,references);
+      if(match) matches.push({unit,match});
+    }
     bindText(showMembers,'Members · {count}',{count:members.count});
     bindText(showUnits,'Successions · {count}',{count:matches.length});
     showMembers.setAttribute('aria-pressed',String(view==='members'));
@@ -65,19 +146,17 @@ async function open() {
     document.getElementById('unit-panel').hidden=view!=='units';
     const failure=ui('The index could not be loaded. Please reload.');
     roster.innerHTML=!rows ? failure : members.groups.map(affiliationHTML).join('')||ui('No matching members.');
-    output.innerHTML=!register ? failure : matches.map(unit=>{
-      const original='https://zh.wikisource.org/w/index.php?oldid='+Number(unit.revision||revision)+'#:~:text='+
-        encodeURIComponent(unit.title.replace(/^.*?(?=第)/,'').replace('參',unit.id==='bq-28-2-6'?'𠫵':unit.id==='bq-5-1-3'?'叅':'㕘')+
-          ({'bq-5-1-3':'係康熙三十四年分立','bq-28-2-6':'係天聰年間','bq-3-5-5':'亦係','bq-14-2-7':'係天聰八年','bq-7-1-2':'亦係','bq-14-3-10':'亦係','bq-15-5-1':'係於布爾海','bq-15-4-1':'初令佟保貴'}[unit.id]||''));
-      return '<section><h3>'+h(unit.title)+'</h3><a href="'+h(original)+'">'+h(source)+
-        ui('Vol. {volume} · register',{volume:unit.volume})+' ↗</a>'+compareNames(unit,rows||[])+'<ol>'+
-        unit.holders.map(x=>'<li'+(terms.some(t=>fold(x.name).includes(t))?' class="match"':'')+'>'+
-          properNameHTML(x.name)+(x.kin?'<small>'+h(x.kin)+'</small>':'')+
-          (x.returnTo?'<small>'+ui('Resumes position {n}',{n:x.returnTo})+'</small>':'')+'</li>').join('')+'</ol></section>';
-    }).join('')||ui('No matching units.');
+    more.hidden=matches.length<=limit;
+    if(view==='units') output.innerHTML=!register ? failure : matches.slice(0,limit)
+      .map(({unit,match})=>entryHTML(unit,match,register,rows||[])).join('')||ui('No matching units.');
   }
   function update() {
+    limit=batch;
     const current=new URL(location.href);
+    for(const [k,field] of Object.entries(controls)) {
+      if(view==='units'&&field.value) current.searchParams.set('unit-'+k,field.value);
+      else current.searchParams.delete('unit-'+k);
+    }
     if(holder.value) current.searchParams.set('officer',holder.value);
     else current.searchParams.delete('officer');
     current.searchParams.set('view',view);
@@ -88,13 +167,38 @@ async function open() {
   holder.addEventListener('input',update);
   showMembers.addEventListener('click',()=>{view='members';update();});
   showUnits.addEventListener('click',()=>{view='units';update();});
-  document.getElementById('all-units').addEventListener('click',()=>{holder.value='';update();holder.focus();});
+  document.getElementById('all-units').addEventListener('click',()=>{
+    holder.value='';
+    for(const field of Object.values(controls)) field.value='';
+    update();holder.focus();
+  });
+  more.addEventListener('click',()=>{limit+=batch;render();});
   const [index,book]=await Promise.allSettled([loadLuli(),fetch('data/qing-banner-units.json').then(response=>{
     if(!response.ok) throw Error('Missing banner register');
     return response.json();
   })]);
   rows=index.value?.rows;
   register=book.value;
+  for(const [id,exportCSV,filename] of [['download-register',catalogueCSV,'baqi-zuoling.csv'],
+    ['download-evidence',evidenceCSV,'baqi-archival-evidence.csv']]) {
+    const download=document.getElementById(id);
+    download.disabled=!register;
+    download.addEventListener('click',()=>{
+      const blob=new Blob([exportCSV(register)],{type:'text/csv;charset=utf-8'});
+      const link=document.createElement('a');
+      link.href=URL.createObjectURL(blob);
+      link.download=filename;
+      link.click();
+      setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+    });
+  }
+  for(const [k,field] of Object.entries(controls)) {
+    if(['banner','office','division'].includes(k)) {
+      for(const label of new Set(register?.units.map(u=>u[k]))) field.add(new Option(label,label));
+    }
+    field.value=url.searchParams.get('unit-'+k)||'';
+    field.addEventListener('input',update);
+  }
   watchLuli(snapshot=>{rows=snapshot.rows;render();});
   render();
 }

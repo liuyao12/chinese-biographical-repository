@@ -146,6 +146,23 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #units li::marker { color:var(--rw-muted); font-size:.8rem }
 #units li.match { background:#faeac9 }
 #units small { display:block; color:var(--rw-muted) }
+.unit-tools { display:flex; flex-wrap:wrap; gap:.5rem; margin:.85rem 0 .5rem }
+.unit-tools :is(input,select) { flex:1 1 8.5rem; font-size:.94rem }
+.unit-tools #unit-event { flex-basis:12rem }
+.unit-key, #units details, .register-context { font-size:.9rem }
+#units section { border-top:1px solid var(--rw-rule); margin-top:1.35rem }
+#units h3 { margin:.85rem 0 .1rem }
+#units ol { margin:.65rem 0 }
+#units li { overflow-wrap:anywhere }
+#units small { font-size:.84rem; margin-top:.15rem }
+#units summary { color:var(--rw-ochre); cursor:pointer }
+#units details p { padding:.75rem 1rem; line-height:1.95; color:var(--rw-ink); background:#f1f3ed; font:1.04rem/1.95 var(--rw-song) }
+#units mark { background:#faeac9; color:inherit }
+#units .source-note { margin-top:.45rem; padding-top:.35rem; border-top:1px dotted var(--rw-rule); font-size:.83rem }
+#units .source-note p { margin:.25rem 0; padding:.45rem; font-size:.9rem; line-height:1.65 }
+#units .source-note a { display:block; margin-top:.35rem }
+.register-date { color:var(--rw-ink); font-variant-numeric:tabular-nums; font-weight:600 }
+#more-units { margin:1.5rem 0 }
 @media(max-width:600px){#units ol { grid-template-columns:1fr 1fr }}
 #remove-place { margin:0 0 .7rem; font-size:.92rem }
 #address-counts { margin-bottom:1rem }
