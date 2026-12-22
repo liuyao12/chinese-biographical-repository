@@ -13,7 +13,8 @@ export function registration(r,asPrinted=false) {
 export const district = r => r.xian || r.ting || r.zhou?.replace(/^直隸/,'') || r.banner;
 const romanized = {湖北:'hubei',貴州:'guizhou',奉天:'fengtian',雲南:'yunnan',山西:'shanxi',陝西:'shaanxi',廣東:'guangdong',直隸:'zhili',江西:'jiangxi',四川:'sichuan',福建:'fujian',甘肅:'gansu',吉林:'jilin',湖南:'hunan',安徽:'anhui',江蘇:'jiangsu',浙江:'zhejiang',山東:'shandong',廣西:'guangxi',河南:'henan',江南:'jiangnan'};
 export const region = r=>r.group_sheng || r.sheng || (r.banner && '旗籍');
-const registrationKeys={民籍:'minji',軍籍:'junji',商籍:'shangji',旗籍:'qiji',鹽籍:'yanji',竈籍:'zaoji',衛籍:'weiji'};
+const registrationKeys={民籍:'minji',軍籍:'junji',商籍:'shangji',旗籍:'qiji',鹽籍:'yanji',竈籍:'zaoji',衛籍:'weiji',
+  儒籍:'ruji',官籍:'guanji',衛官籍:'weiguanji',衛舍籍:'weisheji',衛民籍:'weiminji',屯籍:'tunji',客籍:'keji'};
 export const surnameKey=r=>r.surname||r.clan_forms?.[0]||r.hala||'未詳';
 export function clanLookup(rows) {
   const aliases=new Map(), labels=new Map();
@@ -367,7 +368,10 @@ export function citation(r) {
 }
 export function citeBiography(r,ui) {
   const info=citation(r);
-  if(r.locator_kind!=='scan') return ui('Vol. {volume}, pp. {first}–{last}',info);
+  if(r.locator_kind!=='scan') {
+    if(r.supplement_pages?.length) info.last=[info.last,...r.supplement_pages].join('、');
+    return ui('Vol. {volume}, pp. {first}–{last}',info);
+  }
   return info.first===info.last ? ui('Vol. {volume}, image {first} (left)',info)
     : ui('Vol. {volume}, images {first} (left)–{last} (right)',info);
 }

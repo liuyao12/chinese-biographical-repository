@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts} from '../assets/luli.js';
+import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,citeBiography} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
@@ -24,7 +24,9 @@ test('banner identities preserve distinct witnesses and separate namesakes and b
   assert.notEqual(get('jc-099-001-2').person_id,get('jc-099-001').person_id);
   assert.equal(get('jc-179-365').fu,'常州府');
   assert.equal(get('jc-179-365').person_id,get('jc-386-383').person_id);
-  assert.equal(get('jc-267-045'),undefined);
+  const huang=[get('jc-057-073'),get('jc-267-045')];
+  assert.equal(byPerson(huang).size,1);
+  assert.equal(new Map(filterRows(huang,{}).options.ji).get('民籍'),1);
 });
 test('preliminary native places distinguish counties, prefectures and banner postings',()=>{
   const lookup=searchIndex(corpus);
@@ -51,7 +53,13 @@ test('catalogued heads retain the source and district, with separate preliminary
   assert.deepEqual(citation(brothers[0]),citation(brothers[1]));
   assert.equal(byPerson(lookup('王治 三原縣').filter(r=>r.name==='王治')).size,1);
   assert.equal(filterRows(brothers,{ji:['未載']}).hits.length,0);
-  assert.equal(filterRows(brothers,{ji:['待錄'],year:'pending'}).hits.length,2);
+  assert.equal(filterRows(brothers,{ji:['民籍'],year:'pending'}).hits.length,2);
+  assert.match(brothers[0].group_basis,/第45頁科份載民籍/);
+  assert.match(brothers[1].group_basis,/第29頁科份載民籍/);
+  assert.equal(citeBiography(brothers[0],(_,v)=>v.first+'–'+v.last),'21–29、45');
+  assert.equal(lookup('吳霖 盱眙')[0].name,'吳燾');
+  assert.equal(lookup('陳寶瑤 閩縣')[0].name,'陳寶璐');
+  assert.equal(lookup('邵心良 宿州')[0].ji,'衛籍');
   assert.equal(filterRows(brothers,{geo:['浙江/寧波府/鄞縣']}).hits.length,2);
   for(const r of corpus.filter(r=>r.short_place)){
     assert.ok(!JSON.stringify(r).match(/\.pdf|https?:|\/Users\/|sha256|identity_basis|pdf_path/));
@@ -115,6 +123,7 @@ test('the 1822 register preserves the roles of reviewed aliases and separates ra
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
   const allowed=new Set('id person_id book_volumes volume_reviewed short_place exam_district age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text exam_ranks birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
+  allowed.add('supplement_pages');
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
@@ -130,6 +139,7 @@ test('each biography has its own source locator and text-only public fields',()=
     }
     const prev=last.get(locator);
     assert.ok(r.printed_last>=r.printed_first);
+    if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
       assert.equal(r.book_id,'dg1822');
       assert.ok(r.printed_last-r.printed_first<=1);
@@ -294,7 +304,7 @@ test('volume 5 keeps registration types, local units and origins attached to the
   const batch=inSource(rows,'jc',5), lookup=searchIndex(batch);
   const select=state=>filterRows(batch,state).hits.map(r=>r.name);
   assert.equal(batch.length,23);
-  assert.equal(batch.reduce((n,r)=>n+r.printed_last-r.printed_first+1,0),80);
+  assert.equal(batch.reduce((n,r)=>n+r.printed_last-r.printed_first+1,0),81);
   for(const p of [53,79,85]) assert.ok(batch.every(r=>p<r.printed_first||p>r.printed_last));
   assert.deepEqual(select({ji:'商籍'}),['倪彤書']);
   assert.deepEqual(select({ji:'鹽籍',district:'解州'}),['趙家震']);
@@ -326,7 +336,7 @@ test('volume 6 indexes each candidate and preserves the two shared citations',()
   assert.equal(batch.length,21);
   const spans=new Map(batch.map(r=>[r.printed_first,r.printed_last]));
   assert.equal(spans.size,19);
-  assert.equal([...spans].reduce((total,[a,b])=>total+b-a+1,0),83);
+  assert.equal([...spans].reduce((total,[a,b])=>total+b-a+1,0),84);
   for(const p of [73,115,131,265,367]) assert.ok(batch.every(r=>p<r.printed_first||p>r.printed_last));
   assert.deepEqual(lookup('陸我嵩'),[]);
   const shao=lookup('榆南 橘泉')[0];
