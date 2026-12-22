@@ -1,4 +1,4 @@
-// Search keys are local to the witness. They never create global CBR aliases.
+// Search keys stay within the Lüli index. They never create global CBR aliases.
 const pairs = '汤湯 复復 荪蓀 钵鉢 赞贊 芗薌 炜煒 鲍鮑 桢楨 发發 锋鋒 鸾鸞 赉賚 鲁魯 错錯 蔼藹 霭靄 霁霽 绶綬 质質 岚嵐 晋晉 闲閑 轶軼 铁鐵 觉覺 捡撿 真眞 韩韓 谷穀 骑騎 徳德 迁遷 鸣鳴 尧堯 铭銘 宪憲 邮郵 兖兗 诒詒 独獨 联聯 摄攝 滩灘 绘繪 荐薦 篱籬 祢禰 玺璽 硕碩 执執 岛島 绥綏 节節 胜勝 汉漢 职職 谊誼 卫衛 运運 储儲 选選 试試 贡貢 颉頡 缙縉 图圖 钰鈺 镕鎔 砺礪 韦韋 栋棟 讲講 朴樸 陆陸 韫韞 坚堅 实實 诚誠 銮鑾 抡掄 简簡 铜銅 诗詩 盘盤 铨銓 贵貴 听聽 伦倫 农農 畲畬 楼樓 栖棲 肃肅 蕲蘄 桥橋 绩績 灵靈 苍蒼 渊淵 临臨 会會 讷訥 补補 馀余 餘余 仑崙 烛燭 闫閻 谿溪 钱錢 标標 阎閻 扬揚 镳鑣 匮匱 来來 惇悙 仪儀 温溫 环環 厅廳 暗闇 训訓 伟偉 刘劉 宫宮 镇鎮 贻貽 应應 权權 陕陝 锺鍾 张張 礼禮 鹗鶚 纟糸 岩巖 禄祿 鹤鶴 维維 叙敘 浓濃 饶饒 荣榮 绣繡 绮綺 乡鄉 开開 卢盧 涛濤 静靜 皋臯 羡羨 门門 鸿鴻 辅輔 绍紹 诸諸 盐鹽 广廣 阳陽 丰豐 镜鏡 艺藝 号號 县縣 斋齋 风風 严嚴 宁寧 隶隸 顺順 镶鑲 庆慶 枫楓 监監 谦謙 寿壽 伫佇 亲親 气氣 晓曉 硃朱 编編 传傳 东東 苏蘇 历歷 济濟 龙龍 遊游 兴興 义義 蓝藍 黄黃 华華 汇匯 娄婁 贤賢 莱萊 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 丛叢 衮袞 长長 杨楊 满滿 领領 统統 泽澤 梦夢 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 阶階 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞 斓斕 昻昂 检檢 邨村 萧蕭 树樹 蕴蘊 鸟鳥 玑璣 翘翹 瑶瑤 芸蕓 灯燈 识識 别別 濒瀕 绳繩 齿齒 录錄 订訂 试試 凯凱 宾賓 恺愷 颐頤 冯馮 横橫 灶竈 赓賡 飏颺 协協 杰傑 嵘嶸 岘峴 岳嶽 郑鄭 远遠 谭譚 颛顓 忆憶 炜煒 启啟 啓啟 绎繹 诺諾 与與 赐賜 见見 驻駐 归歸 龚龔 闵閔 纳納 许許 闽閩 颍潁 潜潛 药藥 赣贛 滨濱 勋勳 抚撫 齐齊 骏駿 侠俠 缘緣 继繼 腾騰 烨燁 邹鄒 渔漁 际際 钦欽 聪聰 荫蔭 项項 缪繆 邓鄧 颂頌 邝鄺 观觀 阁閣 贞貞 纪紀 颜顏 岗崗 净淨 旧舊 洁潔 仓倉 润潤 馆館 颖穎 颢顥 晖暉 亘亙 枢樞 怀懷'.split(' ');
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
 const fold = s => Array.from(s.normalize('NFC'), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
@@ -54,9 +54,26 @@ function rowKeys(row) {
   }
   return cache.get(row);
 }
-function matchPlaces(r,scope,terms) {
+// Only explicit name changes and headwords follow a reviewed person ID.
+// Courtesy names, sobriquets and other readings stay with their witness.
+function identityNames(r) {
+  const out=[r.name];
+  for(const {kind,form} of r.names) {
+    if(!['原名','改名','更名'].includes(kind)) continue;
+    const forms=[form];
+    if(r.surname) forms.push(r.surname+form);
+    for(const name of forms) {
+      out.push(name,kind+name);
+      if(kind!=='原名') out.push((kind==='改名'?'更名':'改名')+name);
+      for(const clan of r.clan_forms||[r.hala]) if(clan) out.push(clan+name,clan+'氏'+name);
+    }
+  }
+  return out;
+}
+function matchPlaces(r,scope,terms,people) {
   const {common,places}=rowKeys(r);
-  return locations(r,scope).filter(p=>terms.every(t=>common.includes(t)||places.get(p).includes(t)));
+  const names=terms.length ? keys((people.get(r.person_id)||[r]).flatMap(identityNames)) : '';
+  return locations(r,scope).filter(p=>terms.every(t=>common.includes(t)||names.includes(t)||places.get(p).includes(t)));
 }
 const termsFor=query=>fold(query.trim()).split(/\s+/u).filter(Boolean).map(t=>
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
@@ -205,14 +222,14 @@ export function yearPicker(target,rows,initial=[]) {
     }
   };
 }
-export function filterRows(rows,state,query='') {
+export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const terms=termsFor(query);
   if(state.surname) state={...state,surname:clanLookup(rows).canonical(state.surname)};
   const types=[state.ji].flat().filter(Boolean);
   const choices=[state.year].flat().filter(Boolean).map(String);
   if(state.bornFrom||state.bornTo) rows=rows.filter(r=>r.birth_year!=null &&
     (!state.bornFrom||r.birth_year>=Number(state.bornFrom)) && (!state.bornTo||r.birth_year<=Number(state.bornTo)));
-  const candidates=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms).filter(p=>!state.place||address(p)===state.place)}));
+  const candidates=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms,people).filter(p=>!state.place||address(p)===state.place)}));
   const agrees=(p,r,selected)=>within(p,state.geo)&&selected.every(k=>k==='ji'
     ? !types.length || fields.ji(p,r).some(t=>types.includes(t)) : !state[k] || fields[k](p,r)===state[k]);
   const matches=choices.length?candidates.filter(({r})=>choices.includes(examYear(r))):candidates;
@@ -266,9 +283,10 @@ export function filterRows(rows,state,query='') {
 }
 
 export function searchIndex(rows) {
+  const people=byPerson(rows);
   return (query,scope='')=>{
     const terms=termsFor(query);
-    return rows.filter(r=>matchPlaces(r,scope,terms).length);
+    return rows.filter(r=>matchPlaces(r,scope,terms,people).length);
   };
 }
 let current, pending, previousText;
@@ -327,7 +345,7 @@ export function comparePerson(rows,location) {
   const time=day&&same(birthday);
   const age=same(r=>r.age_text);
   const info={
-    title:sameLabel?first.label:sameName?first.name:'',
+    title:sameLabel?first.label:sameName?first.name:[...new Set(rows.map(r=>r.name))].join('／'),
     names:common,
     place:place?location(first)+(ji&&first.ji||''):'',
     rank:rank?first.rank_text:'',

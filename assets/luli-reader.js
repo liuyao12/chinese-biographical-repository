@@ -17,12 +17,13 @@ function article(id,visible,all) {
     (multi?' · '+ui('Compare biographies'):'')+'</a>'+
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
   function fields(data,heading,notes='',pending=false) {
-    const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+h(data.title||id)+'</a></h2>':
-      data.title?'<b>'+h(data.title)+'</b><br>':'';
+    const rank=data.rank?'<span class="sibling-order">'+h(data.rank)+'</span>':'';
+    const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+h(data.title||id)+'</a>'+rank+'</h2>':
+      (data.title?'<b>'+h(data.title)+'</b>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind+n.form)+'</span>').join('、');
     return '<div lang="zh-Hant">'+title+names+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+h(data.place)+notes+'</div>'+
-      '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+h(data.rank)+
+      '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
   }
   const summary=multi?'<div class="profile">'+fields(info,true)+'</div>':'';
@@ -142,7 +143,7 @@ async function open() {
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   function render() {
     const matched=inSource(rows,book.value,volume.value);
-    const {hits,options,addresses,tree,years,reigns}=filterRows(matched,{...state,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value);
+    const {hits,options,addresses,tree,years,reigns}=filterRows(matched,{...state,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value,people);
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));

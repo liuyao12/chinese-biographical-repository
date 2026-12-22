@@ -333,6 +333,37 @@ test('exam type comes from the book or volume rubric, independently of dates',()
   assert.equal(find('朱逢辛 道光己丑會試').length,1);
   assert.equal(find('朱逢辛 道光丙戌會試').length,0);
 });
+test('former names retrieve every linked source without joining namesakes',()=>{
+  const lookup=searchIndex(corpus);
+  for(const query of ['湯祖壽','原名祖壽','原名汤祖寿']) {
+    assert.deepEqual(lookup(query).map(r=>r.id),['jc-121-365','jc-358-293']);
+    const result=filterRows(inSource(corpus,'jc',121),{},query,byPerson(corpus));
+    assert.deepEqual(result.hits.map(r=>r.id),['jc-121-365']);
+    assert.ok(!result.hits[0].names.some(n=>n.kind==='原名'));
+  }
+  assert.deepEqual(lookup('湯復蓀 茯生').map(r=>r.id),['jc-358-293']);
+  for(const query of ['更名珩','改名珩','鄂卓氏珩'])
+    assert.deepEqual(lookup(query).map(r=>r.id),['jc-006-327','dg1822-002-028']);
+  assert.equal(byPerson(lookup('王藻')).size,2);
+  assert.deepEqual(lookup('王藻 懷寧').map(r=>r.name),['王璪']);
+  assert.deepEqual(lookup('王藻 通州').map(r=>r.name),['王藻']);
+});
+test('different headwords stay attached to the relevant witnesses',()=>{
+  const [a,b]=searchIndex(corpus)('湯祖壽');
+  const other={...b,name:'湯祖壽',label:'〔婁縣〕湯祖壽',names:[{kind:'更名',form:'復蓀'}]};
+  const pair=[a,other];
+  const {info,variants}=comparePerson(pair,registration);
+  assert.equal(info.title,'湯復蓀／湯祖壽');
+  assert.deepEqual([...variants.values()].map(r=>r.title),pair.map(r=>r.label));
+  assert.equal(searchIndex(pair)('改名湯復蓀').length,2);
+  assert.equal(searchIndex(pair)('湯祖壽').length,2);
+});
+test('Yan Heng’s Shuntian comparison is distinct from his 1838 metropolitan exam',()=>{
+  const r=corpus.find(r=>r.id==='jc-010-363');
+  assert.equal(r.session_year,1838);
+  assert.equal(r.birth_year,1813);
+  assert.match(r.external.find(e=>e.source.includes('壬辰科直省')).reading,/第二百三十一名.*1832.*原刻壬午/);
+});
 test('a common profile never overwrites divergent readings',()=>{
   const compare=name=>comparePerson(find(name),r=>registration({...r,ji:null}));
   const gu=compare('顧元愷');
