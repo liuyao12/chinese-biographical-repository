@@ -91,8 +91,31 @@
       <div id="banner-members" aria-live="polite"></div>
     </div>
     <div id="unit-panel" hidden>
-      <p data-i18n="Order follows the register. Kinship is shown only where stated. A matching name alone does not identify an officer.">依志書所載管理先後排列。親屬關係只列明文。同名者尚待比定。</p>
+      <p data-i18n="Register, vols. 2–29. Entries follow the text, including former units and parallel lines. A shared name alone does not establish identity.">據《欽定八旗通志》卷二至二十九，依原書次序，含舊設、裁汰及並列各支。同名者尚待比定。</p>
+      <div class="unit-tools">
+        <select id="unit-banner" aria-label="旗分" data-i18n-aria-label="Banner">
+          <option value="" data-i18n="All banners">全部旗分</option>
+        </select>
+        <select id="unit-division" aria-label="類別" data-i18n-aria-label="Division">
+          <option value="" data-i18n="All divisions">全部類別</option>
+        </select>
+        <select id="unit-office" aria-label="職別" data-i18n-aria-label="Office">
+          <option value="" data-i18n="All offices">全部職別</option>
+        </select>
+        <select id="unit-event" aria-label="紀年範圍" data-i18n-aria-label="Date scope">
+          <option value="" data-i18n="All entries">全部條目</option>
+          <option value="dated" data-i18n="Dated changes">有紀年的任免</option>
+          <option value="start" data-i18n="Dated appointments">接管有年</option>
+          <option value="end" data-i18n="Dated departures or vacancies">離任或出缺有年</option>
+          <option value="context" data-i18n="All dates in the text">條內所有紀年</option>
+        </select>
+        <input id="unit-year" type="search" placeholder="西元年或原紀年" aria-label="西元年或原紀年" data-i18n-placeholder="CE or reign year" data-i18n-aria-label="CE or reign year">
+        <button id="download-register" disabled data-i18n="Download all rows (CSV)">下載全表 CSV</button>
+      </div>
+      <p class="unit-key" data-i18n="Year searches cover dated changes by default. Other dates include unit formation and transfers. CE labels mark the start of the Chinese year. Unknown years are left open.">年份預設查任免。查編立、改隸等請選「條內所有紀年」。西元年取原曆年起始年。未詳者不據前後任推年。</p>
+      <p class="unit-key" data-i18n="Preliminary AI readings of the Wikisource transcription. Check each entry against its text. Page images have not been verified.">據維基文庫數位轉錄，由 AI 初步分讀，未核書影。可展開各條核對原文及按語。</p>
       <div id="units" aria-live="polite"></div>
+      <button id="more-units" hidden data-i18n="Show more units">顯示更多條目</button>
     </div>
   </section>
 </main>
