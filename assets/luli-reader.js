@@ -33,7 +33,7 @@ function placeButtons(p,text) {
     if(!part.key) return h(part.text);
     const path=part.key.split('/').join(' › ');
     const params={place:path.endsWith(part.text)?path:part.text+' · '+path};
-    return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+h(part.text.replace(/[府州縣县]$/u,''))+'<span class="geo-suffix">'+h(part.text.match(/[府州縣县]$/u)?.[0]||'')+'</span></button>';
+    return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+'<span class="geo-name">'+h(part.text.replace(/[府州縣县]$/u,''))+'</span><span class="geo-suffix">'+h(part.text.match(/[府州縣县]$/u)?.[0]||'')+'</span></button>';
   }).join('');
 }
 function article(id,visible,all) {
