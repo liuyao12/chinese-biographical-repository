@@ -14,7 +14,7 @@ test('volumes, parallel headings and additions are individually addressable',()=
   assert.deepEqual(['佐領','管領','分管'].map(office=>units.filter(u=>u.office===office).length),[1272,77,52]);
   assert.equal(new Set(units.map(u=>u.banner+u.division)).size,32);
   assert.equal(units.filter(u=>u.title.includes('察哈爾參領續增')).length,6);
-  assert.equal(all.length,13553);
+  assert.equal(all.length,13554);
 });
 
 test('all names, dates and variant readings resolve in the same fixed passage',()=>{
@@ -32,6 +32,11 @@ test('all names, dates and variant readings resolve in the same fixed passage',(
         if(x[k]!=null) assert.ok(Number.isInteger(u.dates[x[k]].year),u.id);
       }
       if(x.start!=null && x.end!=null) assert.ok(u.dates[x.start].year<=u.dates[x.end].year);
+      if(x.start!=null && u.dates[x.start].at<x.at) {
+        const clause=chars.slice(u.dates[x.start].at,x.at).join('');
+        assert.ok(clause.includes(x.surface||x.name),u.id+' '+x.name);
+        assert.doesNotMatch(clause,/管理|兼管|署理|管禮|管其一/u);
+      }
     }
     for(const d of u.dates) {
       assert.equal(chars.slice(d.at,d.at+Array.from(d.text).length).join(''),d.text);
@@ -63,6 +68,9 @@ test('dates attach to the stated action, independently of adjacent appointments'
   assert.equal(v.holders[0].reason,'革退');
   assert.equal(v.dates[v.holders[0].end].year,1637);
   assert.equal(v.holders[1].start,undefined);
+  const reformed=byId('bq-v4-035');
+  assert.deepEqual(reformed.holders.slice(3,6).map(x=>[x.name,reformed.dates[x.start]?.year]),
+    [['圖喇',undefined],['圖喇',1716],['佛佑',undefined]]);
   const w=byId('bq-v23-040');
   assert.equal(w.holders[0].name,'王進忠');
   assert.equal(w.annotations[0].name,'王允成');
