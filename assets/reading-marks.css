@@ -1,0 +1,31 @@
+/* Each attested name or title is a separate inline decoration. The slim
+   side bearings leave a visible break without inserting spaces into a witness. */
+.rw-marked .rw-delimiter { display:none !important }
+body :is(.rw-title, .cbr-work-mention, .sk-unit cite, .sk-history-body cite,
+          #reader [data-type="work"], #reader [data-entity^="work-"],
+          #corpus-work-title, .work-switch a, .chapter-number + span,
+          a.sk-notice, #work h1:has(+ .work-subtitle), .table-directory a,
+          #home-sources-epitaphs li a, #home-sources-epitaphs li summary > .rw-title) {
+  font-style:normal;
+  text-decoration:underline wavy currentColor 1px;
+  text-decoration-skip-ink:none;
+  text-underline-offset:.20em;
+}
+body :is(.rw-proper, .cbr-person-link, .table-person-link, .directory-name,
+          .person-heading h1, .cbr-profile > h1, .cbr-profile > h3, .person-kinship-link,
+          #reader a[data-person-link], #reader [data-type="place"], #reader [data-entity^="place-"],
+          #reader [data-entity^="person-"]:not(a[data-person-link] *),
+          .rw-examples [data-person], .rw-identity > a:first-child, #list a[href^="#"],
+          .home-source-author a[href^="./#eccp-"], .member strong a, .geo-pick,
+          .contribution-list a, .place-card strong) {
+  text-decoration:underline solid currentColor 1px;
+  text-decoration-skip-ink:none;
+  text-underline-offset:.19em;
+}
+body :is(.rw-proper,.rw-title,.cbr-person-link,.table-person-link,.cbr-work-mention,
+          .sk-unit cite,.sk-history-body cite,#reader [data-person-link],#reader [data-entity]:not([data-person-link] *)) {
+  margin-inline:.09em;
+}
+body :is(.rw-marked,.rw-title,.rw-proper) { white-space:inherit }
+body :is(a,button):has(.rw-marked):hover { text-decoration:none }
+body #home-sources-epitaphs li a:hover { text-decoration-style:wavy }

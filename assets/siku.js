@@ -59,18 +59,22 @@ export function bodyHTML(entry, annotate=false) {
   let n = 0;
   return entry.paragraphs.map(p => {
     let content = '';
-    if (annotate) {
+    if (annotate || p.marks?.length) {
       const chars = Array.from(p.text);
-      const marks = p.marks.filter(m => m.kind === 'WavyBookMark');
+      const marks = p.marks.filter(m => m.kind === 'WavyBookMark' || m.kind === 'ProperNoun');
       const events = new Map();
       function add(i,html) { events.set(i,(events.get(i) || '') + html); }
-      for (const m of marks) {add(m.start,'<cite>');add(m.end,'</cite>');}
-      const reading = entry.yu?.reading;
+      for (const m of marks) {
+        const book=m.kind==='WavyBookMark';
+        add(m.start,book?'<cite class="rw-title">':'<span class="rw-proper">');
+        add(m.end,book?'</cite>':'</span>');
+      }
+      const reading = annotate && entry.yu?.reading;
       if (reading?.paragraph_id === p.id) {
         add(reading.start,'<a class="sk-anchor" id="' + entry.id + '-passage" href="#' + entry.id + '-yu">');
         add(reading.end,'</a>');
       }
-      for (const note of p.notes) {
+      for (const note of annotate ? p.notes : []) {
         n++;
         add(note.offset,'<a class="sk-mark" href="#' + entry.id + '-n' + n + '" id="' +
           entry.id + '-m' + n + '"><sup>〔' + n + '〕</sup></a>');

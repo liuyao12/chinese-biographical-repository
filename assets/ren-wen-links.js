@@ -52,7 +52,7 @@ export function chapterMatches(works, term) {
     if (!label.toLowerCase().includes(query)) continue;
     const url = work.work_id === 'w-shiji' ? 'shiji.html#chapter=' + book.number :
       'reader.html#' + new URLSearchParams({work:work.work_id,book:book.book_id});
-    matches.push({url,label,title:work.title});
+    matches.push({url,label,title:work.title,chapter:book.citation_title,volume:book.title});
   }
   return matches;
 }

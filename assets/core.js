@@ -1,6 +1,13 @@
 /** Small deterministic helpers shared by the reader and tests. */
 export const PUNCTUATION = /[，。；：！？、「」『』（）《》〈〉〔〕【】…—]/u;
 export const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Call only for a labelled name field. Localities and alternative names
+// remain separate even when they are printed together in the same heading.
+export function properNameHTML(value) {
+  return String(value||'').split(/([〔〕、／])/u).map(part=>
+    !part || /^[〔〕、／]$/u.test(part) ? part : '<span class="rw-proper">'+escapeHTML(part)+'</span>'
+  ).join('');
+}
 export function safeURL(value) {
   try { const url = new URL(value); return ['https:', 'http:'].includes(url.protocol) ? url.href : null; }
   catch { return null; }
