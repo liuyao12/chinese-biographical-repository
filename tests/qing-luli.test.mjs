@@ -30,6 +30,12 @@ test('places and degree evidence are attached to the correct witnesses',()=>{
   assert.equal(index.get('jz-095-589').banner,'鑲紅旗滿洲');
   assert.equal(index.get('jz-091-128').fu,'銅仁府');
   assert.equal(index.get('jz-091-128').xian,undefined);
+  for(const id of ['jc-094-385','jz-023-487'])assert.equal(registration(index.get(id)),'直隸河間府景州民籍');
+  for(const id of ['jc-134-031','jz-032-003'])assert.equal(registration(index.get(id)),'安徽寧國府涇縣民籍');
+  assert.equal(registration(index.get('jz-032-075')),'江蘇松江府婁縣民籍');
+  const wang=['jc-129-307','jz-030-477'].map(id=>index.get(id));
+  assert.ok(wang.every(r=>r.xian==='金壇縣'));
+  assert.equal(byPerson(filterRows(wang,{scope:'寄籍'},'河間縣').hits).size,1);
   for(const [a,b] of [['jc-110-311','jc-326-353'],['jc-226-049-2','jc-225-377']]){
     assert.notEqual(index.get(a).person_id,index.get(b).person_id);
   }
