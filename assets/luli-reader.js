@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram} from './luli.js';
+import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -9,7 +9,9 @@ const q=el('q'), volume=el('volume'), book=el('book');
 const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
-const degreeLabels={'進士':'Jinshi','舉人':'Juren'};
+const degreeLabels={'進士':'Jinshi','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong'};
+const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers'};
+const yearNames=new Map();
 const degreeKinds=Object.keys(degreeLabels);
 const narrowChart=window.matchMedia('(max-width:1220px)');
 function degreeEvidence(r) {
@@ -19,6 +21,8 @@ function degreeEvidence(r) {
 
 function drawDegrees({years,totals,dated},total,year,kind) {
   const chart=el('degree-chart'),plot=el('degree-plot'),picker=el('degree-year');
+  const tip=el('degree-tip');
+  tip.hidden=true;
   chart.hidden=!years.size&&!year&&!kind;
   el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total});
   const options=[...years.keys()];
@@ -55,7 +59,7 @@ function drawDegrees({years,totals,dated},total,year,kind) {
     if(!column)markup.push('<div class="degree-strip">');
     const pair=years.get(y),at='style="grid-column:'+(column+1)+'"';
     if(pair){
-      const label=y+' · '+degreeKinds.map(d=>d+' '+pair[d].size).join(' · ');
+      const label=[y,yearNames.get(y),...degreeKinds.filter(d=>pair[d].size).map(d=>t(degreeLabels[d])+' '+pair[d].size)].filter(Boolean).join(' · ');
       markup.push('<button type="button" '+at+' data-year="'+y+'" aria-label="'+label+'" aria-pressed="'+
         (year===y)+'" tabindex="'+(y===(years.has(year)?year:first)?0:-1)+'">'+degreeKinds.map(d=>{
           const count=pair[d].size;
@@ -72,10 +76,18 @@ function drawDegrees({years,totals,dated},total,year,kind) {
   function describe(event){
     const b=event.target.closest('button');
     readout(b?Number(b.dataset.year):year);
+    tip.hidden=!b;
+    if(!b)return;
+    tip.textContent=b.getAttribute('aria-label');
+    const rect=b.getBoundingClientRect();
+    const x=rect.left+(rect.width-tip.offsetWidth)/2;
+    tip.style.left=Math.max(5,Math.min(x,innerWidth-tip.offsetWidth-5))+'px';
+    tip.style.top=Math.max(4,rect.top-tip.offsetHeight-6)+'px';
   }
   plot.onpointerover=plot.onfocusin=describe;
-  plot.onpointerleave=plot.onfocusout=()=>readout(year);
+  plot.onpointerleave=plot.onfocusout=()=>{tip.hidden=true;readout(year);};
   plot.onkeydown=event=>{
+    if(event.key==='Escape')tip.hidden=true;
     if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
     event.preventDefault();
     const i=buttons.indexOf(event.target);
@@ -183,10 +195,12 @@ function witness(r,data,multi,fields) {
     '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+reviewButton(r)+'</div>'+ranks.details+'</div>';
 }
 
-function showCoverage(rows) {
+function showCoverage(rows,groups) {
   const panel=el('coverage');
   const opened=new Set([...panel.querySelectorAll('details[open]')].map(d=>d.dataset.book));
-  panel.innerHTML=volumeCoverage(rows).map(({id,title,total,reviewed,selected,people,complete})=>{
+  const coverage=new Map(volumeCoverage(rows).map(item=>[item.id,item]));
+  function showBook({id}){
+    const {title,total,reviewed,selected,people,complete}=coverage.get(id);
     const url='?book='+encodeURIComponent(id);
     const name='<b lang="zh-Hant">《'+h(title)+'》</b>';
     const count=ui(complete?'People · {people}':'Fully reviewed · {people} people',{people});
@@ -205,6 +219,13 @@ function showCoverage(rows) {
       '</summary><div><p>'+(reviewed.length?count:'')+ranges+extra+'</p><p>'+
       ui('Full review means checking each entry in the contents. Only surviving biographies are indexed. Select a volume to see its people.')+
       '</p><nav>'+links.join('')+'</nav></div></details>';
+  }
+  panel.innerHTML=groups.map(({id,books,people})=>{
+    const items=books.map(showBook).join('');
+    if(!id)return items;
+    return '<details class="register-group" data-book="'+id+'"'+(opened.has(id)?' open':'')+'><summary>'+
+      ui(registerLabels[id])+' · '+ui('{count} books',{count:books.length})+' · '+ui('People · {people}',{people:people.size})+
+      '</summary><section><a href="?book='+id+'">'+ui('View group')+'</a>'+items+'</section></details>';
   }).join('');
 }
 
@@ -213,9 +234,21 @@ async function open() {
   let people=byPerson(rows),clans=clanLookup(rows);
   let allDegrees=degreeHistogram(rows,people);
   function books() {
-    showCoverage(rows);
-    book.length=1;
-    for (const [id,title] of new Map(rows.map(r=>[r.book_id,r.book]))) book.add(new Option('《'+title+'》',id));
+    const groups=sourceGroups(rows);
+    showCoverage(rows,groups);
+    yearNames.clear();
+    for(const r of rows)if(r.session_label&&r.session_year)
+      yearNames.set(r.session_year,r.session_label.replace(/恩?科$/,''));
+    book.replaceChildren(book.options[0]);
+    for (const {id,books} of groups) {
+      const target=id?document.createElement('optgroup'):book;
+      if(id){
+        target.label=t(registerLabels[id]);
+        target.append(new Option(t(registerLabels[id])+' · '+t('View group'),id));
+        book.append(target);
+      }
+      for(const item of books)target.append(new Option('《'+item.title+'》',item.id));
+    }
   }
   books();
   function volumes() {
@@ -341,7 +374,7 @@ async function open() {
     if(degreeYear||degreeKind){
       const clear=document.createElement('button');
       clear.type='button';
-      clear.innerHTML=ui(degreeLabels[degreeKind]||'Jinshi and Juren')+(degreeYear?' '+degreeYear:'');
+      clear.innerHTML=ui(degreeLabels[degreeKind]||'All degrees')+(degreeYear?' '+degreeYear:'');
       clear.onclick=event=>{degreeYear=0;degreeKind='';update(event);};
       el('chosen').append(clear);
     }

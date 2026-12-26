@@ -479,7 +479,7 @@ export function volumeRanges(volumes) {
 // Match people via the active source and facets, then consult all their witnesses.
 // A metropolitan session alone never supplies a palace degree date.
 export function degreeHistogram(hits,people=byPerson(hits)) {
-  const years=new Map(), totals={'進士':0,'舉人':0};
+  const years=new Map(), totals={'進士':0,'舉人':0,'拔貢':0,'優貢':0};
   let dated=0;
   for(const id of new Set(hits.map(r=>r.person_id))) {
     const degrees=new Map();
@@ -491,7 +491,7 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
     let included=false;
     for(const [degree,year] of degrees) {
       if(!year)continue;
-      if(!years.has(year))years.set(year,{'進士':new Set(),'舉人':new Set()});
+      if(!years.has(year))years.set(year,Object.fromEntries(Object.keys(totals).map(k=>[k,new Set()])));
       years.get(year)[degree].add(id);
       totals[degree]++;
       included=true;
@@ -535,6 +535,22 @@ export function bannerURL(command,view=command.has_comparison?'units':'members')
   return '?'+new URLSearchParams({officer:[command.banner_name,command.office,command.officer].join(' '),
     view})+'#banners';
 }
+const registerGroup=r=>r.locator_kind!=='scan'?'':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
+export function sourceGroups(rows) {
+  const groups=new Map(['','huishi','xiangshi','other'].map(id=>[id,{id,books:[],people:new Set()}]));
+  const books=new Map();
+  for(const r of rows) {
+    const group=groups.get(registerGroup(r));
+    group.people.add(r.person_id);
+    if(!books.has(r.book_id)){
+      const book={id:r.book_id,title:r.book,year:r.session_year};
+      books.set(r.book_id,book);
+      group.books.push(book);
+    }
+  }
+  for(const group of groups.values())if(group.id)group.books.sort((a,b)=>a.year-b.year);
+  return [...groups.values()].filter(g=>g.books.length);
+}
 export function inSource(rows,book,volume) {
-  return rows.filter(r=>(!book||r.book_id===book) && (!volume||r.volume===Number(volume)));
+  return rows.filter(r=>(!book||r.book_id===book||registerGroup(r)===book) && (!volume||r.volume===Number(volume)));
 }

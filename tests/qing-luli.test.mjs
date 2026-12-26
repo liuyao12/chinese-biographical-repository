@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
-import {degreeHistogram} from '../assets/luli.js';
+import {degreeHistogram,sourceGroups} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
@@ -13,8 +13,8 @@ test('the histogram counts each person once per degree across witnesses and skip
   const pending={...r,person_id:'three'};
   const chart=degreeHistogram([r,b,pending],byPerson([r,a,a,b,pending]));
   assert.deepEqual([...chart.years.keys()],[1810,1817]);
-  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','舉人']);
-  assert.deepEqual(chart.totals,{進士:1,舉人:2});
+  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','舉人','拔貢','優貢']);
+  assert.deepEqual(chart.totals,{進士:1,舉人:2,拔貢:0,優貢:0});
   assert.equal(chart.dated,2);
   assert.equal(degreeHistogram([a,{...r,degrees:[{degree:'進士',year:1814}]}]).totals.進士,0);
   const people=byPerson(corpus);
@@ -23,6 +23,22 @@ test('the histogram counts each person once per degree across witnesses and skip
   assert.equal(searchIndex(corpus)('張悙訓 1817進士')[0].id,'jc-005-299');
   const late=corpus.filter(r=>r.book_id==='dg1822'&&r.name==='沈我皆');
   assert.equal(degreeHistogram(late,people).years.get(1826).進士.size,1);
+});
+test('register groups preserve separate book and person counts',()=>{
+  const groups=sourceGroups(corpus);
+  assert.deepEqual(groups.map(g=>g.id),['','huishi','xiangshi','other']);
+  for(const {id,books,people} of groups.slice(1)){
+    const matches=inSource(corpus,id);
+    assert.deepEqual(new Set(books.map(b=>b.id)),new Set(matches.map(r=>r.book_id)));
+    assert.equal(people.size,byPerson(matches).size);
+    assert.ok(matches.every(r=>r.locator_kind==='scan'));
+  }
+  assert.ok(inSource(corpus,'huishi').every(r=>r.exam_type==='會試'));
+  assert.ok(inSource(corpus,'xiangshi').every(r=>r.exam_type==='鄉試'));
+  const row={person_id:'A',degrees:[{degree:'拔貢',year:1789},{degree:'優貢',year:1788}]};
+  const chart=degreeHistogram([row,row]);
+  assert.equal(chart.dated,1);
+  assert.deepEqual(chart.totals,{進士:0,舉人:0,拔貢:1,優貢:1});
 });
 test('places and degree evidence are attached to the correct witnesses',()=>{
   const index=new Map(corpus.map(r=>[r.id,r]));
@@ -43,7 +59,7 @@ test('places and degree evidence are attached to the correct witnesses',()=>{
   const seen=new Map();
   for(const r of corpus) for(const d of r.degrees||[]){
     assert.deepEqual(Object.keys(d).sort(),['basis','degree','year']);
-    assert.ok(['舉人','進士'].includes(d.degree)&&Number.isInteger(d.year)&&d.basis);
+    assert.ok(['舉人','進士','拔貢','優貢'].includes(d.degree)&&Number.isInteger(d.year)&&d.basis);
     const key=r.person_id+d.degree;
     if(seen.has(key)) assert.equal(d.year,seen.get(key));
     seen.set(key,d.year);

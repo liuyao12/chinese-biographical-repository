@@ -60,18 +60,21 @@
   <div id="chosen"></div>
   <button id="remove-place" type="button" hidden></button>
   <details id="degree-chart" open hidden>
-    <summary><strong data-i18n="Degrees by year">歷年登第與中舉人數</strong><span id="degree-totals"></span></summary>
+    <summary><strong data-i18n="Degrees by year">歷年科名人數</strong><span id="degree-totals"></span></summary>
     <div class="degree-tools">
       <div id="degree-key"></div>
       <label><span data-i18n="Select a year">選年</span> <select id="degree-year"></select></label>
       <select id="degree-kind" aria-label="科名" data-i18n-aria-label="Degree">
-        <option value="" data-i18n="Both degrees">兩科合看</option>
+        <option value="" data-i18n="All degrees">全部科名</option>
         <option value="進士" data-i18n="Jinshi">進士</option>
         <option value="舉人" data-i18n="Juren">舉人</option>
+        <option value="拔貢" data-i18n="Bagong">拔貢</option>
+        <option value="優貢" data-i18n="Yougong">優貢</option>
       </select>
     </div>
     <div class="degree-figure">
       <div id="degree-axis" aria-hidden="true"></div>
+      <div id="degree-tip" role="tooltip" hidden></div>
       <div id="degree-plot"></div>
     </div>
     <p data-i18n="Select a year to see its people. Each person counts once per degree across all sources. Jinshi use the actual palace exam or degree roll year. Undated degrees and metropolitan passes alone are excluded.">點選年份查看人物。合查入選人物的各卷，每人每種科名只計一次。進士依實際殿試或題名年，僅見會試及科名年份未詳者不計。</p>
