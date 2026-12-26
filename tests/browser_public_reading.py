@@ -46,7 +46,14 @@ def check_tasks(page, base, mobile, screenshots):
     expect(page.locator('#rw-chapters a').first).to_be_visible()
     titles = page.locator('#rw-chapters a').first.locator('cite')
     expect(titles).to_have_text(['史記', '秦始皇本紀'])
-    assert titles.evaluate_all('([a,b]) => b.getBoundingClientRect().left - a.getBoundingClientRect().right >= 3')
+    assert titles.evaluate_all("""([a,b]) => {
+        const gap = b.getBoundingClientRect().left - a.getBoundingClientRect().right;
+        return Math.abs(gap) < 1 && [a,b].every(e => {
+            const s = getComputedStyle(e);
+            return s.textDecorationLine === 'none' && s.backgroundImage.includes('svg')
+                && s.backgroundSize.includes('100% -');
+        });
+    }""")
     query.fill('謝濟世')
     expect(page.locator('#luli-books a').first).to_be_visible()
     expect(page.locator('#home-source-total')).to_contain_text('人')
@@ -120,9 +127,9 @@ def check_tasks(page, base, mobile, screenshots):
         const b = a.nextSibling;
         if (a.textContent !== '侯生' || b?.textContent !== '盧生') return false;
         const left = a.getClientRects()[a.getClientRects().length-1], right = b.getClientRects()[0];
-        return [a,b].every(e => getComputedStyle(e).textDecorationStyle === 'solid'
-          && getComputedStyle(e).textDecorationLine === 'underline')
-          && (right.top > left.top + 5 || right.left - left.right >= 3);
+        return [a,b].every(e => getComputedStyle(e).backgroundColor === 'rgb(232, 232, 232)'
+          && getComputedStyle(e).textDecorationLine === 'none')
+          && (right.top > left.top + 5 || Math.abs(right.left - left.right) < 1);
     })""")
     if mobile:
         assert not page.locator('#chapter-directory').evaluate('node => node.open')
@@ -172,6 +179,16 @@ def check_tasks(page, base, mobile, screenshots):
     page.get_by_role('button', name='家族親屬').click()
     expect(page.locator('.person-family')).to_be_focused()
     capture('family')
+    page.goto(base + 'siku.html')
+    joined = page.locator('.sk-unit p .rw-proper + .rw-proper').first
+    expect(joined).to_be_visible()
+    assert joined.evaluate("""b => {
+        const a = b.previousElementSibling;
+        const left = a.getBoundingClientRect(), right = b.getBoundingClientRect();
+        return [a,b].every(e => getComputedStyle(e).backgroundImage.includes('linear-gradient')
+            && getComputedStyle(e).backgroundSize.includes('100% -'))
+            && (right.top > left.top + 5 || Math.abs(right.left - left.right) < 1);
+    }""")
     page.goto(base + '?section=qing')
     banners.click()
     expect(page.locator('#banners h1')).to_have_text('八旗佐領數據庫')
