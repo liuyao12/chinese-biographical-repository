@@ -328,6 +328,7 @@ export default {
   'Vol. {volume}':'第 {volume} 冊',
   'Vol. {volume}, image {first} (left)':'第 {volume} 冊 · 影像 {first} 左頁',
   'Vol. {volume}, image {first}':'第 {volume} 冊 · 影像 {first}',
+  'Vol. {volume}, image {first}, entry {n} from right':'第 {volume} 冊 · 影像 {first} 右起第 {n} 人',
   'Right page':'右頁',
   'Left page':'左頁',
   'Upper half':'上欄',

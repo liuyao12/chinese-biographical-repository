@@ -397,6 +397,8 @@ export function citeBiography(r,ui) {
     return ui('Vol. {volume}, pp. {first}–{last}',info);
   }
   if(r.scan_part) {
+    if(r.scan_part==='column')return ui('Vol. {volume}, image {first}, entry {n} from right',
+      {...info,n:Number(r.id.split('-')[3]||1)});
     if(/^(upper|lower)-(upper|lower)$/.test(r.scan_part)) {
       const [start,end]=r.scan_part.split('-').map(p=>ui(p==='upper'?'Upper half':'Lower half'));
       return ui('Vol. {volume}, image {first}',info)+' '+start+'–'+info.last+' '+end;
