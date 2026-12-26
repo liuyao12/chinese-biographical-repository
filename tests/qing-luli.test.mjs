@@ -30,6 +30,17 @@ test('places and degree evidence are attached to the correct witnesses',()=>{
     assert.equal(r.exam_ranks.find(d=>d.stage==='殿試').year,year);
   }
   assert.equal(index.get('jc-358-293').degrees,undefined);
+  const fu=['jc-075-441','jc-121-051','jc-090-223'].map(id=>index.get(id));
+  assert.equal(byPerson(fu).size,3);
+  assert.deepEqual(fu.map(r=>[r.name,r.degrees.find(d=>d.degree==='進士').year]),
+    [['傅增淯',1892],['傅增湘',1898],['傅增濬',1904]]);
+  assert.notEqual(index.get('jc-043-351').person_id,index.get('jc-220-221').person_id);
+  for(const r of corpus){
+    assert.ok(!r.zhou?.endsWith('州州'));
+    const j=seen.get(r.person_id+'進士'),x=seen.get(r.person_id+'舉人');
+    if(j&&x)assert.ok(j>=x,r.name);
+    if(j&&r.exam_type==='會試'&&r.session_year)assert.ok(j>=r.session_year,r.name);
+  }
 });
 test('Huibian indexes surviving openings and keeps each printed witness separate',()=>{
   const group=inSource(corpus,'jz'),lookup=searchIndex(group);
