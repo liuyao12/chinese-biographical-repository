@@ -1274,6 +1274,10 @@ test('volume 30 directory pointers are stable while citations follow the physica
 });
 test('Suzhou corrections apply to the matching witnesses and preserve earlier search terms',()=>{
   for(const [name,old,ids] of [
+    ['王拱裳','王拱棠',['jc-114-095','jz-030-017']],
+    ['潘昌煦','潘昌照',['jc-087-417','jc-190-389','jz-022-121']],
+    ['吳大澂','吳大澈',['jc-028-273','jz-099-147']],
+    ['彭世襄','彭世褒',['jc-089-345','jz-022-415']],
     ['彭泰士','彭秉士',['jc-086-285','jc-169-373','jz-021-477']],
     ['徐鋆','徐望',['jc-079-271','jc-187-027','jz-019-549']],
     ['彭諟庠','彭詮庠',['jc-074-183','jz-018-325']],
@@ -1288,6 +1292,8 @@ test('Suzhou corrections apply to the matching witnesses and preserve earlier se
     assert.equal(byPerson(rows).size,1);
     assert.ok(searchIndex(rows)(old).length);
     assert.equal(rows.at(-1).same_as,ids[0]);
+    if(name==='王拱裳')assert.equal(rows[0].exam_ranks[0].label,'順天鄉試第73名');
+    if(name==='吳大澂')assert.notEqual(rows[0].person_id,corpus.find(r=>r.id==='jc-144-419').person_id);
     if(name==='徐鋆'){
       assert.equal(searchIndex(rows)('徐廷銜').length,2);
       for(const r of rows.slice(0,2))assert.ok(r.names.some(n=>n.kind==='譜名'&&n.form==='廷銜'));
