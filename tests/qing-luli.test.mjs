@@ -1067,6 +1067,11 @@ test('reprints point directly to a public source for the same person and exam',(
   }
   assert.equal(ids.get('jz-093-147').same_as,'dg1822-001-061');
   assert.equal(ids.get('jz-001-001').same_as,'jc-328-283');
+  assert.equal(ids.get('jz-004-597').same_as,'jc-026-265');
+  assert.equal(ids.get('jz-007-511').same_as,'jc-037-309');
+  assert.equal(ids.get('jc-099-323').same_as,'jc-139-139');
+  assert.equal(ids.get('jz-032-583').same_as,'jc-139-139');
+  assert.equal(ids.get('jc-394-001').same_as,'jc-014-143');
   assert.equal(ids.get('jz-050-319').same_as,undefined);
   assert.equal(ids.get('jz-093-205').name,'姚柬之');
   assert.ok(ids.get('jz-093-205').names.some(n=>n.form==='姚棟之'));
