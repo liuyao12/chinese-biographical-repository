@@ -1209,3 +1209,19 @@ test('a shared index error and a disagreement both need the two original exams',
     assert.ok(chart.years.get(year).進士.has(hui.person_id));
   }
 });
+
+test('check agreeing indexes against the exam leaves without merging namesakes',()=>{
+  for(const [jc,jz,name,old,xian,rank] of [
+    ['jc-040-257','jz-008-379','黃瀠之','黃潔之','善化縣',179],
+    ['jc-142-159','jz-033-505','王希鏊','王希鑑','吳江縣',39],
+    ['jc-210-139','jz-074-169','周大賚','周大贊','蓬萊縣',42],
+    ['jc-339-025','jz-069-097','梁繼會','梁繼曾','長樂縣',89],
+  ]){
+    const rows=corpus.filter(r=>[jc,jz].includes(r.id));
+    assert.equal(rows[1].same_as,jc);
+    assert.ok(rows.every(r=>r.name===name&&r.xian===xian));
+    assert.equal(rows[0].exam_ranks[0].position,rank);
+    assert.equal(searchIndex(rows)(old).length,2);
+  }
+  assert.equal(byPerson(corpus.filter(r=>r.name==='王希鏊')).size,2);
+});
