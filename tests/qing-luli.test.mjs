@@ -263,7 +263,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','dg1840','dg1832','jn1783','gd1873','gd1898','sd1651','hxb1789'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','dg1840','dg1832','jn1783','gd1873','gd1898','sd1651','hxb1789','tgjn'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
@@ -967,6 +967,15 @@ test('Commons registers preserve identity, degree year, source position and divi
   for(const [id,n] of Object.entries({gd1849:64,gd1894:79,gd1903:76,cd1802:257,sx1875:82,jn1783:118,dg1832:772,dg1840:185,gd1898:41,gd1873:114,sd1651:57,hxb1789:1357})){
     assert.equal(byPerson(inSource(corpus,id)).size,n,id);
   }
+  const officials=inSource(corpus,'tongguan');
+  assert.deepEqual(officials,inSource(corpus,'tgjn'));
+  assert.deepEqual([1,2,3,4].map(n=>inSource(officials,'tgjn',n).length),[82,64,84,60]);
+  assert.ok(officials.every(r=>!r.session_year&&!r.exam_type));
+  assert.deepEqual(one('tgjn','曾國藩').degrees.map(d=>d.year).sort(),[1834,1838]);
+  assert.equal(one('tgjn','存葆').person_id,index.get('dg1832-001-004-25').person_id);
+  assert.notEqual(one('tgjn','吳士鑑').person_id,index.get('jc-074-197').person_id);
+  for(const id of ['jc-105-357','jz-028-047','tgjn-003-085'])assert.equal(index.get(id).zhou,'開州');
+  for(const id of ['jc-352-029','jz-071-217','tgjn-003-005'])assert.equal(index.get(id).xian,'貴定縣');
   const court=inSource(corpus,'sd1651');
   assert.ok(court.every(r=>r.exam_type==='同貢廷試'));
   assert.deepEqual(court.flatMap(r=>(r.degrees||[]).map(d=>[r.name,d.degree,d.year])),[['王肇敏','拔貢',1648]]);
