@@ -1364,3 +1364,22 @@ test('keep correction history private and permit accepted character variants',()
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
   assert.deepEqual(searchIndex(namesakes)('陳偉').map(r=>r.id),namesakes.filter(r=>r.name==='陳偉').map(r=>r.id));
 });
+
+test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
+  for(const [name,county,start,last,copy,col,rank] of [
+    ['秦堅','金匱',275,281,239,4,107],
+    ['陳世垣','元和',297,305,231,3,106]
+  ]){
+    const rows=corpus.filter(r=>r.name===name && (r.volume===178||r.volume===44));
+    const [jc,jz]=rows;
+    assert.deepEqual(rows.map(r=>r.id),['jc-178-'+start,'jz-044-'+copy]);
+    assert.ok(rows.every(r=>r.label==='〔'+county+'〕'+name && r.ji==='民籍'));
+    assert.equal(jz.person_id,jc.person_id);
+    assert.equal(jz.same_as,jc.id);
+    assert.deepEqual([jc.printed_first,jc.printed_last,jc.kenian.column],[start,last,col]);
+    assert.ok(openingPage(jc).endsWith('/jc/178/'+start+'.webp'));
+    const evidence=jc.exam_ranks[0];
+    assert.deepEqual([evidence.page,evidence.label,evidence.year],[last,'江南鄉試第'+rank+'名',1888]);
+    assert.ok(evidence.reading.endsWith(name));
+  }
+});
