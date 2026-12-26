@@ -25,7 +25,7 @@ export function clanLookup(rows) {
   }
   return {canonical:value=>aliases.get(value)||value,label:value=>labels.get(value)||value};
 }
-export const registerType = r=>r.banner ? '旗籍' : r.ji || (r.short_place?'待錄':'未載');
+export const registerType = r=>r.banner ? '旗籍' : r.ji || (r.short_place||r.book_id==='jz'?'待錄':'未載');
 function locations(r,scope) {
   const others=r.places||[];
   if (!scope) return [r,...others.filter(p=>!['先世','祖籍','原籍','寓居'].includes(p.role))];
@@ -207,7 +207,7 @@ export function drawTree(container,nodes,selected,expanded) {
   if(focus) Array.from(container.querySelectorAll('input')).find(b=>b.dataset.geo===focus)?.focus({preventScroll:true});
   container.scrollTop=scroll;
 }
-export const examYear=r=>String(r.session_year||(r.kenian?'unspecified':'unknown'));
+export const examYear=r=>String(r.session_year||(r.kenian?'unspecified':r.book_id==='jz'?'pending':'unknown'));
 export function yearCounts(rows) {
   const years=new Map(),reigns=new Map();
   function add(groups,key,id){
@@ -249,7 +249,7 @@ export function yearPicker(target,rows,initial=[]) {
     box.name='year';
     box.value=key;
     box.checked=initial.includes(key);
-    const title=row.session_label?labels.get(row.session_year)+' · '+key:key==='unspecified'?'科份不詳':'科年未載';
+    const title=row.session_label?labels.get(row.session_year)+' · '+key:key==='unspecified'?'科份不詳':key==='pending'?'科年待錄':'科年未載';
     if(box.checked){
       target.open=true;
       if(era) groups.get(era).open=true;
@@ -310,6 +310,7 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
     hits.push(r);
     for(const p of matching) {
       const name=address(p);
+      if(!name) continue;
       if(!placesByName.has(name)) placesByName.set(name,{people:new Set(),categories:new Map()});
       const group=placesByName.get(name);
       group.people.add(r.person_id);
@@ -374,6 +375,27 @@ export function watchLuli(listener) {
 }
 export function citation(r) {
   return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
+}
+// A shared leaf has one physical key. A correction always targets one witness.
+export function openingPage(r,small=false) {
+  const key=/^(jc|jz)-(\d{3})-(\d{3})(?:-\d+)?$/.exec(r.id);
+  if(!key || key[1]!==r.book_id) return '';
+  return 'https://raw.githubusercontent.com/liuyao12/ren-wen/luli-openings/'+
+    key.slice(1).join('/')+(small?'-s':'')+'.webp';
+}
+export function correctionURL(r,proposal) {
+  const issue=new URL('https://github.com/liuyao12/ren-wen/issues/new');
+  const page='https://liuyao12.github.io/ren-wen/luli.html?q='+encodeURIComponent(r.id)+'#'+r.id;
+  const cite=citeBiography(r,(_,v)=>'第'+v.volume+'冊'+(r.locator_kind==='scan'?'影像':'頁')+v.first+
+    (v.last!==v.first?'–'+v.last:''));
+  const text=[r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,registration(r),r.birth_text].filter(Boolean).join('，');
+  issue.searchParams.set('title','〔履歷勘誤〕'+r.name+' · '+r.id);
+  issue.searchParams.set('body',[
+    '《'+r.book+'》'+cite,'履歷編號 '+r.id+'　人物編號 '+r.person_id,
+    '[資料庫條目]('+page+')'+(openingPage(r)?' · [首頁書影]('+openingPage(r)+')':''),
+    '','現錄　'+text,'','建議更正及依據','',proposal.trim()
+  ].join('\n'));
+  return issue.href;
 }
 export function citeBiography(r,ui) {
   const info=citation(r);

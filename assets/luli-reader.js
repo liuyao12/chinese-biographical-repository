@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {volumeCoverage,volumeRanges,bannerURL,registrationParts} from './luli.js';
+import {volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,correctionURL} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -36,6 +36,74 @@ function placeButtons(p,text) {
     return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+h(part.text)+'</button>';
   }).join('');
 }
+function reviewButton(r) {
+  const thumb=openingPage(r,true);
+  return '<button type="button" class="report" aria-haspopup="dialog" data-report="'+h(r.id)+'">'+
+    (thumb?'<img loading="lazy" decoding="async" alt="" src="'+h(thumb)+'">':'')+
+    ui('Report a correction')+'</button>';
+}
+
+const drafts=new Map();
+function reviewEntry(r) {
+  const src=openingPage(r), dialog=document.createElement('dialog');
+  dialog.className='opening';
+  dialog.setAttribute('aria-labelledby','opening-title');
+  dialog.innerHTML='<div class="opening-head"><h2 id="opening-title">'+h(r.name)+' · '+
+      ui(src?'First page and corrections':'Report a correction')+'</h2>'+
+      '<button type="button" class="close" data-i18n-aria-label="Close viewer" aria-label="'+h(t('Close viewer'))+'">×</button></div>'+
+    '<div class="opening-layout">'+(src?'<div class="sheet"><div class="viewport" tabindex="0"><img alt="'+h(r.name)+'"></div>'+
+      '<div class="zoom"><button type="button">'+ui('Zoom out')+'</button><button type="button">'+ui('Fit page')+
+      '</button><button type="button">'+ui('Zoom in')+'</button></div></div>':'')+
+    '<form><p>《'+h(r.book)+'》<br>'+cite(r)+'</p><div class="reading" lang="zh-Hant">'+
+    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,registration(r),r.birth_text||r.age_text].filter(Boolean).join('，'))+
+    '</div><small>'+h(r.id)+'</small><label for="proposal">'+ui('Suggested correction and evidence')+
+    '</label><textarea id="proposal" rows="5" maxlength="500" required></textarea>'+
+    '<p>'+ui('Sign in to GitHub to submit a public issue. Please omit personal contact details.')+
+    '</p><button type="submit">'+ui('Review on GitHub')+'</button></form></div>';
+  document.body.append(dialog);
+  const box=dialog.querySelector('textarea');
+  box.value=drafts.get(r.id)||'';
+  box.oninput=()=>box.setCustomValidity('');
+  dialog.querySelector('form').onsubmit=event=>{
+    event.preventDefault();
+    if(!box.value.trim()){
+      box.setCustomValidity(t('Enter a correction first.'));
+      box.reportValidity();
+      return;
+    }
+    window.open(correctionURL(r,box.value),'_blank','noopener,noreferrer');
+  };
+  dialog.querySelector('.close').onclick=()=>dialog.close();
+  dialog.onclose=()=>{
+    if(box.value) drafts.set(r.id,box.value); else drafts.delete(r.id);
+    dialog.remove();
+  };
+  dialog.showModal();
+  if(!src) return;
+  const viewport=dialog.querySelector('.viewport'),img=viewport.querySelector('img');
+  const [minus,fit,plus]=dialog.querySelectorAll('.zoom button');
+  let scale=1;
+  function resize(factor,x=viewport.clientWidth/2,y=viewport.clientHeight/2) {
+    const before=img.getBoundingClientRect(),outer=viewport.getBoundingClientRect();
+    const u=(outer.left+x-before.left)/before.width,v=(outer.top+y-before.top)/before.height;
+    scale=Math.max(1,Math.min(6,factor));
+    const width=Math.min(viewport.clientWidth,viewport.clientHeight*img.naturalWidth/img.naturalHeight);
+    img.style.width=width*scale+'px';
+    viewport.scrollTo(u*img.width-x,v*img.height-y);
+    plus.disabled=scale>=6;
+    minus.disabled=scale<=1;
+  }
+  minus.onclick=()=>resize(scale/1.5);
+  fit.onclick=()=>resize(1);
+  plus.onclick=()=>resize(scale*1.5);
+  img.onclick=event=>{
+    const rect=viewport.getBoundingClientRect();
+    resize(scale>1?1:2.5,event.clientX-rect.left,event.clientY-rect.top);
+  };
+  img.onload=()=>resize(1);
+  img.onerror=()=>{viewport.innerHTML=ui('First page unavailable');dialog.querySelector('.zoom').hidden=true;};
+  img.src=src;
+}
 function article(id,visible,all) {
   const r=all[0];
   const {info,variants}=comparePerson(all,x=>registration({...x,ji:null}));
@@ -66,7 +134,8 @@ function witness(r,data,multi,fields) {
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
   const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
   const supplied=(r.supplied||[]).filter(k=>!(short&&k==='sheng')).map(k=>r[k]).join('')+(r.xian_printed?r.xian:'');
-  const supplement = r.short_place ? '<details><summary>'+ui('Preliminary · name and place')+'</summary>〔'+h(r.short_place)+'〕 '+h(r.group_basis)+'</details>' :
+  const supplement = r.book_id==='jz'&&!r.short_place ? '<small>'+ui('Registration pending')+'</small>' :
+    r.short_place ? '<details><summary>'+ui('Preliminary · name and place')+'</summary>〔'+h(r.short_place)+'〕 '+h(r.group_basis)+'</details>' :
     r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
     (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
@@ -77,7 +146,7 @@ function witness(r,data,multi,fields) {
   const notes=supplement+grouping+places+officer+checks;
   const session=r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
-    r.session?h(r.session):r.kenian?'科份不詳':ui('Not recorded');
+    r.session?h(r.session):r.kenian?'科份不詳':ui(r.book_id==='jz'?'Not yet transcribed':'Not recorded');
   const ref=r.kenian;
   const directory=ref?'<small lang="zh-Hant">科年目錄 · 第一冊頁'+h(ref.page)+' 人名第'+h(ref.column)+'欄'+
     (ref.year&&ref.year!==r.session_year?'（目錄列'+h(ref.year)+'）':'')+'</small>':'';
@@ -88,7 +157,7 @@ function witness(r,data,multi,fields) {
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
       directory+ranks.labels+'</div>'+
-    '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+'</div>'+ranks.details+'</div>';
+    '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+reviewButton(r)+'</div>'+ranks.details+'</div>';
 }
 
 function showCoverage(rows) {
@@ -282,6 +351,8 @@ async function open() {
   }
   clearPlace.addEventListener('click',update);
   el('results').addEventListener('click',event=>{
+    const report=event.target.closest('[data-report]');
+    if(report) return reviewEntry(rows.find(r=>r.id===report.dataset.report));
     const pick=event.target.closest('button.geo-pick');
     if(!pick) return;
     const key=pick.dataset.path, levels=key.split('/');

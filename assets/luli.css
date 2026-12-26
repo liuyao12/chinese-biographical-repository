@@ -67,6 +67,31 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 .session small { font-variant-numeric:tabular-nums; font-size:.85rem }
 .mobile-label { display:none }
 .source { font:.88rem/1.55 system-ui,sans-serif }
+.report { display:flex; margin:.45rem 0 0 auto; flex-direction:column; align-items:center; gap:.22rem; padding:.25rem .42rem; font-size:.81rem; color:var(--rw-ochre) }
+.report img { height:5rem; width:3.65rem; object-fit:contain; cursor:zoom-in }
+.opening { width:min(70rem,96vw); border:none; border-radius:.55rem; padding:0; color:var(--rw-ink); max-height:95dvh }
+.opening::backdrop { background:#142d2bcc }
+body:has(.opening[open]) { overflow:hidden }
+.opening-head { display:flex; align-items:center; justify-content:space-between; padding:.45rem 1rem; border-bottom:1px solid var(--rw-rule) }
+.opening-head h2 { font-size:1.18rem }
+.opening-head .close { font-size:1.5rem; line-height:1; padding:.45rem .65rem }
+.opening-layout { display:flex; flex-wrap:wrap }
+.sheet { flex:2 1 28rem; background:#eceee9; min-width:0 }
+.viewport { height:73dvh; overflow:auto; overscroll-behavior:contain }
+.viewport img { display:block; margin:auto; max-width:none; cursor:zoom-in }
+.zoom { text-align:center; padding:.35rem }
+.zoom button { margin:0 .18rem; font-size:.9rem; padding:.3rem .7rem }
+.opening form { flex:1 1 18rem; min-width:0; align-content:start; padding:1.2rem; gap:.55rem }
+.opening .reading { font:1.12rem/1.7 var(--rw-song) }
+.opening small,.opening form p { font-size:.9rem; color:var(--rw-muted) }
+.opening textarea { width:100%; resize:vertical; font:inherit; color:inherit; background:white; padding:.5rem; border:1px solid #829b8f; border-radius:.22rem }
+.opening button[type=submit] { color:white; background:var(--rw-ink) }
+@media(max-width:50rem) {
+  .report { margin-left:0; flex-direction:row }
+  .opening-head { position:sticky; top:0; background:white; z-index:1 }
+  .viewport { height:49dvh }
+  .opening form { padding:.75rem }
+}
 .original[open] { text-align:left }
 .original summary { color:var(--rw-muted) }
 .head { color:var(--rw-ink); background:#edf0e9; border-top:2px solid; padding-block:.5rem; font-size:.9rem }
