@@ -1,10 +1,39 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,citeBiography} from '../assets/luli.js';
+import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,citeBiography,openingPage,correctionURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('Huibian indexes surviving openings and keeps each printed witness separate',()=>{
+  const group=inSource(corpus,'jz'),lookup=searchIndex(group);
+  assert.equal(new Set(group.map(r=>r.volume)).size,100);
+  assert.equal(new Set(group.map(r=>openingPage(r))).size,8016);
+  assert.equal(group.length,8084);
+  assert.ok(group.every(r=>r.book_volumes===100&&!r.volume_reviewed));
+  assert.equal(lookup('張曰銜 仁和')[0].id,'jz-003-119');
+  assert.equal(lookup('張日衡')[0].name,'張曰銜');
+  assert.equal(lookup('王崇本 商籍')[0].id,'jz-091-147');
+  assert.equal(lookup('陸慶勳 上海')[0].ji,undefined);
+  assert.deepEqual(geoPath(lookup('楊世祚')[0]),['四川','敘永直隸廳','永寧縣']);
+  const shared=group.filter(r=>r.id.startsWith('jz-008-247'));
+  assert.equal(byPerson(shared).size,2);
+  assert.equal(new Set(shared.map(r=>openingPage(r))).size,1);
+  assert.equal(byPerson(searchIndex(corpus)('周燮鼎 武陵')).size,1);
+  assert.equal(lookup('王祖詢')[0].printed_first,320);
+  assert.ok(group.every(r=>r.volume!==91||r.printed_last<=592));
+});
+test('a correction refers to a specific witness even on a shared page',()=>{
+  const r=corpus.find(r=>r.id==='jz-008-247-2');
+  assert.match(openingPage(r,true),/jz\/008\/247-s\.webp$/);
+  const draft=correctionURL(r,'此字待核 & #1');
+  const url=new URL(draft);
+  assert.equal(url.origin+url.pathname,'https://github.com/liuyao12/ren-wen/issues/new');
+  for(const v of [r.name,r.book,r.id,r.person_id,openingPage(r),'此字待核 & #1'])
+    assert.ok(url.searchParams.get('body').includes(v));
+  assert.equal(openingPage({...r,id:'../unrelated'}),'');
+  assert.equal(openingPage(corpus.find(r=>r.book_id==='dg1822')),'');
+});
 test('陸慶勳 has an explicit county and registration on the final exam page',()=>{
   const lu=searchIndex(corpus)('陆庆勋 上海县 顺天乡试第152名')[0];
   assert.equal(lu.id,'jc-094-113');
@@ -161,9 +190,9 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.deepEqual(citation(r),citation(prev));
     }
     last.set(locator,r);
-    assert.ok(registration(r));
+    if(!registration(r)) assert.ok(r.book_id==='jz'&&r.pending_review&&!r.short_place);
     if(!r.short_place) assert.ok(find(r.name).includes(r));
-    else assert.ok(r.short_place && r.book_id==='jc' && !r.volume_reviewed && r.label==='〔'+r.short_place+'〕'+r.name);
+    else assert.ok(['jc','jz'].includes(r.book_id) && !r.volume_reviewed && r.label==='〔'+r.short_place+'〕'+r.name);
     for(const n of r.names) {
       assert.deepEqual(Object.keys(n).sort(),['form','kind']);
       assert.ok(n.form && find(n.form).includes(r));
@@ -454,17 +483,17 @@ test('exam type comes from the book or volume rubric, independently of dates',()
 test('former names retrieve every linked source without joining namesakes',()=>{
   const lookup=searchIndex(corpus);
   for(const query of ['湯祖壽','原名祖壽','原名汤祖寿']) {
-    assert.deepEqual(lookup(query).map(r=>r.id),['jc-121-365','jc-358-293']);
+    assert.deepEqual(lookup(query).map(r=>r.id),['jc-121-365','jc-358-293','jz-024-527']);
     const result=filterRows(inSource(corpus,'jc',121),{},query,byPerson(corpus));
     assert.deepEqual(result.hits.map(r=>r.id),['jc-121-365']);
     assert.ok(!result.hits[0].names.some(n=>n.kind==='原名'));
   }
   assert.deepEqual(lookup('湯復蓀 茯生').map(r=>r.id),['jc-358-293']);
   for(const query of ['更名珩','改名珩','鄂卓氏珩'])
-    assert.deepEqual(lookup(query).map(r=>r.id),['jc-006-327','dg1822-002-028']);
-  assert.deepEqual(lookup('王藻').map(r=>r.name),['王璪','王藻墀','王藻']);
+    assert.deepEqual(lookup(query).map(r=>r.id),['jc-006-327','dg1822-002-028','jz-009-161']);
+  assert.deepEqual(lookup('王藻').map(r=>r.name),['王璪','王藻墀','王藻','王璪','王藻墀']);
   assert.equal(byPerson(lookup('王藻')).size,3);
-  assert.deepEqual(lookup('王藻 懷寧').map(r=>r.name),['王璪']);
+  assert.deepEqual(lookup('王藻 懷寧').map(r=>r.name),['王璪','王璪']);
   assert.deepEqual(lookup('王藻 通州').map(r=>r.name),['王藻']);
 });
 test('later names from cited comparisons are searchable but separate from the printed heading',()=>{
@@ -472,7 +501,8 @@ test('later names from cited comparisons are searchable but separate from the pr
   for(const [name,later,source] of [['秀寧','秀堃','大連圖書館'],['冼倬邦','冼斌','南海縣志']]){
     for(const q of [later,'更名'+later,'原名'+name]){
       const hits=lookup(q);
-      assert.deepEqual(hits.map(r=>r.name),[name]);
+      assert.deepEqual(hits.filter(r=>r.book_id!=='jz').map(r=>r.name),[name]);
+      assert.equal(byPerson(hits).size,1);
       assert.ok(hits[0].external.some(c=>c.later_name===later&&c.source.includes(source)));
       assert.ok(!hits[0].names.some(n=>n.kind==='更名'));
     }
@@ -606,7 +636,7 @@ test('year choices count distinct people across books and follow geography and r
 });
 test('reign totals deduplicate the same person even across exam years',()=>{
   const {reigns,years}=filterRows(corpus,{});
-  for(const [group,key] of [[reigns,r=>r.session?.slice(0,2)],[years,r=>String(r.session_year||(r.kenian?'unspecified':'unknown'))]]){
+  for(const [group,key] of [[reigns,r=>r.session?.slice(0,2)],[years,r=>String(r.session_year||(r.kenian?'unspecified':r.book_id==='jz'?'pending':'unknown'))]]){
     const keys=new Set(corpus.map(key).filter(Boolean));
     assert.deepEqual(new Set(group.keys()),keys);
     for(const k of keys)
