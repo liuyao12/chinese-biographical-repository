@@ -127,8 +127,12 @@ def check_tasks(page, base, mobile, screenshots):
         const b = a.nextSibling;
         if (a.textContent !== '侯生' || b?.textContent !== '盧生') return false;
         const left = a.getClientRects()[a.getClientRects().length-1], right = b.getClientRects()[0];
-        return [a,b].every(e => getComputedStyle(e).backgroundColor === 'rgb(232, 232, 232)'
-          && getComputedStyle(e).textDecorationLine === 'none')
+        return [a,b].every(e => {
+            const s = getComputedStyle(e);
+            return s.backgroundColor === 'rgb(232, 232, 232)' && parseFloat(s.borderRadius) > 0
+                && s.backgroundImage.includes('linear-gradient') && s.backgroundSize.includes('100% -')
+                && s.backgroundSize.endsWith(' 1px') && s.textDecorationLine === 'none';
+          })
           && (right.top > left.top + 5 || Math.abs(right.left - left.right) < 1);
     })""")
     if mobile:
@@ -209,6 +213,30 @@ def check_tasks(page, base, mobile, screenshots):
     page.locator('#show-members').click()
     page.locator('.member a[href$="#jc-003-315"]').click()
     expect(page.locator('article.current #jc-003-315')).to_be_visible()
+
+    def check_place(label, suffix):
+        expect(label).to_be_visible()
+        assert label.evaluate("""(e, suffix) => {
+            const s = getComputedStyle(e);
+            const inset = parseFloat(s.backgroundPositionX);
+            const trimmed = parseFloat(s.backgroundSize.split(' - ')[1]);
+            return s.backgroundColor === 'rgb(232, 232, 232)' && s.backgroundImage.includes('linear-gradient')
+                && inset > 0 && Math.abs(trimmed - 2 * inset - suffix * parseFloat(s.fontSize)) < .1;
+        }""", suffix)
+
+    page.goto(base + 'luli.html?q=蘇州府')
+    prefecture = page.locator('#results .geo-pick[data-path="江蘇/蘇州府"]').first
+    expect(prefecture).to_have_text('蘇州府')
+    check_place(prefecture, 1)
+    check_place(page.locator('#results .geo-pick').filter(has_text='吳縣').first, 1)
+    width = prefecture.bounding_box()['width']
+    prefecture.click(position={'x': width - 4, 'y': 8})
+    assert '江蘇/蘇州府' in parse_qs(urlsplit(page.url).query)['geo']
+    page.goto(base + 'luli.html?q=謝濟世')
+    check_place(page.locator('#results .geo-pick').filter(has_text='全州').first, 1)
+    heading = page.locator('#results h2 a .rw-proper')
+    check_place(heading.filter(has_text='全州').first, 1)
+    check_place(heading.filter(has_text='謝濟世').first, 0)
     assert not errors, errors
 
 

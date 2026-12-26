@@ -26,7 +26,7 @@ body :is(.rw-title,.rw-proper,.cbr-work-mention) {
   box-decoration-break:clone;
 }
 body .rw-proper {
-  background:linear-gradient(currentColor,currentColor) center bottom / calc(100% - .28em) 1px no-repeat;
+  background:linear-gradient(currentColor,currentColor) .14em bottom / calc(100% - .28em - var(--rw-suffix,0px)) 1px no-repeat;
   padding-block-end:.09em;
 }
 body :is(.rw-marked:has(cite ~ cite), .rw-marked:has(+ .rw-marked),
@@ -51,9 +51,13 @@ body :is(.cbr-person-link, .table-person-link, .person-kinship-link,
           .timeline-person .jiapu-hometown, #library-results .collection-entry h2 a) {
   text-decoration:none;
   border-bottom-color:transparent;
-  background-image:none;
+  /* The boxes meet. Only the strokes stop short of their shared edge. */
+  background-image:linear-gradient(currentColor,currentColor);
+  background-repeat:no-repeat;
+  background-position:.14em calc(50% + .60em);
+  background-size:calc(100% - .28em - var(--rw-suffix,0px)) 1px;
   background-color:#e8e8e8;
-  border-radius:.12em;
+  border-radius:.27em;
   -webkit-box-decoration-break:clone;
   box-decoration-break:clone;
   &:is(:hover,:focus-visible,[aria-pressed="true"]) { background-color:#d5d5d5 }
@@ -62,9 +66,8 @@ body :is(a,button,.person-result-name):has(.rw-proper,.directory-name),
 body button.geo-pick .geo-name { text-decoration:none }
 body :is(a,button,[role="button"]) .rw-proper { padding-block-end:0 }
 body button.geo-pick { padding-inline:0; margin-inline:0 }
-body :is(.cbr-person-link,.table-person-link,.linked,[data-person-link],button.geo-pick) {
-  box-shadow:inset 1px 0 #ffffffb3, inset -1px 0 #ffffffb3;
-}
+body .rw-place-suffix { --rw-suffix:1em }
+body #reader [data-type="place"] a { text-decoration:none }
 body :is(.rw-marked,.rw-title,.rw-proper) { white-space:inherit }
 body :is(a,button):has(.rw-marked):hover { text-decoration:none }
 body #home-sources-epitaphs li a:hover { text-decoration-style:wavy }
