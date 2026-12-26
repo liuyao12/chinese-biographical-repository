@@ -1072,6 +1072,15 @@ test('reprints point directly to a public source for the same person and exam',(
   assert.equal(ids.get('jc-099-323').same_as,'jc-139-139');
   assert.equal(ids.get('jz-032-583').same_as,'jc-139-139');
   assert.equal(ids.get('jc-394-001').same_as,'jc-014-143');
+  assert.equal(ids.get('jz-005-329').same_as,'jc-028-267');
+  for(const id of ['jc-028-267','jz-005-329']){
+    assert.equal(ids.get(id).label,'〔蕭山〕蔡以瑺');
+    assert.ok(!ids.get(id).pending_review);
+  }
+  const find=searchIndex(corpus.filter(r=>r.person_id==='llp-10203'));
+  for(const name of ['蔡以瑺','蔡以常','蔡以瑞']){
+    assert.equal(byPerson(find(name)).size,1);
+  }
   assert.equal(ids.get('jz-050-319').same_as,undefined);
   assert.equal(ids.get('jz-093-205').name,'姚柬之');
   assert.ok(ids.get('jz-093-205').names.some(n=>n.form==='姚棟之'));
