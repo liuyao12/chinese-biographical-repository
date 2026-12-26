@@ -1276,6 +1276,7 @@ test('volume 30 directory pointers are stable while citations follow the physica
 });
 test('Suzhou corrections apply to the matching witnesses and preserve earlier search terms',()=>{
   for(const [name,old,ids] of [
+    ['鄒福保','鄭福保',['jc-058-179','jc-168-097','jz-014-135']],
     ['王咸熙','王威熙',['jc-153-419','jz-100-329']],
     ['石鴻翥','石鴻壽',['jc-149-157','jz-035-279']],
     ['許賡颺','許廣勳',['jc-144-079','jz-034-197']],
@@ -1300,6 +1301,11 @@ test('Suzhou corrections apply to the matching witnesses and preserve earlier se
     assert.equal(byPerson(rows).size,1);
     assert.ok(searchIndex(rows)(old).length);
     assert.equal(rows.at(-1).same_as,ids[0]);
+    if(name==='鄒福保'){
+      assert.ok(rows.every(r=>r.surname==='鄒'));
+      assert.equal(filterRows(rows,{surname:'鄭'}).hits.length,0);
+      assert.equal(filterRows(rows,{surname:'鄒'}).hits.length,3);
+    }
     if(name==='王咸熙')assert.equal(rows[0].exam_ranks[0].label,'江南鄉試第199名');
     if(name==='石鴻翥'){
       assert.equal(rows[0].exam_ranks[0].label,'江南鄉試第233名');
