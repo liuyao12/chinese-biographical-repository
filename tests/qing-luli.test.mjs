@@ -1081,6 +1081,10 @@ test('corrected Xiaoshan names and earlier index readings retrieve one person',(
   const ids=new Map(corpus.map(r=>[r.id,r]));
   const find=searchIndex(corpus.filter(r=>r.xian==='蕭山縣'));
   assert.equal(ids.get('jc-249-283').name,'來鳳郊');
+  const wang=ids.get('jc-393-333'),lu=ids.get('jc-297-373');
+  assert.deepEqual([wang.printed_last,wang.ji,wang.birth_year,wang.rank_text],[338,'民籍',1811,'行一']);
+  assert.equal(wang.exam_ranks[0].position,1);
+  assert.deepEqual([lu.printed_last,lu.ji,lu.exam_ranks[0].position],[379,'民籍',111]);
   for(const [jc,jz,name,...earlier] of [
     ['jc-028-267','jz-005-329','蔡以瑺','蔡以常','蔡以瑞'],
     ['jc-251-063','jz-081-355','來鳳閶','來凤阊','来凤阊','來鳳閻','來凤阎'],
@@ -1090,6 +1094,7 @@ test('corrected Xiaoshan names and earlier index readings retrieve one person',(
     ['jc-288-189','jz-089-235','顧燿乙','顧耀乙'],
     ['jc-297-373','jz-045-251','陸鍾渭','陸鍾潤'],
     ['jc-303-001','jz-046-015','朱壽枏','朱壽桐'],
+    ['jc-393-333','jz-056-011','王憼','王懿'],
   ]){
     assert.equal(ids.get(jz).same_as,jc);
     for(const id of [jc,jz]){
