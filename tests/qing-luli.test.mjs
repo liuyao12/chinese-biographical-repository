@@ -1107,3 +1107,21 @@ test('corrected Xiaoshan names and earlier index readings retrieve one person',(
     }
   }
 });
+
+test('Wang’s Renhe registration and eight shared pages agree across the two titles',()=>{
+  const rows=corpus.filter(r=>['jc-279-177','jz-087-215'].includes(r.id));
+  const [jc,jz]=rows;
+  assert.equal(jz.same_as,jc.id);
+  assert.equal(jz.person_id,jc.person_id);
+  assert.equal(jc.exam_ranks[0].position,38);
+  assert.equal(jc.birth_year,1860);
+  for(const r of rows){
+    assert.equal(r.label,'〔仁和〕王爲榦');
+    assert.equal(r.ji,'民籍');
+    assert.equal(r.fu,'杭州府');
+  }
+  const find=searchIndex(rows);
+  for(const name of ['王爲榦','王爲棟','王為翰']){
+    assert.deepEqual([...byPerson(find(name)).keys()],[jc.person_id]);
+  }
+});
