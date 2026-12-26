@@ -5,6 +5,32 @@ import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('places and degree evidence are attached to the correct witnesses',()=>{
+  const index=new Map(corpus.map(r=>[r.id,r]));
+  assert.ok(corpus.every(r=>registration(r)));
+  assert.equal(index.get('jz-095-589').banner,'鑲紅旗滿洲');
+  assert.equal(index.get('jz-091-128').fu,'銅仁府');
+  assert.equal(index.get('jz-091-128').xian,undefined);
+  for(const [a,b] of [['jc-110-311','jc-326-353'],['jc-226-049-2','jc-225-377']]){
+    assert.notEqual(index.get(a).person_id,index.get(b).person_id);
+  }
+  const seen=new Map();
+  for(const r of corpus) for(const d of r.degrees||[]){
+    assert.deepEqual(Object.keys(d).sort(),['basis','degree','year']);
+    assert.ok(['舉人','進士'].includes(d.degree)&&Number.isInteger(d.year)&&d.basis);
+    const key=r.person_id+d.degree;
+    if(seen.has(key)) assert.equal(d.year,seen.get(key));
+    seen.set(key,d.year);
+  }
+  for(const [id,session,year] of [['jc-004-305',1801,1802],['jc-005-299',1814,1817],['jc-011-167',1840,1841],
+    ['jc-012-419',1844,1845],['jc-013-259',1844,1845],['jc-014-353',1847,1850]]){
+    const r=index.get(id);
+    assert.equal(r.session_year,session);
+    assert.equal(r.degrees.find(d=>d.degree==='進士').year,year);
+    assert.equal(r.exam_ranks.find(d=>d.stage==='殿試').year,year);
+  }
+  assert.equal(index.get('jc-358-293').degrees,undefined);
+});
 test('Huibian indexes surviving openings and keeps each printed witness separate',()=>{
   const group=inSource(corpus,'jz'),lookup=searchIndex(group);
   assert.equal(new Set(group.map(r=>r.volume)).size,100);
@@ -153,6 +179,7 @@ test('each biography has its own source locator and text-only public fields',()=
   const allowed=new Set('id person_id book_volumes volume_reviewed short_place exam_district age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text exam_ranks birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   allowed.add('supplement_pages');
   allowed.add('kenian');
+  allowed.add('degrees');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
     const {page,column,year}=r.kenian;
