@@ -1072,38 +1072,33 @@ test('reprints point directly to a public source for the same person and exam',(
   assert.equal(ids.get('jc-099-323').same_as,'jc-139-139');
   assert.equal(ids.get('jz-032-583').same_as,'jc-139-139');
   assert.equal(ids.get('jc-394-001').same_as,'jc-014-143');
-  assert.equal(ids.get('jz-005-329').same_as,'jc-028-267');
-  for(const id of ['jc-028-267','jz-005-329']){
-    assert.equal(ids.get(id).label,'〔蕭山〕蔡以瑺');
-    assert.ok(!ids.get(id).pending_review);
-  }
-  const find=searchIndex(corpus.filter(r=>r.person_id==='llp-10203'));
-  for(const name of ['蔡以瑺','蔡以常','蔡以瑞']){
-    assert.equal(byPerson(find(name)).size,1);
-  }
-  assert.equal(ids.get('jz-081-355').same_as,'jc-251-063');
-  for(const id of ['jc-251-063','jz-081-355'])assert.equal(ids.get(id).label,'〔蕭山〕來鳳閶');
-  assert.equal(ids.get('jc-249-283').name,'來鳳郊');
-  const fu=ids.get('jz-082-163');
-  assert.equal(fu.same_as,'jc-254-271');
-  assert.equal(fu.name,'傅賚予');
-  assert.equal(fu.name,ids.get(fu.same_as).name);
-  assert.ok(!fu.pending_review&&fu.names.some(n=>n.form==='傅箕予'));
-  const cai=ids.get('jz-082-505');
-  assert.equal(cai.same_as,'jc-257-327');
-  assert.equal(cai.name,'蔡燕綦');
-  assert.equal(cai.name,ids.get(cai.same_as).name);
-  assert.ok(!cai.pending_review&&cai.names.some(n=>n.form==='蔡燕棻'));
-  assert.equal(ids.get('jz-085-375').same_as,'jc-270-175');
-  for(const id of ['jc-270-175','jz-085-375']){
-    assert.equal(ids.get(id).label,'〔蕭山〕韓啟酉');
-    assert.ok(ids.get(id).names.some(n=>n.form.endsWith('啟西')));
-  }
-  const lai=searchIndex(corpus.filter(r=>r.surname==='來'));
-  for(const name of ['來鳳閶','來凤阊','来凤阊','來鳳閻','來凤阎']){
-    assert.deepEqual([...byPerson(lai(name)).keys()],['llp-14120']);
-  }
   assert.equal(ids.get('jz-050-319').same_as,undefined);
   assert.equal(ids.get('jz-093-205').name,'姚柬之');
   assert.ok(ids.get('jz-093-205').names.some(n=>n.form==='姚棟之'));
+});
+
+test('corrected Xiaoshan names and earlier index readings retrieve one person',()=>{
+  const ids=new Map(corpus.map(r=>[r.id,r]));
+  const find=searchIndex(corpus.filter(r=>r.xian==='蕭山縣'));
+  assert.equal(ids.get('jc-249-283').name,'來鳳郊');
+  for(const [jc,jz,name,...earlier] of [
+    ['jc-028-267','jz-005-329','蔡以瑺','蔡以常','蔡以瑞'],
+    ['jc-251-063','jz-081-355','來鳳閶','來凤阊','来凤阊','來鳳閻','來凤阎'],
+    ['jc-254-271','jz-082-163','傅賚予','傅箕予'],
+    ['jc-257-327','jz-082-505','蔡燕綦','蔡燕棻'],
+    ['jc-270-175','jz-085-375','韓啟酉','韓啟西'],
+    ['jc-288-189','jz-089-235','顧燿乙','顧耀乙'],
+    ['jc-297-373','jz-045-251','陸鍾渭','陸鍾潤'],
+    ['jc-303-001','jz-046-015','朱壽枏','朱壽桐'],
+  ]){
+    assert.equal(ids.get(jz).same_as,jc);
+    for(const id of [jc,jz]){
+      assert.equal(ids.get(id).name,name);
+      assert.equal(ids.get(id).label,'〔蕭山〕'+name);
+      assert.ok(!ids.get(id).pending_review);
+    }
+    for(const query of [name,...earlier]){
+      assert.deepEqual([...byPerson(find(query)).keys()],[ids.get(jc).person_id],query);
+    }
+  }
 });
