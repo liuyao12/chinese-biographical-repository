@@ -969,7 +969,15 @@ test('Commons registers preserve identity, degree year, source position and divi
   }
   const officials=inSource(corpus,'tongguan');
   assert.deepEqual(officials,inSource(corpus,'tgjn'));
-  assert.deepEqual([1,2,3,4].map(n=>inSource(officials,'tgjn',n).length),[82,64,84,60]);
+  assert.deepEqual([1,2,3,4,5,6].map(n=>inSource(officials,'tgjn',n).length),[82,64,84,60,87,92]);
+  assert.equal(volumeCoverage(officials)[0].complete,true);
+  assert.equal(byPerson(officials).size,469);
+  assert.equal(one('tgjn','王治和').person_id,index.get('jc-140-347').person_id);
+  assert.notEqual(one('tgjn','姚德煥').person_id,one('tgjn','姚德彰').person_id);
+  assert.equal(one('tgjn','張華書').xian,'宛平縣');
+  assert.equal(one('tgjn','張華書').banner,undefined);
+  assert.equal(one('tgjn','張華書').places[0].role,'祖籍');
+  assert.equal(one('tgjn','朱成熙').degrees[0].year,1837);
   assert.ok(officials.every(r=>!r.session_year&&!r.exam_type));
   assert.deepEqual(one('tgjn','曾國藩').degrees.map(d=>d.year).sort(),[1834,1838]);
   assert.equal(one('tgjn','存葆').person_id,index.get('dg1832-001-004-25').person_id);
