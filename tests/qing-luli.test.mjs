@@ -1138,3 +1138,52 @@ test('Wu’s earlier tribute degree and later provincial rank remain distinct',(
   assert.ok(chart.years.get(1897).拔貢.has(jc.person_id));
   assert.ok(chart.years.get(1902).舉人.has(jc.person_id));
 });
+
+test('龔啟芝 and 龔啓芝 identify one person with two sessions and three sources',()=>{
+  const rows=corpus.filter(r=>['jc-080-001','jc-267-305','jz-020-021'].includes(r.id));
+  const find=searchIndex(rows);
+  for(const q of ['龔啟芝','龔啓芝','龚启芝']){
+    assert.equal(find(q).length,3);
+    assert.deepEqual([...byPerson(find(q)).keys()],['llp-11042']);
+  }
+  assert.ok(rows.every(r=>r.name==='龔啟芝'&&!r.pending_review));
+  assert.equal(rows.find(r=>r.book_id==='jz').same_as,'jc-080-001');
+  assert.equal(new Set(rows.map(r=>r.same_as||r.id)).size,2);
+  const chart=degreeHistogram(rows);
+  assert.equal(chart.years.get(1876).舉人.size,1);
+  assert.equal(chart.years.get(1894).進士.size,1);
+});
+
+test('韋煐 retains both birth years and distinct examinations after linkage',()=>{
+  const rows=corpus.filter(r=>['jc-277-167','jc-399-195','jz-057-127'].includes(r.id));
+  const find=searchIndex(rows);
+  for(const q of ['韋煐','韋煥'])assert.deepEqual([...byPerson(find(q)).keys()],['llp-16687']);
+  assert.ok(rows.every(r=>r.name==='韋煐'));
+  const [xiang,ba,jz]=rows;
+  assert.equal(jz.same_as,ba.id);
+  assert.deepEqual([xiang.birth_year,ba.birth_year],[1849,1844]);
+  assert.deepEqual([xiang.exam_ranks[0].position,ba.exam_ranks[0].position],[67,1]);
+  const chart=degreeHistogram(rows);
+  assert.equal(chart.years.get(1885).拔貢.size,1);
+  assert.equal(chart.years.get(1888).舉人.size,1);
+});
+
+test('張文鷟 has a single 1909 biography under both titles',()=>{
+  const rows=corpus.filter(r=>['jc-403-295','jz-058-207'].includes(r.id));
+  const [jc,jz]=rows;
+  assert.equal(jz.same_as,jc.id);
+  assert.ok(rows.every(r=>r.label==='〔東陽〕張文鷟'&&!r.pending_review));
+  const find=searchIndex(rows);
+  for(const q of ['張文鷟','張文篤','晦齋'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
+  assert.equal(jc.exam_ranks[0].position,2);
+  assert.ok(degreeHistogram(rows).years.get(1909).拔貢.has(jc.person_id));
+});
+
+test('both copies of 吳酉書 agree with the first page',()=>{
+  const rows=corpus.filter(r=>['jc-419-199','jz-062-559'].includes(r.id));
+  const [jc,jz]=rows;
+  assert.equal(jz.same_as,jc.id);
+  assert.ok(rows.every(r=>r.label==='〔東陽〕吳酉書'&&!r.pending_review));
+  const find=searchIndex(rows);
+  for(const q of ['吳西書','吳酉書','筱山','朝一'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
+});
