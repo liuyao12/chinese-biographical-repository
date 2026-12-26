@@ -1089,6 +1089,16 @@ test('reprints point directly to a public source for the same person and exam',(
   assert.equal(fu.name,'傅賚予');
   assert.equal(fu.name,ids.get(fu.same_as).name);
   assert.ok(!fu.pending_review&&fu.names.some(n=>n.form==='傅箕予'));
+  const cai=ids.get('jz-082-505');
+  assert.equal(cai.same_as,'jc-257-327');
+  assert.equal(cai.name,'蔡燕綦');
+  assert.equal(cai.name,ids.get(cai.same_as).name);
+  assert.ok(!cai.pending_review&&cai.names.some(n=>n.form==='蔡燕棻'));
+  assert.equal(ids.get('jz-085-375').same_as,'jc-270-175');
+  for(const id of ['jc-270-175','jz-085-375']){
+    assert.equal(ids.get(id).label,'〔蕭山〕韓啟酉');
+    assert.ok(ids.get(id).names.some(n=>n.form.endsWith('啟西')));
+  }
   const lai=searchIndex(corpus.filter(r=>r.surname==='來'));
   for(const name of ['來鳳閶','來凤阊','来凤阊','來鳳閻','來凤阎']){
     assert.deepEqual([...byPerson(lai(name)).keys()],['llp-14120']);
