@@ -1125,3 +1125,16 @@ test('Wang’s Renhe registration and eight shared pages agree across the two ti
     assert.deepEqual([...byPerson(find(name)).keys()],[jc.person_id]);
   }
 });
+
+test('Wu’s earlier tribute degree and later provincial rank remain distinct',()=>{
+  const rows=corpus.filter(r=>['jc-298-211','jz-100-433'].includes(r.id));
+  const [jc,jz]=rows;
+  assert.equal(jz.same_as,jc.id);
+  assert.ok(rows.every(r=>r.label==='〔海鹽〕吳賡廷'));
+  const find=searchIndex(rows);
+  for(const q of ['吳賡廷','吴赓廷','吳廣廷'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
+  assert.equal(jc.exam_ranks[0].position,128);
+  const chart=degreeHistogram(rows);
+  assert.ok(chart.years.get(1897).拔貢.has(jc.person_id));
+  assert.ok(chart.years.get(1902).舉人.has(jc.person_id));
+});
