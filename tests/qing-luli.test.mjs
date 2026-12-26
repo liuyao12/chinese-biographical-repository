@@ -26,7 +26,11 @@ test('the histogram counts each person once per degree across witnesses and skip
 });
 test('register groups preserve separate book and person counts',()=>{
   const groups=sourceGroups(corpus);
-  assert.deepEqual(groups.map(g=>g.id),['','huishi','xiangshi','other']);
+  assert.deepEqual(groups.slice(0,4).map(g=>g.id),['','huishi','xiangshi','other']);
+  const example={book_id:'tgjn',book:'江南江寧同官錄',locator_kind:'scan',person_id:'test'};
+  assert.deepEqual(inSource([example],'tongguan'),[example]);
+  assert.equal(inSource([example],'other').length,0);
+  assert.equal(degreeHistogram([example]).years.size,0);
   for(const {id,books,people} of groups.slice(1)){
     const matches=inSource(corpus,id);
     assert.deepEqual(new Set(books.map(b=>b.id)),new Set(matches.map(r=>r.book_id)));

@@ -10,7 +10,7 @@ const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
 const degreeLabels={'進士':'Jinshi','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong'};
-const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers'};
+const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
 const degreeKinds=Object.keys(degreeLabels);
 const narrowChart=window.matchMedia('(max-width:1220px)');
@@ -179,7 +179,7 @@ function witness(r,data,multi,fields) {
   const officer=r.command ? '<a class="officer" href="'+h(bannerURL(r.command))+'">'+
     properNameHTML(r.command.officer)+h(r.command.office)+' · '+ui(r.command.has_comparison?'Compare successions':'View members')+'</a>' : '';
   const notes=supplement+grouping+places+officer+checks;
-  const session=r.session_label?
+  const session=r.book.includes('同官')&&!r.session?'—':r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
     r.session?h(r.session):r.kenian?'科份不詳':ui(r.book_id==='jz'?'Not yet transcribed':'Not recorded');
   const ref=r.kenian;

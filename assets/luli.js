@@ -535,9 +535,9 @@ export function bannerURL(command,view=command.has_comparison?'units':'members')
   return '?'+new URLSearchParams({officer:[command.banner_name,command.office,command.officer].join(' '),
     view})+'#banners';
 }
-const registerGroup=r=>r.locator_kind!=='scan'?'':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
+const registerGroup=r=>r.locator_kind!=='scan'?'':r.book.includes('同官')?'tongguan':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
 export function sourceGroups(rows) {
-  const groups=new Map(['','huishi','xiangshi','other'].map(id=>[id,{id,books:[],people:new Set()}]));
+  const groups=new Map(['','huishi','xiangshi','other','tongguan'].map(id=>[id,{id,books:[],people:new Set()}]));
   const books=new Map();
   for(const r of rows) {
     const group=groups.get(registerGroup(r));

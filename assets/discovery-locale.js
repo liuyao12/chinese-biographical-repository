@@ -9,6 +9,7 @@ export default {
   'Metropolitan registers':'會試齒錄',
   'Provincial registers':'鄉試齒錄',
   'Other registers':'其他齒錄',
+  'Officials’ registers':'同官錄',
   '{count} books':'{count} 種',
   'View group':'合查本組',
   'Jinshi':'進士',
