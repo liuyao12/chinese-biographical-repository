@@ -229,3 +229,6 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #years summary small { float:right; font-size:.88rem; color:#354d43; font-weight:600; font-variant-numeric:tabular-nums }
 #years details[open]>summary { background:#e5ece5 }
 #years details label { margin-left:.5rem; border-left:1px solid #cad7ce }
+/* The catalogue includes Chinese names and labels in both interface languages. */
+body.library-home :is(header,main,footer),
+body.library-home :is(header,main,footer) * { font-weight:400 !important }
