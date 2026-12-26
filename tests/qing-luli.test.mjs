@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,citeBiography,openingPage,correctionURL} from '../assets/luli.js';
+import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
@@ -26,11 +26,9 @@ test('Huibian indexes surviving openings and keeps each printed witness separate
 test('a correction refers to a specific witness even on a shared page',()=>{
   const r=corpus.find(r=>r.id==='jz-008-247-2');
   assert.match(openingPage(r,true),/jz\/008\/247-s\.webp$/);
-  const draft=correctionURL(r,'此字待核 & #1');
-  const url=new URL(draft);
-  assert.equal(url.origin+url.pathname,'https://github.com/liuyao12/ren-wen/issues/new');
-  for(const v of [r.name,r.book,r.id,r.person_id,openingPage(r),'此字待核 & #1'])
-    assert.ok(url.searchParams.get('body').includes(v));
+  assert.equal(viewerURL(r),'https://liuyao12.github.io/qing-luli/?id=jz-008-247-2');
+  assert.equal(openingPage(r,true),'https://liuyao12.github.io/qing-luli/jz/008/247-s.webp');
+  assert.equal(viewerURL(corpus.find(r=>r.book_id==='dg1822')),'https://liuyao12.github.io/qing-luli/?id=dg1822-001-025');
   assert.equal(openingPage({...r,id:'../unrelated'}),'');
   assert.equal(openingPage(corpus.find(r=>r.book_id==='dg1822')),'');
 });

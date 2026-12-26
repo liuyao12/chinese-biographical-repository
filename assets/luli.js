@@ -376,26 +376,18 @@ export function watchLuli(listener) {
 export function citation(r) {
   return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
 }
+const viewerBase="https://liuyao12.github.io/qing-luli/";
 // A shared leaf has one physical key. A correction always targets one witness.
 export function openingPage(r,small=false) {
   const key=/^(jc|jz)-(\d{3})-(\d{3})(?:-\d+)?$/.exec(r.id);
   if(!key || key[1]!==r.book_id) return '';
-  return 'https://raw.githubusercontent.com/liuyao12/ren-wen/luli-openings/'+
+  return viewerBase+
     key.slice(1).join('/')+(small?'-s':'')+'.webp';
 }
-export function correctionURL(r,proposal) {
-  const issue=new URL('https://github.com/liuyao12/ren-wen/issues/new');
-  const page='https://liuyao12.github.io/ren-wen/luli.html?q='+encodeURIComponent(r.id)+'#'+r.id;
-  const cite=citeBiography(r,(_,v)=>'第'+v.volume+'冊'+(r.locator_kind==='scan'?'影像':'頁')+v.first+
-    (v.last!==v.first?'–'+v.last:''));
-  const text=[r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,registration(r),r.birth_text].filter(Boolean).join('，');
-  issue.searchParams.set('title','〔履歷勘誤〕'+r.name+' · '+r.id);
-  issue.searchParams.set('body',[
-    '《'+r.book+'》'+cite,'履歷編號 '+r.id+'　人物編號 '+r.person_id,
-    '[資料庫條目]('+page+')'+(openingPage(r)?' · [首頁書影]('+openingPage(r)+')':''),
-    '','現錄　'+text,'','建議更正及依據','',proposal.trim()
-  ].join('\n'));
-  return issue.href;
+export function viewerURL(r) {
+  const url=new URL(viewerBase);
+  url.searchParams.set('id',r.id);
+  return url.href;
 }
 export function citeBiography(r,ui) {
   const info=citation(r);

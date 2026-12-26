@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,correctionURL} from './luli.js';
+import {volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -38,71 +38,9 @@ function placeButtons(p,text) {
 }
 function reviewButton(r) {
   const thumb=openingPage(r,true);
-  return '<button type="button" class="report" aria-haspopup="dialog" data-report="'+h(r.id)+'">'+
+  return '<a class="report" target="_blank" rel="noopener noreferrer" href="'+h(viewerURL(r))+'">'+
     (thumb?'<img loading="lazy" decoding="async" alt="" src="'+h(thumb)+'">':'')+
-    ui('Report a correction')+'</button>';
-}
-
-const drafts=new Map();
-function reviewEntry(r) {
-  const src=openingPage(r), dialog=document.createElement('dialog');
-  dialog.className='opening';
-  dialog.setAttribute('aria-labelledby','opening-title');
-  dialog.innerHTML='<div class="opening-head"><h2 id="opening-title">'+h(r.name)+' · '+
-      ui(src?'First page and corrections':'Report a correction')+'</h2>'+
-      '<button type="button" class="close" data-i18n-aria-label="Close viewer" aria-label="'+h(t('Close viewer'))+'">×</button></div>'+
-    '<div class="opening-layout">'+(src?'<div class="sheet"><div class="viewport" tabindex="0"><img alt="'+h(r.name)+'"></div>'+
-      '<div class="zoom"><button type="button">'+ui('Zoom out')+'</button><button type="button">'+ui('Fit page')+
-      '</button><button type="button">'+ui('Zoom in')+'</button></div></div>':'')+
-    '<form><p>《'+h(r.book)+'》<br>'+cite(r)+'</p><div class="reading" lang="zh-Hant">'+
-    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,registration(r),r.birth_text||r.age_text].filter(Boolean).join('，'))+
-    '</div><small>'+h(r.id)+'</small><label for="proposal">'+ui('Suggested correction and evidence')+
-    '</label><textarea id="proposal" rows="5" maxlength="500" required></textarea>'+
-    '<p>'+ui('Sign in to GitHub to submit a public issue. Please omit personal contact details.')+
-    '</p><button type="submit">'+ui('Review on GitHub')+'</button></form></div>';
-  document.body.append(dialog);
-  const box=dialog.querySelector('textarea');
-  box.value=drafts.get(r.id)||'';
-  box.oninput=()=>box.setCustomValidity('');
-  dialog.querySelector('form').onsubmit=event=>{
-    event.preventDefault();
-    if(!box.value.trim()){
-      box.setCustomValidity(t('Enter a correction first.'));
-      box.reportValidity();
-      return;
-    }
-    window.open(correctionURL(r,box.value),'_blank','noopener,noreferrer');
-  };
-  dialog.querySelector('.close').onclick=()=>dialog.close();
-  dialog.onclose=()=>{
-    if(box.value) drafts.set(r.id,box.value); else drafts.delete(r.id);
-    dialog.remove();
-  };
-  dialog.showModal();
-  if(!src) return;
-  const viewport=dialog.querySelector('.viewport'),img=viewport.querySelector('img');
-  const [minus,fit,plus]=dialog.querySelectorAll('.zoom button');
-  let scale=1;
-  function resize(factor,x=viewport.clientWidth/2,y=viewport.clientHeight/2) {
-    const before=img.getBoundingClientRect(),outer=viewport.getBoundingClientRect();
-    const u=(outer.left+x-before.left)/before.width,v=(outer.top+y-before.top)/before.height;
-    scale=Math.max(1,Math.min(6,factor));
-    const width=Math.min(viewport.clientWidth,viewport.clientHeight*img.naturalWidth/img.naturalHeight);
-    img.style.width=width*scale+'px';
-    viewport.scrollTo(u*img.width-x,v*img.height-y);
-    plus.disabled=scale>=6;
-    minus.disabled=scale<=1;
-  }
-  minus.onclick=()=>resize(scale/1.5);
-  fit.onclick=()=>resize(1);
-  plus.onclick=()=>resize(scale*1.5);
-  img.onclick=event=>{
-    const rect=viewport.getBoundingClientRect();
-    resize(scale>1?1:2.5,event.clientX-rect.left,event.clientY-rect.top);
-  };
-  img.onload=()=>resize(1);
-  img.onerror=()=>{viewport.innerHTML=ui('First page unavailable');dialog.querySelector('.zoom').hidden=true;};
-  img.src=src;
+    ui(thumb?'First page and corrections':'Report a correction')+'</a>';
 }
 function article(id,visible,all) {
   const r=all[0];
@@ -351,8 +289,6 @@ async function open() {
   }
   clearPlace.addEventListener('click',update);
   el('results').addEventListener('click',event=>{
-    const report=event.target.closest('[data-report]');
-    if(report) return reviewEntry(rows.find(r=>r.id===report.dataset.report));
     const pick=event.target.closest('button.geo-pick');
     if(!pick) return;
     const key=pick.dataset.path, levels=key.split('/');
