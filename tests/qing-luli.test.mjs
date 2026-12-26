@@ -26,7 +26,8 @@ test('the histogram counts each person once per degree across witnesses and skip
 });
 test('places and degree evidence are attached to the correct witnesses',()=>{
   const index=new Map(corpus.map(r=>[r.id,r]));
-  assert.ok(corpus.every(r=>registration(r)));
+  assert.deepEqual(corpus.filter(r=>!registration(r)).map(r=>r.id),['dg1832-001-020-19','dg1832-001-020-20']);
+  for(const r of corpus.filter(r=>!registration(r)))assert.ok(r.pending_review&&r.exam_district==='江西');
   assert.equal(index.get('jz-095-589').banner,'鑲紅旗滿洲');
   assert.equal(index.get('jz-091-128').fu,'銅仁府');
   assert.equal(index.get('jz-091-128').xian,undefined);
@@ -215,6 +216,7 @@ test('each biography has its own source locator and text-only public fields',()=
   const allowed=new Set('id person_id book_volumes volume_reviewed short_place exam_district age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text exam_ranks birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
   allowed.add('supplement_pages');
   allowed.add('kenian');
+  allowed.add('scan_part');
   allowed.add('degrees');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
@@ -241,9 +243,13 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','dg1840','dg1832','jn1783','gd1873','gd1898','sd1651'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
-      if(prev) assert.ok(prev.printed_first<r.printed_first && prev.printed_last<=r.printed_first);
+      if(prev && r.printed_first===prev.printed_first) {
+        assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
+        assert.ok(Number(prev.id.split('-')[3]||1)<Number(r.id.split('-')[3]||1));
+        assert.notEqual(prev.person_id,r.person_id);
+      } else if(prev) assert.ok(prev.printed_first<r.printed_first && prev.printed_last<=r.printed_first);
     }else if(prev && r.printed_first<=prev.printed_last){
       const base=prev.id.split('-').slice(0,3).join('-');
       assert.equal(r.id,base+'-'+(Number(prev.id.split('-')[3]||1)+1));
@@ -251,7 +257,7 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.deepEqual(citation(r),citation(prev));
     }
     last.set(locator,r);
-    if(!registration(r)) assert.ok(r.book_id==='jz'&&r.pending_review&&!r.short_place);
+    if(!registration(r)) assert.ok(['jz','dg1832'].includes(r.book_id)&&r.pending_review&&!r.short_place,r.id);
     if(!r.short_place) assert.ok(find(r.name).includes(r));
     else assert.ok(['jc','jz'].includes(r.book_id) && !r.volume_reviewed && r.label==='〔'+r.short_place+'〕'+r.name);
     for(const n of r.names) {
@@ -667,7 +673,7 @@ test('a common profile never overwrites divergent readings',()=>{
   assert.equal(compare('蔡紹洛').info.rank,'');
 });
 test('regnal years, CE dates and examination designations belong to each dated source',()=>{
-  const starts={康熙:1662,雍正:1723,乾隆:1736,嘉慶:1796,道光:1821,咸豐:1851,同治:1862,光緒:1875,宣統:1909};
+  const starts={順治:1644,康熙:1662,雍正:1723,乾隆:1736,嘉慶:1796,道光:1821,咸豐:1851,同治:1862,光緒:1875,宣統:1909};
   for(const r of corpus){
     if(!r.session){
       assert.ok(!r.session_year&&!r.session_kind&&!r.regnal_year&&!r.session_label);
@@ -933,4 +939,35 @@ test('abbreviating a prefecture or subprefecture leaves its filter and original 
     assert.ok(registration(record,true).includes(area));
     assert.ok(geoPath(record).includes(area));
   }
+});
+
+test('Commons registers preserve identity, degree year, source position and divisions',()=>{
+  const index=new Map(corpus.map(r=>[r.id,r]));
+  const one=(book,name)=>corpus.find(r=>r.book_id===book&&r.name===name);
+  for(const [id,n] of Object.entries({gd1849:64,gd1894:79,gd1903:76,cd1802:257,sx1875:82,jn1783:118,dg1832:772,dg1840:185,gd1898:41,gd1873:114,sd1651:57})){
+    assert.equal(byPerson(inSource(corpus,id)).size,n,id);
+  }
+  assert.ok(inSource(corpus,'sd1651').every(r=>r.exam_type==='同貢廷試'&&!r.degrees));
+  const qiu=['gd1873','gd1898'].map(book=>one(book,'邱冠文'));
+  assert.equal(byPerson(qiu).size,1);
+  assert.deepEqual(qiu.map(r=>r.exam_ranks[0].position),[12,18]);
+  assert.deepEqual(qiu.map(r=>r.degrees[0].year),[1873,1873]);
+  const late=one('cd1802','吳淞');
+  assert.equal(late.session_year,1802);
+  assert.equal(late.degrees.find(x=>x.degree==='進士').year,1805);
+  const wang=one('dg1840','王爰相');
+  assert.equal(wang.session_year,1836);
+  assert.equal(wang.degrees[0].year,1840);
+  assert.equal(citeBiography(wang,(_,data)=>data.n),10);
+  assert.equal(one('dg1832','馮桂芬').person_id,one('dg1840','馮桂芬').person_id);
+  assert.equal(one('dg1832','沈沅').person_id,index.get('jc-236-357').person_id);
+  assert.equal(one('gd1894','李敦').exam_ranks[0].position,56);
+  assert.equal(byPerson(corpus.filter(r=>r.book_id==='dg1832'&&r.name==='德成')).size,2);
+  const brothers=['武人慶','武人道'].map(n=>one('sx1875',n));
+  assert.notEqual(brothers[0].person_id,brothers[1].person_id);
+  assert.deepEqual(citation(brothers[0]),citation(brothers[1]));
+  const alternates=corpus.filter(r=>r.book_id==='dg1832'&&r.exam_ranks?.some(x=>x.division==='副榜'));
+  assert.ok(alternates.length>90);
+  for(const r of alternates)assert.ok(!r.degrees?.some(x=>x.degree==='舉人'&&x.year===1832));
+  assert.ok(!index.has('dg1832-001-023-8'));
 });
