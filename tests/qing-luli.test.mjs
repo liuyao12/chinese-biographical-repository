@@ -95,7 +95,7 @@ test('Huibian indexes surviving openings and keeps each printed witness separate
   assert.equal(group.length,8084);
   assert.ok(group.every(r=>r.book_volumes===100&&!r.volume_reviewed));
   assert.equal(lookup('張曰銜 仁和')[0].id,'jz-003-119');
-  assert.equal(lookup('張日衡')[0].name,'張曰銜');
+  assert.equal(lookup('張日衡').length,0);
   assert.equal(lookup('王崇本 商籍')[0].id,'jz-091-147');
   assert.equal(lookup('陸慶勳 上海')[0].ji,undefined);
   assert.deepEqual(geoPath(lookup('楊世祚')[0]),['四川','敘永直隸廳','永寧縣']);
@@ -168,8 +168,8 @@ test('catalogued heads retain the source and district, with separate preliminary
   assert.match(brothers[0].group_basis,/第45頁科份載民籍/);
   assert.match(brothers[1].group_basis,/第29頁科份載民籍/);
   assert.equal(citeBiography(brothers[0],(_,v)=>v.first+'–'+v.last),'21–29、45');
-  assert.equal(lookup('吳霖 盱眙')[0].name,'吳燾');
-  assert.equal(lookup('陳寶瑤 閩縣')[0].name,'陳寶璐');
+  assert.equal(lookup('吳霖 盱眙').length,0);
+  assert.equal(lookup('陳寶瑤 閩縣').length,0);
   assert.equal(lookup('邵心良 宿州')[0].ji,'衛籍');
   assert.equal(filterRows(brothers,{geo:['浙江/寧波府/鄞縣']}).hits.length,2);
   for(const r of corpus.filter(r=>r.short_place)){
@@ -1076,10 +1076,10 @@ test('reprints point directly to a public source for the same person and exam',(
   assert.equal(ids.get('jc-394-001').same_as,'jc-014-143');
   assert.equal(ids.get('jz-050-319').same_as,undefined);
   assert.equal(ids.get('jz-093-205').name,'姚柬之');
-  assert.ok(ids.get('jz-093-205').names.some(n=>n.form==='姚棟之'));
+  assert.equal(searchIndex([ids.get('jz-093-205')])('姚棟之').length,0);
 });
 
-test('corrected Xiaoshan names and earlier index readings retrieve one person',()=>{
+test('only accepted Xiaoshan names and genuine variants retrieve the corrected person',()=>{
   const ids=new Map(corpus.map(r=>[r.id,r]));
   const find=searchIndex(corpus.filter(r=>r.xian==='蕭山縣'));
   assert.equal(ids.get('jc-249-283').name,'來鳳郊');
@@ -1105,7 +1105,8 @@ test('corrected Xiaoshan names and earlier index readings retrieve one person',(
       assert.ok(!ids.get(id).pending_review);
     }
     for(const query of [name,...earlier]){
-      assert.deepEqual([...byPerson(find(query)).keys()],[ids.get(jc).person_id],query);
+      const valid=query===name||['來凤阊','来凤阊','顧耀乙'].includes(query);
+      assert.equal(byPerson(find(query)).has(ids.get(jc).person_id),valid,query);
     }
   }
 });
@@ -1123,9 +1124,8 @@ test('Wang’s Renhe registration and eight shared pages agree across the two ti
     assert.equal(r.fu,'杭州府');
   }
   const find=searchIndex(rows);
-  for(const name of ['王爲榦','王爲棟','王為翰']){
-    assert.deepEqual([...byPerson(find(name)).keys()],[jc.person_id]);
-  }
+  assert.deepEqual([...byPerson(find('王爲榦')).keys()],[jc.person_id]);
+  for(const q of ['王爲棟','王為翰'])assert.equal(find(q).length,0);
 });
 
 test('Wu’s earlier tribute degree and later provincial rank remain distinct',()=>{
@@ -1134,7 +1134,8 @@ test('Wu’s earlier tribute degree and later provincial rank remain distinct',(
   assert.equal(jz.same_as,jc.id);
   assert.ok(rows.every(r=>r.label==='〔海鹽〕吳賡廷'));
   const find=searchIndex(rows);
-  for(const q of ['吳賡廷','吴赓廷','吳廣廷'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
+  assert.equal(find('吳廣廷').length,0);
+  for(const q of ['吳賡廷','吴赓廷'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
   assert.equal(jc.exam_ranks[0].position,128);
   const chart=degreeHistogram(rows);
   assert.ok(chart.years.get(1897).拔貢.has(jc.person_id));
@@ -1159,7 +1160,8 @@ test('龔啟芝 and 龔啓芝 identify one person with two sessions and three so
 test('韋煐 retains both birth years and distinct examinations after linkage',()=>{
   const rows=corpus.filter(r=>['jc-277-167','jc-399-195','jz-057-127'].includes(r.id));
   const find=searchIndex(rows);
-  for(const q of ['韋煐','韋煥'])assert.deepEqual([...byPerson(find(q)).keys()],['llp-16687']);
+  assert.equal(find('韋煥').length,0);
+  for(const q of ['韋煐'])assert.deepEqual([...byPerson(find(q)).keys()],['llp-16687']);
   assert.ok(rows.every(r=>r.name==='韋煐'));
   const [xiang,ba,jz]=rows;
   assert.equal(jz.same_as,ba.id);
@@ -1176,7 +1178,8 @@ test('張文鷟 has a single 1909 biography under both titles',()=>{
   assert.equal(jz.same_as,jc.id);
   assert.ok(rows.every(r=>r.label==='〔東陽〕張文鷟'&&!r.pending_review));
   const find=searchIndex(rows);
-  for(const q of ['張文鷟','張文篤','晦齋'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
+  assert.equal(find('張文篤').length,0);
+  for(const q of ['張文鷟','晦齋'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
   assert.equal(jc.exam_ranks[0].position,2);
   assert.ok(degreeHistogram(rows).years.get(1909).拔貢.has(jc.person_id));
 });
@@ -1187,7 +1190,8 @@ test('both copies of 吳酉書 agree with the first page',()=>{
   assert.equal(jz.same_as,jc.id);
   assert.ok(rows.every(r=>r.label==='〔東陽〕吳酉書'&&!r.pending_review));
   const find=searchIndex(rows);
-  for(const q of ['吳西書','吳酉書','筱山','朝一'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
+  assert.equal(find('吳西書').length,0);
+  for(const q of ['吳酉書','筱山','朝一'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
 });
 
 test('a shared index error and a disagreement both need the two original exams',()=>{
@@ -1202,7 +1206,7 @@ test('a shared index error and a disagreement both need the two original exams',
     assert.equal(byPerson(rows).size,1);
     const find=searchIndex(rows);
     assert.equal(find(name).length,3);
-    assert.equal(find(old)[0].person_id,hui.person_id);
+    assert.equal(find(old).length,0);
     assert.equal(hui.birth_text,xiang.birth_text);
     assert.equal(hui.exam_ranks[0].position,rank);
     assert.equal(xiang.exam_ranks[0].position,2);
@@ -1223,7 +1227,7 @@ test('check agreeing indexes against the exam leaves without merging namesakes',
     assert.equal(rows[1].same_as,jc);
     assert.ok(rows.every(r=>r.name===name&&r.xian===xian));
     assert.equal(rows[0].exam_ranks[0].position,rank);
-    assert.equal(searchIndex(rows)(old).length,2);
+    assert.equal(searchIndex(rows)(old).length,0);
   }
   assert.equal(byPerson(corpus.filter(r=>r.name==='王希鏊')).size,2);
 });
@@ -1253,7 +1257,7 @@ test('沈巍皆 has a Jiangnan provincial first place and a separate later metro
   assert.deepEqual([xiang.birth_year,hui.birth_year],[1784,1787]);
   assert.equal(xiang.exam_district,'江南');
   assert.equal(hui.exam_ranks.find(x=>x.stage==='鄉試').label,'江南鄉試第1名');
-  assert.equal(searchIndex(rows)('沈魏皆')[0].person_id,hui.person_id);
+  assert.equal(searchIndex(rows)('沈魏皆').length,0);
 });
 
 test('volume 30 directory pointers are stable while citations follow the physical openings',()=>{
@@ -1274,7 +1278,7 @@ test('volume 30 directory pointers are stable while citations follow the physica
     assert.equal(openingPage(r).split('/').at(-1),r.id.slice(-3)+'.webp');
   }
 });
-test('Suzhou corrections apply to the matching witnesses and preserve earlier search terms',()=>{
+test('Suzhou corrections apply to the matching witnesses and exclude erroneous index readings',()=>{
   for(const [name,old,ids] of [
     ['鄒福保','鄭福保',['jc-058-179','jc-168-097','jz-014-135']],
     ['王咸熙','王威熙',['jc-153-419','jz-100-329']],
@@ -1299,7 +1303,7 @@ test('Suzhou corrections apply to the matching witnesses and preserve earlier se
     assert.equal(rows.length,ids.length);
     assert.ok(rows.every(r=>r.name===name));
     assert.equal(byPerson(rows).size,1);
-    assert.ok(searchIndex(rows)(old).length);
+    assert.equal(searchIndex(rows)(old).length,0,old);
     assert.equal(rows.at(-1).same_as,ids[0]);
     if(name==='鄒福保'){
       assert.ok(rows.every(r=>r.surname==='鄒'));
@@ -1313,7 +1317,8 @@ test('Suzhou corrections apply to the matching witnesses and preserve earlier se
     }
     if(name==='許賡颺'){
       assert.equal(rows[0].exam_ranks[0].label,'江南鄉試第117名');
-      for(const q of ['許廣颺','许赓飏','許玉樣'])assert.ok(searchIndex(rows)(q).length,q);
+      assert.equal(searchIndex(rows)('許廣颺').length,0);
+      for(const q of ['许赓飏','許玉樣'])assert.ok(searchIndex(rows)(q).length,q);
     }
     if(name==='蔣嘉棫')assert.equal(rows[0].exam_ranks[0].label,'江南鄉試第101名');
     if(name==='沈曰富'){
@@ -1343,4 +1348,19 @@ test('Suzhou corrections apply to the matching witnesses and preserve earlier se
   }
   for(const id of ['jc-263-099','jc-396-415'])assert.equal(corpus.find(r=>r.id===id).name,'陳偉');
   assert.notEqual(corpus.find(r=>r.id==='jc-335-177').person_id,corpus.find(r=>r.id==='jc-021-107').person_id);
+});
+
+test('keep correction history private and permit accepted character variants',()=>{
+  assert.ok(corpus.every(r=>r.names.every(n=>!['舊索引作','索引初錄作'].includes(n.kind))));
+  const tao=corpus.find(r=>r.id==='jc-178-211');
+  assert.equal(tao.name,'陶惟坻');
+  assert.equal(tao.exam_ranks[0].label,'江南鄉試第96名');
+  const copies=corpus.filter(r=>r.person_id===tao.person_id);
+  assert.deepEqual(copies.map(r=>r.id),['jc-178-211','jz-044-205']);
+  assert.ok(copies.every(r=>r.name===tao.name&&!r.pending_review));
+  for(const wrong of ['陶惟垣','陶惟珉'])assert.equal(searchIndex(copies)(wrong).length,0);
+  const shang=corpus.find(r=>r.id==='jz-091-026');
+  assert.equal(searchIndex([shang])('尚沖翰').length,1);
+  const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
+  assert.deepEqual(searchIndex(namesakes)('陳偉').map(r=>r.id),namesakes.filter(r=>r.name==='陳偉').map(r=>r.id));
 });
