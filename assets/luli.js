@@ -8,11 +8,11 @@ export function registration(r,asPrinted=false) {
   }
   if(asPrinted && r.xian_printed) r={...r,xian:r.xian_printed};
   const supplied=asPrinted ? r.supplied || (r.group_basis ? ['sheng'] : []) : [];
-  return ['banner','sheng','fu','zhou','ting','xian','ji'].filter(k=>!supplied.includes(k)).map(k=>r[k]).join('');
+  return ['sheng','fu','zhou','ting','xian','ji'].filter(k=>!supplied.includes(k)).map(k=>r[k]).join('');
 }
-export const district = r => r.xian || r.ting || r.zhou?.replace(/^直隸/,'') || r.banner;
+export const district = r => r.xian || r.ting || r.zhou?.replace(/^直隸/,'');
 const romanized = {湖北:'hubei',貴州:'guizhou',奉天:'fengtian',雲南:'yunnan',山西:'shanxi',陝西:'shaanxi',廣東:'guangdong',直隸:'zhili',江西:'jiangxi',四川:'sichuan',福建:'fujian',甘肅:'gansu',吉林:'jilin',湖南:'hunan',安徽:'anhui',江蘇:'jiangsu',浙江:'zhejiang',山東:'shandong',廣西:'guangxi',河南:'henan',江南:'jiangnan'};
-export const region = r=>r.group_sheng || r.sheng || (r.banner && '旗籍');
+export const region = r=>r.group_sheng || r.sheng;
 const registrationKeys={民籍:'minji',軍籍:'junji',商籍:'shangji',旗籍:'qiji',鹽籍:'yanji',竈籍:'zaoji',衛籍:'weiji',
   儒籍:'ruji',官籍:'guanji',衛官籍:'weiguanji',衛舍籍:'weisheji',衛民籍:'weiminji',屯籍:'tunji',客籍:'keji'};
 export const surnameKey=r=>r.surname||r.clan_forms?.[0]||r.hala||'未詳';
@@ -35,7 +35,7 @@ function locations(r,scope) {
 }
 function placeKeys(p) {
   const area=region(p), local=p.district||district(p);
-  return [p.place||registration(p),registration(p,true),p.wording,p.role,registerType(p),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
+  return [p.banner,p.place||registration(p),registration(p,true),p.wording,p.role,registerType(p),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
     romanized[p.sheng],romanized[area],area && [area,p.fu,p.zhou,p.ting,p.xian||p.district,p.ji].join(''),
     area && local && area+local,p.sheng && local && p.sheng+local,area && local && [area,p.fu==='順天'?'順天府':p.fu,local,p.ji].join('')];
 }
@@ -108,7 +108,7 @@ const address=p=>p.place||registration({...p,ji:null});
 // Region paths are built from each single attested place. An ancestor's
 // province never supplies a missing component of the candidate's location.
 export function geoPath(p) {
-  if(p.banner) return ['旗籍',p.banner.match(/[正鑲][黃白紅藍]旗/)?.[0],p.banner].filter(Boolean);
+  if(p.banner) return [...new Set(['旗籍',p.banner.match(/[正鑲][黃白紅藍]旗/)?.[0],p.banner].filter(Boolean))];
   const local=p.district||p.xian||p.ting;
   const fu=p.fu==='順天'?'順天府':p.fu;
   const zhou=p.zhou?.replace(/^直隸/,'');
@@ -138,10 +138,18 @@ export function registrationParts(p,text) {
   if(rest) parts.push({text:rest});
   return parts;
 }
+// A genuine province or district can coexist with a separate military affiliation.
+function pathsFor(p) {
+  const paths=[geoPath(p)];
+  if(p.banner && (p.sheng||p.fu||district(p))) paths.push(geoPath({...p,banner:null}));
+  return paths;
+}
 export function within(p,choices) {
   if(!choices?.length) return true;
-  const key=geoPath(p).join('/');
-  return choices.some(path=>key===path||key.startsWith(path+'/'));
+  return pathsFor(p).some(parts=>{
+    const key=parts.join('/');
+    return choices.some(path=>key===path||key.startsWith(path+'/'));
+  });
 }
 export function selectPath(paths,key,on) {
   const other=paths.filter(v=>v!==key&&!v.startsWith(key+'/')&&!key.startsWith(v+'/'));
@@ -159,7 +167,7 @@ export function geographyTree(matches,selected) {
       level=node.children;
     }
   }
-  for(const {place,id} of matches) insert(geoPath(place),id);
+  for(const {place,id} of matches) for(const path of pathsFor(place)) insert(path,id);
   for(const key of selected) insert(key.split('/'));
   function sorted(level) {
     return [...level.values()].sort((a,b)=>b.ids.size-a.ids.size||a.name.localeCompare(b.name,'zh-Hant'))

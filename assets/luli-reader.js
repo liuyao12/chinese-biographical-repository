@@ -118,7 +118,7 @@ function rankDetails(r) {
 }
 function placeButtons(p,text) {
   const scope=p.role==='原籍'?'祖籍':p.role||'';
-  return registrationParts(p,text).map(part=>{
+  return registrationParts(p.banner?{...p,banner:null}:p,text).map(part=>{
     if(!part.key) return h(part.text);
     const path=part.key.split('/').join(' › ');
     const params={place:path.endsWith(part.text)?path:part.text+' · '+path};
@@ -131,9 +131,23 @@ function reviewButton(r) {
     (thumb?'<img loading="lazy" decoding="async" alt="" src="'+h(thumb)+'">':'')+
     ui(thumb?'First page and corrections':'Report a correction')+'</a>';
 }
+function affiliation(r) {
+  if(!r.banner) return '';
+  const c=r.command;
+  let text=h(r.banner);
+  if(c){
+    const who=c.officer+c.office;
+    const at=r.banner.indexOf(who+'下');
+    if(at>=0) text=h(r.banner.slice(0,at))+'<a class="officer" href="'+h(bannerURL(c))+'">'+
+      h(who)+'</a>'+h(r.banner.slice(at+who.length));
+  }
+  return '<span class="affiliation-line">'+text+'</span>';
+}
 function article(id,visible,all) {
   const r=all[0];
-  const {info,variants}=comparePerson(all,x=>registration({...x,ji:null}));
+  // Older cached catalogues used the affiliation as the bracketed place.
+  const titles=all.map(x=>x.banner&&x.short_place?{...x,label:x.name}:x);
+  const {info,variants}=comparePerson(titles,x=>registration({...x,ji:null}));
   const multi=all.length>1;
   const person='<small><a href="?q='+encodeURIComponent(r.person_id)+'">'+h(r.person_id)+
     (multi?' · '+ui('Compare biographies'):'')+'</a>'+
@@ -141,8 +155,8 @@ function article(id,visible,all) {
   function fields(data,heading,notes='',pending=false,row=r) {
     const comparisons=row.external||[];
     const rank=data.rank?'<span class="sibling-order">'+h(data.rank)+'</span>':'';
-    const title=heading?'<h2><a href="#'+h(visible[0].id)+'">'+(data.title?properNameHTML(data.title):h(id))+'</a>'+rank+'</h2>':
-      (data.title?'<b>'+properNameHTML(data.title)+'</b>':'')+rank+(data.title||rank?'<br>':'');
+    const title=heading?'<h2>'+h(data.title||id)+rank+'</h2>':
+      (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
     return '<div lang="zh-Hant">'+title+names+later+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
@@ -169,16 +183,14 @@ function witness(r,data,multi,fields) {
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
   const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
   const supplied=(r.supplied||[]).filter(k=>!(short&&k==='sheng')).map(k=>r[k]).join('')+(r.xian_printed?r.xian:'');
-  const supplement = r.book_id==='jz'&&!r.short_place ? '<small>'+ui('Registration pending')+'</small>' :
+  const supplement = r.banner ? '' : r.book_id==='jz'&&!r.short_place ? '<small>'+ui('Registration pending')+'</small>' :
     r.short_place ? '<details><summary>'+ui('Preliminary · name and place')+'</summary>〔'+h(r.short_place)+'〕 '+h(r.group_basis)+'</details>' :
     r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
     (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
-  const officer=r.command ? '<a class="officer" href="'+h(bannerURL(r.command))+'">'+
-    properNameHTML(r.command.officer)+h(r.command.office)+' · '+ui(r.command.has_comparison?'Compare successions':'View members')+'</a>' : '';
-  const notes=supplement+grouping+places+officer+checks;
+  const notes=affiliation(r)+supplement+grouping+places+checks;
   const session=r.book.includes('同官')&&!r.session?'—':r.session_label?
     '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
     r.session?h(r.session):r.kenian?'科份不詳':ui(r.book_id==='jz'?'Not yet transcribed':'Not recorded');
@@ -187,7 +199,7 @@ function witness(r,data,multi,fields) {
     (ref.year&&ref.year!==r.session_year?'（目錄列'+h(ref.year)+'）':'')+'</small>':'';
   const ranks=rankDetails(r);
   const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
-    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,r.short_place||registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
+    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,r.banner||r.short_place||registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
@@ -360,7 +372,10 @@ async function open() {
       input.value=state[input.id];
       input.disabled=input.length===1;
     }
-    drawTree(el('geo'),tree,state.geo,expanded);
+    drawTree(el('geo'),tree.filter(n=>n.key!=='旗籍'),state.geo,expanded);
+    const flags=tree.filter(n=>n.key==='旗籍');
+    el('banner-filter').parentElement.hidden=!flags.length;
+    drawTree(el('banner-filter'),flags,state.geo,expanded);
     el('chosen').replaceChildren(...state.geo.map(key=>{
       const button=document.createElement('button');
       button.type='button';
@@ -473,7 +488,7 @@ async function open() {
     degreeYear=0;
     degreeKind='';
     update();
-    el('geo').scrollTop=0;
+    el('geo').scrollTop=el('banner-filter').scrollTop=0;
     if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
   });
   render();

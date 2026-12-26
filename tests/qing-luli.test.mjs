@@ -46,8 +46,8 @@ test('register groups preserve separate book and person counts',()=>{
 });
 test('places and degree evidence are attached to the correct witnesses',()=>{
   const index=new Map(corpus.map(r=>[r.id,r]));
-  assert.deepEqual(corpus.filter(r=>!registration(r)).map(r=>r.id),['dg1832-001-020-19','dg1832-001-020-20','hxb1789-001-028-2','hxb1789-001-030-3','hxb1789-001-052-2']);
-  for(const r of corpus.filter(r=>!registration(r)))assert.ok(r.pending_review&&r.exam_district===(r.book_id==='hxb1789'?'直隸':'江西'));
+  assert.deepEqual(corpus.filter(r=>!r.banner&&!registration(r)).map(r=>r.id),['dg1832-001-020-19','dg1832-001-020-20','hxb1789-001-028-2','hxb1789-001-030-3','hxb1789-001-052-2']);
+  for(const r of corpus.filter(r=>!r.banner&&!registration(r)))assert.ok(r.pending_review&&r.exam_district===(r.book_id==='hxb1789'?'直隸':'江西'));
   assert.equal(index.get('jz-095-589').banner,'鑲紅旗滿洲');
   assert.equal(index.get('jz-091-128').fu,'銅仁府');
   assert.equal(index.get('jz-091-128').xian,undefined);
@@ -277,7 +277,7 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.deepEqual(citation(r),citation(prev));
     }
     last.set(locator,r);
-    if(!registration(r)) assert.ok(['jz','dg1832','hxb1789'].includes(r.book_id)&&r.pending_review&&!r.short_place,r.id);
+    if(!r.banner&&!registration(r)) assert.ok(['jz','dg1832','hxb1789'].includes(r.book_id)&&r.pending_review&&!r.short_place,r.id);
     if(!r.short_place) assert.ok(find(r.name).includes(r));
     else assert.ok(['jc','jz'].includes(r.book_id) && !r.volume_reviewed && r.label==='〔'+r.short_place+'〕'+r.name);
     for(const n of r.names) {

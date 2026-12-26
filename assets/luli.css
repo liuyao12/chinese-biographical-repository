@@ -30,16 +30,16 @@ form legend,.filters span { display:block; font-size:.85rem; color:var(--rw-mute
 #ji { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.2rem .8rem }
 #ji label { display:flex; align-items:center; gap:.4rem; font-size:.96rem; cursor:pointer; padding:.06rem .25rem; border-radius:3px }
 #ji label:has(:checked) { background:#dae7dc }
-#geo { max-height:clamp(12rem,30vh,23rem); overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; padding-right:.3rem }
-#geo ul { list-style:none; margin:0; padding:0 }
-#geo ul ul { margin-left:.48rem; padding-left:.7rem; border-left:1px solid #c6d2c9 }
-#geo li>div { display:flex; align-items:center; gap:.48rem; padding:.16rem .25rem; border-radius:3px }
-#geo li>div:hover,#geo li>div:has(:checked) { background:#e3ece5 }
-#geo input,#ji input { flex:none; padding:0; margin:0; width:1rem; height:1rem; accent-color:#24483e; cursor:pointer }
-#geo button,#geo label { padding:0; border:0; background:transparent; color:inherit; text-align:left; flex:1; display:flex; align-items:center; gap:.48rem; cursor:pointer; font-size:.98rem; line-height:1.65 }
-#geo button:after { content:''; width:.35rem; height:.35rem; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(-45deg); opacity:.68; margin-left:.1em }
-#geo button[aria-expanded=true]:after { transform:rotate(45deg) translateY(-2px) }
-#geo small,#ji small { margin-left:auto; color:#55665f; font:normal .85rem system-ui,sans-serif; font-variant-numeric:tabular-nums }
+:is(#geo,#banner-filter) { max-height:clamp(12rem,30vh,23rem); overflow:auto; overscroll-behavior:contain; scrollbar-width:thin; padding-right:.3rem }
+:is(#geo,#banner-filter) ul { list-style:none; margin:0; padding:0 }
+:is(#geo,#banner-filter) ul ul { margin-left:.48rem; padding-left:.7rem; border-left:1px solid #c6d2c9 }
+:is(#geo,#banner-filter) li>div { display:flex; align-items:center; gap:.48rem; padding:.16rem .25rem; border-radius:3px }
+:is(#geo,#banner-filter) li>div:hover,:is(#geo,#banner-filter) li>div:has(:checked) { background:#e3ece5 }
+:is(#geo,#banner-filter) input,#ji input { flex:none; padding:0; margin:0; width:1rem; height:1rem; accent-color:#24483e; cursor:pointer }
+:is(#geo,#banner-filter) button,:is(#geo,#banner-filter) label { padding:0; border:0; background:transparent; color:inherit; text-align:left; flex:1; display:flex; align-items:center; gap:.48rem; cursor:pointer; font-size:.98rem; line-height:1.65 }
+:is(#geo,#banner-filter) button:after { content:''; width:.35rem; height:.35rem; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; transform:rotate(-45deg); opacity:.68; margin-left:.1em }
+:is(#geo,#banner-filter) button[aria-expanded=true]:after { transform:rotate(45deg) translateY(-2px) }
+:is(#geo,#banner-filter) small,#ji small { margin-left:auto; color:#55665f; font:normal .85rem system-ui,sans-serif; font-variant-numeric:tabular-nums }
 .entries { min-width:0 }
 .meta { justify-content:space-between; gap:.5rem; flex-wrap:wrap }
 h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
@@ -79,7 +79,7 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 .head { color:var(--rw-ink); background:#edf0e9; border-top:2px solid; padding-block:.5rem; font-size:.9rem }
 .head > :last-child,.source { text-align:right }
 h2 { font-size:1.25rem }
-h2 a { color:inherit }
+article h2, .witness-name { font-weight:400; text-decoration:none }
 article { font:1.08rem/1.65 var(--rw-song); border-bottom:1px solid var(--rw-rule) }
 .witness { scroll-margin-top:1rem; text-wrap:pretty }
 .rank-list { margin-top:.32rem; white-space:normal; font: .87rem/1.55 system-ui,sans-serif; font-variant-numeric:tabular-nums }
@@ -140,7 +140,8 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   article small { display:inline; margin-left:.65rem }
   #ji { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
-.officer { display:block; font: .9rem/1.7 system-ui,sans-serif }
+.affiliation-line { display:block; font-weight:400 }
+.affiliation-line .officer { display:inline; font:inherit }
 #banners:not(:target), body:has(#banners:target) :is(.catalog,main>footer,header a[href="#banners"]),
 body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #banners { padding:1.5rem 0 4rem; max-width:70rem; margin:auto; scroll-margin-top:12rem }

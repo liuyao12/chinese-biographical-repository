@@ -13,7 +13,6 @@
 <header>
   <a href="./" class="brand">人文 <small>Ren-Wen</small></a>
   <a href="./?section=qing" data-i18n="Qing sources">清代史料</a>
-  <a href="#banners" data-i18n="Eight Banners Zuoling Database">八旗佐領數據庫</a>
   <a href="#biographies" data-i18n="Return to biographies">返回履歷</a>
   <div class="languages"><button data-set-locale="zh-Hant" lang="zh-Hant">中文</button><button data-set-locale="en" lang="en">English</button></div>
 </header>
@@ -35,6 +34,7 @@
     <fieldset class="geography"><legend data-i18n="Region, prefecture and county">省、府、州縣</legend>
       <div id="geo"></div>
     </fieldset>
+    <fieldset class="geography"><legend data-i18n="Banner affiliation">旗分</legend><div id="banner-filter"></div></fieldset>
     <details id="years"><summary data-i18n="Exam year (match any)">科年（可複選）</summary></details>
     <fieldset class="born"><legend data-i18n="Birth year (CE)">生年（西元）</legend>
       <div><input id="bornFrom" type="number" inputmode="numeric" aria-label="最早生年" data-i18n-aria-label="Earliest birth year" placeholder="起" data-i18n-placeholder="From">–<input id="bornTo" type="number" inputmode="numeric" aria-label="最晚生年" data-i18n-aria-label="Latest birth year" placeholder="迄" data-i18n-placeholder="To"></div>
@@ -83,7 +83,7 @@
     <summary></summary>
     <div class="address-scroll">
       <table>
-        <thead><tr><th data-i18n="Full address or banner">完整籍貫或旗籍</th><th data-i18n="People counted">人數</th><th data-i18n="People by registration type">各籍別人數</th></tr></thead>
+        <thead><tr><th data-i18n="Full address">完整籍貫</th><th data-i18n="People counted">人數</th><th data-i18n="People by registration type">各籍別人數</th></tr></thead>
         <tbody></tbody>
       </table>
     </div>
