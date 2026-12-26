@@ -241,8 +241,8 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.equal(r.book_id,'dg1822');
-      assert.ok(r.printed_last-r.printed_first<=1);
+      assert.ok(['dg1822','sx1862'].includes(r.book_id));
+      if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev) assert.ok(prev.printed_first<r.printed_first && prev.printed_last<=r.printed_first);
     }else if(prev && r.printed_first<=prev.printed_last){
       const base=prev.id.split('-').slice(0,3).join('-');
@@ -265,6 +265,30 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.ok(r.birth_text.includes(cycle));
     }
   }
+});
+test('Shanxi 1862 roster spans consecutive half-leaves and reuses existing people',()=>{
+  const sx=inSource(corpus,'sx1862');
+  assert.equal(sx.length,76);
+  assert.equal(byPerson(sx).size,76);
+  assert.equal(new Set(sx.map(r=>r.exam_ranks[0].position)).size,76);
+  let start=3;
+  for(const r of sx){
+    assert.equal(r.printed_first,start);
+    assert.ok(r.printed_last>start);
+    start=r.printed_last;
+    assert.equal(r.exam_ranks[0].page,start);
+    assert.equal(r.exam_district,'山西');
+    assert.equal(r.session_label,'同治元年壬戌恩科');
+    assert.equal(r.exam_type,'鄉試');
+    assert.equal(r.sheng,'山西');
+    assert.equal(r.degrees.find(d=>d.degree==='舉人').year,1862);
+  }
+  assert.equal(start,146);
+  assert.equal(sx.filter(r=>r.ji==='鹽籍').length,2);
+  assert.equal(searchIndex(sx)('盂縣').length,9);
+  const persons=byPerson(corpus);
+  assert.deepEqual(persons.get('llp-13324').map(r=>r.name),['王友棻','王友棻','王友棻']);
+  assert.equal(degreeHistogram(sx,persons).years.get(1862).舉人.size,76);
 });
 test('zi, hao, previous names, clan, rank and birth years do not inflate county counts',()=>{
   const batch=rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume));
