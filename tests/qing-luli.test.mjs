@@ -1225,3 +1225,19 @@ test('check agreeing indexes against the exam leaves without merging namesakes',
   }
   assert.equal(byPerson(corpus.filter(r=>r.name==='王希鏊')).size,2);
 });
+
+test('provincial exams use individual directory headings even for reviewed years and shared sheets',()=>{
+  const exams=corpus.filter(r=>r.book_id==='jc'&&['鄉試','武鄉試'].includes(r.exam_type));
+  assert.ok(exams.length>4800 && exams.every(r=>r.exam_district&&r.kenian));
+  const byId=new Map(corpus.map(r=>[r.id,r]));
+  for(const [id,place] of [['jc-121-365','順天'],['jc-358-293','江南'],['jc-133-091','江南'],
+        ['jc-139-151','順天'],['jc-139-151-2','江南']]){
+    assert.equal(byId.get(id).exam_district,place);
+  }
+  const earlier=byId.get('jc-009-135').exam_ranks.filter(x=>x.stage==='鄉試');
+  assert.deepEqual(earlier.map(r=>[r.year,r.district]),[[1828,undefined],[1831,'順天']]);
+  assert.match(earlier[1].note,/科年目錄第一冊頁95人名第11欄/);
+  const zhu=byId.get('jc-007-321').exam_ranks.find(r=>r.stage==='鄉試');
+  assert.equal(zhu.label,'江南鄉試第70名');
+  assert.match(zhu.note,/第21欄/);
+});
