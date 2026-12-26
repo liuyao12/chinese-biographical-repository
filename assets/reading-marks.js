@@ -73,9 +73,51 @@ function mark(root) {
   for(const node of candidates) decorate(node);
 }
 
+// CSS sibling selectors skip intervening text and cannot see line breaks.
+// Compare the actual ends of inline marks before changing any paint styles.
+const inlineMarks=[
+  '.rw-title','.cbr-work-mention','.sk-unit cite','.sk-history-body cite',
+  '.rw-proper','.cbr-person-link','.table-person-link','.person-kinship-link',
+  '.geo-pick','.text .linked','.persons a','.timeline-person .jiapu-name',
+  '.timeline-person .jiapu-hometown','#reader a[data-person-link]:not(:has([data-entity]))',
+  '#reader [data-entity^="person-"]','#reader [data-entity^="place-"]',
+  '#reader [data-type="person"]','#reader [data-type="place"]'
+].join(',');
+let pending=false;
+function scheduleGaps() {
+  if(pending) return;
+  pending=true;
+  requestAnimationFrame(()=>{
+    pending=false;
+    const labels=document.querySelectorAll(inlineMarks);
+    const before=new Set(), after=new Set();
+    let previous, end;
+    for(const label of labels) {
+      const boxes=label.getClientRects();
+      if(!boxes.length) continue;
+      const start=boxes[0];
+      const sameLine=end && Math.abs(start.top+start.bottom-end.top-end.bottom)<Math.min(end.height,start.height);
+      if(sameLine && Math.abs(start.left-end.right)<1) {
+        after.add(previous);
+        before.add(label);
+      }
+      previous=label;
+      end=label.classList.contains('rw-place-suffix') ? null : boxes[boxes.length-1];
+    }
+    for(const label of labels) {
+      label.classList.toggle('rw-gap-before',before.has(label));
+      label.classList.toggle('rw-gap-after',after.has(label));
+    }
+  });
+}
+
 // Readers, popovers, search results and translations replace fragments after
 // initial load. Leave existing links, selection anchors and event handlers in place.
 mark(document.body);
+scheduleGaps();
+new ResizeObserver(scheduleGaps).observe(document.body);
+document.addEventListener('toggle',scheduleGaps,true);
+document.fonts.addEventListener('loadingdone',scheduleGaps);
 new MutationObserver(records=>{
   const roots=new Set();
   for(const record of records) {
@@ -83,4 +125,5 @@ new MutationObserver(records=>{
     else for(const node of record.addedNodes) roots.add(node);
   }
   for(const root of roots) mark(root);
+  scheduleGaps();
 }).observe(document.body,{childList:true,subtree:true,characterData:true});

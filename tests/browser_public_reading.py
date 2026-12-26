@@ -48,7 +48,8 @@ def check_tasks(page, base, mobile, screenshots):
     expect(titles).to_have_text(['史記', '秦始皇本紀'])
     assert titles.evaluate_all("""([a,b]) => {
         const gap = b.getBoundingClientRect().left - a.getBoundingClientRect().right;
-        return Math.abs(gap) < 1 && [a,b].every(e => {
+        return Math.abs(gap) < 1 && parseFloat(getComputedStyle(a).backgroundPositionX) === 0
+          && parseFloat(getComputedStyle(b).backgroundPositionX) > 0 && [a,b].every(e => {
             const s = getComputedStyle(e);
             return s.textDecorationLine === 'none' && s.backgroundImage.includes('svg')
                 && s.backgroundSize.includes('100% -');
@@ -127,10 +128,14 @@ def check_tasks(page, base, mobile, screenshots):
         const b = a.nextSibling;
         if (a.textContent !== '侯生' || b?.textContent !== '盧生') return false;
         const left = a.getClientRects()[a.getClientRects().length-1], right = b.getClientRects()[0];
+        const together = Math.abs(right.top - left.top) < 5;
         return [a,b].every(e => {
             const s = getComputedStyle(e);
+            const inset = parseFloat(s.backgroundPositionX);
+            const trimmed = parseFloat(s.backgroundSize.split(' - ')[1]) || 0;
             return s.backgroundColor === 'rgb(232, 232, 232)' && parseFloat(s.borderRadius) > 0
-                && s.backgroundImage.includes('linear-gradient') && s.backgroundSize.includes('100% -')
+                && s.backgroundImage.includes('linear-gradient') && (trimmed > 0) === together
+                && Math.abs(inset - (e === b ? trimmed : 0)) < .1
                 && s.backgroundSize.endsWith(' 1px') && s.textDecorationLine === 'none';
           })
           && (right.top > left.top + 5 || Math.abs(right.left - left.right) < 1);
@@ -189,9 +194,10 @@ def check_tasks(page, base, mobile, screenshots):
     assert joined.evaluate("""b => {
         const a = b.previousElementSibling;
         const left = a.getBoundingClientRect(), right = b.getBoundingClientRect();
+        const wrapped = right.top > left.top + 5;
         return [a,b].every(e => getComputedStyle(e).backgroundImage.includes('linear-gradient')
-            && getComputedStyle(e).backgroundSize.includes('100% -'))
-            && (right.top > left.top + 5 || Math.abs(right.left - left.right) < 1);
+            && getComputedStyle(e).backgroundSize.includes('100% -') !== wrapped)
+            && (wrapped || Math.abs(right.left - left.right) < 1);
     }""")
     page.goto(base + '?section=qing')
     banners.click()
@@ -214,29 +220,29 @@ def check_tasks(page, base, mobile, screenshots):
     page.locator('.member a[href$="#jc-003-315"]').click()
     expect(page.locator('article.current #jc-003-315')).to_be_visible()
 
-    def check_place(label, suffix):
+    def check_label(label, suffix, adjacent=False):
         expect(label).to_be_visible()
-        assert label.evaluate("""(e, suffix) => {
+        assert label.evaluate("""(e, [suffix, adjacent]) => {
             const s = getComputedStyle(e);
             const inset = parseFloat(s.backgroundPositionX);
-            const trimmed = parseFloat(s.backgroundSize.split(' - ')[1]);
+            const trimmed = parseFloat(s.backgroundSize.split(' - ')[1]) || 0;
             return s.backgroundColor === 'rgb(232, 232, 232)' && s.backgroundImage.includes('linear-gradient')
-                && inset > 0 && Math.abs(trimmed - 2 * inset - suffix * parseFloat(s.fontSize)) < .1;
-        }""", suffix)
+                && (inset > 0) === adjacent && Math.abs(trimmed - inset - suffix * parseFloat(s.fontSize)) < .1;
+        }""", [suffix, adjacent])
 
     page.goto(base + 'luli.html?q=蘇州府')
     prefecture = page.locator('#results .geo-pick[data-path="江蘇/蘇州府"]').first
     expect(prefecture).to_have_text('蘇州府')
-    check_place(prefecture, 1)
-    check_place(page.locator('#results .geo-pick').filter(has_text='吳縣').first, 1)
+    check_label(prefecture, 1, adjacent=True)
+    check_label(page.locator('#results .geo-pick').filter(has_text='吳縣').first, 1)
     width = prefecture.bounding_box()['width']
     prefecture.click(position={'x': width - 4, 'y': 8})
     assert '江蘇/蘇州府' in parse_qs(urlsplit(page.url).query)['geo']
     page.goto(base + 'luli.html?q=謝濟世')
-    check_place(page.locator('#results .geo-pick').filter(has_text='全州').first, 1)
+    check_label(page.locator('#results .geo-pick').filter(has_text='全州').first, 1)
     heading = page.locator('#results h2 a .rw-proper')
-    check_place(heading.filter(has_text='全州').first, 1)
-    check_place(heading.filter(has_text='謝濟世').first, 0)
+    check_label(heading.filter(has_text='全州').first, 1)
+    check_label(heading.filter(has_text='謝濟世').first, 0)
     assert not errors, errors
 
 

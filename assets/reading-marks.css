@@ -19,23 +19,22 @@ body :is(.person-heading h1:not(:has(a)), .cbr-profile > h1, .cbr-profile > h3,
   text-decoration-skip-ink:none;
   text-underline-offset:.19em;
 }
-/* Inset only the painted line. A repeated SVG pattern keeps the wavelength
-   constant for short and long titles, including wrapped fragments. */
-body :is(.rw-title,.rw-proper,.cbr-work-mention) {
-  -webkit-box-decoration-break:clone;
-  box-decoration-break:clone;
+/* Keep the outer ends flush. Each side of a shared boundary gives up .14em. */
+body .rw-gap-before { --rw-before:.14em }
+body .rw-gap-after { --rw-after:.14em }
+body .rw-place-suffix { --rw-suffix:1em }
+body :is(.rw-gap-before,.rw-gap-after,.rw-place-suffix) {
+  --rw-width:calc(100% - var(--rw-before,0px) - var(--rw-after,0px) - var(--rw-suffix,0px));
 }
 body .rw-proper {
-  background:linear-gradient(currentColor,currentColor) .14em bottom / calc(100% - .28em - var(--rw-suffix,0px)) 1px no-repeat;
+  background:linear-gradient(currentColor,currentColor) var(--rw-before,0px) bottom / var(--rw-width,100%) 1px no-repeat;
   padding-block-end:.09em;
 }
-body :is(.rw-marked:has(cite ~ cite), .rw-marked:has(+ .rw-marked),
-         .rw-marked + .rw-marked) > cite,
-body :is(.rw-title,.cbr-work-mention):has(+ :is(.rw-title,.cbr-work-mention)),
-body :is(.rw-title,.cbr-work-mention) + :is(.rw-title,.cbr-work-mention) {
+/* The SVG keeps the wavelength constant when shortening one end of a title. */
+body :is(.rw-title,.cbr-work-mention,.sk-unit cite,.sk-history-body cite):is(.rw-gap-before,.rw-gap-after) {
   --rw-stroke:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='4'%3E%3Cpattern id='w' width='8' height='4' patternUnits='userSpaceOnUse'%3E%3Cpath d='M-4 2q2 3 4 0t4 0t4 0t4 0' fill='none' stroke='%2353615e'/%3E%3C/pattern%3E%3Crect width='100%25' height='4' fill='url(%23w)'/%3E%3C/svg%3E");
   text-decoration-line:none !important;
-  background:var(--rw-stroke) center bottom / calc(100% - .28em) 4px no-repeat;
+  background:var(--rw-stroke) var(--rw-before,0px) bottom / var(--rw-width) 4px no-repeat;
   padding-block-end:calc(.09em + 2px);
 }
 /* Shade only the actionable name, keeping surrounding dates, roles and IDs clear. */
@@ -54,19 +53,17 @@ body :is(.cbr-person-link, .table-person-link, .person-kinship-link,
   /* The boxes meet. Only the strokes stop short of their shared edge. */
   background-image:linear-gradient(currentColor,currentColor);
   background-repeat:no-repeat;
-  background-position:.14em calc(50% + .60em);
-  background-size:calc(100% - .28em - var(--rw-suffix,0px)) 1px;
+  background-position:var(--rw-before,0px) calc(50% + .60em);
+  background-size:var(--rw-width,100%) 1px;
   background-color:#e8e8e8;
   border-radius:.27em;
-  -webkit-box-decoration-break:clone;
-  box-decoration-break:clone;
   &:is(:hover,:focus-visible,[aria-pressed="true"]) { background-color:#d5d5d5 }
 }
 body :is(a,button,.person-result-name):has(.rw-proper,.directory-name),
 body button.geo-pick .geo-name { text-decoration:none }
 body :is(a,button,[role="button"]) .rw-proper { padding-block-end:0 }
 body button.geo-pick { padding-inline:0; margin-inline:0 }
-body .rw-place-suffix { --rw-suffix:1em }
+body #reader a[data-person-link]:has([data-entity]) { background:none }
 body #reader [data-type="place"] a { text-decoration:none }
 body :is(.rw-marked,.rw-title,.rw-proper) { white-space:inherit }
 body :is(a,button):has(.rw-marked):hover { text-decoration:none }
