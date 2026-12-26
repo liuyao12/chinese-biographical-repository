@@ -170,6 +170,40 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 @media(max-width:600px){#units ol { grid-template-columns:1fr 1fr }}
 #remove-place { margin:0 0 .7rem; font-size:.92rem }
 #address-counts { margin-bottom:1rem }
+#degree-chart { --jinshi:#206458; --juren:#b35e27; margin-block:.8rem; padding-block:.6rem; border-block:1px solid var(--rw-rule); font-variant-numeric:tabular-nums }
+#degree-chart summary { cursor:pointer; color:var(--rw-ink) }
+#degree-chart summary strong { font:600 1.08rem var(--rw-song) }
+#degree-totals { margin-inline-start:.9rem; display:inline-block; font-size:.82rem; color:var(--rw-muted) }
+.degree-tools,#degree-key,.degree-legend { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem }
+.degree-tools { margin:.5rem 0 .8rem; font-size:.85rem }
+.degree-tools select { padding:.16rem .38rem; line-height:1.5 }
+#degree-key { margin-right:auto; gap:1rem }
+.degree-legend { gap:.32rem }
+.degree-legend b { font-weight:600 }
+.degree-legend::before { content:''; width:.65rem; height:.65rem; border-radius:1px }
+.degree-legend[data-degree="進士"]::before,#degree-plot i[data-degree="進士"] { background:var(--jinshi) }
+.degree-legend[data-degree="舉人"]::before,#degree-plot i[data-degree="舉人"] { background:var(--juren) }
+.degree-figure { --height:9rem; display:grid; grid-template-columns:2.1rem minmax(0,1fr); gap:.5rem; color:var(--rw-muted); font-size:.76rem }
+.degree-figure[hidden] { display:none }
+#degree-axis,#degree-plot { display:grid; row-gap:2.25rem; padding:.45rem 0 1.5rem }
+#degree-axis>div { height:var(--height); display:flex; flex-direction:column; justify-content:space-between; text-align:right; line-height:0 }
+.degree-strip { display:grid; min-width:0; grid-template-columns:repeat(var(--columns),minmax(0,1fr)); position:relative; height:var(--height); border-bottom:1px solid #95a8a0; background:linear-gradient(var(--rw-rule) 1px, transparent 1px) 0 0/100% calc(100% / var(--levels)) }
+#degree-plot button { grid-row:1; display:flex; justify-content:center; align-items:end; position:relative; border:none; background:transparent; padding:0; border-radius:0; height:100%; min-height:0 }
+#degree-plot button:is(:hover,:focus-visible,[aria-pressed=true]) { background:#e1e9dd; outline:1px solid #728b82; outline-offset:0; z-index:1 }
+#degree-plot i { width:min(46%,1.25rem); min-height:2px; pointer-events:none }
+#degree-plot i[data-count="0"] { min-height:0 }
+.degree-strip>span { grid-row:1; position:relative; top:100%; margin-top:.15rem; width:max-content; justify-self:center; line-height:1.4; height:0; pointer-events:none }
+#degree-plot button:has(i[data-count="0"]) i:not([data-count="0"]) { width:min(78%,1.25rem) }
+#degree-plot .start { justify-self:start }
+#degree-plot .end { justify-self:end }
+#degree-chart p { font-size:.8rem; margin-top:.25rem }
+.session .degree-evidence { white-space:normal; overflow-wrap:anywhere; font-variant-numeric:tabular-nums }
+.session .degree-evidence summary { font-weight:600; color:#206458 }
+@media(max-width:600px) {
+  #degree-key { width:100% }
+  #degree-totals { margin-left:.5rem }
+  .degree-figure { --height:7rem }
+}
 #address-counts summary { cursor:pointer; color:var(--rw-ochre); width:fit-content }
 .address-scroll { max-height:22rem; overflow:auto; margin-top:.6rem; border-block:1px solid var(--rw-rule) }
 .address-scroll table { width:100%; border-collapse:collapse; font-size:.94rem; font-variant-numeric:tabular-nums }

@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL} from './luli.js';
+import {volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -9,6 +9,83 @@ const q=el('q'), volume=el('volume'), book=el('book');
 const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
+const degreeLabels={'進士':'Jinshi','舉人':'Juren'};
+const degreeKinds=Object.keys(degreeLabels);
+const narrowChart=window.matchMedia('(max-width:1220px)');
+function degreeEvidence(r) {
+  return (r.degrees||[]).map(d=>'<details class="degree-evidence"><summary>'+
+    ui(degreeLabels[d.degree])+' '+h(d.year)+'</summary>'+h(d.basis)+'</details>').join('');
+}
+
+function drawDegrees({years,totals,dated},total,year,kind) {
+  const chart=el('degree-chart'),plot=el('degree-plot'),picker=el('degree-year');
+  chart.hidden=!years.size&&!year&&!kind;
+  el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total});
+  const options=[...years.keys()];
+  if(year&&!years.has(year))options.push(year);
+  picker.innerHTML='<option value="" data-i18n="All years">'+h(t('All years'))+'</option>'+
+    options.map(y=>'<option value="'+y+'">'+y+'</option>').join('');
+  picker.value=year?String(year):'';
+  el('degree-kind').value=kind;
+  const key=el('degree-key');
+  function readout(y) {
+    const group=years.get(y);
+    key.innerHTML=(group?'<strong>'+y+'</strong>':'')+degreeKinds.map(d=>
+      '<span class="degree-legend" data-degree="'+d+'">'+ui(degreeLabels[d])+' <b>'+
+      (group?group[d].size:totals[d])+'</b></span>').join('');
+  }
+  readout(year);
+  plot.closest('.degree-figure').hidden=!years.size;
+  plot.replaceChildren();
+  if(!years.size)return;
+  const peak=Math.max(...[...years.values()].flatMap(pair=>degreeKinds.map(d=>pair[d].size)));
+  const step=[1,2,5,10,20,25,50,75,100,200,250,500,1000].find(n=>n*4>=peak)||Math.ceil(peak/4);
+  const levels=Math.ceil(peak/step),ceiling=levels*step;
+  const first=options[0],last=[...years.keys()].at(-1),span=last-first+1;
+  const lines=narrowChart.matches&&span>100?2:1;
+  const width=Math.ceil(span/lines);
+  const ticks='<div>'+Array.from({length:levels+1},(_,i)=>'<span>'+(ceiling-i*step)+'</span>').join('')+'</div>';
+  el('degree-axis').innerHTML=ticks.repeat(lines);
+  const tick=width<=8?1:width<=35?5:width<=65?10:20;
+  plot.style.setProperty('--levels',levels);
+  plot.style.setProperty('--columns',width);
+  const markup=[];
+  for(let y=first;y<=last;y++){
+    const column=(y-first)%width,remaining=Math.min(width-column-1,last-y);
+    if(!column)markup.push('<div class="degree-strip">');
+    const pair=years.get(y),at='style="grid-column:'+(column+1)+'"';
+    if(pair){
+      const label=y+' · '+degreeKinds.map(d=>d+' '+pair[d].size).join(' · ');
+      markup.push('<button type="button" '+at+' data-year="'+y+'" aria-label="'+label+'" aria-pressed="'+
+        (year===y)+'" tabindex="'+(y===(years.has(year)?year:first)?0:-1)+'">'+degreeKinds.map(d=>{
+          const count=pair[d].size;
+          return '<i data-degree="'+d+'" data-count="'+count+'" style="height:'+100*count/ceiling+'%"></i>';
+        }).join('')+'</button>');
+    }
+    const margin=width>100?10:Math.ceil(width*.11);
+    if(!column||!remaining||(y%tick===0&&column>=margin&&remaining>=margin))
+      markup.push('<span aria-hidden="true" class="'+(span===1?'':!column?'start':!remaining?'end':'')+'" '+at+'>'+y+'</span>');
+    if(!remaining)markup.push('</div>');
+  }
+  plot.innerHTML=markup.join('');
+  const buttons=[...plot.querySelectorAll('button')];
+  function describe(event){
+    const b=event.target.closest('button');
+    readout(b?Number(b.dataset.year):year);
+  }
+  plot.onpointerover=plot.onfocusin=describe;
+  plot.onpointerleave=plot.onfocusout=()=>readout(year);
+  plot.onkeydown=event=>{
+    if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+    event.preventDefault();
+    const i=buttons.indexOf(event.target);
+    const next=event.key==='Home'?0:event.key==='End'?buttons.length-1:i+(event.key==='ArrowLeft'?-1:1);
+    if(!buttons[next])return;
+    event.target.tabIndex=-1;
+    buttons[next].tabIndex=0;
+    buttons[next].focus();
+  };
+}
 function rankDetails(r) {
   const list=r.exam_ranks||[];
   if(!list.length)return {labels:'',details:''};
@@ -61,7 +138,15 @@ function article(id,visible,all) {
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
   }
-  const summary=multi?'<div class="profile">'+fields(info,true)+'</div>':'';
+  // A source filter can hide the only witness documenting a person's degree.
+  const shown=new Set(visible.flatMap(r=>(r.degrees||[]).map(d=>d.degree)));
+  const other=all.map(row=>{
+    const degrees=(row.degrees||[]).filter(d=>!shown.has(d.degree));
+    for(const d of degrees)shown.add(d.degree);
+    return degreeEvidence({degrees:degrees.map(d=>({...d,basis:'《'+row.book+'》'+
+      row.volume+'冊'+(row.locator_kind==='scan'?'影':'頁')+row.printed_first+' · '+d.basis}))});
+  }).join('');
+  const summary=multi?'<div class="profile">'+fields(info,true)+(other?'<div class="session">'+other+'</div>':'')+'</div>':'';
   return '<article data-person="'+h(id)+'">'+summary+
     visible.map(row=>witness(row,multi?variants.get(row.id):info,multi,fields)).join('')+'</article>';
 }
@@ -94,7 +179,7 @@ function witness(r,data,multi,fields) {
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
-      directory+ranks.labels+'</div>'+
+      degreeEvidence(r)+directory+ranks.labels+'</div>'+
     '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+reviewButton(r)+'</div>'+ranks.details+'</div>';
 }
 
@@ -126,6 +211,7 @@ function showCoverage(rows) {
 async function open() {
   let {rows}=await loadLuli();
   let people=byPerson(rows),clans=clanLookup(rows);
+  let allDegrees=degreeHistogram(rows,people);
   function books() {
     showCoverage(rows);
     book.length=1;
@@ -210,9 +296,31 @@ async function open() {
     pager.append(back,'　'+(page+1)+' / '+pages+'　',next);
   }
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
+  let degreeYear=/^1[6-9][0-9]{2}$/.test(params.get('degreeYear'))?Number(params.get('degreeYear')):0;
+  let degreeKind=degreeKinds.includes(params.get('degree'))?params.get('degree'):'';
+  el('degree-year').onchange=event=>{degreeYear=Number(event.target.value);update(event);};
+  el('degree-kind').onchange=event=>{degreeKind=event.target.value;update(event);};
+  el('degree-plot').onclick=event=>{
+    const btn=event.target.closest('button');
+    if(!btn)return;
+    const y=Number(btn.dataset.year);
+    degreeYear=degreeYear===y?0:y;
+    update(event);
+    el('degree-plot').querySelector('[data-year="'+y+'"]')?.focus({preventScroll:true});
+  };
   function render() {
     const matched=inSource(rows,book.value,volume.value);
-    const {hits,options,addresses,tree,years,reigns}=filterRows(matched,{...state,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value},q.value,people);
+    const facets={...state,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
+    let result=filterRows(matched,facets,q.value,people);
+    const chart=degreeHistogram(result.hits,people);
+    drawDegrees(chart,byPerson(result.hits).size,degreeYear,degreeKind);
+    if(degreeYear||degreeKind) {
+      const ids=new Set();
+      for(const [y,pair] of allDegrees.years) if(!degreeYear||degreeYear===y)
+        for(const d of degreeKind?[degreeKind]:degreeKinds) for(const id of pair[d])ids.add(id);
+      result=filterRows(matched.filter(r=>ids.has(r.person_id)),facets,q.value,people);
+    }
+    const {hits,options,addresses,tree,years,reigns}=result;
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));
@@ -230,6 +338,13 @@ async function open() {
       };
       return button;
     }));
+    if(degreeYear||degreeKind){
+      const clear=document.createElement('button');
+      clear.type='button';
+      clear.innerHTML=ui(degreeLabels[degreeKind]||'Jinshi and Juren')+(degreeYear?' '+degreeYear:'');
+      clear.onclick=event=>{degreeYear=0;degreeKind='';update(event);};
+      el('chosen').append(clear);
+    }
     picker.update({years,reigns});
     for(const key of picker.selected()){
       const {box,title}=picker.boxes.get(key);
@@ -277,6 +392,10 @@ async function open() {
     else url.searchParams.delete('place');
     for(const k of ['geo','sheng','fu','district','ji']) url.searchParams.delete(k);
     url.searchParams.delete('year');
+    for(const [name,value] of [['degreeYear',degreeYear],['degree',degreeKind]]){
+      if(value)url.searchParams.set(name,value);
+      else url.searchParams.delete(name);
+    }
     for(const key of picker.selected()) url.searchParams.append('year',key);
     for(const key of state.geo) url.searchParams.append('geo',key);
     for(const name of selectedTypes()) url.searchParams.append('ji',name);
@@ -318,17 +437,21 @@ async function open() {
     for(const input of [q,...controls,book,volume,scope,...bounds]) input.value='';
     for(const {box} of checks.values()) box.checked=false;
     picker.clear();
+    degreeYear=0;
+    degreeKind='';
     update();
     el('geo').scrollTop=0;
     if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
   });
   render();
+  narrowChart.addEventListener('change',render);
   watchLuli(snapshot=>{
     const source=book.value,number=volume.value,years=picker.selected();
     const open=yearsPanel.open;
     const expandedReigns=new Set(Array.from(yearsPanel.querySelectorAll('details[open] summary'),n=>n.firstChild.textContent));
     rows=snapshot.rows;
     people=byPerson(rows);
+    allDegrees=degreeHistogram(rows,people);
     clans=clanLookup(rows);
     state.surname=clans.canonical(state.surname);
     books();

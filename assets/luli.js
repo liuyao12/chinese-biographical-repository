@@ -48,6 +48,7 @@ function rowKeys(row) {
       row.session,row.exam_type,row.session_year,row.session_label,row.short_place,
       row.kenian&&!row.session_year?'科份不詳':'',
       row.exam_district&&row.exam_district+row.exam_type,
+      ...(row.degrees||[]).flatMap(d=>[d.year+d.degree,d.degree+d.year]),
       ...(row.exam_ranks||[]).flatMap(x=>[
         x.label,x.reading,x.stage+'第'+x.position+'名',x.stage+x.division+'第'+x.position+'名',
         x.district&&x.district+x.stage,x.year&&x.year+x.stage
@@ -460,6 +461,31 @@ export function volumeRanges(volumes) {
     else groups.push([number,number]);
   }
   return groups.map(([a,b])=>a===b?String(a):a+'–'+b);
+}
+
+// Match people via the active source and facets, then consult all their witnesses.
+// A metropolitan session alone never supplies a palace degree date.
+export function degreeHistogram(hits,people=byPerson(hits)) {
+  const years=new Map(), totals={'進士':0,'舉人':0};
+  let dated=0;
+  for(const id of new Set(hits.map(r=>r.person_id))) {
+    const degrees=new Map();
+    for(const r of people.get(id)||[]) for(const {year,degree} of r.degrees||[]) {
+      if(!Number.isInteger(year)||!Object.hasOwn(totals,degree))continue;
+      if(!degrees.has(degree)) degrees.set(degree,year);
+      else if(degrees.get(degree)!==year) degrees.set(degree,null);
+    }
+    let included=false;
+    for(const [degree,year] of degrees) {
+      if(!year)continue;
+      if(!years.has(year))years.set(year,{'進士':new Set(),'舉人':new Set()});
+      years.get(year)[degree].add(id);
+      totals[degree]++;
+      included=true;
+    }
+    if(included)dated++;
+  }
+  return {years:new Map([...years].sort(([a],[b])=>a-b)),totals,dated};
 }
 
 export function byPerson(rows) {
