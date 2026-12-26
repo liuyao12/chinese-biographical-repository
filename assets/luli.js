@@ -396,6 +396,17 @@ export function citeBiography(r,ui) {
     if(r.supplement_pages?.length) info.last=[info.last,...r.supplement_pages].join('、');
     return ui('Vol. {volume}, pp. {first}–{last}',info);
   }
+  if(r.scan_part) {
+    if(/^(upper|lower)-(upper|lower)$/.test(r.scan_part)) {
+      const [start,end]=r.scan_part.split('-').map(p=>ui(p==='upper'?'Upper half':'Lower half'));
+      return ui('Vol. {volume}, image {first}',info)+' '+start+'–'+info.last+' '+end;
+    }
+    const label=({right:'Right page',left:'Left page',upper:'Upper half',lower:'Lower half',full:''})[r.scan_part];
+    if(label!==undefined) {
+      const span=info.first===info.last?info.first:info.first+'–'+info.last;
+      return ui('Vol. {volume}, image {first}',{...info,first:span})+(label?' · '+ui(label):'');
+    }
+  }
   return info.first===info.last ? ui('Vol. {volume}, image {first} (left)',info)
     : ui('Vol. {volume}, images {first} (left)–{last} (right)',info);
 }
