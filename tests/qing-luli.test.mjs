@@ -42,8 +42,8 @@ test('register groups preserve separate book and person counts',()=>{
 });
 test('places and degree evidence are attached to the correct witnesses',()=>{
   const index=new Map(corpus.map(r=>[r.id,r]));
-  assert.deepEqual(corpus.filter(r=>!registration(r)).map(r=>r.id),['dg1832-001-020-19','dg1832-001-020-20']);
-  for(const r of corpus.filter(r=>!registration(r)))assert.ok(r.pending_review&&r.exam_district==='江西');
+  assert.deepEqual(corpus.filter(r=>!registration(r)).map(r=>r.id),['dg1832-001-020-19','dg1832-001-020-20','hxb1789-001-028-2','hxb1789-001-030-3','hxb1789-001-052-2']);
+  for(const r of corpus.filter(r=>!registration(r)))assert.ok(r.pending_review&&r.exam_district===(r.book_id==='hxb1789'?'直隸':'江西'));
   assert.equal(index.get('jz-095-589').banner,'鑲紅旗滿洲');
   assert.equal(index.get('jz-091-128').fu,'銅仁府');
   assert.equal(index.get('jz-091-128').xian,undefined);
@@ -259,7 +259,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','dg1840','dg1832','jn1783','gd1873','gd1898','sd1651'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','dg1840','dg1832','jn1783','gd1873','gd1898','sd1651','hxb1789'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
@@ -273,7 +273,7 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.deepEqual(citation(r),citation(prev));
     }
     last.set(locator,r);
-    if(!registration(r)) assert.ok(['jz','dg1832'].includes(r.book_id)&&r.pending_review&&!r.short_place,r.id);
+    if(!registration(r)) assert.ok(['jz','dg1832','hxb1789'].includes(r.book_id)&&r.pending_review&&!r.short_place,r.id);
     if(!r.short_place) assert.ok(find(r.name).includes(r));
     else assert.ok(['jc','jz'].includes(r.book_id) && !r.volume_reviewed && r.label==='〔'+r.short_place+'〕'+r.name);
     for(const n of r.names) {
@@ -960,10 +960,23 @@ test('abbreviating a prefecture or subprefecture leaves its filter and original 
 test('Commons registers preserve identity, degree year, source position and divisions',()=>{
   const index=new Map(corpus.map(r=>[r.id,r]));
   const one=(book,name)=>corpus.find(r=>r.book_id===book&&r.name===name);
-  for(const [id,n] of Object.entries({gd1849:64,gd1894:79,gd1903:76,cd1802:257,sx1875:82,jn1783:118,dg1832:772,dg1840:185,gd1898:41,gd1873:114,sd1651:57})){
+  for(const [id,n] of Object.entries({gd1849:64,gd1894:79,gd1903:76,cd1802:257,sx1875:82,jn1783:118,dg1832:772,dg1840:185,gd1898:41,gd1873:114,sd1651:57,hxb1789:1357})){
     assert.equal(byPerson(inSource(corpus,id)).size,n,id);
   }
-  assert.ok(inSource(corpus,'sd1651').every(r=>r.exam_type==='同貢廷試'&&!r.degrees));
+  const court=inSource(corpus,'sd1651');
+  assert.ok(court.every(r=>r.exam_type==='同貢廷試'));
+  assert.deepEqual(court.flatMap(r=>(r.degrees||[]).map(d=>[r.name,d.degree,d.year])),[['王肇敏','拔貢',1648]]);
+  const tribute=inSource(corpus,'hxb1789');
+  assert.equal(tribute.length,1359);
+  assert.equal(degreeHistogram(tribute).years.get(1789).拔貢.size,1357);
+  for(const name of ['梁天培','譚英']){
+    const both=tribute.filter(r=>r.name===name);
+    assert.equal(both.length,2);
+    assert.equal(byPerson(both).size,1);
+  }
+  assert.equal(one('hxb1789','胡朝瑺').person_id,one('cd1802','胡朝瑺').person_id);
+  assert.equal(one('hxb1789','程桂芳').places[0].district,'歙縣');
+  assert.ok(inSource(corpus,'gd1873').every(r=>r.degrees.some(d=>d.degree===r.exam_type&&d.year===1873)));
   const qiu=['gd1873','gd1898'].map(book=>one(book,'邱冠文'));
   assert.equal(byPerson(qiu).size,1);
   assert.deepEqual(qiu.map(r=>r.exam_ranks[0].position),[12,18]);
