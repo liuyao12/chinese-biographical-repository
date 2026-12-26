@@ -518,6 +518,33 @@ export function byPerson(rows) {
   return groups;
 }
 
+// Resolve against all sources for the person, even when only a reprint
+// matched a book, volume or text filter. Never infer a match from a name.
+export function groupReprints(rows,visible=rows) {
+  const ids=new Map(rows.map(r=>[r.id,r]));
+  const hits=new Set(visible.map(r=>r.id));
+  const groups=new Map();
+  for(const r of rows){
+    const target=ids.get(r.same_as);
+    const first=target&&target.person_id===r.person_id&&!target.same_as?target:r;
+    if(!groups.has(first.id))groups.set(first.id,[first]);
+    if(first!==r)groups.get(first.id).push(r);
+  }
+  return Array.from(groups.values(),sources=>{
+    const first=sources[0];
+    const row={...first,sources,matched:sources.some(s=>hits.has(s.id))};
+    if(sources.length>1){
+      const degrees=new Map();
+      for(const s of sources)for(const d of s.degrees||[]){
+        const key=d.degree+'-'+d.year;
+        if(!degrees.has(key))degrees.set(key,d);
+      }
+      row.degrees=[...degrees.values()];
+    }
+    return row;
+  });
+}
+
 // An officer's name is not a numbered unit ID. Group only the exact
 // affiliation as recorded, retaining each person's separate witnesses.
 export function bannerMembers(rows,query='') {

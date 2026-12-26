@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram} from './luli.js';
+import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram,groupReprints} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -148,7 +148,9 @@ function affiliation(r) {
     h(who)+'</a>'+h(r.banner.slice(at+who.length));
   return '<span class="affiliation-line">'+text+'</span>';
 }
-function article(id,visible,all) {
+function article(id,hits,rows) {
+  const all=groupReprints(rows,hits);
+  const visible=all.filter(row=>row.matched);
   const r=all[0];
   // Older cached catalogues used the affiliation as the bracketed place.
   const titles=all.map(x=>x.banner&&x.short_place?{...x,label:x.name}:x);
@@ -203,13 +205,18 @@ function witness(r,data,multi,fields) {
   const directory=ref?'<small lang="zh-Hant">科年目錄 · 第一冊頁'+h(ref.page)+' 人名第'+h(ref.column)+'欄'+
     (ref.year&&ref.year!==r.session_year?'（目錄列'+h(ref.year)+'）':'')+'</small>':'';
   const ranks=rankDetails(r);
-  const raw=multi?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
-    h([r.name,...r.names.map(n=>n.kind+n.form),r.rank_text,r.birth_text||r.age_text,r.banner||r.short_place||registration(r,true)].filter(Boolean).join('、'))+'</details>':'';
+  const citations=r.sources.map(s=>'<div class="source-citation"'+(s.id===r.id?'':' id="'+h(s.id)+'"')+'>'+
+    '《'+h(s.book)+'》<br>'+cite(s)+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
+  const raw=multi||r.sources.length>1?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
+    r.sources.map(s=>'<p>'+(r.sources.length>1?'《'+h(s.book)+'》'+cite(s)+' · ':'')+
+      h([s.name,...s.names.map(n=>n.kind+n.form),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place].filter(Boolean).join('、'))+
+      (s.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+'</p>').join('')+'</details>':'';
+  const preview=r.sources.find(s=>openingPage(s))||r;
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
     '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
       (r.exam_type?'<small>'+h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
       degreeEvidence(r)+directory+ranks.labels+'</div>'+
-    '<div class="source">《'+h(r.book)+'》<br>'+cite(r)+raw+reviewButton(r)+'</div>'+ranks.details+'</div>';
+    '<div class="source">'+citations+raw+reviewButton(preview)+'</div>'+ranks.details+'</div>';
 }
 
 function showCoverage(rows,groups) {
@@ -528,7 +535,7 @@ async function open() {
     }
     el('results').querySelector('.current')?.classList.remove('current');
     const entry=el(location.hash.slice(1));
-    if (entry?.matches('#results .witness')) {
+    if (entry?.closest('#results .witness')) {
       entry.closest('article').classList.add('current');
       entry.closest('article').scrollIntoView();
     }
