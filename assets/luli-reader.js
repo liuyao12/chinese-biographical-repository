@@ -116,14 +116,17 @@ function rankDetails(r) {
     details:'<details class="rank-notes"><summary>'+ui('Rank evidence')+
       ' ('+list.length+')</summary><ul>'+evidence+'</ul></details>'};
 }
-function placeButtons(p,text) {
-  const scope=p.role==='原籍'?'祖籍':p.role||'';
-  return registrationParts(p.banner?{...p,banner:null}:p,text).map(part=>{
+function filterButtons(parts,scope='') {
+  return parts.map(part=>{
     if(!part.key) return h(part.text);
     const path=part.key.split('/').join(' › ');
     const params={place:path.endsWith(part.text)?path:part.text+' · '+path};
     return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+h(part.text)+'</button>';
   }).join('');
+}
+function placeButtons(p,text) {
+  const scope=p.role==='原籍'?'祖籍':p.role||'';
+  return filterButtons(registrationParts(p.banner?{...p,banner:null}:p,text),scope);
 }
 function reviewButton(r) {
   const thumb=openingPage(r,true);
@@ -134,13 +137,15 @@ function reviewButton(r) {
 function affiliation(r) {
   if(!r.banner) return '';
   const c=r.command;
-  let text=h(r.banner);
-  if(c){
-    const who=c.officer+c.office;
-    const at=r.banner.indexOf(who+'下');
-    if(at>=0) text=h(r.banner.slice(0,at))+'<a class="officer" href="'+h(bannerURL(c))+'">'+
-      h(who)+'</a>'+h(r.banner.slice(at+who.length));
-  }
+  const who=c&&c.officer+c.office;
+  const at=who?r.banner.indexOf(who+'下'):-1;
+  const before=at<0?r.banner:r.banner.slice(0,at);
+  const flag=before.match(/[正鑲][黃白紅藍]旗/);
+  let text=flag?h(before.slice(0,flag.index))+
+    filterButtons([{text:flag[0],key:'旗籍/'+flag[0]}])+
+    h(before.slice(flag.index+flag[0].length)):h(before);
+  if(at>=0) text+='<a class="officer" href="'+h(bannerURL(c))+'">'+
+    h(who)+'</a>'+h(r.banner.slice(at+who.length));
   return '<span class="affiliation-line">'+text+'</span>';
 }
 function article(id,visible,all) {
@@ -464,7 +469,7 @@ async function open() {
     if(scope.value!=='all') scope.value=pick.dataset.scope;
     for(let i=1;i<=levels.length;i++) expanded.add(levels.slice(0,i).join('/'));
     update(event);
-    const tree=el('geo');
+    const tree=el(levels[0]==='旗籍'?'banner-filter':'geo');
     const selected=tree.querySelector('input:checked');
     if(selected) tree.scrollTop+=selected.getBoundingClientRect().top-tree.getBoundingClientRect().top-tree.clientHeight/2;
     const active=el('chosen').querySelector('button');
