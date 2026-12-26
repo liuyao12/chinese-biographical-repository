@@ -1187,3 +1187,25 @@ test('both copies of 吳酉書 agree with the first page',()=>{
   const find=searchIndex(rows);
   for(const q of ['吳西書','吳酉書','筱山','朝一'])assert.deepEqual([...byPerson(find(q)).keys()],[jc.person_id]);
 });
+
+test('a shared index error and a disagreement both need the two original exams',()=>{
+  for(const [old,name,hs,xs,jz,year,rank] of [
+    ['王絳','王縡','jc-024-159','jc-104-387','jz-004-291',1863,3],
+    ['汪鳳漢','汪鳳藻','jc-053-161','jc-116-233','jz-013-045',1883,104],
+  ]){
+    const rows=corpus.filter(r=>[hs,xs,jz].includes(r.id));
+    const [hui,xiang,copy]=rows;
+    assert.equal(copy.same_as,hui.id);
+    assert.ok(rows.every(r=>r.name===name&&!r.pending_review));
+    assert.equal(byPerson(rows).size,1);
+    const find=searchIndex(rows);
+    assert.equal(find(name).length,3);
+    assert.equal(find(old)[0].person_id,hui.person_id);
+    assert.equal(hui.birth_text,xiang.birth_text);
+    assert.equal(hui.exam_ranks[0].position,rank);
+    assert.equal(xiang.exam_ranks[0].position,2);
+    const chart=degreeHistogram(rows);
+    assert.ok(chart.years.get(year-1).舉人.has(hui.person_id));
+    assert.ok(chart.years.get(year).進士.has(hui.person_id));
+  }
+});
