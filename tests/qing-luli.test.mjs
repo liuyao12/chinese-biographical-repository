@@ -721,7 +721,7 @@ test('volume-one headings follow each individual, including shared and deferred 
   assert.deepEqual(filterRows(pair,{year:1882}).hits.map(r=>r.name),['馮汝蹊']);
   assert.ok(lookup('潘祖蔭 咸豐二年 會試').some(r=>r.id==='jc-017-129'));
   assert.deepEqual(jc.find(r=>r.id==='jc-017-129').kenian,{page:37,column:5,year:1852});
-  assert.equal(jc.filter(r=>r.kenian).length,7750);
+  assert.equal(jc.filter(r=>r.kenian).length,7751);
   assert.deepEqual(lookup('科份不詳').map(r=>r.name),['武傳習','劉寶書','程嘉勛','毛振揚']);
   assert.equal(filterRows(jc,{year:'unspecified'}).hits.length,4);
   assert.equal(filterRows(jc,{year:'unknown'}).hits.length,2);
@@ -1240,4 +1240,68 @@ test('provincial exams use individual directory headings even for reviewed years
   const zhu=byId.get('jc-007-321').exam_ranks.find(r=>r.stage==='鄉試');
   assert.equal(zhu.label,'江南鄉試第70名');
   assert.match(zhu.note,/第21欄/);
+});
+
+test('沈巍皆 has a Jiangnan provincial first place and a separate later metropolitan paper',()=>{
+  const rows=corpus.filter(r=>['jc-006-031','jc-132-001','jz-009-113'].includes(r.id));
+  const [hui,xiang,copy]=rows;
+  assert.equal(copy.same_as,hui.id);
+  assert.ok(rows.every(r=>r.label==='〔六安〕沈巍皆'&&r.zhou==='直隸六安州'&&!r.xian));
+  assert.equal(byPerson(rows).size,1);
+  assert.deepEqual([xiang.birth_year,hui.birth_year],[1784,1787]);
+  assert.equal(xiang.exam_district,'江南');
+  assert.equal(hui.exam_ranks.find(x=>x.stage==='鄉試').label,'江南鄉試第1名');
+  assert.equal(searchIndex(rows)('沈魏皆')[0].person_id,hui.person_id);
+});
+
+test('volume 30 directory pointers are stable while citations follow the physical openings',()=>{
+  const rows=new Map(corpus.map(r=>[r.id,r]));
+  const x=rows.get('jc-030-295'),h=rows.get('jc-030-319');
+  assert.deepEqual([x.label,x.printed_first,x.printed_last,x.supplement_pages,x.command.officer],
+    ['〔他塔拉〕馨德',259,265,[281],'裕光']);
+  assert.ok(!x.xian&&!x.ji&&!x.short_place);
+  assert.deepEqual(x.exam_ranks.map(r=>[r.page,r.label]),[[265,'會試第102名'],[281,'順天鄉試第96名']]);
+  assert.deepEqual([h.label,h.printed_first,h.printed_last,h.ji,h.exam_ranks[0].position],
+    ['〔吳縣〕皇甫治',297,305,'民籍',106]);
+  assert.notEqual(h.person_id,x.person_id);
+  assert.equal(h.person_id,rows.get('jc-142-135').person_id);
+  assert.deepEqual([h.birth_year,rows.get('jc-142-135').birth_year],[1826,1818]);
+  for(const [r,id] of [[x,'jz-005-605'],[h,'jz-006-001']]){
+    assert.equal(rows.get(id).same_as,r.id);
+    assert.equal(rows.get(id).person_id,r.person_id);
+    assert.equal(openingPage(r).split('/').at(-1),r.id.slice(-3)+'.webp');
+  }
+});
+test('Suzhou corrections apply to the matching witnesses and preserve earlier search terms',()=>{
+  for(const [name,old,ids] of [
+    ['彭泰士','彭秉士',['jc-086-285','jc-169-373','jz-021-477']],
+    ['徐鋆','徐望',['jc-079-271','jc-187-027','jz-019-549']],
+    ['彭諟庠','彭詮庠',['jc-074-183','jz-018-325']],
+    ['顧厚焜','顧厚煜',['jc-055-391','jc-113-001','jz-013-409']],
+    ['張頡輔','張頌輔',['jc-066-143','jc-116-437','jz-016-245']],
+    ['汪朝棨','汪朝榮',['jc-020-163','jc-140-151','jz-003-353']],
+    ['陳倬','陳偉',['jc-021-107','jz-003-457']],
+  ]){
+    const rows=corpus.filter(r=>ids.includes(r.id));
+    assert.equal(rows.length,ids.length);
+    assert.ok(rows.every(r=>r.name===name));
+    assert.equal(byPerson(rows).size,1);
+    assert.ok(searchIndex(rows)(old).length);
+    assert.equal(rows.at(-1).same_as,ids[0]);
+    if(name==='徐鋆'){
+      assert.equal(searchIndex(rows)('徐廷銜').length,2);
+      for(const r of rows.slice(0,2))assert.ok(r.names.some(n=>n.kind==='譜名'&&n.form==='廷銜'));
+    }
+    if(name==='彭諟庠'){
+      assert.equal(rows[0].session_year,1892);
+      assert.equal(rows[0].exam_ranks[0].position,29);
+      assert.equal(rows[0].degrees.find(d=>d.degree==='進士').year,1894);
+    }
+    if(name==='張頡輔'){
+      assert.ok(searchIndex(rows)('福駿').length);
+      assert.ok(searchIndex(rows)('陽湖縣','祖籍').length);
+    }
+  }
+  for(const id of ['jc-263-099','jc-396-415'])assert.equal(corpus.find(r=>r.id===id).name,'陳偉');
+  assert.notEqual(corpus.find(r=>r.id==='jc-335-177').person_id,corpus.find(r=>r.id==='jc-021-107').person_id);
 });
