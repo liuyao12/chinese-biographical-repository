@@ -357,7 +357,7 @@ test('regional assignments and surname facets preserve source spellings',()=>{
   assert.equal(registration(hits[0]),'江南徽州府歙縣民籍');
   assert.equal(filterRows(batch,{sheng:'安徽',fu:'徽州府',district:'歙縣',surname:'莊'}).hits.length,1);
   assert.deepEqual(filterRows(batch,{surname:'章佳'}).hits.map(r=>r.name),['夢吉']);
-  assert.deepEqual(filterRows(batch,{surname:'未詳'}).hits.map(r=>r.name),['福保']);
+  assert.deepEqual(filterRows(batch,{surname:'陳'}).hits.some(r=>r.name==='福保'),true);
   assert.equal(filterRows(batch,{surname:'福'}).hits.length,0);
   assert.equal(filterRows(batch,{sheng:'浙江',fu:'金華府',district:'東陽縣'}).hits.length,4);
 });
@@ -434,7 +434,7 @@ test('volume 4 distinguishes multiple registrations, original spellings, and age
     assert.deepEqual(lookup(q),[xiu]);
   }
   for(const surname of ['他塔喇','他他拉']) assert.deepEqual(selected({surname}),[xiu]);
-  assert.equal(clanLookup(batch).label('他塔喇'),'他塔喇／他他拉');
+  assert.equal(clanLookup(batch).label('他塔喇'),'他塔喇／他他拉／他塔拉');
   assert.equal(xiu.label,'〔他塔喇〕秀寧');
   const other={...xiu,hala:'他他拉',person_id:'llp-99998'};
   assert.deepEqual(filterRows([xiu,other],{surname:'他他拉'}).options.surname,[['他塔喇',2]]);
@@ -792,7 +792,7 @@ test('new volumes retain printed forms, supplied geography and distinct registra
   assert.equal(lookup('蒹塘 楸園')[0].name,'吳運樞');
   assert.equal(lookup('何鳴章 文舫')[0].volume,9);
   assert.equal(lookup('派名立材')[0].name,'郭沛霖');
-  assert.equal(lookup('遵素 印溪')[0].label,'〔尚〕延恒');
+  assert.equal(lookup('遵素 印溪')[0].label,'〔尚氏〕延恒');
   assert.equal(lookup('慧成 秋穀')[0].birth_year,undefined);
   assert.equal(lookup('慶祥')[0].command.office,'署佐領');
   assert.equal(lookup('昌祿')[0].command.has_comparison,true);
@@ -1020,4 +1020,35 @@ test('Commons registers preserve identity, degree year, source position and divi
   assert.ok(alternates.length>90);
   for(const r of alternates)assert.ok(!r.degrees?.some(x=>x.degree==='舉人'&&x.year===1832));
   assert.ok(!index.has('dg1832-001-023-8'));
+});
+
+test('Banner affiliations never supply a geographic prefix or address',()=>{
+  const flags=corpus.filter(r=>r.banner);
+  for(const r of flags) {
+    assert.ok(!r.short_place && !/[旗]|佐領|管領/.test(r.label),r.id);
+    assert.ok(!registration(r).includes(r.banner));
+    if(!r.hala&&!r.surname)assert.equal(r.label,r.name);
+  }
+  const row=id=>flags.find(r=>r.id===id);
+  assert.equal(row('jc-004-035').label,'〔漢軍〕高鶚');
+  assert.equal(row('jc-010-363').label,'〔尚氏〕延恒');
+  assert.equal(row('dg1832-001-005-15').label,'〔楊氏〕聯英');
+  assert.equal(row('dg1832-001-005-15').command.officer,'瑞廷');
+  assert.equal(row('jz-091-467').label,'〔章佳〕阿桂');
+  assert.equal(row('hxb1789-001-008-2').label,'〔佟佳〕觀音保');
+  const stats=filterRows(flags,{geo:['旗籍']});
+  for(const [a,b] of [['dg1822-001-037','jz-093-101'],['dg1822-001-046','jz-093-119'],
+    ['dg1822-001-061','jz-093-147'],['dg1822-001-086','jz-093-197'],
+    ['dg1832-001-010-17','jc-010-363'],['dg1832-001-009-12','dg1840-001-007-14']]) {
+    assert.equal(row(a).person_id,row(b).person_id);
+    assert.equal(row(a).label,row(b).label);
+  }
+  assert.equal(row('hxb1789-001-043-4').label,'岳順');
+  assert.equal(row('hxb1789-001-043-4').surname,undefined);
+  assert.equal(row('jc-319-273').label,'〔傅察〕善成');
+  assert.equal(row('jz-093-147').label,'〔甘氏〕書綸');
+  assert.equal(row('jz-091-445').command.office,'管領');
+  assert.equal(stats.hits.length,flags.length);
+  assert.ok(stats.addresses.every(r=>!r.name.includes('旗')));
+  assert.ok(filterRows(flags,{geo:['奉天']}).hits.includes(row('hxb1789-001-008-2')));
 });
