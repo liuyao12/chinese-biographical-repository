@@ -1,5 +1,4 @@
-/* Each attested name or title is a separate inline decoration. The slim
-   side bearings leave a visible break without inserting spaces into a witness. */
+/* Marks must not change the advance width or wrapping of the source text. */
 .rw-marked .rw-delimiter { display:none !important }
 body :is(.rw-title, .cbr-work-mention, .sk-unit cite, .sk-history-body cite,
           #reader [data-type="work"], #reader [data-entity^="work-"],
@@ -14,27 +13,58 @@ body :is(.rw-title, .cbr-work-mention, .sk-unit cite, .sk-history-body cite,
   text-decoration-skip-ink:none;
   text-underline-offset:.20em;
 }
-body :is(.rw-proper, .cbr-person-link, .table-person-link, .directory-name,
-          .person-heading h1, .cbr-profile > h1, .cbr-profile > h3, .person-kinship-link,
-          #reader a[data-person-link], #reader [data-type="place"], #reader [data-entity^="place-"],
-          #reader [data-entity^="person-"]:not(a[data-person-link] *),
-          .rw-examples [data-person], .rw-identity > a:first-child, #list a[href^="#"],
-          .home-source-author a[href^="./#eccp-"], .member strong a, .geo-pick,
-          #work .contribution-list a, .place-card strong, .text .linked, .persons a,
-          .place-record h2 a, #place-results > h1, .rw-profile, .jp-name h2 b,
-          .jiapu-name, .jiapu-hometown, #library-results .collection-entry h2 a) {
+body :is(.person-heading h1:not(:has(a)), .cbr-profile > h1, .cbr-profile > h3,
+          #place-results > h1, .jp-name h2 b) {
   text-decoration:underline solid currentColor 1px;
   text-decoration-skip-ink:none;
   text-underline-offset:.19em;
 }
-body :where(.rw-proper,.rw-title,.cbr-person-link,.table-person-link,.cbr-work-mention,
-          .sk-unit cite,.sk-history-body cite,#reader [data-person-link],#reader [data-entity]:not([data-person-link] *)) {
-  margin-inline:.11em;
+/* Keep the outer ends flush. Each side of a shared boundary gives up .14em. */
+body .rw-gap-before { --rw-before:.14em }
+body .rw-gap-after { --rw-after:.14em }
+body .rw-place-suffix { --rw-suffix:1em }
+body :is(.rw-gap-before,.rw-gap-after,.rw-place-suffix) {
+  --rw-width:calc(100% - var(--rw-before,0px) - var(--rw-after,0px) - var(--rw-suffix,0px));
 }
-/* Slightly longer pause at a work/chapter boundary, also at small sizes. */
-body .rw-marked > .rw-title + .rw-delimiter + .rw-title,
-.rw-marked + .rw-marked { margin-inline-start:.23em }
-.text .linked + .linked { margin-inline-start:.22em }
+body .rw-proper {
+  background:linear-gradient(currentColor,currentColor) var(--rw-before,0px) bottom / var(--rw-width,100%) 1px no-repeat;
+  padding-block-end:.09em;
+}
+/* The SVG keeps the wavelength constant when shortening one end of a title. */
+body :is(.rw-title,.cbr-work-mention,.sk-unit cite,.sk-history-body cite):is(.rw-gap-before,.rw-gap-after) {
+  --rw-stroke:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='4'%3E%3Cpattern id='w' width='8' height='4' patternUnits='userSpaceOnUse'%3E%3Cpath d='M-4 2q2 3 4 0t4 0t4 0t4 0' fill='none' stroke='%2353615e'/%3E%3C/pattern%3E%3Crect width='100%25' height='4' fill='url(%23w)'/%3E%3C/svg%3E");
+  text-decoration-line:none !important;
+  background:var(--rw-stroke) var(--rw-before,0px) bottom / var(--rw-width) 4px no-repeat;
+  padding-block-end:calc(.09em + 2px);
+}
+/* Shade only the actionable name, keeping surrounding dates, roles and IDs clear. */
+body :is(.cbr-person-link, .table-person-link, .person-kinship-link,
+          .person-family dd a, .person-family-member > a, .person-heading h1 a,
+          a .directory-name, :is(a,button,[role="button"]) .rw-proper,
+          #reader a[data-person-link], #reader [data-entity^="person-"], #reader [data-entity^="place-"],
+          #reader [data-type="person"], #reader [data-type="place"],
+          .rw-examples [data-person], .rw-identity > a:first-child, #list a[href^="#"],
+          .home-source-author a[href^="./#eccp-"], .member strong a, .geo-pick,
+          #work .contribution-list a, .place-card strong, .text .linked, .persons a,
+          .place-record h2 a, .rw-profile, .timeline-person .jiapu-name,
+          .timeline-person .jiapu-hometown, #library-results .collection-entry h2 a) {
+  text-decoration:none;
+  border-bottom-color:transparent;
+  /* The boxes meet. Only the strokes stop short of their shared edge. */
+  background-image:linear-gradient(currentColor,currentColor);
+  background-repeat:no-repeat;
+  background-position:var(--rw-before,0px) calc(50% + .60em);
+  background-size:var(--rw-width,100%) 1px;
+  background-color:#e8e8e8;
+  border-radius:.27em;
+  &:is(:hover,:focus-visible,[aria-pressed="true"]) { background-color:#d5d5d5 }
+}
+body :is(a,button,.person-result-name):has(.rw-proper,.directory-name),
+body button.geo-pick .geo-name { text-decoration:none }
+body :is(a,button,[role="button"]) .rw-proper { padding-block-end:0 }
+body button.geo-pick { padding-inline:0; margin-inline:0 }
+body #reader a[data-person-link]:has([data-entity]) { background:none }
+body #reader [data-type="place"] a { text-decoration:none }
 body :is(.rw-marked,.rw-title,.rw-proper) { white-space:inherit }
 body :is(a,button):has(.rw-marked):hover { text-decoration:none }
 body #home-sources-epitaphs li a:hover { text-decoration-style:wavy }
