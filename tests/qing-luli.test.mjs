@@ -287,6 +287,8 @@ test('each biography has its own source locator and text-only public fields',()=
     }
     if (r.age_text && r.birth_year) {
       assert.equal(r.birth_basis,'按科年及虛歲推算');
+    } else if (r.birth_text?.startsWith('同治二年')) {
+      assert.equal(r.birth_year,1863);
     } else if (r.birth_year) {
       const cycle='甲乙丙丁戊己庚辛壬癸'[(r.birth_year-4)%10]+'子丑寅卯辰巳午未申酉戌亥'[(r.birth_year-4)%12];
       assert.ok(r.birth_text.includes(cycle));
@@ -1274,6 +1276,9 @@ test('volume 30 directory pointers are stable while citations follow the physica
 });
 test('Suzhou corrections apply to the matching witnesses and preserve earlier search terms',()=>{
   for(const [name,old,ids] of [
+    ['蔣嘉棫','蔣嘉樾',['jc-140-319','jz-033-283']],
+    ['沈曰富','沈日富',['jc-136-381','jz-032-311']],
+    ['張茂鏞','張茂鋪',['jc-124-091','jz-025-469']],
     ['王拱裳','王拱棠',['jc-114-095','jz-030-017']],
     ['潘昌煦','潘昌照',['jc-087-417','jc-190-389','jz-022-121']],
     ['吳大澂','吳大澈',['jc-028-273','jz-099-147']],
@@ -1292,6 +1297,16 @@ test('Suzhou corrections apply to the matching witnesses and preserve earlier se
     assert.equal(byPerson(rows).size,1);
     assert.ok(searchIndex(rows)(old).length);
     assert.equal(rows.at(-1).same_as,ids[0]);
+    if(name==='蔣嘉棫')assert.equal(rows[0].exam_ranks[0].label,'江南鄉試第101名');
+    if(name==='沈曰富'){
+      assert.ok(rows.every(r=>r.xian==='吳江縣'&&r.ji==='民籍'));
+      assert.equal(rows[0].exam_ranks[0].label,'江南鄉試第7名');
+    }
+    if(name==='張茂鏞'){
+      assert.equal(rows[0].exam_ranks[0].label,'順天鄉試第183名');
+      assert.equal(rows[0].birth_text,'同治二年十一月二十四日吉時生');
+      assert.equal(rows[0].birth_year,1863);
+    }
     if(name==='王拱裳')assert.equal(rows[0].exam_ranks[0].label,'順天鄉試第73名');
     if(name==='吳大澂')assert.notEqual(rows[0].person_id,corpus.find(r=>r.id==='jc-144-419').person_id);
     if(name==='徐鋆'){
