@@ -75,7 +75,13 @@ test('register groups preserve separate book and person counts',()=>{
 test('the 1856 register separates the exam session from later and disputed degrees',()=>{
   const source=inSource(corpus,'xf1856');
   assert.ok(inSource(corpus,'huishi').some(r=>r.book_id==='xf1856'));
-  assert.equal(byPerson(source).size,192);
+  assert.equal(byPerson(source).size,193);
+  const kong=corpus.filter(r=>r.person_id==='llp-20015');
+  assert.equal(kong.length,3);
+  assert.ok(kong.every(r=>r.name==='孔憲瑴'));
+  assert.equal(searchIndex(kong)('孔憲穀','all').length,0);
+  assert.equal(kong.find(r=>r.book_id==='xf1856').xian,'曲阜縣');
+  assert.equal(degreeHistogram(kong).years.get(1856).進士.size,1);
   assert.deepEqual([...new Set(source.map(r=>r.volume))],[1,2,3,4]);
   const names=new Map(source.map(r=>[r.name,r]));
   for(const name of ['孫樹','武士選','劉自立']){
