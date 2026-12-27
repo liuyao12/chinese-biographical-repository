@@ -205,7 +205,7 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #address-counts { margin-bottom:1rem }
 #degree-chart { --jinshi:#206458; --juren:#b35e27; margin-block:.8rem; padding-block:.6rem; border-block:1px solid var(--rw-rule); font-variant-numeric:tabular-nums }
 #degree-chart summary { cursor:pointer; color:var(--rw-ink) }
-#degree-chart summary strong { font:600 1.08rem var(--rw-song) }
+#degree-chart .chart-heading { font:400 1.08rem var(--rw-song) }
 #degree-totals { margin-inline-start:.9rem; display:inline-block; font-size:.82rem; color:var(--rw-muted) }
 .degree-tools,#degree-key,.degree-legend { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem }
 .degree-tools { margin:.5rem 0 .8rem; font-size:.85rem }
@@ -218,6 +218,11 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .degree-legend span:first-of-type { color:var(--series) }
 .degree-count { min-width:4ch; text-align:right }
 #degree-chart [data-degree="進士"] { --series:var(--jinshi) }
+#degree-chart [data-degree="翰林"] { --series:#a63837 }
+#hanlin-choice[hidden] { display:none }
+#degree-plot i>span { display:block; background:var(--series); min-height:1px }
+#results .hanlin { font-size:.85rem; line-height:1.55; margin-block:.24rem; overflow-wrap:anywhere }
+#results .hanlin summary { color:#a63837; font-weight:400; cursor:pointer }
 #degree-chart [data-degree="舉人"] { --series:var(--juren) }
 #degree-chart [data-degree="拔貢"] { --series:#4168a4 }
 #degree-chart [data-degree="優貢"] { --series:#944e80 }

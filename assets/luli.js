@@ -69,7 +69,7 @@ function rowKeys(row) {
   }
   return cache.get(row);
 }
-// Only explicit name changes and headwords follow a reviewed person ID.
+// Explicit name changes and headwords follow a reviewed person ID.
 // Courtesy names, sobriquets and other readings stay with their witness.
 function identityNames(r) {
   const out=[r.name];
@@ -97,7 +97,15 @@ const identityCache=new WeakMap();
 function matchPlaces(r,scope,terms,people) {
   const {common,places}=rowKeys(r);
   const group=people.get(r.person_id)||[r];
-  if(terms.length && !identityCache.has(group)) identityCache.set(group,keys(group.flatMap(identityNames)));
+  if(terms.length && !identityCache.has(group)){
+    const evidence=group.find(s=>s.hanlin);
+    const labels=group.flatMap(identityNames);
+    if(evidence){
+      const year=evidence.degrees.find(d=>d.degree==='進士').year;
+      labels.push('翰林','Hanlin',evidence.hanlin.route,year+'翰林','翰林'+year);
+    }
+    identityCache.set(group,keys(labels));
+  }
   const names=identityCache.get(group)||'';
   // A stage on its own selects the source rubric. More specific terms can match earlier results.
   if(terms.length===1 && ['鄉試','會試'].includes(terms[0]) && r.exam_type!==terms[0])return [];
@@ -676,15 +684,18 @@ export function reignBands(first,last) {
 // Match people via the active source and facets, then consult all their witnesses.
 // A metropolitan session alone never supplies a palace degree date.
 export function degreeHistogram(hits,people=byPerson(hits)) {
-  const years=new Map(), totals={'進士':0,'舉人':0,'拔貢':0,'優貢':0};
+  const years=new Map(), totals={'進士':0,'翰林':0,'舉人':0,'拔貢':0,'優貢':0};
   let dated=0;
   for(const id of new Set(hits.map(r=>r.person_id))) {
     const degrees=new Map();
-    for(const r of people.get(id)||[]) for(const {year,degree} of r.degrees||[]) {
-      if(!Number.isInteger(year)||!Object.hasOwn(totals,degree))continue;
+    const witnesses=people.get(id)||[];
+    for(const r of witnesses) for(const {year,degree} of r.degrees||[]) {
+      if(degree==='翰林'||!Number.isInteger(year)||!Object.hasOwn(totals,degree))continue;
       if(!degrees.has(degree)) degrees.set(degree,year);
       else if(degrees.get(degree)!==year) degrees.set(degree,null);
     }
+    // Hanlin belongs to the verified Jinshi cohort, even after an external posting.
+    if(degrees.get('進士')&&witnesses.some(r=>r.hanlin))degrees.set('翰林',degrees.get('進士'));
     let included=false;
     for(const [degree,year] of degrees) {
       if(!year)continue;

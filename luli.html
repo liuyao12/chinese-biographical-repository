@@ -6,8 +6,8 @@
      Bump these asset versions together when their interface changes. -->
 <script type="importmap">
 {"imports":{
-  "./assets/luli.js":"./assets/luli.js?v=20261227-3",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-4"
+  "./assets/luli.js":"./assets/luli.js?v=20261227-5",
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-5"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>清代硃卷及齒錄履歷 · 人文</title>
 <link rel="stylesheet" href="assets/ren-wen.css">
-<link rel="stylesheet" href="assets/luli.css?v=20261227-3">
+<link rel="stylesheet" href="assets/luli.css?v=20261227-5">
 </head>
 <body class="library-home">
 <header>
@@ -95,11 +95,12 @@
   <div id="chosen"></div>
   <button id="remove-place" type="button" hidden></button>
   <details id="degree-chart" open hidden>
-    <summary><strong data-i18n="Degrees by year">歷年科名人數</strong><span id="degree-totals"></span></summary>
+    <summary><span class="chart-heading" data-i18n="Degrees by year">歷年科名人數</span><span id="degree-totals"></span></summary>
     <div class="degree-tools">
       <div id="degree-key" role="group" aria-label="科名（可複選）" data-i18n-aria-label="Degrees (match any)">
         <button type="button" id="all-degrees" data-i18n="All degrees">全部科名</button>
         <label class="degree-legend" data-degree="進士"><input type="checkbox" name="degree" value="進士"><span data-i18n="Jinshi">進士</span><span class="degree-count"></span></label>
+        <label class="degree-legend" id="hanlin-choice" data-degree="翰林" hidden><input type="checkbox" name="degree" value="翰林"><span data-i18n="Hanlin">翰林</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="舉人"><input type="checkbox" name="degree" value="舉人"><span data-i18n="Juren">舉人</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="拔貢"><input type="checkbox" name="degree" value="拔貢"><span data-i18n="Bagong">拔貢</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="優貢"><input type="checkbox" name="degree" value="優貢"><span data-i18n="Yougong">優貢</span><span class="degree-count"></span></label>
@@ -112,6 +113,7 @@
       <div id="degree-plot"></div>
     </div>
     <p id="degree-coverage" hidden></p>
+    <p id="hanlin-note" hidden data-i18n="Red within each Jinshi bar shows documented Hanlin by Jinshi year. Direct first-class appointments and all selected Shujishi count, including those later posted elsewhere. Coverage is incomplete.">進士柱內的朱紅部分為已核翰林，按進士科年統計。含一甲直授及入選庶吉士者，散館後外任亦計。名單仍在補錄。</p>
     <p data-i18n="Select a year to see its people. Each person counts once per degree across all sources. Jinshi use the actual palace exam or degree roll year. Undated degrees and metropolitan passes alone are excluded.">點選年份查看人物。合查入選人物的各卷，每人每種科名只計一次。進士依實際殿試或題名年，僅見會試及科名年份未詳者不計。</p>
   </details>
   <details id="address-counts">
@@ -158,7 +160,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261227-4').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261227-5').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{

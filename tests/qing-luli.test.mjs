@@ -79,8 +79,8 @@ test('the histogram counts each person once per degree across witnesses and skip
   const pending={...r,person_id:'three'};
   const chart=degreeHistogram([r,b,pending],byPerson([r,a,a,b,pending]));
   assert.deepEqual([...chart.years.keys()],[1810,1817]);
-  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','舉人','拔貢','優貢']);
-  assert.deepEqual(chart.totals,{進士:1,舉人:2,拔貢:0,優貢:0});
+  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','翰林','舉人','拔貢','優貢']);
+  assert.deepEqual(chart.totals,{進士:1,翰林:0,舉人:2,拔貢:0,優貢:0});
   assert.equal(chart.dated,2);
   assert.equal(degreeHistogram([a,{...r,degrees:[{degree:'進士',year:1814}]}]).totals.進士,0);
   const people=byPerson(corpus);
@@ -89,6 +89,29 @@ test('the histogram counts each person once per degree across witnesses and skip
   assert.equal(searchIndex(corpus)('張悙訓 1817進士')[0].id,'jc-005-299');
   const late=corpus.filter(r=>r.book_id==='dg1822'&&r.name==='沈我皆');
   assert.equal(degreeHistogram(late,people).years.get(1826).進士.size,1);
+});
+test('Hanlin is a sourced subset of each Jinshi cohort, including Shujishi and direct appointments',()=>{
+  const chart=degreeHistogram(corpus);
+  const hanlin=degreePeople(chart,0,['翰林']);
+  assert.equal(hanlin.size,chart.totals.翰林);
+  assert.ok(hanlin.size>600);
+  assert.equal(degreePeople(chart,0,['進士','翰林']).size,chart.totals.進士);
+  for(const year of chart.years.values())for(const id of year.翰林)assert.ok(year.進士.has(id));
+  for(const row of corpus.filter(r=>r.hanlin)){
+    assert.deepEqual(Object.keys(row.hanlin).sort(),['basis','route']);
+    assert.ok(['一甲直授','庶吉士'].includes(row.hanlin.route));
+    assert.match(row.hanlin.basis,/^《.+》.+/u);
+    assert.ok(row.degrees.some(d=>d.degree==='進士'));
+  }
+  const person=corpus.filter(r=>r.person_id==='llp-10275');
+  const copy=person.find(r=>r.id==='jz-006-205');
+  assert.equal(degreeHistogram([copy],byPerson(person)).years.get(1868).翰林.size,1);
+  assert.equal(searchIndex(person)('張人駿 庶吉士').length,person.length);
+  assert.equal(degreePeople(chart,1892,['翰林']).has('llp-10893'),true);
+  assert.equal(corpus.find(r=>r.id==='jc-008-329').hanlin.route,'一甲直授');
+  const a={person_id:'one',hanlin:{route:'庶吉士'},degrees:[{degree:'進士',year:1817}]};
+  assert.equal(degreeHistogram([a,a]).totals.翰林,1);
+  assert.equal(degreeHistogram([a,{...a,degrees:[{degree:'進士',year:1820}]}]).totals.翰林,0);
 });
 test('degree filters accept any checked degree, deduplicate people, and scope the degree to its own year',()=>{
   const a={person_id:'a',degrees:[{degree:'舉人',year:1810},{degree:'進士',year:1817}]};
@@ -142,7 +165,7 @@ test('register groups preserve separate book and person counts',()=>{
   const row={person_id:'A',degrees:[{degree:'拔貢',year:1789},{degree:'優貢',year:1788}]};
   const chart=degreeHistogram([row,row]);
   assert.equal(chart.dated,1);
-  assert.deepEqual(chart.totals,{進士:0,舉人:0,拔貢:1,優貢:1});
+  assert.deepEqual(chart.totals,{進士:0,翰林:0,舉人:0,拔貢:1,優貢:1});
 });
 test('the 1856 register separates the exam session from later and disputed degrees',()=>{
   const source=inSource(corpus,'xf1856');
@@ -379,6 +402,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('scan_column');
   allowed.add('same_as');
   allowed.add('degrees');
+  allowed.add('hanlin');
   allowed.add('schools');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');

@@ -10,7 +10,7 @@ const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
 const sourceLabels=new Map();
-const degreeLabels={'進士':'Jinshi','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong'};
+const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong'};
 const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
 let branches;
@@ -72,6 +72,8 @@ function drawDegrees({years,totals,dated},hits,year,kinds) {
   tip.hidden=true;
   chart.hidden=!years.size&&!year&&!kinds.length;
   const series=kinds.length?kinds:degreeKinds;
+  const nested=series.includes('進士')&&series.includes('翰林');
+  const bars=nested?series.filter(kind=>kind!=='翰林'):series;
   degreeCoverage(hits,years);
   if(!series.includes('拔貢'))el('degree-coverage').hidden=true;
   el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total:byPerson(hits).size});
@@ -116,9 +118,11 @@ function drawDegrees({years,totals,dated},hits,year,kinds) {
       const date=yearNames.get(y)||(era?era.name+(y-era.origin+1)+'年':'');
       const label=[y,date,...series.filter(d=>pair[d].size).map(d=>t(degreeLabels[d])+' '+pair[d].size)].filter(Boolean).join(' · ');
       markup.push('<button type="button" '+at+' data-year="'+y+'" aria-label="'+label+'" aria-pressed="'+
-        (year===y)+'" tabindex="-1">'+series.map(d=>{
+        (year===y)+'" tabindex="-1">'+bars.map(d=>{
           const count=pair[d].size;
-          return '<i data-degree="'+d+'" data-count="'+count+'" style="height:'+100*count/ceiling+'%"></i>';
+          const part=nested&&d==='進士'&&pair.翰林.size?
+            '<span data-degree="翰林" data-count="'+pair.翰林.size+'" style="height:'+100*pair.翰林.size/count+'%"></span>':'';
+          return '<i data-degree="'+d+'" data-count="'+count+'" style="height:'+100*count/ceiling+'%">'+part+'</i>';
         }).join('')+'</button>');
     }
     if(!column||!remaining||(y%tick===0&&column>=margin&&remaining>=margin))
@@ -225,6 +229,11 @@ function schoolLines(row){
 }
 function article(id,hits,rows) {
   const all=groupReprints(rows,hits);
+  const owner=rows.find(row=>row.hanlin);
+  const admission=owner?'<details class="hanlin"><summary>'+ui('Hanlin')+' · '+
+    ui(owner.hanlin.route==='庶吉士'?'Shujishi':'Direct appointment (first class)')+'</summary>'+
+    ui('Jinshi cohort · {year}',{year:owner.degrees.find(d=>d.degree==='進士').year})+
+    '<br>'+h(owner.hanlin.basis)+'</details>':'';
   const visible=all.filter(row=>row.matched);
   const r=all[0];
   // Older cached catalogues used the affiliation as the bracketed place.
@@ -241,7 +250,7 @@ function article(id,hits,rows) {
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
-    return '<div lang="zh-Hant">'+title+names+later+((!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+    return '<div lang="zh-Hant">'+title+names+later+(heading?admission:'')+((!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
@@ -516,6 +525,7 @@ async function open() {
     el('degree-plot').querySelector('[data-year="'+y+'"]')?.focus({preventScroll:true});
   };
   function render() {
+    el('hanlin-choice').hidden=el('hanlin-note').hidden=!allDegrees.totals.翰林;
     const matched=inSource(rows,book.value,volume.value);
     const facets={...state,zhouBranches:branches,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
     let result=filterRows(matched,facets,q.value,people);
