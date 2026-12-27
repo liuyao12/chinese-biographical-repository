@@ -675,7 +675,7 @@ test('banner branches follow administration, keep household descriptions and pre
     assert.equal(section.n,byPerson(filterRows(flags,{geo:[section.key]}).hits).size);
   }
   for(const r of flags){
-    if(r.command)assert.equal(geoPath(r).at(-1),r.command.officer+r.command.office,r.id);
+    assert.ok(geoPath(r).every(name=>!/(佐領|管領)/u.test(name)),r.id);
     assert.ok(within(r,[geoPath(r).join('/')]));
     if(r.banner.includes('駐防'))assert.ok(garrison(r),r.id);
   }
@@ -706,7 +706,15 @@ test('geography tree expands by jurisdiction and filters whole paths',()=>{
   const zj=branch(tree,'浙江'), jh=branch(zj.children,'金華府');
   assert.equal(branch(jh.children,'東陽縣').n,9);
   const manchu=branch(branch(tree,'旗籍').children,'八旗滿洲');
-  assert.equal(branch(branch(manchu.children,'鑲藍旗').children,'和倫佐領').n,2);
+  assert.deepEqual(branch(manchu.children,'鑲藍旗').children,[]);
+  assert.equal(canonicalGeoKey('旗籍/八旗滿洲/鑲藍旗/和倫佐領'),'旗籍/八旗滿洲/鑲藍旗');
+  assert.equal(canonicalGeoKey('旗籍/正白旗/正白旗明福管領下內府漢軍'),'旗籍/正白旗');
+  const parent='旗籍/內務府/正黃旗/漢軍';
+  const saved=filterRows(corpus,{geo:[parent+'/清泰管領']});
+  assert.deepEqual(saved.hits,filterRows(corpus,{geo:[parent]}).hits);
+  assert.ok(saved.hits.some(r=>r.command?.officer==='清泰'));
+  assert.ok(saved.hits.some(r=>r.command?.officer!=='清泰'));
+  assert.doesNotMatch(JSON.stringify(saved.tree),/佐領|管領/);
   const geo=selectPath(['浙江','直隸/順天府/大興縣'],'浙江/金華府/東陽縣',true);
   assert.equal(byPerson(filterRows(rows,{geo}).hits).size,15);
   assert.deepEqual(selectPath(geo,'浙江',true),['直隸/順天府/大興縣','浙江']);
@@ -1028,7 +1036,7 @@ test('new volumes retain printed forms, supplied geography and distinct registra
   assert.equal(lookup('慧成 秋穀')[0].birth_year,undefined);
   assert.equal(lookup('慶祥')[0].command.office,'署佐領');
   assert.equal(lookup('昌祿')[0].command.has_comparison,true);
-  assert.deepEqual(geoPath(lookup('昌祿')[0]),['旗籍','內務府','正黃旗','漢軍','清泰管領']);
+  assert.deepEqual(geoPath(lookup('昌祿')[0]),['旗籍','內務府','正黃旗','漢軍']);
   assert.deepEqual(filterRows(batch,{surname:'他他拉'}).hits.map(r=>r.name),['毓科','廣勇','毓檢']);
   const wang=lookup('王啟曾')[0];
   assert.equal(registration(wang,true),'山東登州府蓬萊民籍');
@@ -1271,6 +1279,9 @@ test('Banner affiliations never supply a geographic prefix or address',()=>{
   }
   const row=id=>flags.find(r=>r.id===id);
   assert.equal(row('dg1822-002-076').label,'〔宗室〕受慶');
+  assert.equal(geoPath(row('dg1822-002-076'))[1],'宗室');
+  assert.ok(searchIndex(flags)('宗室受慶').includes(row('dg1822-002-076')));
+  assert.ok(searchIndex(flags)('觉罗普庆').includes(row('dg1822-002-081')));
   assert.equal(row('dg1822-002-076').hala,'愛新覺羅');
   assert.equal(row('jz-026-275').label,'〔宗室〕載宜');
   assert.equal(row('jc-101-359').label,'〔覺羅〕至善');

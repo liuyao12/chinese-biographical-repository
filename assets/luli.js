@@ -1,6 +1,7 @@
 // Search keys stay within the Lüli index. They never create global CBR aliases.
 const pairs = '缦縵 壶壺 读讀 蒋蔣 痴癡 汤湯 复復 荪蓀 钵鉢 赞贊 芗薌 炜煒 鲍鮑 桢楨 发發 锋鋒 鸾鸞 赉賚 鲁魯 错錯 蔼藹 霭靄 霁霽 绶綬 质質 岚嵐 晋晉 闲閑 轶軼 铁鐵 觉覺 捡撿 真眞 韩韓 谷穀 骑騎 徳德 迁遷 鸣鳴 尧堯 铭銘 宪憲 邮郵 兖兗 诒詒 独獨 联聯 摄攝 滩灘 绘繪 荐薦 篱籬 祢禰 玺璽 硕碩 执執 岛島 绥綏 节節 胜勝 汉漢 职職 谊誼 卫衛 运運 储儲 选選 试試 贡貢 颉頡 缙縉 图圖 钰鈺 镕鎔 砺礪 韦韋 栋棟 讲講 朴樸 陆陸 韫韞 坚堅 实實 诚誠 銮鑾 抡掄 简簡 铜銅 诗詩 盘盤 铨銓 贵貴 听聽 伦倫 农農 畲畬 楼樓 栖棲 肃肅 蕲蘄 桥橋 绩績 灵靈 苍蒼 渊淵 临臨 会會 讷訥 补補 馀余 餘余 仑崙 烛燭 闫閻 谿溪 钱錢 标標 阎閻 阊閶 扬揚 镳鑣 匮匱 来來 惇悙 仪儀 温溫 环環 厅廳 暗闇 训訓 伟偉 刘劉 宫宮 镇鎮 贻貽 应應 权權 陕陝 锺鍾 张張 礼禮 鹗鶚 纟糸 岩巖 禄祿 鹤鶴 维維 叙敘 浓濃 饶饒 荣榮 绣繡 绮綺 乡鄉 开開 卢盧 涛濤 静靜 皋臯 羡羨 门門 鸿鴻 辅輔 绍紹 诸諸 盐鹽 广廣 阳陽 丰豐 镜鏡 艺藝 号號 县縣 斋齋 风風 严嚴 宁寧 隶隸 顺順 镶鑲 庆慶 枫楓 监監 谦謙 寿壽 伫佇 亲親 气氣 晓曉 硃朱 编編 传傳 东東 苏蘇 历歷 济濟 龙龍 遊游 兴興 义義 蓝藍 黄黃 华華 汇匯 娄婁 贤賢 莱萊 云雲 陈陳 吴吳 谢謝 赵趙 钧鈞 钟鍾 鐘鍾 镛鏞 顾顧 叶葉 孙孫 灿燦 锡錫 纶綸 龄齡 丛叢 衮袞 长長 杨楊 满滿 领領 统統 泽澤 梦夢 兰蘭 轩軒 陇隴 芦蘆 庵葊 征徵 国國 时時 园園 鉴鑑 鑒鑑 峯峰 书書 锦錦 凤鳳 经經 谱譜 声聲 阶階 诵誦 莊庄 献獻 驹駒 纫紉 举舉 达達 学學 俪儷 宝寶 隽雋 红紅 畴疇 莲蓮 荆荊 辽遼 乌烏 军軍 泾涇 辉輝 蓥鎣 梁樑 升陞 斓斕 昻昂 检檢 邨村 萧蕭 树樹 蕴蘊 鸟鳥 玑璣 翘翹 瑶瑤 芸蕓 灯燈 识識 别別 濒瀕 绳繩 齿齒 录錄 订訂 试試 凯凱 宾賓 恺愷 颐頤 冯馮 横橫 灶竈 赓賡 飏颺 协協 杰傑 嵘嶸 岘峴 岳嶽 郑鄭 远遠 谭譚 颛顓 忆憶 炜煒 启啟 啓啟 绎繹 诺諾 与與 赐賜 见見 驻駐 归歸 龚龔 闵閔 纳納 许許 闽閩 颍潁 潜潛 药藥 赣贛 滨濱 勋勳 抚撫 齐齊 骏駿 侠俠 缘緣 继繼 腾騰 烨燁 邹鄒 渔漁 际際 钦欽 聪聰 荫蔭 项項 缪繆 邓鄧 颂頌 邝鄺 观觀 阁閣 贞貞 纪紀 颜顏 岗崗 净淨 旧舊 洁潔 仓倉 润潤 馆館 颖穎 颢顥 晖暉 亘亙 枢樞 怀懷'.split(' ');
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
+variants.set('罗','羅');
 const fold = s => Array.from(s.normalize('NFC'), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
   if(!asPrinted && r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天')) {
@@ -44,6 +45,7 @@ const cache=new WeakMap();
 function rowKeys(row) {
   if (!cache.has(row)) {
     const common=keys([row.id,row.person_id,row.cbr_id,row.book,row.name,row.age_text,
+      /^〔(?:宗室|覺羅)〕/.test(row.label)&&row.label,
       ...(row.clan_forms||[row.hala]).filter(Boolean).flatMap(form=>[form,form+row.name,form+'氏'+row.name]),
       row.session,row.exam_type,row.session_year,row.session_label,row.short_place,
       row.kenian&&!row.session_year?'科份不詳':'',
@@ -111,7 +113,10 @@ function jurisdiction(name,i) {
   return i && name.endsWith('州') ? name.replace(/^直隸(?=.+州$)/u,'').replace(/直隸州$/u,'州') : name;
 }
 export function canonicalGeoKey(key) {
-  return key.startsWith('旗籍/') ? key : key.split('/').map(jurisdiction).join('/');
+  // Older bookmarks could end in the current officer's name or the
+  // entire printed line. Keep the affiliation above that transient post.
+  if(key.startsWith('旗籍/'))return key.replace(/\/[^/]*(?:佐領|管領).*$/u,'');
+  return key.split('/').map(jurisdiction).join('/');
 }
 const colors=['鑲黃旗','正黃旗','正白旗','正紅旗','鑲白旗','鑲紅旗','正藍旗','鑲藍旗'];
 const divisions=['八旗滿洲','八旗蒙古','八旗漢軍','內務府','王公府屬','宗室','未詳'];
@@ -132,14 +137,12 @@ function bannerPath(p) {
     // Upper three banner booi belonged to the household, the lower five
     // to princely households. A bare 包衣 does not identify either.
     if(flag)division=colors.indexOf(flag)<3?'內務府':'王公府屬';
-  }else if(s.includes('宗室'))division='宗室';
+  }else if(s.includes('宗室')||p.label?.startsWith('〔宗室〕'))division='宗室';
   else if(heading||personal)division='八旗'+(heading||personal);
   const path=['旗籍',division,flag||(s==='黃旗'?'黃旗（正鑲未詳）':'旗色未詳')];
   if(household||princely||bond)path.push(personal||(bond?'包衣':'類別未詳'));
   const regiment=s.match(/第[一二三四五六七八九十百廿卅〇零兩\d]+參領/)?.[0];
   if(regiment)path.push(regiment);
-  const c=p.command;
-  if(c?.officer&&c.office&&s.includes(c.officer+c.office+'下'))path.push(c.officer+c.office);
   return path;
 }
 // These are the station names attested in the banner field, including
@@ -400,6 +403,7 @@ export function yearPicker(target,rows,initial=[]) {
 }
 export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const terms=termsFor(query);
+  if(state.geo?.length)state={...state,geo:state.geo.map(canonicalGeoKey)};
   if(state.surname) state={...state,surname:clanLookup(rows).canonical(state.surname)};
   const types=[state.ji].flat().filter(Boolean);
   const choices=[state.year].flat().filter(Boolean).map(String);
