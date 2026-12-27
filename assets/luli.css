@@ -58,9 +58,16 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 .head,.witness,.profile { display:grid; grid-template-columns:1.29fr 1.16fr .85fr 6.35rem 1.03fr; align-items:baseline; gap:.85rem; padding:.9rem .65rem }
 .sibling-order { display:inline-block; font-size:.95rem; font-weight:400; color:var(--rw-muted) }
 .sibling-order:not(:first-child) { margin-inline-start:.5em }
-.geo-pick { padding:0; border:0; border-radius:2px; background:none; color:var(--rw-ink); font:inherit; text-decoration:underline dotted #8aa69d; text-underline-offset:.22em; vertical-align:baseline }
-.geo-pick:hover,.geo-pick:focus-visible { background:#dcebe4; color:#163e35; text-decoration:underline }
-.geo-pick:focus-visible { outline:2px solid currentColor }
+.geo-pick { padding:0; border:0; color:var(--rw-ink); font:inherit; vertical-align:baseline; white-space:nowrap }
+/* Measure the name itself. The unmarked suffix remains part of the button.
+   Reading marks set the insets only at touching ends on the same line. */
+#results button.geo-pick:has(.geo-name) { background-image:none; text-decoration:none }
+#results .geo-name {
+  display:inline-block;
+  background:linear-gradient(currentColor,currentColor) var(--rw-before,0px) calc(50% + .60em) /
+    calc(100% - var(--rw-before,0px) - var(--rw-after,0px)) 1px no-repeat;
+}
+#results :is(.geo-pick,.officer):focus-visible { outline:2px solid currentColor; outline-offset:1px }
 .profile { padding-bottom:.55rem }
 .profile+.witness,.witness+.witness { border-top:1px dashed var(--rw-rule); background:rgba(224,234,225,.25); padding-block:.55rem }
 .session { white-space:nowrap; font-size:1rem }
@@ -143,7 +150,8 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   #ji { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
 .affiliation-line { display:block; font-weight:400 }
-.affiliation-line .officer { display:inline; font:inherit }
+.affiliation-line .officer { display:inline-block; font:inherit; color:inherit; text-decoration:none }
+.affiliation-line .officer .rw-proper { display:inline-block }
 #banners:not(:target), body:has(#banners:target) :is(.catalog,main>footer,header a[href="#banners"]),
 body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #banners { padding:1.5rem 0 4rem; max-width:70rem; margin:auto; scroll-margin-top:12rem }

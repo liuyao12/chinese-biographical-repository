@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram,groupReprints,biographyCounter} from './luli.js';
+import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -121,7 +121,9 @@ function filterButtons(parts,scope='') {
     if(!part.key) return h(part.text);
     const path=part.key.split('/').join(' › ');
     const params={place:path.endsWith(part.text)?path:part.text+' · '+path};
-    return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+h(part.text)+'</button>';
+    const stem=placeStem(part.text,part.key);
+    return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+
+      '<span class="geo-name">'+h(stem)+'</span>'+h(part.text.slice(stem.length))+'</button>';
   }).join('');
 }
 function placeButtons(p,text) {
@@ -134,6 +136,9 @@ function reviewButton(r) {
     (thumb?'<img loading="lazy" decoding="async" alt="" src="'+h(thumb)+'">':'')+
     ui(thumb?'First page and corrections':'Report a correction')+'</a>';
 }
+function officerLink(command) {
+  return '<a class="officer" href="'+h(bannerURL(command))+'">'+properNameHTML(command.officer)+'</a>';
+}
 function affiliation(r) {
   if(!r.banner) return '';
   const c=r.command;
@@ -142,10 +147,13 @@ function affiliation(r) {
   const before=at<0?r.banner:r.banner.slice(0,at);
   const flag=before.match(/[正鑲][黃白紅藍]旗/);
   let text=flag?h(before.slice(0,flag.index))+
-    filterButtons([{text:flag[0],key:'旗籍/'+flag[0]}])+
-    h(before.slice(flag.index+flag[0].length)):h(before);
-  if(at>=0) text+='<a class="officer" href="'+h(bannerURL(c))+'">'+
-    h(who)+'</a>'+h(r.banner.slice(at+who.length));
+    filterButtons([{text:flag[0],key:'旗籍/'+flag[0]}]):'';
+  const prefix=flag?before.slice(flag.index+flag[0].length):before;
+  // 慧成 names a second officer before the acting command. Link the
+  // attested wording to members without assigning a numbered unit.
+  const prior=c?.office==='署佐領' && prefix.match(/^(.*都統署)(\p{Script=Han}+)(佐領騎都尉)$/u);
+  text+=prior ? h(prior[1])+officerLink({banner_name:c.banner_name,office:'佐領',officer:prior[2]})+h(prior[3]) : h(prefix);
+  if(at>=0) text+=officerLink(c)+h(r.banner.slice(at+c.officer.length));
   return '<span class="affiliation-line">'+text+'</span>';
 }
 function article(id,hits,rows) {

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
+import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {degreeHistogram,sourceGroups} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
@@ -716,6 +716,26 @@ test('Yan Heng’s 1838 biography excludes references to the column roster',()=>
   assert.equal(r.session_year,1838);
   assert.equal(r.birth_year,1813);
   assert.ok(!r.external?.some(e=>e.source.includes('壬辰科直省')));
+});
+test('the marked part ends at the proper name and preserves 州 in abbreviations',()=>{
+  for(const [text,key,stem] of [
+    ['蘇州府','江蘇/蘇州府','蘇州'],['蘇州','江蘇/蘇州府','蘇州'],['全州','廣西/桂林府/全州','全'],
+    ['貴州','貴州','貴州'],['吳縣','江蘇/蘇州府/吳縣','吳'],['正白旗','旗籍/正白旗','正白旗']
+  ]) assert.equal(placeStem(text,key),stem);
+});
+test('ancestral addresses retain their spelling and target the attested district',()=>{
+  for(const [place,labels] of [
+    ['嘉興縣',['嘉興縣']],['湖北漢陽縣',['湖北','漢陽縣']],
+    ['江西省吉安府萬安縣',['江西','吉安府','萬安縣']],
+    ['江蘇太倉直隸州鎮洋縣',['江蘇','太倉直隸州','鎮洋縣']],
+    ['直隸冀州南宮縣',['直隸','冀州','南宮縣']],['福建龍巖直隸州',['福建','龍巖直隸州']],
+    ['盛京鐵嶺地方',['盛京','鐵嶺']],['江南淮安府三陽縣',['江南','淮安府','三陽縣']]
+  ]){
+    const p=corpus.flatMap(r=>r.places||[]).find(p=>p.place===place);
+    const parts=registrationParts(p,place).filter(part=>part.key);
+    assert.deepEqual(parts.map(part=>part.text),labels);
+    assert.equal(parts.at(-1).key,geoPath(p).join('/'));
+  }
 });
 test('each visible place level selects a prefix of the same indexed address',()=>{
   for(const r of corpus){

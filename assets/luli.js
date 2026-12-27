@@ -114,6 +114,15 @@ export function geoPath(p) {
   const zhou=p.zhou?.replace(/^直隸/,'');
   return [...new Set([p.group_sheng||p.sheng||'地域未詳',fu,zhou,local||(!fu&&!zhou&&p.place)].filter(Boolean))];
 }
+// Separate only an actual administrative ending. 州 belongs to the name
+// in 貴州 and in the abbreviated 蘇州 (蘇州府).
+export function placeStem(text,key) {
+  const level=key.split('/').at(-1);
+  if(!/.[府州縣县]$/u.test(text) || /^[貴贵]州$/u.test(text) ||
+     (level.slice(0,-1)===text && /[府州縣县廳]$/u.test(level))) return text;
+  return text.slice(0,-1);
+}
+
 // Walk the existing geographic tree while preserving the visible spelling.
 // A supplied middle level can be absent from the text but must remain in the key.
 export function registrationParts(p,text) {
@@ -124,15 +133,28 @@ export function registrationParts(p,text) {
     const forms=[level];
     if(i===0) {
       if(p.sheng) forms.push(p.sheng);
+      if(p.role && level==='奉天') forms.push('盛京');
       if(p.role && ['江蘇','安徽'].includes(level)) forms.push('南直隸','江南');
       if(p.role && level==='江蘇' && rest.startsWith('蘇鎮江府')) forms.push('蘇');
     }
-    if(i>0 && level.endsWith('州')) forms.push('直隸'+level);
-    if(p.role && i>0 && /[府州縣廳]$/u.test(level)) forms.push(level.slice(0,-1));
+    if(i>0 && level.endsWith('州')) {
+      const base=level.replace(/^直隸/,'').replace(/直隸州$/,'州');
+      forms.push('直隸'+base,base.slice(0,-1)+'直隸州',base);
+    }
+    // A supplied prefecture must not consume the first two characters
+    // of a printed county such as 嘉興縣.
+    if(p.role && i>0 && /[府州縣廳]$/u.test(level) &&
+       !path.slice(i+1).some(next=>rest.startsWith(next))) forms.push(level.slice(0,-1));
+    if(p.role && path.join('/')==='江蘇/淮安府/山陽縣' && level==='山陽縣') forms.push('三陽縣');
+    forms.sort((a,b)=>b.length-a.length);
     const label=forms.find(form=>form&&rest.startsWith(form));
     if(!label) continue;
     parts.push({text:label,key:path.slice(0,i+1).join('/')});
     rest=rest.slice(label.length);
+    if(i===0 && p.role && rest.startsWith('省')) {
+      parts.push({text:'省'});
+      rest=rest.slice(1);
+    }
   }
   if(!parts.length && p.role && text===p.place) return [{text,key:path.join('/')}];
   if(rest) parts.push({text:rest});
