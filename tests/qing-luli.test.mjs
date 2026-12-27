@@ -1717,6 +1717,9 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-14065','錢塘','張蔭榘','張蔭渠',['jc-248-205','jz-081-039']],
     ['llp-14307','仁和','錢錫寀','錢錫采',['jc-259-267','jz-083-131']],
     ['llp-14351','仁和','姚槱','姚標',['jc-261-311','jz-083-391']],
+    ['llp-14729','仁和','朱作棨','朱作榮 朱作棠',['jc-282-397','jz-088-067']],
+    ['llp-14735','錢塘','魏汝駉','魏汝駟',['jc-283-131','jz-088-109']],
+    ['llp-14952','仁和','許寶蘅','許寶衡',['jc-296-319']],
   ]){
     const records=corpus.filter(r=>r.person_id===id);
     const find=searchIndex(records);
