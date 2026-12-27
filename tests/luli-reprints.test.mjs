@@ -6,6 +6,22 @@ import {biographyCounter,byPerson,groupReprints,inSource,openingPage} from '../a
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const people=byPerson(rows);
 
+test('the 1835 register is distinct from the same person’s reprinted examination paper',()=>{
+  const dw=inSource(rows,'dw1835');
+  assert.ok(dw.length>=116 && dw.every(r=>r.session_year===1835 && r.exam_type==='鄉試'));
+  const an=people.get('llp-11313').filter(r=>['jc-097-057','jz-026-057','dw1835-001-011'].includes(r.id));
+  assert.equal(an.length,3);
+  assert.ok(an.every(r=>r.name==='安本會' && r.xian==='樂亭縣'));
+  const count=biographyCounter(rows);
+  assert.equal(count(an),2);
+  for(const [copy,original] of [['jz-066-483','jc-322-149'],['jz-026-019','jc-097-001']]){
+    const pair=rows.filter(r=>[copy,original].includes(r.id));
+    assert.equal(pair.length,2);
+    assert.equal(pair.find(r=>r.id===copy).same_as,original);
+    assert.equal(count(pair),1);
+  }
+});
+
 test('the result total matches all rendered biographies before pagination',()=>{
   const count=biographyCounter(rows);
   for(const hits of [rows,inSource(rows,'jc'),inSource(rows,'jz'),inSource(rows,'jz',3),[]]){

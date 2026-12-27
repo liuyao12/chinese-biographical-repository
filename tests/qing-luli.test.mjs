@@ -331,7 +331,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -466,8 +466,9 @@ test('banner membership preserves every explicit command, person and source inde
   assert.deepEqual(listed.map(r=>r.id).sort(),expected.map(r=>r.id).sort());
   assert.ok(!listed.some(r=>r.id==='dg1822-001-046'));
   const helun=bannerMembers(corpus,'和伦').groups.find(g=>g.banner==='鑲藍旗滿洲和倫佐領下');
-  assert.deepEqual([...helun.people.values()].map(rows=>rows.map(r=>r.id)),[
-    ['jc-006-327','dg1822-002-028'],['jc-006-327-2','dg1822-002-090']]);
+  const examples=new Set(['jc-006-327','dg1822-002-028','jc-006-327-2','dg1822-002-090','dw1835-001-005']);
+  assert.deepEqual([...helun.people.values()].map(rows=>rows.map(r=>r.id).filter(id=>examples.has(id))).filter(ids=>ids.length),[
+    ['jc-006-327','dg1822-002-028'],['jc-006-327-2','dg1822-002-090'],['dw1835-001-005']]);
   assert.match(bannerURL(helun.command),/view=members#banners$/);
   const mengji=bannerMembers(corpus,'夢吉 六格').groups[0];
   assert.equal(mengji.banner,'正藍旗滿洲六格佐領下');
