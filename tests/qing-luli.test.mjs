@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
-import {degreeHistogram,sourceGroups} from '../assets/luli.js';
+import {degreeHistogram,sourceGroups,zhouBranches,canonicalGeoKey,within} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
@@ -649,6 +649,63 @@ test('geography tree expands by jurisdiction and filters whole paths',()=>{
   assert.deepEqual(geoPath({sheng:'山西',zhou:'直隸霍州',xian:'靈石縣'}),['山西','霍州','靈石縣']);
   assert.equal(filterRows(rows,{geo:['安徽/池州府/貴池縣'],scope:'祖籍'},'苑馝桂').hits.length,1);
   assert.equal(filterRows(rows,{geo:['安徽/池州府/貴池縣'],scope:'all',ji:['民籍']},'苑馝桂').hits.length,0);
+});
+test('every branching zhou has a first child for addresses ending there, counted independently by person',()=>{
+  const all=zhouBranches(corpus);
+  const expected=new Map();
+  for(const r of corpus) for(const p of [r,...r.places||[]]){
+    const path=geoPath({...p,banner:null});
+    for(let i=1;i<path.length;i++) {
+      if(!path[i].endsWith('州')) continue;
+      const key=path.slice(0,i+1).join('/');
+      if(!expected.has(key)) expected.set(key,{people:new Set(),local:new Set(),sub:false});
+      const group=expected.get(key);
+      group.people.add(r.person_id);
+      if(i===path.length-1) group.local.add(r.person_id);
+      else group.sub=true;
+    }
+  }
+  const {tree}=filterRows(corpus,{scope:'all',zhouBranches:all});
+  for(const [key,g] of expected){
+    const parent=key.split('/').reduce((node,name)=>node.children.find(c=>c.name===name),{children:tree});
+    assert.equal(parent.n,g.people.size,key);
+    assert.equal(all.has(key),g.sub,key);
+    if(!g.sub){assert.equal(parent.children.length,0,key);continue;}
+    const name='（'+parent.name+'）';
+    assert.deepEqual(parent.children[0],{key:key+'/'+name,name,n:g.local.size,children:[]});
+  }
+  assert.ok(!all.has('貴州'));
+  assert.ok(!tree.some(n=>n.children.some(c=>c.name==='（'+n.name+'）')));
+});
+test('direct zhou and counties are siblings across spelling variants, filters and shared links',()=>{
+  const parent='江蘇/太倉州',direct=parent+'/（太倉州）',county=parent+'/鎮洋縣';
+  const branches=zhouBranches(corpus);
+  const records=corpus.filter(r=>r.person_id==='llp-16370');
+  const pick=geo=>filterRows(records,{geo,zhouBranches:branches});
+  assert.equal(byPerson(pick([parent]).hits).size,1);
+  assert.deepEqual(pick([direct]).hits.map(r=>r.book_id),['bg1850']);
+  assert.deepEqual(pick([county]).hits.map(r=>r.book_id),['jc','jz']);
+  assert.deepEqual(pick([direct,county]).hits,records);
+  assert.deepEqual(selectPath([direct,county],parent,true),[parent]);
+  assert.deepEqual(selectPath([parent],direct,true),[direct]);
+  const root=pick([direct]).tree.find(n=>n.key==='江蘇').children.find(n=>n.key===parent);
+  assert.equal(root.n,1);
+  assert.deepEqual(root.children.map(n=>[n.key,n.n]),[[direct,1],[county,1]]);
+  for(const spelling of ['太倉州','直隸太倉州','太倉直隸州']) {
+    const p={sheng:'江蘇',zhou:spelling};
+    assert.equal(canonicalGeoKey('江蘇/'+spelling+'/鎮洋縣'),county);
+    assert.ok(within(p,[direct]));
+    assert.ok(!within({...p,xian:'鎮洋縣'},[direct]));
+    for(const loc of [p,{...p,xian:'鎮洋縣'}]){
+      const parts=registrationParts(loc,registration(loc),branches);
+      assert.equal(parts.map(q=>q.text).join(''),registration(loc));
+      assert.equal(parts[1].key,loc.xian?parent:direct);
+    }
+  }
+  const onlyCounty=filterRows(records.slice(0,1),{zhouBranches:branches,geo:[direct]});
+  assert.equal(onlyCounty.hits.length,0);
+  assert.equal(onlyCounty.tree[0].children[0].children[0].n,0);
+  assert.ok(!within({sheng:'山東',fu:'萊州府',zhou:'膠州'},['山東/膠州/（膠州）']));
 });
 test('Shuntian displays without Zhili but remains in its tree and search keys',()=>{
   const {hits,addresses}=filterRows(rows,{geo:['直隸/順天府']});

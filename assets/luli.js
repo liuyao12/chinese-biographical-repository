@@ -105,14 +105,22 @@ const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['s
   surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
 // Keep the jurisdiction spelling of this witness and count registration types separately.
 const address=p=>p.place||registration({...p,ji:null});
+// 直隸太倉州 and 太倉直隸州 share a filter with 太倉州. The province
+// 直隸, the printed spelling, and any intervening prefecture are retained.
+function jurisdiction(name,i) {
+  return i && name.endsWith('州') ? name.replace(/^直隸(?=.+州$)/u,'').replace(/直隸州$/u,'州') : name;
+}
+export function canonicalGeoKey(key) {
+  return key.startsWith('旗籍/') ? key : key.split('/').map(jurisdiction).join('/');
+}
 // Region paths are built from each single attested place. An ancestor's
 // province never supplies a missing component of the candidate's location.
 export function geoPath(p) {
   if(p.banner) return [...new Set(['旗籍',p.banner.match(/[正鑲][黃白紅藍]旗/)?.[0],p.banner].filter(Boolean))];
   const local=p.district||p.xian||p.ting;
   const fu=p.fu==='順天'?'順天府':p.fu;
-  const zhou=p.zhou?.replace(/^直隸/,'');
-  return [...new Set([p.group_sheng||p.sheng||'地域未詳',fu,zhou,local||(!fu&&!zhou&&p.place)].filter(Boolean))];
+  const levels=[p.group_sheng||p.sheng||'地域未詳',fu,p.zhou,local||(!fu&&!p.zhou&&p.place)];
+  return [...new Set(levels.filter(Boolean).map(jurisdiction))];
 }
 // Separate only an actual administrative ending. 州 belongs to the name
 // in 貴州 and in the abbreviated 蘇州 (蘇州府).
@@ -125,9 +133,13 @@ export function placeStem(text,key) {
 
 // Walk the existing geographic tree while preserving the visible spelling.
 // A supplied middle level can be absent from the text but must remain in the key.
-export function registrationParts(p,text) {
+export function registrationParts(p,text,branches) {
   if(!text||p.banner) return [{text}];
   const path=geoPath(p), parts=[];
+  const keyAt=i=>{
+    const key=path.slice(0,i+1).join('/');
+    return i===path.length-1 && branches?.has(key) ? directKey(key) : key;
+  };
   let rest=text;
   for(const [i,level] of path.entries()) {
     const forms=[level];
@@ -149,14 +161,14 @@ export function registrationParts(p,text) {
     forms.sort((a,b)=>b.length-a.length);
     const label=forms.find(form=>form&&rest.startsWith(form));
     if(!label) continue;
-    parts.push({text:label,key:path.slice(0,i+1).join('/')});
+    parts.push({text:label,key:keyAt(i)});
     rest=rest.slice(label.length);
     if(i===0 && p.role && rest.startsWith('省')) {
       parts.push({text:'省'});
       rest=rest.slice(1);
     }
   }
-  if(!parts.length && p.role && text===p.place) return [{text,key:path.join('/')}];
+  if(!parts.length && p.role && text===p.place) return [{text,key:keyAt(path.length-1)}];
   if(rest) parts.push({text:rest});
   return parts;
 }
@@ -166,34 +178,62 @@ function pathsFor(p) {
   if(p.banner && (p.sheng||p.fu||district(p))) paths.push(geoPath({...p,banner:null}));
   return paths;
 }
+const directName=name=>'（'+name+'）';
+const directKey=key=>key+'/'+directName(key.split('/').at(-1));
+const isZhou=key=>key.endsWith('州') && key.includes('/') && !key.startsWith('旗籍/');
+// Learn the hierarchy before filtering so a surname, book or year with
+// no county hits cannot silently change a direct selection into a parent.
+export function zhouBranches(rows) {
+  const branches=new Set();
+  for(const r of rows) for(const p of locations(r,'all')) for(const path of pathsFor(p)) {
+    if(path[0]==='旗籍') continue;
+    for(let i=1;i<path.length-1;i++) {
+      if(path[i].endsWith('州')) branches.add(path.slice(0,i+1).join('/'));
+    }
+  }
+  return branches;
+}
 export function within(p,choices) {
   if(!choices?.length) return true;
   return pathsFor(p).some(parts=>{
     const key=parts.join('/');
-    return choices.some(path=>key===path||key.startsWith(path+'/'));
+    return choices.some(path=>key===path||key.startsWith(path+'/')||
+      (isZhou(key) && path===directKey(key)));
   });
 }
 export function selectPath(paths,key,on) {
   const other=paths.filter(v=>v!==key&&!v.startsWith(key+'/')&&!key.startsWith(v+'/'));
   return on?[...other,key]:other;
 }
-export function geographyTree(matches,selected) {
+export function geographyTree(matches,selected,branches) {
   const root=new Map();
   function insert(path,id) {
-    let level=root,key='';
+    let level=root,key='',node;
     for(const name of path) {
       key=key?key+'/'+name:name;
       if(!level.has(name)) level.set(name,{name,key,ids:new Set(),children:new Map()});
-      const node=level.get(name);
+      node=level.get(name);
       if(id) node.ids.add(id);
       level=node.children;
+    }
+    if(id && isZhou(key)) {
+      (node.directIds??=new Set()).add(id);
     }
   }
   for(const {place,id} of matches) for(const path of pathsFor(place)) insert(path,id);
   for(const key of selected) insert(key.split('/'));
   function sorted(level) {
     return [...level.values()].sort((a,b)=>b.ids.size-a.ids.size||a.name.localeCompare(b.name,'zh-Hant'))
-      .map(({name,key,ids,children})=>({name,key,n:ids.size,children:sorted(children)}));
+      .map(({name,key,ids,children,directIds})=>{
+        let items=sorted(children);
+        if(branches?.has(key) || (children.size && isZhou(key))) {
+          const direct=directName(name);
+          // A selected path can already have inserted an empty placeholder.
+          items=items.filter(child=>child.name!==direct);
+          items.unshift({name:direct,key:directKey(key),n:directIds?.size||0,children:[]});
+        }
+        return {name,key,n:ids.size,children:items};
+      });
   }
   return sorted(root);
 }
@@ -363,7 +403,7 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
       geoMatches.push({place:p,id:r.person_id});
     }
   }
-  return {hits,options,addresses,years,reigns,tree:geographyTree(geoMatches,state.geo||[])};
+  return {hits,options,addresses,years,reigns,tree:geographyTree(geoMatches,state.geo||[],state.zhouBranches)};
 }
 
 export function searchIndex(rows) {

@@ -1,7 +1,7 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
 import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,groupReprints,biographyCounter} from './luli.js';
-import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
+import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
@@ -12,6 +12,7 @@ const cite = r=>citeBiography(r,ui);
 const degreeLabels={'進士':'Jinshi','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong'};
 const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
+let branches;
 const degreeKinds=Object.keys(degreeLabels);
 const narrowChart=window.matchMedia('(max-width:1220px)');
 function degreeEvidence(r) {
@@ -128,7 +129,7 @@ function filterButtons(parts,scope='') {
 }
 function placeButtons(p,text) {
   const scope=p.role==='原籍'?'祖籍':p.role||'';
-  return filterButtons(registrationParts(p.banner?{...p,banner:null}:p,text),scope);
+  return filterButtons(registrationParts(p.banner?{...p,banner:null}:p,text,branches),scope);
 }
 function reviewButton(r) {
   const thumb=openingPage(r,true);
@@ -263,6 +264,7 @@ function showCoverage(rows,groups) {
 
 async function open() {
   let {rows}=await loadLuli();
+  branches=zhouBranches(rows);
   let people=byPerson(rows),clans=clanLookup(rows);
   let countBiographies=biographyCounter(rows);
   let allDegrees=degreeHistogram(rows,people);
@@ -300,7 +302,7 @@ async function open() {
   const controls=[el('surname')];
   const state=Object.fromEntries(controls.map(input=>[input.id,params.get(input.id)||'']));
   state.surname=clans.canonical(state.surname);
-  state.geo=params.getAll('geo').filter(Boolean);
+  state.geo=[...new Set(params.getAll('geo').filter(Boolean).map(canonicalGeoKey))];
   const legacy=['sheng','fu','district'].filter(k=>params.get(k));
   if(!state.geo.length && legacy.length) {
     const matches=filterRows(rows,Object.fromEntries(legacy.map(k=>[k,params.get(k)]))).hits;
@@ -376,7 +378,7 @@ async function open() {
   };
   function render() {
     const matched=inSource(rows,book.value,volume.value);
-    const facets={...state,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
+    const facets={...state,zhouBranches:branches,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
     let result=filterRows(matched,facets,q.value,people);
     const chart=degreeHistogram(result.hits,people);
     drawDegrees(chart,byPerson(result.hits).size,degreeYear,degreeKind);
@@ -520,6 +522,7 @@ async function open() {
     const open=yearsPanel.open;
     const expandedReigns=new Set(Array.from(yearsPanel.querySelectorAll('details[open] summary'),n=>n.firstChild.textContent));
     rows=snapshot.rows;
+    branches=zhouBranches(rows);
     people=byPerson(rows);
     countBiographies=biographyCounter(rows);
     allDegrees=degreeHistogram(rows,people);
