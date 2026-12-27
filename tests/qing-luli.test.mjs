@@ -1710,6 +1710,14 @@ test('keep correction history private and permit accepted character variants',()
   assert.deepEqual(lou.map(r=>r.id),['jc-090-461','jz-023-001']);
   assert.ok(lou.every(r=>r.name==='樓思誥'&&r.label==='〔錢塘〕樓思誥'));
   assert.equal(searchIndex(lou)('樓思詰').length,0);
+  const wu=corpus.filter(r=>r.person_id==='llp-13837');
+  assert.deepEqual(wu.map(r=>r.id),['jc-237-227','jz-079-181']);
+  assert.ok(wu.every(r=>r.name==='吳敬羲'&&r.label==='〔錢塘〕吳敬羲'));
+  assert.equal(searchIndex(wu)('吳敬義').length,0);
+  const zhou=corpus.find(r=>r.id==='jc-240-041');
+  assert.equal(zhou.name,'周日旿');
+  assert.equal(zhou.label,'〔仁和〕周日旿');
+  assert.equal(searchIndex([zhou])('周日昕').length,0);
   const shang=corpus.find(r=>r.id==='jz-091-026');
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
