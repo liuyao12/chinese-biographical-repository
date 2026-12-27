@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
-import {degreeHistogram,reignBands,sourceGroups,bookLabel,zhouBranches,canonicalGeoKey,within,garrison} from '../assets/luli.js';
+import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranches,canonicalGeoKey,within,garrison} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
@@ -52,6 +52,22 @@ test('the histogram counts each person once per degree across witnesses and skip
   assert.equal(searchIndex(corpus)('張悙訓 1817進士')[0].id,'jc-005-299');
   const late=corpus.filter(r=>r.book_id==='dg1822'&&r.name==='沈我皆');
   assert.equal(degreeHistogram(late,people).years.get(1826).進士.size,1);
+});
+test('degree filters accept any checked degree, deduplicate people, and scope the degree to its own year',()=>{
+  const a={person_id:'a',degrees:[{degree:'舉人',year:1810},{degree:'進士',year:1817}]};
+  const chart=degreeHistogram([a,a,
+    {person_id:'b',degrees:[{degree:'舉人',year:1817}]},
+    {person_id:'c',degrees:[{degree:'拔貢',year:1817}]},
+    {person_id:'d',degrees:[{degree:'優貢',year:1810}]},
+    {person_id:'e'}
+  ]);
+  const ids=(year,...kinds)=>[...degreePeople(chart,year,kinds)].sort();
+  assert.deepEqual(ids(0,'進士','舉人'),['a','b']);
+  assert.deepEqual(ids(1817,'舉人'),['b']);
+  assert.deepEqual(ids(1817,'進士','舉人'),['a','b']);
+  assert.deepEqual(ids(0,'拔貢','優貢'),['c','d']);
+  assert.deepEqual(ids(1810,'進士','拔貢'),[]);
+  assert.deepEqual(ids(1810),['a','d']);
 });
 test('register titles use the session of the book, independent of individual degree dates',()=>{
   const groups=sourceGroups([...corpus].reverse());

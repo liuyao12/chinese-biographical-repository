@@ -654,6 +654,18 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
   return {years:new Map([...years].sort(([a],[b])=>a-b)),totals,dated};
 }
 
+// A person qualifies when any selected degree was attained in the selected
+// year. One person may have several degrees and several source entries.
+export function degreePeople({years,totals},year,kinds) {
+  const people=new Set();
+  const selected=kinds.length?kinds:Object.keys(totals);
+  for(const [date,group] of years){
+    if(year&&year!==date)continue;
+    for(const kind of selected)for(const id of group[kind])people.add(id);
+  }
+  return people;
+}
+
 export function byPerson(rows) {
   const groups=new Map();
   for(const r of rows) {

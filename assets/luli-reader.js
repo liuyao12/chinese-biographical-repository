@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,reignBands,groupReprints,biographyCounter} from './luli.js';
+import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -15,6 +15,7 @@ const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial regis
 const yearNames=new Map();
 let branches;
 const degreeKinds=Object.keys(degreeLabels);
+const degreeBoxes=[...el('degree-key').querySelectorAll('input')];
 const narrowChart=window.matchMedia('(max-width:1220px)');
 const phoneChart=window.matchMedia('(max-width:600px)');
 // The independent viewer owns the draft. Only count its item keys here.
@@ -65,31 +66,34 @@ function degreeCoverage(hits,years) {
   coverage.innerHTML=notes.join(' ');
 }
 
-function drawDegrees({years,totals,dated},hits,year,kind) {
+function drawDegrees({years,totals,dated},hits,year,kinds) {
   const chart=el('degree-chart'),plot=el('degree-plot'),picker=el('degree-year');
   const tip=el('degree-tip');
   tip.hidden=true;
-  chart.hidden=!years.size&&!year&&!kind;
+  chart.hidden=!years.size&&!year&&!kinds.length;
+  const series=kinds.length?kinds:degreeKinds;
   degreeCoverage(hits,years);
+  if(!series.includes('拔貢'))el('degree-coverage').hidden=true;
   el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total:byPerson(hits).size});
   const options=[...years.keys()];
   if(year&&!years.has(year))options.push(year);
   picker.innerHTML='<option value="" data-i18n="All years">'+h(t('All years'))+'</option>'+
     options.map(y=>'<option value="'+y+'">'+y+'</option>').join('');
   picker.value=year?String(year):'';
-  el('degree-kind').value=kind;
-  const key=el('degree-key');
+  el('all-degrees').setAttribute('aria-pressed',String(!kinds.length));
+  for(const box of degreeBoxes)box.checked=kinds.includes(box.value);
   function readout(y) {
     const group=years.get(y);
-    key.innerHTML=(group?'<strong>'+y+'</strong>':'')+degreeKinds.map(d=>
-      '<span class="degree-legend" data-degree="'+d+'">'+ui(degreeLabels[d])+' <b>'+
-      (group?group[d].size:totals[d])+'</b></span>').join('');
+    for(const box of degreeBoxes){
+      const count=y?(group?.[box.value].size??0):totals[box.value];
+      box.parentElement.querySelector('.degree-count').textContent=count;
+    }
   }
   readout(year);
-  plot.closest('.degree-figure').hidden=!years.size;
+  const peak=Math.max(0,...[...years.values()].flatMap(pair=>series.map(d=>pair[d].size)));
+  plot.closest('.degree-figure').hidden=!peak;
   plot.replaceChildren();
-  if(!years.size)return;
-  const peak=Math.max(...[...years.values()].flatMap(pair=>degreeKinds.map(d=>pair[d].size)));
+  if(!peak)return;
   const step=[1,2,5,10,20,25,50,75,100,200,250,500,1000].find(n=>n*4>=peak)||Math.ceil(peak/4);
   const levels=Math.ceil(peak/step),ceiling=levels*step;
   const first=options[0],last=[...years.keys()].at(-1),span=last-first+1;
@@ -107,12 +111,12 @@ function drawDegrees({years,totals,dated},hits,year,kind) {
     const column=(y-first)%width,remaining=Math.min(width-column-1,last-y);
     if(!column)markup.push('<div class="degree-strip">');
     const pair=years.get(y),at='style="grid-column:'+(column+1)+'"';
-    if(pair){
+    if(pair&&series.some(d=>pair[d].size)){
       const era=reignBands(y,y)[0];
       const date=yearNames.get(y)||(era?era.name+(y-era.origin+1)+'年':'');
-      const label=[y,date,...degreeKinds.filter(d=>pair[d].size).map(d=>t(degreeLabels[d])+' '+pair[d].size)].filter(Boolean).join(' · ');
+      const label=[y,date,...series.filter(d=>pair[d].size).map(d=>t(degreeLabels[d])+' '+pair[d].size)].filter(Boolean).join(' · ');
       markup.push('<button type="button" '+at+' data-year="'+y+'" aria-label="'+label+'" aria-pressed="'+
-        (year===y)+'" tabindex="'+(y===(years.has(year)?year:first)?0:-1)+'">'+degreeKinds.map(d=>{
+        (year===y)+'" tabindex="-1">'+series.map(d=>{
           const count=pair[d].size;
           return '<i data-degree="'+d+'" data-count="'+count+'" style="height:'+100*count/ceiling+'%"></i>';
         }).join('')+'</button>');
@@ -123,6 +127,7 @@ function drawDegrees({years,totals,dated},hits,year,kind) {
   }
   plot.innerHTML=markup.join('');
   const buttons=[...plot.querySelectorAll('button')];
+  (buttons.find(b=>Number(b.dataset.year)===year)||buttons[0]).tabIndex=0;
   function describe(event){
     const b=event.target.closest('button');
     readout(b?Number(b.dataset.year):year);
@@ -448,9 +453,13 @@ async function open() {
   }
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   let degreeYear=/^1[6-9][0-9]{2}$/.test(params.get('degreeYear'))?Number(params.get('degreeYear')):0;
-  let degreeKind=degreeKinds.includes(params.get('degree'))?params.get('degree'):'';
+  let selectedDegrees=degreeKinds.filter(d=>params.getAll('degree').includes(d));
   el('degree-year').onchange=event=>{degreeYear=Number(event.target.value);update(event);};
-  el('degree-kind').onchange=event=>{degreeKind=event.target.value;update(event);};
+  el('degree-key').onchange=event=>{
+    selectedDegrees=degreeBoxes.filter(box=>box.checked).map(box=>box.value);
+    update(event);
+  };
+  el('all-degrees').onclick=event=>{selectedDegrees=[];update(event);};
   el('degree-plot').onclick=event=>{
     const btn=event.target.closest('button');
     if(!btn)return;
@@ -464,11 +473,9 @@ async function open() {
     const facets={...state,zhouBranches:branches,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
     let result=filterRows(matched,facets,q.value,people);
     const chart=degreeHistogram(result.hits,people);
-    drawDegrees(chart,result.hits,degreeYear,degreeKind);
-    if(degreeYear||degreeKind) {
-      const ids=new Set();
-      for(const [y,pair] of allDegrees.years) if(!degreeYear||degreeYear===y)
-        for(const d of degreeKind?[degreeKind]:degreeKinds) for(const id of pair[d])ids.add(id);
+    drawDegrees(chart,result.hits,degreeYear,selectedDegrees);
+    if(degreeYear||selectedDegrees.length) {
+      const ids=degreePeople(allDegrees,degreeYear,selectedDegrees);
       result=filterRows(matched.filter(r=>ids.has(r.person_id)),facets,q.value,people);
     }
     const {hits,options,addresses,tree,years,reigns}=result;
@@ -493,11 +500,18 @@ async function open() {
       return button;
     }));
     drawStations(options.garrison,result.stationed);
-    if(degreeYear||degreeKind){
+    for(const kind of selectedDegrees){
       const clear=document.createElement('button');
       clear.type='button';
-      clear.innerHTML=ui(degreeLabels[degreeKind]||'All degrees')+(degreeYear?' '+degreeYear:'');
-      clear.onclick=event=>{degreeYear=0;degreeKind='';update(event);};
+      clear.innerHTML=ui(degreeLabels[kind]);
+      clear.onclick=event=>{selectedDegrees=selectedDegrees.filter(d=>d!==kind);update(event);};
+      el('chosen').append(clear);
+    }
+    if(degreeYear){
+      const clear=document.createElement('button');
+      clear.type='button';
+      clear.innerHTML=ui('Degree year · {year}',{year:degreeYear});
+      clear.onclick=event=>{degreeYear=0;update(event);};
       el('chosen').append(clear);
     }
     picker.update({years,reigns});
@@ -556,10 +570,10 @@ async function open() {
     for(const k of ['geo','sheng','fu','district','ji','garrison']) url.searchParams.delete(k);
     for(const name of state.garrison)url.searchParams.append('garrison',name);
     url.searchParams.delete('year');
-    for(const [name,value] of [['degreeYear',degreeYear],['degree',degreeKind]]){
-      if(value)url.searchParams.set(name,value);
-      else url.searchParams.delete(name);
-    }
+    if(degreeYear)url.searchParams.set('degreeYear',degreeYear);
+    else url.searchParams.delete('degreeYear');
+    url.searchParams.delete('degree');
+    for(const kind of selectedDegrees)url.searchParams.append('degree',kind);
     for(const key of picker.selected()) url.searchParams.append('year',key);
     for(const key of state.geo) url.searchParams.append('geo',key);
     for(const name of selectedTypes()) url.searchParams.append('ji',name);
@@ -606,7 +620,7 @@ async function open() {
     for(const {box} of checks.values()) box.checked=false;
     picker.clear();
     degreeYear=0;
-    degreeKind='';
+    selectedDegrees=[];
     update();
     el('geo').scrollTop=el('banner-filter').scrollTop=0;
     if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();

@@ -68,7 +68,7 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 #count,#biography-count { color:var(--rw-ochre); font-size:1.15rem; font-weight:400; font-variant-numeric:tabular-nums; white-space:nowrap }
 .head,.witness,.profile { display:grid; grid-template-columns:1.29fr 1.16fr .85fr 6.35rem 1.03fr; align-items:baseline; gap:.85rem; padding:.9rem .65rem }
 .sibling-order { display:inline-block; font-size:.95rem; font-weight:400; color:var(--rw-muted) }
-.sibling-order:not(:first-child) { margin-inline-start:.5em }
+article h2 .sibling-order,.witness-name + .sibling-order { margin-inline-start:.8em }
 .geo-pick { padding:0; border:0; color:var(--rw-ink); font:inherit; vertical-align:baseline; white-space:nowrap }
 /* Measure the name itself. The unmarked suffix remains part of the button.
    Reading marks set the insets only at touching ends on the same line. */
@@ -200,14 +200,18 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .degree-tools,#degree-key,.degree-legend { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem }
 .degree-tools { margin:.5rem 0 .8rem; font-size:.85rem }
 .degree-tools select { padding:.16rem .38rem; line-height:1.5 }
-#degree-key { margin-right:auto; gap:1rem }
-.degree-legend { gap:.32rem }
-.degree-legend b { font-weight:600 }
-.degree-legend::before { content:''; width:.65rem; height:.65rem; border-radius:1px }
-.degree-legend[data-degree="進士"]::before,#degree-plot i[data-degree="進士"] { background:var(--jinshi) }
-.degree-legend[data-degree="舉人"]::before,#degree-plot i[data-degree="舉人"] { background:var(--juren) }
-.degree-legend[data-degree="拔貢"]::before,#degree-plot i[data-degree="拔貢"] { background:#4168a4 }
-.degree-legend[data-degree="優貢"]::before,#degree-plot i[data-degree="優貢"] { background:#944e80 }
+#degree-key { margin-right:auto; gap:.35rem .58rem }
+#all-degrees { padding:.22rem .55rem }
+.degree-legend { gap:.34rem; cursor:pointer; flex-wrap:nowrap; padding:.25rem .35rem; border-radius:4px; white-space:nowrap }
+.degree-legend:is(:hover,:has(:checked)) { background:#e6ece6 }
+.degree-legend input { width:1rem; height:1rem; margin:0; accent-color:var(--series); cursor:pointer }
+.degree-legend span:first-of-type { color:var(--series) }
+.degree-count { min-width:4ch; text-align:right }
+#degree-chart [data-degree="進士"] { --series:var(--jinshi) }
+#degree-chart [data-degree="舉人"] { --series:var(--juren) }
+#degree-chart [data-degree="拔貢"] { --series:#4168a4 }
+#degree-chart [data-degree="優貢"] { --series:#944e80 }
+#degree-plot i[data-degree] { background:var(--series) }
 #degree-tip { position:fixed; max-width:calc(100vw - 12px); box-sizing:border-box; z-index:20; pointer-events:none; background:#173f36; color:white; border-radius:4px; padding:.35rem .65rem; box-shadow:0 2px 8px #0002; font-size:.85rem }
 .degree-figure { --height:9rem; display:grid; grid-template-columns:2.1rem minmax(0,1fr); gap:.5rem; color:var(--rw-muted); font-size:.76rem }
 .degree-figure[hidden] { display:none }
@@ -232,7 +236,7 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .reign-axis [data-reign="同治"] { color:#924758 }
 .reign-axis [data-reign="光緒"] { color:#395c87 }
 .reign-axis [data-reign="宣統"] { color:#805134 }
-#degree-plot button:has(i[data-count="0"]) i:not([data-count="0"]) { width:min(78%,1.25rem) }
+#degree-plot button:has(i[data-count="0"]) i:not([data-count="0"]),#degree-plot button i:only-child { width:min(78%,1.25rem) }
 #degree-plot .start { justify-self:start }
 #degree-plot .end { justify-self:end }
 #degree-chart p { font-size:.8rem; margin-top:.25rem }
@@ -242,7 +246,9 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .session .degree-evidence summary { font-weight:600; color:#206458 }
 @media(max-width:600px) {
   .reign-axis { font-size:.74rem }
-  #degree-key { width:100% }
+  #degree-key { width:100%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  #all-degrees { grid-column:1/-1; justify-self:start }
+  .degree-count { margin-left:auto }
   #degree-totals { margin-left:.5rem }
   .degree-figure { --height:7rem }
 }

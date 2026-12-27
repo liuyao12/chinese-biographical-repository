@@ -4,6 +4,8 @@ export default {
   'Select a year':'選年',
   'All years':'全部年份',
   'All degrees':'全部科名',
+  'Degrees (match any)':'科名（可複選）',
+  'Degree year · {year}':'科名年份 · {year}',
   'Bagong':'拔貢',
   'Yougong':'優貢',
   'Metropolitan registers':'會試齒錄',
