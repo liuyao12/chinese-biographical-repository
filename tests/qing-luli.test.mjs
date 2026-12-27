@@ -264,7 +264,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','gd1873','gd1898','sd1651','hxb1789','tgjn'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
@@ -962,6 +962,26 @@ test('abbreviating a prefecture or subprefecture leaves its filter and original 
     assert.ok(registration(record,true).includes(area));
     assert.ok(geoPath(record).includes(area));
   }
+});
+
+test('Jiangnan provincial registers keep shared biographies and independent place readings',()=>{
+  const index=new Map(corpus.map(r=>[r.id,r]));
+  for(const [year,count] of [[1879,122],[1885,126]]){
+    const batch=inSource(corpus,'jn'+year);
+    assert.equal(batch.length,count);
+    assert.equal(byPerson(batch).size,count);
+    assert.ok(batch.every(r=>r.exam_type==='鄉試'&&r.session_year===year&&r.exam_district==='江南'
+      &&r.scan_part==='full'&&(r.banner||r.xian||r.zhou)&&!r.pdf_path&&!r.source_url));
+  }
+  const brothers=['jn1879-002-103','jn1879-002-103-2'].map(k=>index.get(k));
+  assert.deepEqual(brothers.map(r=>r.name),['于善慶','于受慶']);
+  assert.deepEqual(citation(brothers[0]),citation(brothers[1]));
+  assert.notEqual(brothers[0].person_id,brothers[1].person_id);
+  assert.equal(index.get('jn1885-001-171').label,'〔奈曼〕愛仁');
+  assert.equal(index.get('jn1885-001-079').xian,'丹徒縣');
+  assert.equal(index.get('jc-173-317').fu,'鎮江府');
+  assert.equal(index.get('jc-173-317').xian,undefined);
+  assert.equal(index.get('jn1885-001-079').person_id,index.get('jc-173-317').person_id);
 });
 
 test('Commons registers preserve identity, degree year, source position and divisions',()=>{
