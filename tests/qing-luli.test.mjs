@@ -6,6 +6,14 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('the two Wuxi copies of 朱福基 contribute one person only under 朱',()=>{
+  const copies=corpus.filter(r=>r.person_id==='llp-10158');
+  assert.deepEqual(copies.map(r=>r.surname),['朱','朱']);
+  const result=filterRows(copies,{surname:'朱'});
+  assert.deepEqual(result.hits,copies);
+  assert.deepEqual(result.options.surname,[['朱',1]]);
+  assert.equal(filterRows(copies,{surname:'宋'}).hits.length,0);
+});
 test('a teaching post on the same opening is not a second school',()=>{
   const chen=corpus.find(r=>r.id==='jz-091-012');
   assert.deepEqual(chen.schools,[{kind:'學籍',names:['錢塘縣學'],wording:'浙江錢塘縣學廩生'}]);
@@ -1722,6 +1730,9 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-14952','仁和','許寶蘅','許寶衡',['jc-296-319']],
     ['llp-15044','仁和','高欒','高樂',['jc-302-377','jz-046-007']],
     ['llp-10066','宜興','崔迺翬','崔迺翊 崔迺翟',['jc-021-113','jz-003-463']],
+    ['llp-10158','無錫','朱福基','宋福基',['jc-026-197','jz-004-579']],
+    ['llp-10236','江陰','徐文泂','徐文洵',['jc-030-045','jz-005-541']],
+    ['llp-10371','陽湖','馮光遹','馮光遷 馮光適',['jc-037-087','jc-109-079','jz-007-429'],[1874,1870]],
   ]){
     const records=corpus.filter(r=>r.person_id===id);
     const find=searchIndex(records);
