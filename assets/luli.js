@@ -487,8 +487,10 @@ export function searchIndex(rows) {
 }
 let current, pending, previousText;
 const listeners=new Set();
-async function revalidate() {
-  const response=await fetch(new URL('../data/qing-luli.json',import.meta.url),{cache:'no-cache'});
+async function revalidate(retry=false) {
+  const url=new URL('../data/qing-luli.json',import.meta.url);
+  if(retry)url.searchParams.set('retry',Date.now());
+  const response=await fetch(url,{cache:retry?'reload':'no-cache'});
   if (!response.ok) throw Error('Missing lüli index');
   const text=await response.text();
   if(text===previousText) return current;
@@ -503,7 +505,12 @@ async function revalidate() {
 }
 export function loadLuli(refresh=false) {
   if(current&&!refresh) return Promise.resolve(current);
-  pending ??= revalidate().finally(()=>{pending=undefined;});
+  // Share one retry on first load, even if both readers start at once.
+  // Background refresh failures leave the displayed index intact.
+  pending ??= revalidate().catch(error=>{
+    if(current)throw error;
+    return revalidate(true);
+  }).finally(()=>{pending=undefined;});
   return pending;
 }
 export function watchLuli(listener) {

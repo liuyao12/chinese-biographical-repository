@@ -670,7 +670,5 @@ async function open() {
   focusEntry();
   if(location.hash==='#banners') el('banners').scrollIntoView();
 }
-open().catch(error=>{
-  el('count').innerHTML=ui('The index could not be loaded. Please reload.');
-  console.error(error);
-});
+// Also start when a cached page loads this file directly as a module script.
+export const ready=open();

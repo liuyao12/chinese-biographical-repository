@@ -1015,6 +1015,22 @@ test('reign totals deduplicate the same person even across exam years',()=>{
   assert.equal(sample.years.size,2);
   assert.equal(filterRows(rows,{ji:['竈籍']}).reigns.get('道光'),1);
 });
+test('the catalogue and banner panel share one fresh retry on first load',async t=>{
+  const {loadLuli}=await import('../assets/luli.js?test=initial-retry');
+  const requests=[];
+  t.mock.method(globalThis,'fetch',async (url,options)=>{
+    requests.push([url,options.cache]);
+    if(requests.length===1)throw new TypeError('Interrupted download');
+    return new Response(JSON.stringify([corpus[0]]));
+  });
+  const [a,b]=await Promise.all([loadLuli(),loadLuli()]);
+  assert.equal(a,b);
+  assert.deepEqual(a.rows,[corpus[0]]);
+  assert.equal(requests.length,2);
+  assert.equal(requests[0][0].pathname,requests[1][0].pathname);
+  assert.ok(requests[1][0].searchParams.has('retry'));
+  assert.equal(requests[1][1],'reload');
+});
 test('new people and additional witnesses update the index without manual counts',async t=>{
   const {loadLuli}=await import('../assets/luli.js');
   const seed=corpus.find(r=>r.name==='朱昌頤');
