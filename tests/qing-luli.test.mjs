@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
-import {degreeHistogram,reignBands,sourceGroups,zhouBranches,canonicalGeoKey,within} from '../assets/luli.js';
+import {degreeHistogram,reignBands,sourceGroups,bookLabel,zhouBranches,canonicalGeoKey,within} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
@@ -52,6 +52,24 @@ test('the histogram counts each person once per degree across witnesses and skip
   assert.equal(searchIndex(corpus)('張悙訓 1817進士')[0].id,'jc-005-299');
   const late=corpus.filter(r=>r.book_id==='dg1822'&&r.name==='沈我皆');
   assert.equal(degreeHistogram(late,people).years.get(1826).進士.size,1);
+});
+test('register titles use the session of the book, independent of individual degree dates',()=>{
+  const groups=sourceGroups([...corpus].reverse());
+  const labels=new Map(groups.flatMap(g=>g.books.map(b=>[b.id,b.label])));
+  for(const r of corpus){
+    const label=bookLabel(r);
+    assert.equal(label,labels.get(r.book_id));
+    if(r.book_id==='tgjn'){
+      assert.equal(label,'1867–1868（據任職推定） 《江南江寧同官錄》');
+      assert.equal(r.session_year,undefined);
+    }else if(r.locator_kind==='scan'){
+      assert.equal(label,r.book_id.slice(-4)+' 《'+r.book+'》');
+    }else assert.equal(label,'《'+r.book+'》');
+  }
+  const earlier=corpus.find(r=>r.book_id==='cd1802'&&r.session_year===1799);
+  assert.match(bookLabel(earlier),/^1802 《重訂/);
+  assert.equal(sourceGroups([earlier])[0].books[0].year,1802);
+  assert.match(labels.get('bg1850'),/^1850 .*朝考/);
 });
 test('register groups preserve separate book and person counts',()=>{
   const groups=sourceGroups(corpus);

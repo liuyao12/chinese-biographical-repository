@@ -1,5 +1,5 @@
 import {ui,t} from './i18n.js';
-import {loadLuli,watchLuli,citeBiography,byPerson} from './luli.js';
+import {loadLuli,watchLuli,citeBiography,bookLabel,byPerson} from './luli.js';
 import {escapeHTML as h,properNameHTML} from './core.js';
 
 function linkBiographies(input, output, report) {
@@ -19,7 +19,7 @@ function linkBiographies(input, output, report) {
     output.innerHTML = '<a class="rw-all" href="' + h(url) + '">' +
       ui('Examination biographies · people matched {count} →',{count:groups.size}) + '</a>' +
       [...groups.values()].slice(0,3).map(([r])=>'<a class="rw-citation" href="' + h(url+'#'+r.id) + '">' +
-        properNameHTML(r.label)+' · 《'+h(r.book)+'》 '+citeBiography(r,ui)+'</a>').join('');
+        properNameHTML(r.label)+' · '+h(bookLabel(r))+' '+citeBiography(r,ui)+'</a>').join('');
   }
   const refresh = () => update().catch(console.error);
   input.addEventListener('input', refresh);

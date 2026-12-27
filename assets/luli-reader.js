@@ -1,7 +1,7 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
 import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,reignBands,groupReprints,biographyCounter} from './luli.js';
-import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
+import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
 const form = document.querySelector('form');
@@ -9,6 +9,7 @@ const q=el('q'), volume=el('volume'), book=el('book');
 const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
+const sourceLabels=new Map();
 const degreeLabels={'進士':'Jinshi','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong'};
 const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
@@ -233,7 +234,7 @@ function article(id,hits,rows) {
   const other=all.map(row=>{
     const degrees=(row.degrees||[]).filter(d=>!shown.has(d.degree));
     for(const d of degrees)shown.add(d.degree);
-    return degreeEvidence({degrees:degrees.map(d=>({...d,basis:'《'+row.book+'》'+
+    return degreeEvidence({degrees:degrees.map(d=>({...d,basis:bookLabel(row)+
       row.volume+'冊'+(row.locator_kind==='scan'?'影':'頁')+row.printed_first+' · '+d.basis}))});
   }).join('');
   const summary=multi?'<div class="profile">'+fields(info,true)+(other?'<div class="session">'+other+'</div>':'')+'</div>':'';
@@ -242,7 +243,7 @@ function article(id,hits,rows) {
 }
 function witness(r,data,multi,fields) {
   const checks=r.external?'<details class="register"><summary>'+ui('Register comparisons')+'</summary>'+
-    r.external.map(c=>'<p>《'+h(c.source)+'》'+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
+    r.external.map(c=>'<p>'+h(sourceLabels.get(c.source)??'《'+c.source+'》')+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
     '</summary><a href="https://zh.wikisource.org/zh-hant/清史稿/卷'+(r.region_basis.includes('卷五十八')?'58':'59')+'">'+h(r.region_basis)+'</a></details>' : '';
   const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
@@ -263,9 +264,9 @@ function witness(r,data,multi,fields) {
     (ref.year&&ref.year!==r.session_year?'（目錄列'+h(ref.year)+'）':'')+'</small>':'';
   const ranks=rankDetails(r);
   const citations=r.sources.map(s=>'<div class="source-citation"'+(s.id===r.id?'':' id="'+h(s.id)+'"')+'>'+
-    '《'+h(s.book)+'》<br>'+cite(s)+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
+    h(bookLabel(s))+'<br>'+cite(s)+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
   const raw=multi||r.sources.length>1?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
-    r.sources.map(s=>'<p>'+(r.sources.length>1?'《'+h(s.book)+'》'+cite(s)+' · ':'')+
+    r.sources.map(s=>'<p>'+(r.sources.length>1?h(bookLabel(s))+cite(s)+' · ':'')+
       h([s.name,...s.names.map(n=>n.kind+n.form),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place].filter(Boolean).join('、'))+
       (s.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+'</p>').join('')+'</details>':'';
   const preview=r.sources.find(s=>openingPage(s))||r;
@@ -280,10 +281,10 @@ function showCoverage(rows,groups) {
   const panel=el('coverage');
   const opened=new Set([...panel.querySelectorAll('details[open]')].map(d=>d.dataset.book));
   const coverage=new Map(volumeCoverage(rows).map(item=>[item.id,item]));
-  function showBook({id}){
-    const {title,total,reviewed,selected,people,complete}=coverage.get(id);
+  function showBook({id,label}){
+    const {total,reviewed,selected,people,complete}=coverage.get(id);
     const url='?book='+encodeURIComponent(id);
-    const name='<b lang="zh-Hant">《'+h(title)+'》</b>';
+    const name='<b lang="zh-Hant">'+h(label)+'</b>';
     const count=ui(complete?'People · {people}':'Fully reviewed · {people} people',{people});
     const indexed=ui('Indexed {count} volumes · {people} people',{
       count:reviewed.length+selected.length,people:byPerson(inSource(rows,id)).size
@@ -323,6 +324,8 @@ async function open() {
     for(const r of rows)if(r.session_label&&r.session_year)
       yearNames.set(r.session_year,r.session_label.replace(/恩?科$/,''));
     book.replaceChildren(book.options[0]);
+    sourceLabels.clear();
+    sourceLabels.set('嘉慶七年壬戌科齒錄','1802 《嘉慶七年壬戌科齒錄》');
     for (const {id,books} of groups) {
       const target=id?document.createElement('optgroup'):book;
       if(id){
@@ -330,7 +333,10 @@ async function open() {
         target.append(new Option(t(registerLabels[id])+' · '+t('View group'),id));
         book.append(target);
       }
-      for(const item of books)target.append(new Option('《'+item.title+'》',item.id));
+      for(const item of books){
+        sourceLabels.set(item.title,item.label);
+        target.append(new Option(item.label,item.id));
+      }
     }
   }
   books();

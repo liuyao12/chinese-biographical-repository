@@ -660,6 +660,18 @@ export function bannerURL(command,view=command.has_comparison?'units':'members')
     view})+'#banners';
 }
 const registerGroup=r=>r.locator_kind!=='scan'?'':r.book.includes('同官')?'tongguan':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
+// A register's heading describes the cohort. Some people in the 1802
+// re-edition have individual sessions in 1799 or 1801.
+function registerYear(r) {
+  if(r.locator_kind!=='scan'||r.book.includes('同官'))return;
+  return r.book_id==='cd1802'?1802:r.session_year;
+}
+export function bookLabel(r) {
+  // 江南江寧同官錄 I, images 2 and 7. 曾國藩 and 李元華 overlap in
+  // 同治六年七月至七年七月 (江蘇省通志稿·職官志 21). No exam year.
+  const date=r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
+  return (date?date+' ':'')+'《'+r.book+'》';
+}
 export function sourceGroups(rows) {
   const groups=new Map(['','huishi','xiangshi','other','tongguan'].map(id=>[id,{id,books:[],people:new Set()}]));
   const books=new Map();
@@ -667,7 +679,7 @@ export function sourceGroups(rows) {
     const group=groups.get(registerGroup(r));
     group.people.add(r.person_id);
     if(!books.has(r.book_id)){
-      const book={id:r.book_id,title:r.book,year:r.session_year};
+      const book={id:r.book_id,title:r.book,label:bookLabel(r),year:registerYear(r)};
       books.set(r.book_id,book);
       group.books.push(book);
     }
