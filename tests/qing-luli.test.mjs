@@ -6,6 +6,13 @@ import {degreeHistogram,sourceGroups} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('brothers sharing a printed column have separate IDs and the same physical citation',()=>{
+  const first={id:'test-004-057-3',volume:4,printed_first:57,printed_last:57,locator_kind:'scan',scan_part:'column'};
+  const brother={...first,id:'test-004-057-5',scan_column:3};
+  const number=(_,v)=>v.n;
+  assert.equal(citeBiography(first,number),3);
+  assert.equal(citeBiography(brother,number),3);
+});
 test('the histogram counts each person once per degree across witnesses and skips undated or conflicting results',()=>{
   const r={person_id:'one',exam_type:'會試',session_year:1814};
   const a={...r,degrees:[{degree:'進士',year:1817},{degree:'舉人',year:1810}]};
