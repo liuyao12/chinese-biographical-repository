@@ -322,7 +322,7 @@ export default {
   'All surnames':'全部姓氏',
   'Supplied {region}':'補「{region}」',
   'As printed':'履歷原錄',
-  'Qing examination biographies':'清代硃卷及齿录履历',
+  'Qing examination biographies':'清代硃卷及齒錄履歷',
   'Of {total} Bagong in 1789, {count} appear in the all-province register. We provisionally count the entire register as Bagong.':'圖中 1789 年拔貢共 {total} 人，其中 {count} 人見於《各省選拔同年齒錄》。書中所錄人員暫一律列為拔貢。',
   'The 1861 Mingjing tongpu preface mentions both Bagong and Yougong. Of {listed} people matched in this book, {verified} have evidence for Bagong that year.':'1861 年《明經通譜》序兼述拔萃、優行。該書符合篩選條件的 {listed} 人中，{verified} 人有當年拔貢的記載。',
   'Examination biographies · people matched {count} →':'科舉履歷 · {count} 人 →',
