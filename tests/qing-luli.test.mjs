@@ -6,13 +6,13 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
-test('the two Wuxi copies of 朱福基 contribute one person only under 朱',()=>{
-  const copies=corpus.filter(r=>r.person_id==='llp-10158');
-  assert.deepEqual(copies.map(r=>r.surname),['朱','朱']);
-  const result=filterRows(copies,{surname:'朱'});
-  assert.deepEqual(result.hits,copies);
-  assert.deepEqual(result.options.surname,[['朱',1]]);
-  assert.equal(filterRows(copies,{surname:'宋'}).hits.length,0);
+test('the two editions agree on the distinct surnames of 朱福基 and 宋培之',()=>{
+  const rows=corpus.filter(r=>['llp-10158','llp-11284'].includes(r.person_id));
+  for(const name of ['朱福基','宋培之']){
+    const result=filterRows(rows,{surname:name[0]});
+    assert.deepEqual(result.hits.map(r=>r.name),[name,name]);
+    assert.deepEqual(Object.fromEntries(result.options.surname),{宋:1,朱:1});
+  }
 });
 test('a teaching post on the same opening is not a second school',()=>{
   const chen=corpus.find(r=>r.id==='jz-091-012');
@@ -1733,6 +1733,10 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-10158','無錫','朱福基','宋福基',['jc-026-197','jz-004-579']],
     ['llp-10236','江陰','徐文泂','徐文洵',['jc-030-045','jz-005-541']],
     ['llp-10371','陽湖','馮光遹','馮光遷 馮光適',['jc-037-087','jc-109-079','jz-007-429'],[1874,1870]],
+    ['llp-11284','邱縣','宋培之','朱培之',['jc-095-355','jz-023-581']],
+    ['llp-11314','陽湖','呂佶孫','呂佑孫 呂信孫',['jc-097-067','jz-026-065','dw1835-001-011-2']],
+    ['llp-11424','無錫','嵇有慶','稅有慶 稽有慶',['jc-105-137','jz-027-557']],
+    ['llp-11541','無錫','薛福庚','薛福辰',['jc-112-001','jz-029-311']],
   ]){
     const records=corpus.filter(r=>r.person_id===id);
     const find=searchIndex(records);
@@ -1741,6 +1745,7 @@ test('keep correction history private and permit accepted character variants',()
     for(const r of records){
       assert.equal(r.name,name);
       assert.equal(r.label,'〔'+place+'〕'+name);
+      if(id==='llp-11424')assert.equal(r.surname,'嵇');
       if(r.book_id==='jz')assert.equal(r.same_as,ids[0]);
       // The provincial volume still has a separate page-boundary flag.
       if(r.id!=='jc-279-201')assert.ok(!r.pending_review,r.id);
