@@ -342,6 +342,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('scan_column');
   allowed.add('same_as');
   allowed.add('degrees');
+  allowed.add('schools');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
     const {page,column,year}=r.kenian;
@@ -354,6 +355,11 @@ test('each biography has its own source locator and text-only public fields',()=
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
     assert.ok(Object.keys(r).every(k=>allowed.has(k)));
+    for(const school of r.schools||[]){
+      assert.deepEqual(Object.keys(school).sort(),['kind','names','wording']);
+      assert.ok(['學籍','肄業','兼考'].includes(school.kind));
+      assert.ok(school.wording && school.names.length && school.names.every(n=>typeof n==='string'&&n.trim()));
+    }
     assert.match(r.id,/^[a-z0-9-]+-\d{3,}-\d{3,}(?:-\d+)?$/);
     assert.match(r.person_id,/^llp-\d{5,}$/);
     assert.ok(r.book && r.id.startsWith(r.book_id+'-'));
