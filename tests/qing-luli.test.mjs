@@ -1700,6 +1700,16 @@ test('keep correction history private and permit accepted character variants',()
     assert.ok(records.every(r=>r.name==='吳寶鎔'&&r.label==='〔仁和〕吳寶鎔'&&!r.pending_review));
     assert.equal(searchIndex(records)('吳寶銘').length,0);
   }
+  const lu=corpus.filter(r=>r.person_id==='llp-11151');
+  assert.deepEqual(lu.map(r=>r.id),['jc-087-145','jc-279-201','jz-022-013']);
+  assert.ok(lu.every(r=>r.name==='陸懋勳'&&r.label==='〔仁和〕陸懋勳'));
+  assert.equal(lu[2].same_as,lu[0].id);
+  assert.deepEqual(lu.slice(0,2).map(r=>r.session_year),[1898,1889]);
+  assert.ok(!corpus.some(r=>r.person_id==='llp-14671'));
+  const lou=corpus.filter(r=>r.person_id==='llp-11206');
+  assert.deepEqual(lou.map(r=>r.id),['jc-090-461','jz-023-001']);
+  assert.ok(lou.every(r=>r.name==='樓思誥'&&r.label==='〔錢塘〕樓思誥'));
+  assert.equal(searchIndex(lou)('樓思詰').length,0);
   const shang=corpus.find(r=>r.id==='jz-091-026');
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
