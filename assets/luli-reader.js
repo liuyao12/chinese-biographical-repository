@@ -266,7 +266,7 @@ function witness(r,data,multi,fields) {
   const short=r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天');
   const supplied=(r.supplied||[]).filter(k=>!(short&&k==='sheng')).map(k=>r[k]).join('')+(r.xian_printed?r.xian:'');
   const supplement = r.banner ? '' : r.book_id==='jz'&&!r.short_place ? '<small>'+ui('Registration pending')+'</small>' :
-    r.short_place ? '<details><summary>'+ui('Preliminary · name and place')+'</summary>〔'+h(r.short_place)+'〕 '+h(r.group_basis)+'</details>' :
+    r.short_place ? '<details><summary>'+ui('Native place')+'</summary>〔'+h(r.short_place)+'〕 '+h(r.group_basis)+'</details>' :
     r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
     (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';

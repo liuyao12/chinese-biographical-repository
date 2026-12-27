@@ -7,7 +7,7 @@
 <script type="importmap">
 {"imports":{
   "./assets/luli.js":"./assets/luli.js?v=20261227-3",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-3"
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-4"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -91,7 +91,7 @@
   </div>
   <div class="subhead"><small data-i18n="Provisional transcription · separate search terms with spaces">初錄待校 · 多個關鍵詞請用空格分開</small></div>
   <div id="coverage"></div>
-  <small data-i18n="Preliminary records include abbreviated origins. Regional groupings and links across volumes are provisional.">簡籍初錄以姓名、簡籍及冊頁為主。省府歸類及跨卷同人比定待覆核。</small>
+  <small data-i18n="Preliminary records include names, native places and page references. Regional groupings and links across volumes are provisional.">初錄以姓名、籍貫及冊頁為主。省府歸類及跨卷同人比定待覆核。</small>
   <div id="chosen"></div>
   <button id="remove-place" type="button" hidden></button>
   <details id="degree-chart" open hidden>
@@ -158,7 +158,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261227-3').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261227-4').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{
