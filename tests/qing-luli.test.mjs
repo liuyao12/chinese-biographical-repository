@@ -1664,60 +1664,36 @@ test('keep correction history private and permit accepted character variants',()
   assert.deepEqual(lookup('蕭銘卣').map(r=>r.id).sort(),['dw1835-001-020-2','jc-097-177','jz-026-115']);
   assert.ok(xiao.every(r=>r.name==='蕭銘卣'&&r.label==='〔福山〕蕭銘卣'&&!r.pending_review));
   for(const wrong of ['蕭銘白','蕭銘占'])assert.equal(lookup(wrong).length,0);
-  const xu=corpus.filter(r=>r.person_id==='llp-10064');
-  assert.deepEqual(xu.map(r=>r.id),['jc-021-077','jz-003-451']);
-  assert.ok(xu.every(r=>r.name==='徐爾麐'&&r.label==='〔仁和〕徐爾麐'&&!r.pending_review));
-  for(const wrong of ['徐爾馨','徐爾賡'])assert.equal(searchIndex(xu)(wrong).length,0);
-  const sun=corpus.filter(r=>r.person_id==='llp-10292');
-  assert.deepEqual(sun.map(r=>r.id),['jc-032-369','jz-006-349']);
-  assert.ok(sun.every(r=>r.name==='孫汝贊'&&r.label==='〔仁和〕孫汝贊'&&!r.pending_review));
-  assert.equal(searchIndex(sun)('孫汝寶').length,0);
-  {
-    const records=corpus.filter(r=>r.person_id==='llp-10367');
-    assert.deepEqual(records.map(r=>r.id),['jc-036-357','jz-007-361']);
-    assert.ok(records.every(r=>r.name==='諸可炘'&&r.label==='〔錢塘〕諸可炘'&&!r.pending_review));
-    assert.equal(searchIndex(records)('諸可忻').length,0);
-  }
-  {
-    const records=corpus.filter(r=>r.person_id==='llp-10426');
-    assert.deepEqual(records.map(r=>r.id),['jc-040-001','jz-099-203']);
-    assert.ok(records.every(r=>r.name==='馮崧生'&&r.label==='〔仁和〕馮崧生'&&!r.pending_review));
-    assert.equal(searchIndex(records)('馮松生').length,0);
-  }
-  {
-    const records=corpus.filter(r=>r.person_id==='llp-10861');
-    assert.deepEqual(records.map(r=>r.id),['jc-067-403','jc-278-375','jz-016-501']);
-    assert.deepEqual(records.slice(0,2).map(r=>[r.session_year,r.exam_type]),[[1890,'會試'],[1889,'鄉試']]);
-    assert.equal(records[2].same_as,'jc-067-403');
-    assert.ok(records.every(r=>r.name==='姚文倬'&&r.label==='〔仁和〕姚文倬'&&!r.pending_review));
-    assert.equal(searchIndex(records)('姚文偉').length,0);
-  }
-  {
-    const records=corpus.filter(r=>r.person_id==='llp-10981');
-    assert.deepEqual(records.map(r=>r.id),['jc-075-259','jc-272-259','jz-018-531']);
-    assert.deepEqual(records.slice(0,2).map(r=>[r.session_year,r.exam_type]),[[1892,'會試'],[1885,'鄉試']]);
-    assert.equal(records[2].same_as,'jc-075-259');
-    assert.ok(records.every(r=>r.name==='吳寶鎔'&&r.label==='〔仁和〕吳寶鎔'&&!r.pending_review));
-    assert.equal(searchIndex(records)('吳寶銘').length,0);
-  }
-  const lu=corpus.filter(r=>r.person_id==='llp-11151');
-  assert.deepEqual(lu.map(r=>r.id),['jc-087-145','jc-279-201','jz-022-013']);
-  assert.ok(lu.every(r=>r.name==='陸懋勳'&&r.label==='〔仁和〕陸懋勳'));
-  assert.equal(lu[2].same_as,lu[0].id);
-  assert.deepEqual(lu.slice(0,2).map(r=>r.session_year),[1898,1889]);
   assert.ok(!corpus.some(r=>r.person_id==='llp-14671'));
-  const lou=corpus.filter(r=>r.person_id==='llp-11206');
-  assert.deepEqual(lou.map(r=>r.id),['jc-090-461','jz-023-001']);
-  assert.ok(lou.every(r=>r.name==='樓思誥'&&r.label==='〔錢塘〕樓思誥'));
-  assert.equal(searchIndex(lou)('樓思詰').length,0);
-  const wu=corpus.filter(r=>r.person_id==='llp-13837');
-  assert.deepEqual(wu.map(r=>r.id),['jc-237-227','jz-079-181']);
-  assert.ok(wu.every(r=>r.name==='吳敬羲'&&r.label==='〔錢塘〕吳敬羲'));
-  assert.equal(searchIndex(wu)('吳敬義').length,0);
-  const zhou=corpus.find(r=>r.id==='jc-240-041');
-  assert.equal(zhou.name,'周日旿');
-  assert.equal(zhou.label,'〔仁和〕周日旿');
-  assert.equal(searchIndex([zhou])('周日昕').length,0);
+  for(const [id,place,name,prior,ids,years] of [
+    ['llp-10064','仁和','徐爾麐','徐爾馨 徐爾賡',['jc-021-077','jz-003-451']],
+    ['llp-10292','仁和','孫汝贊','孫汝寶',['jc-032-369','jz-006-349']],
+    ['llp-10367','錢塘','諸可炘','諸可忻',['jc-036-357','jz-007-361']],
+    ['llp-10426','仁和','馮崧生','馮松生',['jc-040-001','jz-099-203']],
+    ['llp-10861','仁和','姚文倬','姚文偉',['jc-067-403','jc-278-375','jz-016-501'],[1890,1889]],
+    ['llp-10981','仁和','吳寶鎔','吳寶銘',['jc-075-259','jc-272-259','jz-018-531'],[1892,1885]],
+    ['llp-11151','仁和','陸懋勳','陸懋勛',['jc-087-145','jc-279-201','jz-022-013'],[1898,1889]],
+    ['llp-11206','錢塘','樓思誥','樓思詰',['jc-090-461','jz-023-001']],
+    ['llp-13837','錢塘','吳敬羲','吳敬義',['jc-237-227','jz-079-181']],
+    ['llp-13889','仁和','周日旿','周日昕',['jc-240-041']],
+    ['llp-13999','錢塘','王錞','王錚',['jc-245-193']],
+    ['llp-14012','仁和','魏大縉','魏大綸',['jc-246-109']],
+  ]){
+    const records=corpus.filter(r=>r.person_id===id);
+    const find=searchIndex(records);
+    assert.deepEqual(records.map(r=>r.id),ids,name);
+    assert.deepEqual(find(name).map(r=>r.id),ids,name);
+    for(const r of records){
+      assert.equal(r.name,name);
+      assert.equal(r.label,'〔'+place+'〕'+name);
+      if(r.book_id==='jz')assert.equal(r.same_as,ids[0]);
+      // The provincial volume still has a separate page-boundary flag.
+      if(r.id!=='jc-279-201')assert.ok(!r.pending_review,r.id);
+    }
+    if(years)assert.deepEqual(records.slice(0,2).map(r=>[r.session_year,r.exam_type]),
+      [[years[0],'會試'],[years[1],'鄉試']]);
+    for(const wrong of prior.split(' '))assert.equal(find(wrong).length,0,wrong);
+  }
   const shang=corpus.find(r=>r.id==='jz-091-026');
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
