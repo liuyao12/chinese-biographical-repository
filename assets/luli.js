@@ -518,6 +518,23 @@ export function byPerson(rows) {
   return groups;
 }
 
+// Use only the direct, same-person links checked by the exporter.
+function originalRecord(r,ids) {
+  const target=ids.get(r.same_as);
+  return target&&target.person_id===r.person_id&&!target.same_as?target:r;
+}
+
+// Resolve before filtering so even two reprints without their original in
+// the results represent one biography. Rebuild when the catalogue refreshes.
+export function biographyCounter(rows) {
+  const ids=new Map(rows.map(r=>[r.id,r]));
+  return (hits=rows)=>{
+    const originals=new Set();
+    for(const r of hits) originals.add(originalRecord(r,ids).id);
+    return originals.size;
+  };
+}
+
 // Resolve against all sources for the person, even when only a reprint
 // matched a book, volume or text filter. Never infer a match from a name.
 export function groupReprints(rows,visible=rows) {
@@ -525,8 +542,7 @@ export function groupReprints(rows,visible=rows) {
   const hits=new Set(visible.map(r=>r.id));
   const groups=new Map();
   for(const r of rows){
-    const target=ids.get(r.same_as);
-    const first=target&&target.person_id===r.person_id&&!target.same_as?target:r;
+    const first=originalRecord(r,ids);
     if(!groups.has(first.id))groups.set(first.id,[first]);
     if(first!==r)groups.get(first.id).push(r);
   }

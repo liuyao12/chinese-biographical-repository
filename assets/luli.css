@@ -54,7 +54,7 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 #coverage nav a { display:flex; align-items:center; gap:.5rem; border:1px solid #d2dbd1; background:white; border-radius:3px; padding:.22rem .54rem }
 #coverage nav a:hover { border-color:var(--rw-ochre) }
 #coverage nav small { color:var(--rw-muted) }
-#count { color:var(--rw-ochre); font-size:1.15rem; font-variant-numeric:tabular-nums }
+#count,#biography-count { color:var(--rw-ochre); font-size:1.15rem; font-weight:400; font-variant-numeric:tabular-nums; white-space:nowrap }
 .head,.witness,.profile { display:grid; grid-template-columns:1.29fr 1.16fr .85fr 6.35rem 1.03fr; align-items:baseline; gap:.85rem; padding:.9rem .65rem }
 .sibling-order { display:inline-block; font-size:.95rem; font-weight:400; color:var(--rw-muted) }
 .sibling-order:not(:first-child) { margin-inline-start:.5em }

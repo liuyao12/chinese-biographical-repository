@@ -377,6 +377,8 @@ export default {
   'To':'迄',
   'Latest birth year':'最晚生年',
   'People · {people}':'{people} 人',
+  'Biographies · {count}':'{count} 份履歷',
+  'Identical reprints count once. All source citations are retained.':'同版履歷只計一次，保留各書出處。',
   'Register comparisons':'名錄參校',
   'Regional filters group historical variants by prefecture and county. Expand a note for the original wording and evidence.':'地域依府縣歸類，原稱照錄。江南徽州府可在安徽查得。展開標記可查依據。',
   'Provisional transcription · separate search terms with spaces':'初錄待校 · 多個關鍵詞請用空格分開',

@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram,groupReprints} from './luli.js';
+import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,openingPage,viewerURL,degreeHistogram,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -256,6 +256,7 @@ function showCoverage(rows,groups) {
 async function open() {
   let {rows}=await loadLuli();
   let people=byPerson(rows),clans=clanLookup(rows);
+  let countBiographies=biographyCounter(rows);
   let allDegrees=degreeHistogram(rows,people);
   function books() {
     const groups=sourceGroups(rows);
@@ -432,6 +433,7 @@ async function open() {
     };
     groups=[...byPerson(hits)];
     el('count').innerHTML=groups.length ? ui('People · {people}',{people:groups.length}) : ui('No matching biographies.');
+    el('biography-count').innerHTML=groups.length ? ' · '+ui('Biographies · {count}',{count:countBiographies(hits)}) : '';
     const target=location.hash.slice(1);
     const idx=target?groups.findIndex(([,group])=>group.some(r=>r.id===target)):-1;
     showPage(idx<0?0:Math.floor(idx/pageSize));
@@ -511,6 +513,7 @@ async function open() {
     const expandedReigns=new Set(Array.from(yearsPanel.querySelectorAll('details[open] summary'),n=>n.firstChild.textContent));
     rows=snapshot.rows;
     people=byPerson(rows);
+    countBiographies=biographyCounter(rows);
     allDegrees=degreeHistogram(rows,people);
     clans=clanLookup(rows);
     state.surname=clans.canonical(state.surname);

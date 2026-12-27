@@ -1,10 +1,36 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {byPerson,groupReprints,inSource,openingPage} from '../assets/luli.js';
+import {biographyCounter,byPerson,groupReprints,inSource,openingPage} from '../assets/luli.js';
 
 const rows=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 const people=byPerson(rows);
+
+test('the result total matches all rendered biographies before pagination',()=>{
+  const count=biographyCounter(rows);
+  for(const hits of [rows,inSource(rows,'jc'),inSource(rows,'jz'),inSource(rows,'jz',3),[]]){
+    let total=0;
+    for(const [id,selected] of byPerson(hits)){
+      total+=groupReprints(people.get(id),selected).filter(r=>r.matched).length;
+    }
+    assert.equal(count(hits),total);
+  }
+  assert.equal(count(),rows.length-rows.filter(r=>r.same_as).length);
+  const kong=people.get('llp-20015');
+  assert.equal(count(kong),2);
+  assert.equal(count(kong.filter(r=>['jc','jz'].includes(r.book_id))),1);
+  assert.equal(count(rows.filter(r=>r.id.startsWith('jz-008-247'))),2);
+});
+
+test('two matching copies count once even if the original is filtered out',()=>{
+  const a={id:'a',person_id:'one'};
+  const b={...a,id:'b',same_as:'a'},c={...b,id:'c'};
+  const d={...b,id:'d',person_id:'two'},e={...b,id:'e',same_as:'missing'};
+  const count=biographyCounter([a,b,c,d,e]);
+  assert.equal(count([b,c]),1);
+  assert.equal(count([a,b,c,d,e]),3);
+  assert.equal(count([]),0);
+});
 
 test('every source is cited once, including a copy selected by itself',()=>{
   const seen=new Set();
