@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {compactYears} from './year-display.js';
 import {escapeHTML as h} from './core.js';
 import {t,ui} from './i18n.js';
@@ -6,13 +7,13 @@ export function subjects(r) {
   return r.person ? [r,...(r.others || [])] : [];
 }
 export function selectImages(rows, {person,kind,group,search}) {
-  const terms = (search || '').trim().toLowerCase().split(/\s+/);
+  const terms = foldVariants(search || '').trim().toLowerCase().split(/\s+/);
   return rows.filter(r => {
     if (group && group !== r.group) return false;
     if (kind && (kind === 'linked' ? !r.person : kind !== r.kind)) return false;
     if (person && !subjects(r).some(p => p.person === person)) return false;
-    const text = [r.group,r.title,r.date,r.artist,r.accession,r.file,r.id,
-      ...subjects(r).flatMap(p => [p.person,p.label])].join(' ').toLowerCase();
+    const text = foldVariants([r.group,r.title,r.date,r.artist,r.accession,r.file,r.id,
+      ...subjects(r).flatMap(p => [p.person,p.label])].join(' ')).toLowerCase();
     return terms.every(term => text.includes(term));
   });
 }

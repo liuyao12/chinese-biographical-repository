@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 // A fold covers indentation within one transcription grid. These display
 // intervals are deliberately separate from CBR's evidence of kinship.
 export function assembleTables(data, originals) {
@@ -103,13 +104,13 @@ export function reveal(cell, closed) {
 }
 
 export function findCells(grid, query) {
-  const q = query.trim();
+  const q = foldVariants(query.trim());
   if (!q) return [];
   return Array.from(grid.cells.values()).filter(cell => {
-    if (cell.text.includes(q)) return true;
+    if (foldVariants(cell.text).includes(q)) return true;
     const {surname} = cell.row.section;
-    return q.startsWith(surname) && q.length > surname.length &&
-      cell.parts.some(({value, mark}) => mark && (!mark.role || mark.role === 'name') && surname + value === q);
+    return q.startsWith(foldVariants(surname)) && q.length > surname.length &&
+      cell.parts.some(({value, mark}) => mark && (!mark.role || mark.role === 'name') && foldVariants(surname + value) === q);
   });
 }
 

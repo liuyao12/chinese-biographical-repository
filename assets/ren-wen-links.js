@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {sourcePassageURL} from './corpus-reader.js';
 import {nativeTableURL} from './native-table-links.js';
 
@@ -47,12 +48,12 @@ export function chapterPeople(paragraphs) {
 }
 
 export function chapterMatches(works, term) {
-  const query = term.trim().toLowerCase();
+  const query = foldVariants(term.trim()).toLowerCase();
   if (!query) return [];
   const matches = [];
   for (const work of works) for (const book of work.books) {
     const label = [book.title,book.citation_title].filter(Boolean).join(' ');
-    if (!label.toLowerCase().includes(query)) continue;
+    if (!foldVariants(label).toLowerCase().includes(query)) continue;
     const url = work.work_id === 'w-shiji' ? 'shiji.html#chapter=' + book.number :
       'reader.html#' + new URLSearchParams({work:work.work_id,book:book.book_id});
     matches.push({url,label,title:work.title,chapter:book.citation_title,volume:book.title});

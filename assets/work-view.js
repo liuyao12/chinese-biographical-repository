@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {fetchData} from './data-cache.js';
 import {t, ui, bindText, getLocale} from './i18n.js';
 import {escapeHTML as h,safeURL} from './core.js';
@@ -14,8 +15,8 @@ const external=(url,label)=>safeURL(url)?`<a href="${h(safeURL(url))}" target="_
     const catalog=await response.json(),byWork=new Map(works.map(w=>[w.id,w])),byPerson=new Map(people.map(p=>[p.id,p]));
     const select=$('work-select'),search=$('work-search');
     function options(){
-      const needle=search.value.trim().toLocaleLowerCase();
-      const matching=works.filter(w=>w.identificationStatus!=='needs-review').filter(w=>[w.title,...w.attestedTitles].join(' ').toLocaleLowerCase().includes(needle));
+      const needle=foldVariants(search.value.trim()).toLocaleLowerCase();
+      const matching=works.filter(w=>w.identificationStatus!=='needs-review').filter(w=>foldVariants([w.title,...w.attestedTitles].join(' ')).toLocaleLowerCase().includes(needle));
       select.innerHTML=matching.map(w=>`<option value="${h(w.id)}">${h(w.title)}</option>`).join('');
       const current=decodeURIComponent(location.hash.slice(1));if(matching.some(w=>w.id===current))select.value=current;
       bindText($('work-count'), '{count} / {total} works', {count:matching.length,total:works.length});

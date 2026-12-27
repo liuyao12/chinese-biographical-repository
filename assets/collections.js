@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {escapeHTML as h,safeURL} from './core.js';
 import {yearWithCycle} from './year-display.js';
 import {citedEvents,periodWitnesses} from './jiapu-event-index.js';
@@ -33,8 +34,8 @@ async function show() {
   if(input.dataset.key!==key)input.value='';
   input.dataset.key=key;
   input.oninput=()=>{
-    const q=input.value.trim();
-    $('#list').innerHTML=[...entries].filter(([,r])=>name(r).includes(q)).map(([k])=>go(k)).join('')||'未檢出';
+    const q=foldVariants(input.value.trim());
+    $('#list').innerHTML=[...entries].filter(([,r])=>foldVariants(name(r)).includes(q)).map(([k])=>go(k)).join('')||'未檢出';
   };
   input.oninput();
   const selected=$('#list [aria-current]');

@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,t,bindText} from './i18n.js';
 import {loadLuli,watchLuli,bannerMembers,bannerURL,citeBiography} from './luli.js';
@@ -18,7 +19,7 @@ title();
 window.addEventListener('hashchange',title);
 window.addEventListener('renwen:languagechange',title);
 const variants=new Map('镶鑲 黄黃 庆慶 蓝藍 领領 参參 叅參 㕘參 满滿 乌烏 尔爾 达達 纳納 禅禪 继繼 顺順 图圖 温溫 枢樞 双雙 长長'.split(' ').map(([a,b])=>[a,b]));
-const fold=s=>Array.from(s,c=>variants.get(c)||c).join('');
+const fold=s=>Array.from(foldVariants(s),c=>variants.get(c)||c).join('');
 
 function memberHTML(records) {
   const first=records[0];

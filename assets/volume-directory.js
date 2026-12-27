@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {escapeHTML as h,safeURL} from './core.js';
 import {ui} from './i18n.js';
 import {chapterDirectoryMap,sourceCitation} from './source-caption.js';
@@ -24,9 +25,9 @@ export function volumeModel(directory,workId,index,query='') {
  const work=directory?.works?.find(w=>w.work_id===workId);
  if(!work)return null;
  const entries=(index?.chapters || []).filter(e=>e.work_id===workId&&imported(e));
- const term=String(query).trim();
+ const term=foldVariants(String(query).trim());
  const books=work.books.map(book=>({...book,entries:entries.filter(e=>e.book_id===book.book_id)}))
-  .filter(b=>!term || [b.title,b.citation_title,b.category,b.book_id,String(b.number),...b.entries.map(e=>e.title)].some(s=>typeof s==='string'&&s.includes(term)));
+  .filter(b=>!term || [b.title,b.citation_title,b.category,b.book_id,String(b.number),...b.entries.map(e=>e.title)].some(s=>typeof s==='string'&&foldVariants(s).includes(term)));
  return {work,books,volume_count:work.books.length,imported_count:entries.length};
 }
 const bookLabelHTML=b=>[h(b.title || (Number.isInteger(b.number)?'卷'+b.number:'')),b.citation_title && '<cite class="rw-title">'+h(b.citation_title)+'</cite>'].filter(Boolean).join(' · ') || h(b.book_id);

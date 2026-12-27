@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {princelyLabelParts} from './jiapu/layout/contextual-dynasty-title.js';
 import {summarizeNameComponents,displayPersonalName} from './name-components.js';
 /** Discovery uses published indexes only; aliases never become extra people. */
@@ -54,10 +55,10 @@ export function canonicalProfiles(people, index, directory = null) {
   }).sort((a,b)=>a.label.localeCompare(b.label,'zh-Hant')||a.id.localeCompare(b.id));
 }
 export function searchPeople(people, query) {
-  const q=query.trim().toLocaleLowerCase();if(!q)return people;
+  const q=foldVariants(query.trim()).toLocaleLowerCase();if(!q)return people;
   const ranked=[];
   for(const p of people){
-    const names=p.names.map(n=>n.toLocaleLowerCase());
+    const names=p.names.map(n=>foldVariants(n).toLocaleLowerCase());
     const rank=names.includes(q)?0:names.some(n=>n.startsWith(q))?1:names.some(n=>n.includes(q))?2:p.id.toLowerCase().includes(q)?3:-1;
     if(rank>=0)ranked.push({p,rank});
   }

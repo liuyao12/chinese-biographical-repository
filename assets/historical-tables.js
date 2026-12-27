@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 /** Pure source-table layout: transpose geometry, never reinterpret cell text. */
 export function safeSourceURL(value) {
   try { const u = new URL(value); return ['https:', 'http:'].includes(u.protocol) ? u.href : ''; } catch { return ''; }
@@ -30,8 +31,8 @@ export function layoutCells(table, horizontal = false) {
   })));
 }
 export function findCells(table, query) {
-  const term = String(query).trim();
-  return term ? continuousRows(table).flatMap(row => row.cells.filter(c => c.text.includes(term)).map(c => c.id)) : [];
+  const term = foldVariants(String(query).trim());
+  return term ? continuousRows(table).flatMap(row => row.cells.filter(c => foldVariants(c.text).includes(term)).map(c => c.id)) : [];
 }
 export function parseTableHash(hash, allowedIDs) {
   const p = new URLSearchParams(hash.replace(/^#/, ''));

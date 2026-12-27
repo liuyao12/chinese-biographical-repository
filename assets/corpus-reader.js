@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {layerParagraph} from './commentary-layers.js';
 import {sourceCitation} from './source-caption.js';
 import {workMentionHTML} from './work-titles.js';
@@ -121,7 +122,7 @@ export function chapterParagraph(paragraph, people = {}, context = null, workTit
   return layerParagraph(paragraph,`<p id="${h(paragraph.id)}" data-source-text>${fragments.join('')}</p>`,extraHTML + biographies);
 }
 export function filteredChapters(index, category, query = '') {
-  const term = query.trim();
+  const term = foldVariants(query.trim());
   return index.chapters.filter(c => (!category || category === 'all' || c.category === category)
-    && (!term || c.title.includes(term) || String(c.number) === term || c.excerpts?.some(e => e.title.includes(term))));
+    && (!term || foldVariants(c.title).includes(term) || String(c.number) === term || c.excerpts?.some(e => foldVariants(e.title).includes(term))));
 }

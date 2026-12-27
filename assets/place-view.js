@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {fetchData} from './data-cache.js';
 import {escapeHTML as h,safeURL} from './core.js';
 import {placeURL} from './place-model.js';
@@ -23,13 +24,13 @@ try {
       $('place-results').innerHTML=`<a href="places.html">← ${en()?'All places':'全部地名'}</a><h1>${h(p.label)}</h1><p>${h(p.display)}${p.provinceExpression?' · '+h(p.provinceExpression):''}</p><p class="place-note">${en()?'Source-limited draft; historical jurisdiction, coordinates and identification need review.':'來源限定初稿；歷史政區、坐標與身分仍需審校。'}</p><p>${h(p.resolution)}</p><p>${h(p.spellingForms.join(' · '))}</p><h2>${en()?'Source occurrences':'原文出處'}</h2><ul class="place-evidence">${evidence.slice(page*SIZE,(page+1)*SIZE).map(occurrence).join('')}</ul>`;
       paginate(evidence.length);return;
     }
-    const needle=$('place-search').value.trim().toLocaleLowerCase();let rows;
+    const needle=foldVariants($('place-search').value.trim()).toLocaleLowerCase();let rows;
     if($('place-mode').value==='candidates'){
       if(!candidates){const r=await fetchData('data/editorial/place-candidates.json');if(!r.ok)throw Error('候選資料無法載入');candidates=(await r.json()).candidates;}
-      rows=candidates.filter(c=>`${c.quote} ${c.witness}`.toLocaleLowerCase().includes(needle));
+      rows=candidates.filter(c=>foldVariants(`${c.quote} ${c.witness}`).toLocaleLowerCase().includes(needle));
       $('place-results').innerHTML=rows.slice(page*SIZE,(page+1)*SIZE).map(c=>`<article class="place-candidate"><strong>${h(c.quote)}</strong><p>${h(c.context)}</p><a href="${h(readerURL(c.witness,c.passage))}">${h(c.passage)}</a><small> · ${en()?'Lexical candidate only — not an entity identification':'僅字形候選，未作實體認定'}</small></article>`).join('');
     }else{
-      rows=records.filter(p=>`${p.label} ${p.display} ${p.provinceExpression||''} ${p.spellingForms.join(' ')}`.toLocaleLowerCase().includes(needle));
+      rows=records.filter(p=>foldVariants(`${p.label} ${p.display} ${p.provinceExpression||''} ${p.spellingForms.join(' ')}`).toLocaleLowerCase().includes(needle));
       $('place-results').innerHTML=rows.slice(page*SIZE,(page+1)*SIZE).map(p=>`<article class="place-record"><h2><a href="${h(placeURL(p.id))}">${h(p.label)}</a></h2><p>${h(p.display)}${p.provinceExpression?' · '+h(p.provinceExpression):''}</p><small>${p.evidence.length} ${en()?'occurrences · proposed identification':'處提及 · 待覆核'}</small></article>`).join('');
     }
     $('place-count').textContent=`${rows.length} ${en()?'records':'筆'}`;paginate(rows.length);

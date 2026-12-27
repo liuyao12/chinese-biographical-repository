@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {ui,t} from './i18n.js';
 import {loadLuli,watchLuli,citeBiography,bookLabel,byPerson} from './luli.js';
 import {escapeHTML as h,properNameHTML} from './core.js';
@@ -92,7 +93,7 @@ export function loadHomeCatalog() {
         .flatMap(node => node.dataset.i18n
           ? [node.dataset.i18n,t(node.dataset.i18n,{},'zh-Hant')] : [node.textContent])
         .concat(card.dataset.search || [])
-        .map(text => text.toLocaleLowerCase())
+        .map(text => foldVariants(text).toLocaleLowerCase())
     }))
   }));
   const scope = document.querySelector('.rw-scope');
@@ -107,7 +108,7 @@ export function loadHomeCatalog() {
       parts.join(' · ') || ui('No matching works. Try another title or author.');
   }
   function filter() {
-    const term = query.value.trim().toLocaleLowerCase();
+    const term = foldVariants(query.value.trim()).toLocaleLowerCase();
     if (term && beforeSearch === undefined) beforeSearch = epitaphs?.open;
     let count = 0;
     for (const {section, cards} of groups) {

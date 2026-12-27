@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui} from './i18n.js';
 import {chapterPeople, peopleIndex, personSources} from './ren-wen-links.js';
@@ -13,7 +14,7 @@ function disclosure(title, filter, render) {
   const input = box.querySelector('input'), list = box.querySelector('.rw-scroll');
   function update() {
     if (!box.open) return;
-    list.innerHTML = render(input.value.trim()) || ui('No matching entries.');
+    list.innerHTML = render(foldVariants(input.value.trim())) || ui('No matching entries.');
     list.scrollTop = 0;
   }
   box.addEventListener('toggle',update);
@@ -38,7 +39,7 @@ export function linkSources(nav, person) {
   if (!groups.size) return;
   const {box} = disclosure(ui('Texts mentioning this person · {count}',{count:groups.size}), 'Filter by source or passage ID', query => {
     return [...groups.values()].map(group => {
-      const matches = group.filter(row => [row.title,row.id,row.work].some(s => s?.includes(query)));
+      const matches = group.filter(row => [row.title,row.id,row.work].some(s => s && foldVariants(s).includes(query)));
       if (!matches.length) return '';
       const first = matches[0];
       const title = (first.work === 'w-shiji' && !first.title.includes('史記') ? '《史記》' : '') + first.title;
@@ -72,7 +73,7 @@ export function linkChapter(root, chapter, paragraphs) {
         const entry = labels?.get(row.id);
         const forms = [...row.forms];
         const label = entry?.label || forms[0];
-        if (![...forms,...(entry?.names || []),row.id].some(s => s.includes(query))) return '';
+        if (![...forms,...(entry?.names || []),row.id].some(s => foldVariants(s).includes(query))) return '';
         const locations = row.mentions.map(ref => ({url:route(ref),id:ref.mention_id}));
         const first = document.getElementById(locations[0].id);
         const profile = first?.getAttribute('href') || 'person.html#' + encodeURIComponent(row.id);
@@ -92,12 +93,12 @@ export function linkChapter(root, chapter, paragraphs) {
     if (!query) return ui('Enter words to see the matching passages.');
     const matches = [];
     for (const p of paragraphs) {
-      const i = p.text.indexOf(query);
+      const i = foldVariants(p.text).indexOf(query);
       if (i < 0) continue;
       const before = Array.from(p.text.slice(0,i)).slice(-14).join('');
       const after = Array.from(p.text.slice(i+query.length)).slice(0,18).join('');
       matches.push('<a href="' + h(route({paragraph_id:p.id})) + '">' + h(before) +
-        '<mark>' + h(query) + '</mark>' + h(after) + '</a>');
+        '<mark>' + h(p.text.slice(i,i+query.length)) + '</mark>' + h(after) + '</a>');
     }
     return matches.length ? ui('{count} matching passages',{count:matches.length}) + matches.join('') : '';
   });

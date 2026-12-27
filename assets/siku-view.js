@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {escapeHTML as h} from './core.js';
 import {ui} from './i18n.js';
 import {catalogue, historyURL, bodyHTML, noteHTML, citation, edition, headingLine, yuHTML, bindScans} from './siku.js';
@@ -32,11 +33,11 @@ function start({entries,endings}) {
   const links = [...list.querySelectorAll('a')];
   const sections = entries.map(e => el(e.id));
   el('sk-search').addEventListener('input', event => {
-    const term = event.target.value.trim().replace(/^卷0*/, '');
+    const term = foldVariants(event.target.value.trim()).replace(/^卷0*/, '');
     links.forEach((a,i) => {
       const e = entries[i];
       a.hidden = ![e.title,e.heading,e.volume.title,e.volume.book_id.slice(-3),e.copy,e.group]
-        .some(x => x?.includes(term));
+        .some(x => x && foldVariants(x).includes(term));
     });
     for (const b of list.querySelectorAll('b')) {
       let sibling = b.nextElementSibling;

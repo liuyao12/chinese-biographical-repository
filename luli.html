@@ -6,7 +6,7 @@
      Bump these asset versions together when their interface changes. -->
 <script type="importmap">
 {"imports":{
-  "./assets/luli.js":"./assets/luli.js?v=20261227-1",
+  "./assets/luli.js":"./assets/luli.js?v=20261227-2",
   "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-1"
 }}
 </script>
@@ -146,7 +146,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261227-1').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261227-2').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{
@@ -156,6 +156,6 @@
     console.error(error);
   }).finally(()=>clearTimeout(slow));
 </script>
-<script type="module" src="assets/banner-units.js?v=20261227-1"></script>
+<script type="module" src="assets/banner-units.js?v=20261227-2"></script>
 </body>
 </html>

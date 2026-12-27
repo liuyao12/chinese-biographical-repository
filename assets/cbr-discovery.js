@@ -1,3 +1,4 @@
+import {foldVariants} from './search-variants.js';
 import {escapeHTML as h} from './core.js';
 import {ui,t} from './i18n.js';
 import {canonicalProfiles,filterPeople,facetCounts} from './corpus-discovery.js';
@@ -27,7 +28,7 @@ function renderFacets(){
     const options=counts[key] || [];
     const values=new Map(options.map(item=>[item.value,item.count]));
     for(const value of selection[key])if(!values.has(value))values.set(value,0);
-    return `<fieldset class="person-facet"><legend>${ui(label)}${selection[key].length?` <small>(${selection[key].length})</small>`:''}</legend>${(values.size>12 || facetSearch[key])?`<label class="facet-search-label">${ui('Find a filter')}<input type="search" data-facet-search="${key}" value="${h(facetSearch[key])}" autocomplete="off"></label>`:''}<div class="person-facet-options">${[...values].map(([value,count],index)=>`<label class="person-facet-option"${facetSearch[key]&&!String(value==='__unknown__'?t('Not recorded'):value).toLocaleLowerCase().includes(facetSearch[key].toLocaleLowerCase())?' hidden':''}><input type="checkbox" data-facet="${key}" value="${h(value)}" id="facet-${key}-${index}"${selection[key].includes(value)?' checked':''}${!count&&!selection[key].includes(value)?' disabled':''}><span>${facetLabel(value)}</span><small class="facet-count">${count}</small></label>`).join('')}</div></fieldset>`;
+    return `<fieldset class="person-facet"><legend>${ui(label)}${selection[key].length?` <small>(${selection[key].length})</small>`:''}</legend>${(values.size>12 || facetSearch[key])?`<label class="facet-search-label">${ui('Find a filter')}<input type="search" data-facet-search="${key}" value="${h(facetSearch[key])}" autocomplete="off"></label>`:''}<div class="person-facet-options">${[...values].map(([value,count],index)=>`<label class="person-facet-option"${facetSearch[key]&&!foldVariants(value==='__unknown__'?t('Not recorded'):value).toLocaleLowerCase().includes(foldVariants(facetSearch[key]).toLocaleLowerCase())?' hidden':''}><input type="checkbox" data-facet="${key}" value="${h(value)}" id="facet-${key}-${index}"${selection[key].includes(value)?' checked':''}${!count&&!selection[key].includes(value)?' disabled':''}><span>${facetLabel(value)}</span><small class="facet-count">${count}</small></label>`).join('')}</div></fieldset>`;
   }).join('');
   if(focus)[...facetRoot.querySelectorAll('input[data-facet]')].find(input=>input.dataset.facet===focus.key&&input.value===focus.value)?.focus({preventScroll:true});
   document.getElementById('person-filter-clear').disabled=!dimensions.some(([key])=>selection[key].length);
@@ -55,7 +56,7 @@ query.value=parameters.get('q')?.slice(0,200)||'';
 query.addEventListener('input',()=>{page=0;render();});
 document.getElementById('person-clear').addEventListener('click',()=>{query.value='';query.dispatchEvent(new Event('input'));query.focus();});
 facetRoot.addEventListener('change',event=>{const input=event.target,key=input.dataset.facet;if(!dimensions.some(([k])=>k===key))return;selection[key]=input.checked?[...new Set([...selection[key],input.value])]:selection[key].filter(v=>v!==input.value);page=0;render();});
-facetRoot.addEventListener('input',event=>{const input=event.target,key=input.dataset.facetSearch;if(!dimensions.some(([k])=>k===key))return;facetSearch[key]=input.value;for(const row of input.closest('fieldset').querySelectorAll('.person-facet-option'))row.hidden=!row.querySelector('span').textContent.toLocaleLowerCase().includes(input.value.toLocaleLowerCase());});
+facetRoot.addEventListener('input',event=>{const input=event.target,key=input.dataset.facetSearch;if(!dimensions.some(([k])=>k===key))return;facetSearch[key]=input.value;for(const row of input.closest('fieldset').querySelectorAll('.person-facet-option'))row.hidden=!foldVariants(row.querySelector('span').textContent).toLocaleLowerCase().includes(foldVariants(input.value).toLocaleLowerCase());});
 document.getElementById('person-filter-clear').addEventListener('click',()=>{for(const [key] of dimensions){selection[key]=[];facetSearch[key]='';}page=0;render();});
 document.getElementById('person-prev').addEventListener('click',()=>{page--;render();results.scrollIntoView({block:'start'});});
 document.getElementById('person-next').addEventListener('click',()=>{page++;render();results.scrollIntoView({block:'start'});});
