@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
+import {schoolMatches,sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -211,6 +211,18 @@ function affiliation(r) {
   if(at>=0) text+=officerLink(c)+h(r.banner.slice(at+c.officer.length));
   return '<span class="affiliation-line">'+text+'</span>';
 }
+const schoolFields={school:'Studied at',schoolRegister:'Registered at'};
+function schoolLines(row){
+  const notes=row.sources.flatMap(s=>s.schools||[]);
+  if(!notes.length)return '';
+  const lines=Object.entries({school:'肄業',schoolRegister:'學籍'}).map(([key,kind])=>{
+    const names=[...new Set(notes.filter(s=>s.kind===kind).flatMap(s=>s.names))];
+    return names.length?'<small class="school-line">'+ui(schoolFields[key])+' · '+h(names.join('、'))+'</small>':'';
+  });
+  const excerpts=[...new Set(notes.map(s=>s.wording))];
+  return lines.join('')+'<details class="school-evidence"><summary>'+ui('Opening text')+
+    '</summary>'+h(excerpts.join('，'))+'</details>';
+}
 function article(id,hits,rows) {
   const all=groupReprints(rows,hits);
   const visible=all.filter(row=>row.matched);
@@ -229,7 +241,7 @@ function article(id,hits,rows) {
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
-    return '<div lang="zh-Hant">'+title+names+later+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+    return '<div lang="zh-Hant">'+title+names+later+((!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
@@ -272,7 +284,7 @@ function witness(r,data,multi,fields) {
     h(bookLabel(s))+'<br>'+cite(s)+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
   const raw=multi||r.sources.length>1?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     r.sources.map(s=>'<p>'+(r.sources.length>1?h(bookLabel(s))+cite(s)+' · ':'')+
-      h([s.name,...s.names.map(n=>n.kind+n.form),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place].filter(Boolean).join('、'))+
+      h([s.name,...s.names.map(n=>n.kind+n.form),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place,...(s.schools||[]).map(x=>x.wording)].filter(Boolean).join('、'))+
       (s.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+'</p>').join('')+'</details>':'';
   const preview=r.sources.find(s=>openingPage(s))||r;
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
@@ -363,6 +375,41 @@ async function open() {
   state.surname=clans.canonical(state.surname);
   state.geo=[...new Set(params.getAll('geo').filter(Boolean).map(canonicalGeoKey))];
   state.garrison=[...new Set(params.getAll('garrison').filter(Boolean))];
+  const schools=el('schools'),findSchool=el('school-find');
+  for(const key of Object.keys(schoolFields))state[key]=[...new Set(params.getAll(key).filter(Boolean))];
+  schools.open=!!(state.school.length||state.schoolRegister.length);
+  function narrowSchools(){
+    for(const box of schools.querySelectorAll('input[type=checkbox]')){
+      box.parentElement.hidden=!box.checked&&!schoolMatches(box.value,findSchool.value);
+    }
+  }
+  function drawSchools(key,items,total){
+    const list=el(key+'-options'),focus=document.activeElement;
+    el(key+'-total').textContent=total;
+    const offset=list.scrollTop;
+    list.replaceChildren(...items.map(([name,n])=>{
+      const label=document.createElement('label'),box=document.createElement('input'),count=document.createElement('small');
+      box.type='checkbox';
+      box.name=key;
+      box.value=name;
+      box.checked=state[key].includes(name);
+      count.textContent=n;
+      label.append(box,name,count);
+      return label;
+    }));
+    list.scrollTop=offset;
+    if(focus?.name===key)Array.from(list.querySelectorAll('input')).find(b=>b.value===focus.value)?.focus({preventScroll:true});
+    for(const name of state[key]){
+      const button=document.createElement('button');
+      button.type='button';
+      button.innerHTML=ui(schoolFields[key])+' · '+h(name)+' ×';
+      button.onclick=event=>{
+        state[key]=state[key].filter(item=>item!==name);
+        update(event);
+      };
+      el('chosen').append(button);
+    }
+  }
   const stations=el('garrisons'),stationOptions=el('station-options');
   stations.open=!!state.garrison.length;
   function drawStations(items,total) {
@@ -500,6 +547,9 @@ async function open() {
       return button;
     }));
     drawStations(options.garrison,result.stationed);
+    drawSchools('school',options.school,result.studied);
+    drawSchools('schoolRegister',options.schoolRegister,result.registered);
+    narrowSchools();
     for(const kind of selectedDegrees){
       const clear=document.createElement('button');
       clear.type='button';
@@ -558,6 +608,13 @@ async function open() {
     if(!event){
       state.garrison=[];
       stations.open=false;
+      state.school=[];
+      state.schoolRegister=[];
+      findSchool.value='';
+      schools.open=false;
+    }else if(Object.hasOwn(schoolFields,event.target.name)){
+      const key=event.target.name;
+      state[key]=Array.from(el(key+'-options').querySelectorAll('input:checked'),box=>box.value);
     }else if(event.target.name==='garrison'){
       state.garrison=Array.from(stationOptions.querySelectorAll('input:checked'),box=>box.value);
     }
@@ -569,6 +626,10 @@ async function open() {
     else url.searchParams.delete('place');
     for(const k of ['geo','sheng','fu','district','ji','garrison']) url.searchParams.delete(k);
     for(const name of state.garrison)url.searchParams.append('garrison',name);
+    for(const key of Object.keys(schoolFields)){
+      url.searchParams.delete(key);
+      for(const name of state[key])url.searchParams.append(key,name);
+    }
     url.searchParams.delete('year');
     if(degreeYear)url.searchParams.set('degreeYear',degreeYear);
     else url.searchParams.delete('degreeYear');
@@ -610,6 +671,7 @@ async function open() {
     centerSelection(el('banner-filter'));
   });
   form.addEventListener('input',event=>{
+    if(event.target===findSchool){narrowSchools();return;}
     update(event);
     if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
   });

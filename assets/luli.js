@@ -4,6 +4,8 @@ const pairs = '缦縵 壶壺 读讀 蒋蔣 痴癡 汤湯 复復 荪蓀 钵鉢 �
 const variants = new Map(pairs.map(([from,to])=>[from,to]));
 variants.set('罗','羅');
 variants.set('尔','爾');
+variants.set('诂','詁');
+export const schoolMatches=(name,query)=>fold(name).includes(fold(query.trim()));
 const fold = s => Array.from(foldVariants(s.normalize('NFC')), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
   if(!asPrinted && r.sheng==='直隸' && (r.fu==='順天府'||r.fu==='順天')) {
@@ -50,6 +52,7 @@ function rowKeys(row) {
       /^〔(?:宗室|覺羅)〕/.test(row.label)&&row.label,
       ...(row.clan_forms||[row.hala]).filter(Boolean).flatMap(form=>[form,form+row.name,form+'氏'+row.name]),
       row.session,row.exam_type,row.session_year,row.session_label,row.short_place,
+      ...(row.schools||[]).filter(s=>s.kind!=='兼考').flatMap(s=>[s.wording,...s.names]),
       row.kenian&&!row.session_year?'科份不詳':'',
       row.exam_district&&row.exam_district+row.exam_type,
       ...(row.degrees||[]).flatMap(d=>[d.year+d.degree,d.degree+d.year]),
@@ -403,6 +406,26 @@ export function yearPicker(target,rows,initial=[]) {
     }
   };
 }
+// Count distinct candidates, keeping each kind of evidence on its original witness.
+function schoolFacet(choice,kind){
+  const selected=new Set([choice].flat().filter(Boolean));
+  const counts=new Map([...selected].map(name=>[name,new Set()]));
+  const people=new Set();
+  const entries=r=>(r.schools||[]).filter(s=>s.kind===kind);
+  return {
+    accepts:r=>!selected.size||entries(r).some(s=>s.names.some(name=>selected.has(name))),
+    add(r){
+      for(const s of entries(r))for(const name of s.names){
+        if(!counts.has(name))counts.set(name,new Set());
+        counts.get(name).add(r.person_id);
+        people.add(r.person_id);
+      }
+    },
+    options:()=>[...counts].map(([name,ids])=>[name,ids.size])
+      .sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh-Hant')),
+    people
+  };
+}
 export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const terms=termsFor(query);
   if(state.geo?.length)state={...state,geo:state.geo.map(canonicalGeoKey)};
@@ -417,20 +440,30 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const stations=new Set([state.garrison].flat().filter(Boolean));
   const stationCounts=new Map([...stations].map(name=>[name,new Set()]));
   const stationed=new Set();
+  const study=schoolFacet(state.school,'肄業'),registrationSchool=schoolFacet(state.schoolRegister,'學籍');
   const candidates=[];
   for(const r of rows){
     const places=matchPlaces(r,state.scope,terms,people).filter(p=>!state.place||address(p)===state.place);
     const station=garrison(r);
-    if(station&&(!choices.length||choices.includes(examYear(r)))&&
-       places.some(p=>agrees(p,r,selected))){
+    const atStation=!stations.size||stations.has(station);
+    const studies=study.accepts(r),registered=registrationSchool.accepts(r);
+    const eligible=(station||r.schools?.length)&&(!choices.length||choices.includes(examYear(r)))&&
+       places.some(p=>agrees(p,r,selected));
+    if(eligible&&atStation&&r.schools){
+      if(registered)study.add(r);
+      if(studies)registrationSchool.add(r);
+    }
+    if(!studies||!registered)continue;
+    if(station&&eligible){
       if(!stationCounts.has(station))stationCounts.set(station,new Set());
       stationCounts.get(station).add(r.person_id);
       stationed.add(r.person_id);
     }
-    if(!stations.size||stations.has(station))candidates.push({r,places});
+    if(atStation)candidates.push({r,places});
   }
   const matches=choices.length?candidates.filter(({r})=>choices.includes(examYear(r))):candidates;
-  const options={garrison:[...stationCounts].map(([name,ids])=>[name,ids.size])
+  const options={school:study.options(),schoolRegister:registrationSchool.options(),
+    garrison:[...stationCounts].map(([name,ids])=>[name,ids.size])
     .sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh-Hant'))};
   for (const [field,get] of Object.entries(fields)) {
     const counts=new Map();
@@ -477,7 +510,9 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
       geoMatches.push({place:p,id:r.person_id});
     }
   }
-  return {hits,options,addresses,years,reigns,stationed:stationed.size,tree:geographyTree(geoMatches,state.geo||[],state.zhouBranches)};
+  return {hits,options,addresses,years,reigns,stationed:stationed.size,
+    studied:study.people.size,registered:registrationSchool.people.size,
+    tree:geographyTree(geoMatches,state.geo||[],state.zhouBranches)};
 }
 
 export function searchIndex(rows) {

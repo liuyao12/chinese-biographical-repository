@@ -6,8 +6,8 @@
      Bump these asset versions together when their interface changes. -->
 <script type="importmap">
 {"imports":{
-  "./assets/luli.js":"./assets/luli.js?v=20261227-2",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-1"
+  "./assets/luli.js":"./assets/luli.js?v=20261227-3",
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-3"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>清代硃卷及齒錄履歷 · 人文</title>
 <link rel="stylesheet" href="assets/ren-wen.css">
-<link rel="stylesheet" href="assets/luli.css?v=20261227-1">
+<link rel="stylesheet" href="assets/luli.css?v=20261227-3">
 </head>
 <body class="library-home">
 <header>
@@ -52,6 +52,18 @@
       <summary><span data-i18n="Garrison (match any)">駐防地（可複選）</span><small></small></summary>
       <p data-i18n="Includes place names preceding a banner in abbreviated entries.">含旗籍簡錄所冠地名。</p>
       <div id="station-options"></div>
+    </details>
+    <details id="schools">
+      <summary data-i18n="Schools">學校</summary>
+      <p data-i18n="Partial coverage. People are counted once per school. Exams and teaching posts are excluded.">卷首陸續補錄。每校按人計，兼考、任教不計。</p>
+      <input type="search" id="school-find" autocomplete="off" placeholder="查找校名" aria-label="查找校名" data-i18n-placeholder="Find a school" data-i18n-aria-label="Find a school">
+      <fieldset><legend><span data-i18n="Academies and other schools attended">書院等肄業</span><small id="school-total"></small></legend>
+        <div class="school-options" id="school-options"></div>
+      </fieldset>
+      <fieldset><legend><span data-i18n="Government school registration">官學學籍</span><small id="schoolRegister-total"></small></legend>
+        <div class="school-options" id="schoolRegister-options"></div>
+      </fieldset>
+      <p data-i18n="Match any school in each group. Both groups must match the same biography.">組內可複選。兩組都選時，須見於同一份履歷。</p>
     </details>
     <details id="years"><summary data-i18n="Exam year (match any)">科年（可複選）</summary></details>
     <fieldset class="born"><legend data-i18n="Birth year (CE)">生年（西元）</legend>
@@ -146,7 +158,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261227-2').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261227-3').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{

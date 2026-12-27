@@ -31,6 +31,16 @@ form legend,.filters span { display:block; font-size:.85rem; color:var(--rw-mute
 #ji label { display:flex; align-items:center; gap:.4rem; font-size:.96rem; cursor:pointer; padding:.06rem .25rem; border-radius:3px }
 #ji label:has(:checked) { background:#dae7dc }
 #garrisons summary { cursor:pointer; color:var(--rw-ink) }
+#schools summary { cursor:pointer; color:var(--rw-ink) }
+#schools p { margin:.32rem 0; font-size:.81rem }
+#schools legend { width:100%; color:var(--rw-ink); margin-top:.3rem; padding:.5rem .15rem .15rem }
+#schools legend small { float:right }
+#schools small { color:var(--rw-muted); font-size:.85rem; font-variant-numeric:tabular-nums; margin-left:auto }
+.school-options { max-height:13rem; overflow:auto; scrollbar-width:thin; overscroll-behavior:contain }
+.school-options label:not([hidden]) { display:flex; align-items:center; gap:.36rem; font-size:.92rem; cursor:pointer; padding:.09rem .2rem; border-radius:3px }
+.school-options label:is(:hover,:has(:checked)) { background:#dae7dc }
+.school-options input { flex:none; margin:0; width:1rem; height:1rem; accent-color:var(--rw-ink) }
+.witness .school-line { display:block; margin:.2rem 0 0; overflow-wrap:anywhere }
 #garrisons summary small { float:right }
 #garrisons p,#banner-filter+p { margin:.2rem 0; font-size:.81rem }
 #banner-filter:not(:has(button[aria-expanded=true]))+p { display:none }

@@ -6,6 +6,28 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('opening schools distinguish attendance from registration, taking exams and teaching',()=>{
+  const sample=corpus.filter(r=>['jc-090-461','jz-023-001','jc-267-305','jc-277-167','jc-279-177','jz-087-215',
+    'jc-279-201','jc-330-099','jz-098-525','jc-399-195','jz-057-127'].includes(r.id));
+  const all=filterRows(sample,{});
+  assert.equal(all.studied,6);
+  assert.equal(all.registered,5);
+  const counts=new Map(all.options.school);
+  assert.equal(counts.get('紫陽書院'),4);
+  assert.equal(counts.get('詁經精舍'),2);
+  assert.equal(counts.get('嶽麓書院'),1);
+  assert.equal(counts.get('城南書院'),1);
+  assert.equal(counts.has('浙江高等學堂'),false);
+  assert.equal(new Map(all.options.schoolRegister).get('金華府學'),2);
+  assert.deepEqual(new Set(filterRows(sample,{school:'詁經精舍'}).hits.map(x=>x.name)),new Set(['陸懋勳','王爲榦']));
+  const both=filterRows(sample,{school:['詁經精舍','紫陽書院'],schoolRegister:['金華府學']});
+  assert.deepEqual(both.hits.map(r=>r.id),['jc-267-305','jc-399-195','jz-057-127']);
+  assert.equal(new Map(both.options.school).get('詁經精舍'),0);
+  assert.equal(filterRows(sample,{school:'紫陽書院',year:['1888']}).hits.length,0);
+  assert.deepEqual(filterRows(sample,{school:'紫陽書院',surname:'陸'}).hits.map(r=>r.id),['jc-279-201']);
+  assert.equal(byPerson(filterRows(sample,{school:['嶽麓書院','城南書院']}).hits).size,1);
+  assert.deepEqual(new Set(searchIndex(sample)('诂经精舍').map(r=>r.name)),new Set(['陸懋勳','王爲榦']));
+});
 test('brothers sharing a printed column have separate IDs and the same physical citation',()=>{
   const first={id:'test-004-057-3',volume:4,printed_first:57,printed_last:57,locator_kind:'scan',scan_part:'column'};
   const brother={...first,id:'test-004-057-5',scan_column:3};
