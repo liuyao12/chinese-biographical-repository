@@ -13,6 +13,27 @@ test('brothers sharing a printed column have separate IDs and the same physical 
   assert.equal(citeBiography(first,number),3);
   assert.equal(citeBiography(brother,number),3);
 });
+test('the 1850 audience and the mixed 1861 register retain distinct sessions and degree evidence',()=>{
+  const bg=inSource(corpus,'bg1850'),mj=inSource(corpus,'mj1861');
+  assert.equal(byPerson(bg).size,186);
+  assert.ok(bg.every(r=>r.session_year===1850&&r.exam_type==='朝考'));
+  assert.equal(degreeHistogram(bg).years.get(1849).拔貢.size,186);
+  assert.equal(byPerson(mj).size,878);
+  assert.ok(mj.every(r=>r.session_year===1861));
+  assert.equal(degreeHistogram(mj).years.get(1861).拔貢.size,16);
+  assert.equal(degreeHistogram(mj).totals.優貢,0);
+  for(const [x,y,column] of [['林品桂','林品南',4],['葉大湜','葉大烠',1],['黨吉新','黨銘新',3]]){
+    const [a,b]=[x,y].map(name=>mj.find(r=>r.name===name));
+    assert.notEqual(a.person_id,b.person_id);
+    assert.equal(a.volume,b.volume);
+    assert.equal(a.printed_first,b.printed_first);
+    for(const r of [a,b])assert.equal(citeBiography(r,(_,v)=>v.n),column);
+  }
+  const zhang=['jc-215-269','jz-075-213','mj1861-004-006-2'].map(id=>corpus.find(r=>r.id===id));
+  assert.equal(byPerson(zhang).size,1);
+  assert.ok(zhang.every(r=>r.name==='張金銘'&&r.zhou==='膠州'));
+  assert.equal(corpus.find(r=>r.id==='jz-046-131').name,'張延緒');
+});
 test('the histogram counts each person once per degree across witnesses and skips undated or conflicting results',()=>{
   const r={person_id:'one',exam_type:'會試',session_year:1814};
   const a={...r,degrees:[{degree:'進士',year:1817},{degree:'舉人',year:1810}]};
@@ -276,6 +297,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('supplement_pages');
   allowed.add('kenian');
   allowed.add('scan_part');
+  allowed.add('scan_column');
   allowed.add('same_as');
   allowed.add('degrees');
   for(const r of corpus.filter(r=>r.kenian)){
@@ -303,7 +325,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -311,7 +333,13 @@ test('each biography has its own source locator and text-only public fields',()=
           assert.equal(r.printed_last,prev.printed_last);
           assert.deepEqual([prev.name,r.name],['李雲棟','李雲松']);
         }else assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
-        assert.ok(Number(prev.id.split('-')[3]||1)<Number(r.id.split('-')[3]||1));
+        const a=Number(prev.id.split('-')[3]||1),b=Number(r.id.split('-')[3]||1);
+        const left=prev.scan_column??a,right=r.scan_column??b;
+        if(left===right){
+          assert.equal(r.scan_part,'column');
+          assert.equal(r.scan_column,left);
+          assert.ok(a<b);
+        }else assert.ok(left<right);
         assert.notEqual(prev.person_id,r.person_id);
       } else if(prev) assert.ok(prev.printed_first<r.printed_first && prev.printed_last<=r.printed_first);
     }else if(prev && r.printed_first<=prev.printed_last){
