@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
-import {degreeHistogram,sourceGroups,zhouBranches,canonicalGeoKey,within} from '../assets/luli.js';
+import {degreeHistogram,reignBands,sourceGroups,zhouBranches,canonicalGeoKey,within} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
@@ -21,6 +21,7 @@ test('the 1850 audience and the mixed 1861 register retain distinct sessions and
   assert.equal(byPerson(mj).size,878);
   assert.ok(mj.every(r=>r.session_year===1861));
   assert.equal(degreeHistogram(mj).years.get(1861).拔貢.size,16);
+  assert.equal(degreeHistogram(mj,byPerson(corpus)).years.get(1861).拔貢.size,20);
   assert.equal(degreeHistogram(mj).totals.優貢,0);
   for(const [x,y,column] of [['林品桂','林品南',4],['葉大湜','葉大烠',1],['黨吉新','黨銘新',3]]){
     const [a,b]=[x,y].map(name=>mj.find(r=>r.name===name));
@@ -850,8 +851,18 @@ test('a common profile never overwrites divergent readings',()=>{
   assert.deepEqual([...compare('吉達善').variants.values()].map(v=>v.birth),['午時','吉時']);
   assert.equal(compare('蔡紹洛').info.rank,'');
 });
+test('reign bands clip at chart edges and retain the full reign origin',()=>{
+  assert.deepEqual(reignBands(1789,1796),[
+    {name:'乾隆',origin:1736,start:1789,end:1795},
+    {name:'嘉慶',origin:1796,start:1796,end:1796}
+  ]);
+  assert.deepEqual(reignBands(1861,1861),[{name:'咸豐',origin:1851,start:1861,end:1861}]);
+});
 test('regnal years, CE dates and examination designations belong to each dated source',()=>{
   const starts={順治:1644,康熙:1662,雍正:1723,乾隆:1736,嘉慶:1796,道光:1821,咸豐:1851,同治:1862,光緒:1875,宣統:1909};
+  const bands=reignBands(1644,1911);
+  assert.deepEqual(Object.fromEntries(bands.map(b=>[b.name,b.origin])),starts);
+  for(const [i,b] of bands.entries())assert.equal(b.end+1,bands[i+1]?.start??1912);
   for(const r of corpus){
     if(!r.session){
       assert.ok(!r.session_year&&!r.session_kind&&!r.regnal_year&&!r.session_label);

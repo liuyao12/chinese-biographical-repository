@@ -200,21 +200,37 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #degree-tip { position:fixed; max-width:calc(100vw - 12px); box-sizing:border-box; z-index:20; pointer-events:none; background:#173f36; color:white; border-radius:4px; padding:.35rem .65rem; box-shadow:0 2px 8px #0002; font-size:.85rem }
 .degree-figure { --height:9rem; display:grid; grid-template-columns:2.1rem minmax(0,1fr); gap:.5rem; color:var(--rw-muted); font-size:.76rem }
 .degree-figure[hidden] { display:none }
-#degree-axis,#degree-plot { display:grid; row-gap:2.25rem; padding:.45rem 0 1.5rem }
+#degree-axis,#degree-plot { display:grid; row-gap:3.8rem; padding:.45rem 0 3.15rem }
 #degree-axis>div { height:var(--height); display:flex; flex-direction:column; justify-content:space-between; text-align:right; line-height:0 }
 .degree-strip { display:grid; min-width:0; grid-template-columns:repeat(var(--columns),minmax(0,1fr)); position:relative; height:var(--height); border-bottom:1px solid #95a8a0; background:linear-gradient(var(--rw-rule) 1px, transparent 1px) 0 0/100% calc(100% / var(--levels)) }
 #degree-plot button { grid-row:1; display:flex; justify-content:center; align-items:end; position:relative; border:none; background:transparent; padding:0; border-radius:0; height:100%; min-height:0 }
 #degree-plot button:is(:hover,:focus-visible,[aria-pressed=true]) { background:#e1e9dd; outline:1px solid #728b82; outline-offset:0; z-index:1 }
-#degree-plot i { width:min(46%,1.25rem); min-height:2px; pointer-events:none }
+#degree-plot button i { width:min(46%,1.25rem); min-height:2px; pointer-events:none }
 #degree-plot i[data-count="0"] { display:none }
-.degree-strip>span { grid-row:1; position:relative; top:100%; margin-top:.15rem; width:max-content; justify-self:center; line-height:1.4; height:0; pointer-events:none }
+.degree-strip>span { grid-row:1; position:relative; top:100%; margin-top:1.65rem; width:max-content; justify-self:center; line-height:1.4; height:0; pointer-events:none }
+.reign-axis { display:flex; position:absolute; top:100%; left:0; padding-top:5px; pointer-events:none; font:400 .81rem/1.55 var(--rw-song) }
+.reign-axis span { flex-basis:0; min-width:2.18em; text-align:center; white-space:nowrap }
+.reign-axis i { position:absolute; top:0; height:4px; background:currentColor }
+.reign-axis [data-reign="順治"] { color:#425c83 }
+.reign-axis [data-reign="康熙"] { color:#256354 }
+.reign-axis [data-reign="雍正"] { color:#8f4e2c }
+.reign-axis [data-reign="乾隆"] { color:#674d80 }
+.reign-axis [data-reign="嘉慶"] { color:#326884 }
+.reign-axis [data-reign="道光"] { color:#806125 }
+.reign-axis [data-reign="咸豐"] { color:#3d6350 }
+.reign-axis [data-reign="同治"] { color:#924758 }
+.reign-axis [data-reign="光緒"] { color:#395c87 }
+.reign-axis [data-reign="宣統"] { color:#805134 }
 #degree-plot button:has(i[data-count="0"]) i:not([data-count="0"]) { width:min(78%,1.25rem) }
 #degree-plot .start { justify-self:start }
 #degree-plot .end { justify-self:end }
 #degree-chart p { font-size:.8rem; margin-top:.25rem }
+#degree-coverage { border-left:2px solid #4168a4; padding-left:.6rem }
+#degree-coverage>span { display:block }
 .session .degree-evidence { white-space:normal; overflow-wrap:anywhere; font-variant-numeric:tabular-nums }
 .session .degree-evidence summary { font-weight:600; color:#206458 }
 @media(max-width:600px) {
+  .reign-axis { font-size:.74rem }
   #degree-key { width:100% }
   #degree-totals { margin-left:.5rem }
   .degree-figure { --height:7rem }

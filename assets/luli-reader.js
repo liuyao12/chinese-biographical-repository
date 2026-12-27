@@ -1,6 +1,6 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
 import {ui,bindText,t} from './i18n.js';
-import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,groupReprints,biographyCounter} from './luli.js';
+import {sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
 
 const el = id=>document.getElementById(id);
@@ -15,6 +15,7 @@ const yearNames=new Map();
 let branches;
 const degreeKinds=Object.keys(degreeLabels);
 const narrowChart=window.matchMedia('(max-width:1220px)');
+const phoneChart=window.matchMedia('(max-width:600px)');
 // The independent viewer owns the draft. Only count its item keys here.
 function showDraftCount() {
   const badge=el('draft-count');
@@ -32,12 +33,44 @@ function degreeEvidence(r) {
     ui(degreeLabels[d.degree])+' '+h(d.year)+'</summary>'+h(d.basis)+'</details>').join('');
 }
 
-function drawDegrees({years,totals,dated},total,year,kind) {
+function reignAxis(first,last,width) {
+  const bands=reignBands(first,last);
+  if(!bands.length)return '';
+  const span=last-first+1;
+  // Color boundaries follow the bars exactly. Give even a one-year
+  // fragment a legible label, without stretching its share of the axis.
+  const labels=bands.map(({name,start,end})=>
+    '<span data-reign="'+name+'" style="flex-grow:'+(end-start+1)+'">'+name+'</span>');
+  const strokes=bands.map(({name,start,end})=>
+    '<i data-reign="'+name+'" style="left:'+100*(start-first)/span+'%;width:'+100*(end-start+1)/span+'%"></i>');
+  return '<div class="reign-axis" style="width:'+100*span/width+'%" lang="zh-Hant">'+
+    labels.join('')+strokes.join('')+'</div>';
+}
+
+function degreeCoverage(hits,years) {
+  const notes=[],selection=new Set(),mixed=new Set();
+  for(const r of hits){
+    if(r.book_id==='hxb1789')selection.add(r.person_id);
+    if(r.book_id==='mj1861')mixed.add(r.person_id);
+  }
+  const count=(ids,year)=>[...ids].filter(id=>years.get(year)?.拔貢.has(id)).length;
+  const covered=count(selection,1789);
+  if(covered)notes.push(ui('Of {total} Bagong in 1789, {count} appear in the all-province register. We provisionally count the entire register as Bagong.',
+    {total:years.get(1789).拔貢.size.toLocaleString('en-US'),count:covered.toLocaleString('en-US')}));
+  if(mixed.size)notes.push(ui('The 1861 Mingjing tongpu preface mentions both Bagong and Yougong. Of {listed} people matched in this book, {verified} have evidence for Bagong that year.',
+    {listed:mixed.size,verified:count(mixed,1861)}));
+  const coverage=el('degree-coverage');
+  coverage.hidden=!notes.length;
+  coverage.innerHTML=notes.join(' ');
+}
+
+function drawDegrees({years,totals,dated},hits,year,kind) {
   const chart=el('degree-chart'),plot=el('degree-plot'),picker=el('degree-year');
   const tip=el('degree-tip');
   tip.hidden=true;
   chart.hidden=!years.size&&!year&&!kind;
-  el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total});
+  degreeCoverage(hits,years);
+  el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total:byPerson(hits).size});
   const options=[...years.keys()];
   if(year&&!years.has(year))options.push(year);
   picker.innerHTML='<option value="" data-i18n="All years">'+h(t('All years'))+'</option>'+
@@ -63,7 +96,9 @@ function drawDegrees({years,totals,dated},total,year,kind) {
   const width=Math.ceil(span/lines);
   const ticks='<div>'+Array.from({length:levels+1},(_,i)=>'<span>'+(ceiling-i*step)+'</span>').join('')+'</div>';
   el('degree-axis').innerHTML=ticks.repeat(lines);
-  const tick=width<=8?1:width<=35?5:width<=65?10:20;
+  const minStep=width/(phoneChart.matches?6.6:narrowChart.matches?11:18);
+  const tick=[1,2,5,10,20,25,50,100].find(gap=>gap>=minStep);
+  const margin=Math.ceil(minStep*1.3);
   plot.style.setProperty('--levels',levels);
   plot.style.setProperty('--columns',width);
   const markup=[];
@@ -72,17 +107,18 @@ function drawDegrees({years,totals,dated},total,year,kind) {
     if(!column)markup.push('<div class="degree-strip">');
     const pair=years.get(y),at='style="grid-column:'+(column+1)+'"';
     if(pair){
-      const label=[y,yearNames.get(y),...degreeKinds.filter(d=>pair[d].size).map(d=>t(degreeLabels[d])+' '+pair[d].size)].filter(Boolean).join(' · ');
+      const era=reignBands(y,y)[0];
+      const date=yearNames.get(y)||(era?era.name+(y-era.origin+1)+'年':'');
+      const label=[y,date,...degreeKinds.filter(d=>pair[d].size).map(d=>t(degreeLabels[d])+' '+pair[d].size)].filter(Boolean).join(' · ');
       markup.push('<button type="button" '+at+' data-year="'+y+'" aria-label="'+label+'" aria-pressed="'+
         (year===y)+'" tabindex="'+(y===(years.has(year)?year:first)?0:-1)+'">'+degreeKinds.map(d=>{
           const count=pair[d].size;
           return '<i data-degree="'+d+'" data-count="'+count+'" style="height:'+100*count/ceiling+'%"></i>';
         }).join('')+'</button>');
     }
-    const margin=width>100?10:Math.ceil(width*.11);
     if(!column||!remaining||(y%tick===0&&column>=margin&&remaining>=margin))
       markup.push('<span aria-hidden="true" class="'+(span===1?'':!column?'start':!remaining?'end':'')+'" '+at+'>'+y+'</span>');
-    if(!remaining)markup.push('</div>');
+    if(!remaining)markup.push(reignAxis(y-column,y,width),'</div>');
   }
   plot.innerHTML=markup.join('');
   const buttons=[...plot.querySelectorAll('button')];
@@ -393,7 +429,7 @@ async function open() {
     const facets={...state,zhouBranches:branches,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
     let result=filterRows(matched,facets,q.value,people);
     const chart=degreeHistogram(result.hits,people);
-    drawDegrees(chart,byPerson(result.hits).size,degreeYear,degreeKind);
+    drawDegrees(chart,result.hits,degreeYear,degreeKind);
     if(degreeYear||degreeKind) {
       const ids=new Set();
       for(const [y,pair] of allDegrees.years) if(!degreeYear||degreeYear===y)
@@ -529,6 +565,7 @@ async function open() {
   });
   render();
   narrowChart.addEventListener('change',render);
+  phoneChart.addEventListener('change',render);
   watchLuli(snapshot=>{
     const source=book.value,number=volume.value,years=picker.selected();
     const open=yearsPanel.open;

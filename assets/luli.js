@@ -546,6 +546,17 @@ export function volumeRanges(volumes) {
   return groups.map(([a,b])=>a===b?String(a):a+'–'+b);
 }
 
+// First calendar year of each reign, checked against the register dates.
+const reigns=[
+  ['順治',1644],['康熙',1662],['雍正',1723],['乾隆',1736],['嘉慶',1796],
+  ['道光',1821],['咸豐',1851],['同治',1862],['光緒',1875],['宣統',1909]
+];
+export function reignBands(first,last) {
+  return reigns.map(([name,origin],i)=>({
+    name,origin,start:Math.max(first,origin),end:Math.min(last,(reigns[i+1]?.[1]??1912)-1)
+  })).filter(b=>b.start<=b.end);
+}
+
 // Match people via the active source and facets, then consult all their witnesses.
 // A metropolitan session alone never supplies a palace degree date.
 export function degreeHistogram(hits,people=byPerson(hits)) {
