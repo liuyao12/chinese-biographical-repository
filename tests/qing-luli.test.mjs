@@ -1668,6 +1668,22 @@ test('keep correction history private and permit accepted character variants',()
   assert.deepEqual(xu.map(r=>r.id),['jc-021-077','jz-003-451']);
   assert.ok(xu.every(r=>r.name==='徐爾麐'&&r.label==='〔仁和〕徐爾麐'&&!r.pending_review));
   for(const wrong of ['徐爾馨','徐爾賡'])assert.equal(searchIndex(xu)(wrong).length,0);
+  const sun=corpus.filter(r=>r.person_id==='llp-10292');
+  assert.deepEqual(sun.map(r=>r.id),['jc-032-369','jz-006-349']);
+  assert.ok(sun.every(r=>r.name==='孫汝贊'&&r.label==='〔仁和〕孫汝贊'&&!r.pending_review));
+  assert.equal(searchIndex(sun)('孫汝寶').length,0);
+  {
+    const records=corpus.filter(r=>r.person_id==='llp-10367');
+    assert.deepEqual(records.map(r=>r.id),['jc-036-357','jz-007-361']);
+    assert.ok(records.every(r=>r.name==='諸可炘'&&r.label==='〔錢塘〕諸可炘'&&!r.pending_review));
+    assert.equal(searchIndex(records)('諸可忻').length,0);
+  }
+  {
+    const records=corpus.filter(r=>r.person_id==='llp-10426');
+    assert.deepEqual(records.map(r=>r.id),['jc-040-001','jz-099-203']);
+    assert.ok(records.every(r=>r.name==='馮崧生'&&r.label==='〔仁和〕馮崧生'&&!r.pending_review));
+    assert.equal(searchIndex(records)('馮松生').length,0);
+  }
   const shang=corpus.find(r=>r.id==='jz-091-026');
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
