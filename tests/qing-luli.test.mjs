@@ -1743,6 +1743,8 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-12102','無錫','陳熭之','陳慧之 陳荽之',['jc-142-271','jz-033-547']],
     ['llp-12175','金匱','錢福煒','錢福煇',['jc-145-381','jz-034-451']],
     ['llp-12177','江陰','祝譽彬','祝毓彬 祝舉彬',['jc-145-417','jz-034-459']],
+    ['llp-12418','江陰','魏賡元','魏廣元',['jc-156-123','jz-037-327']],
+    ['llp-12450','無錫','楊楫','楊桓',['jc-157-187','jz-037-575']],
   ]){
     const records=corpus.filter(r=>r.person_id===id);
     const find=searchIndex(records);
