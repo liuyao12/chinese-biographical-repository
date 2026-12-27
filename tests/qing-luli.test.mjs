@@ -1267,9 +1267,17 @@ test('Banner affiliations never supply a geographic prefix or address',()=>{
   for(const r of flags) {
     assert.ok(!r.short_place && !/[旗]|佐領|管領/.test(r.label),r.id);
     assert.ok(!registration(r).includes(r.banner));
-    if(!r.hala&&!r.surname)assert.equal(r.label,r.name);
+    if(!r.hala&&!r.surname&&!/^〔(宗室|覺羅)〕/.test(r.label))assert.equal(r.label,r.name);
   }
   const row=id=>flags.find(r=>r.id===id);
+  assert.equal(row('dg1822-002-076').label,'〔宗室〕受慶');
+  assert.equal(row('dg1822-002-076').hala,'愛新覺羅');
+  assert.equal(row('jz-026-275').label,'〔宗室〕載宜');
+  assert.equal(row('jc-101-359').label,'〔覺羅〕至善');
+  assert.equal(row('dg1822-002-081').label,'〔覺羅〕普慶');
+  assert.equal(row('dg1822-002-081').name,'覺羅普慶');
+  assert.equal(row('jc-014-353').label,'〔伊爾根覺羅〕薩炳阿');
+  assert.equal(row('jc-114-187').label,'〔愛辛覺羅〕常壽');
   assert.equal(row('jc-004-035').label,'〔漢軍〕高鶚');
   assert.equal(row('jc-010-363').label,'〔尚氏〕延恒');
   assert.equal(row('jz-091-467').label,'〔章佳〕阿桂');
