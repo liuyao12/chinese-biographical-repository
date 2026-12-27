@@ -1643,6 +1643,11 @@ test('keep correction history private and permit accepted character variants',()
   assert.deepEqual(copies.map(r=>r.id),['jc-178-211','jz-044-205']);
   assert.ok(copies.every(r=>r.name===tao.name&&!r.pending_review));
   for(const wrong of ['陶惟垣','陶惟珉'])assert.equal(searchIndex(copies)(wrong).length,0);
+  const xiao=corpus.filter(r=>r.person_id==='llp-11321');
+  const lookup=searchIndex(xiao);
+  assert.deepEqual(lookup('蕭銘卣').map(r=>r.id).sort(),['dw1835-001-020-2','jc-097-177','jz-026-115']);
+  assert.ok(xiao.every(r=>r.name==='蕭銘卣'&&r.label==='〔福山〕蕭銘卣'&&!r.pending_review));
+  for(const wrong of ['蕭銘白','蕭銘占'])assert.equal(lookup(wrong).length,0);
   const shang=corpus.find(r=>r.id==='jz-091-026');
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
