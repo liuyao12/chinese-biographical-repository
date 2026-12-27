@@ -44,10 +44,42 @@ test('register groups preserve separate book and person counts',()=>{
   assert.equal(chart.dated,1);
   assert.deepEqual(chart.totals,{進士:0,舉人:0,拔貢:1,優貢:1});
 });
+test('the 1856 register separates the exam session from later and disputed degrees',()=>{
+  const source=inSource(corpus,'xf1856');
+  assert.ok(inSource(corpus,'huishi').some(r=>r.book_id==='xf1856'));
+  assert.equal(byPerson(source).size,192);
+  assert.deepEqual([...new Set(source.map(r=>r.volume))],[1,2,3,4]);
+  const names=new Map(source.map(r=>[r.name,r]));
+  for(const name of ['孫樹','武士選','劉自立']){
+    const r=names.get(name);
+    assert.equal(r.session_year,1856);
+    assert.equal(r.degrees.find(d=>d.degree==='進士').year,1859);
+  }
+  assert.ok(names.get('萬培因').pending_review);
+  assert.ok(!names.get('萬培因').degrees?.some(d=>d.degree==='進士'));
+  assert.equal(names.get('鍾孟鴻').sheng,'廣東');
+  assert.equal(names.get('王日烜').person_id,corpus.find(r=>r.id==='jc-020-061').person_id);
+  assert.equal(searchIndex(source)('王日垣').length,0);
+});
+test('appointment and tribute registers count people and preserve selection categories',()=>{
+  const teaching=inSource(corpus,'hjx1820'),gz=inSource(corpus,'gz1849'),gd=inSource(corpus,'gd1897');
+  assert.deepEqual([teaching,gz,gd].map(arr=>byPerson(arr).size),[85,76,105]);
+  assert.equal(teaching.filter(r=>r.name==='劉懋榮').length,1);
+  assert.equal(gz.filter(r=>r.exam_type==='備拔').length,3);
+  assert.equal(degreeHistogram(gz).totals.優貢,2);
+  assert.equal(degreeHistogram(gz).totals.拔貢,0);
+  assert.equal(degreeHistogram(gd).totals.拔貢,105);
+  assert.equal(gd.find(r=>r.name==='謝朝欽').person_id,corpus.find(r=>r.id==='jc-408-035').person_id);
+});
 test('places and degree evidence are attached to the correct witnesses',()=>{
   const index=new Map(corpus.map(r=>[r.id,r]));
-  assert.deepEqual(corpus.filter(r=>!r.banner&&!registration(r)).map(r=>r.id),['hxb1789-001-028-2','hxb1789-001-030-3','hxb1789-001-052-2']);
-  for(const r of corpus.filter(r=>!r.banner&&!registration(r)))assert.ok(r.pending_review&&r.exam_district==='直隸');
+  const missing=corpus.filter(r=>!r.banner&&!registration(r));
+  assert.deepEqual(missing.map(r=>r.id).sort(),['hjx1820-001-073','hxb1789-001-028-2','hxb1789-001-030-3','hxb1789-001-052-2']);
+  for(const r of missing) {
+    assert.ok(r.pending_review);
+    if(r.id==='hjx1820-001-073') assert.equal(r.name,'胡元煐');
+    else assert.equal(r.exam_district,'直隸');
+  }
   assert.equal(index.get('jz-095-589').banner,'鑲紅旗滿洲');
   assert.equal(index.get('jz-091-128').fu,'銅仁府');
   assert.equal(index.get('jz-091-128').xian,undefined);
@@ -264,10 +296,14 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
-        assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
+        if(r.id==='hjx1820-001-023-2'){
+          assert.equal(prev.id,'hjx1820-001-023');
+          assert.equal(r.printed_last,prev.printed_last);
+          assert.deepEqual([prev.name,r.name],['李雲棟','李雲松']);
+        }else assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
         assert.ok(Number(prev.id.split('-')[3]||1)<Number(r.id.split('-')[3]||1));
         assert.notEqual(prev.person_id,r.person_id);
       } else if(prev) assert.ok(prev.printed_first<r.printed_first && prev.printed_last<=r.printed_first);
@@ -278,7 +314,7 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.deepEqual(citation(r),citation(prev));
     }
     last.set(locator,r);
-    if(!r.banner&&!registration(r)) assert.ok(['jz','hxb1789'].includes(r.book_id)&&r.pending_review&&!r.short_place,r.id);
+    if(!r.banner&&!registration(r)) assert.ok((['jz','hxb1789'].includes(r.book_id)||r.id==='hjx1820-001-073')&&r.pending_review&&!r.short_place,r.id);
     if(!r.short_place) assert.ok(find(r.name).includes(r));
     else assert.ok(['jc','jz'].includes(r.book_id) && !r.volume_reviewed && r.label==='〔'+r.short_place+'〕'+r.name);
     for(const n of r.names) {
