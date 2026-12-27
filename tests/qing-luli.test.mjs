@@ -6,6 +6,13 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('a teaching post on the same opening is not a second school',()=>{
+  const chen=corpus.find(r=>r.id==='jz-091-012');
+  assert.deepEqual(chen.schools,[{kind:'學籍',names:['錢塘縣學'],wording:'浙江錢塘縣學廩生'}]);
+  assert.equal(filterRows([chen],{schoolRegister:'衢州府學'}).hits.length,0);
+  assert.equal(filterRows([chen],{schoolRegister:'錢塘縣學'}).hits.length,1);
+  assert.equal(filterRows([chen],{school:'錢塘縣學'}).hits.length,0);
+});
 test('opening schools distinguish attendance from registration, taking exams and teaching',()=>{
   const sample=corpus.filter(r=>['jc-090-461','jz-023-001','jc-267-305','jc-277-167','jc-279-177','jz-087-215',
     'jc-279-201','jc-330-099','jz-098-525','jc-399-195','jz-057-127'].includes(r.id));
@@ -1706,6 +1713,7 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-13889','仁和','周日旿','周日昕',['jc-240-041']],
     ['llp-13999','錢塘','王錞','王錚',['jc-245-193']],
     ['llp-14012','仁和','魏大縉','魏大綸',['jc-246-109']],
+    ['llp-14049','錢塘','陳銛','陳鈺',['jc-247-359','jz-080-545']],
   ]){
     const records=corpus.filter(r=>r.person_id===id);
     const find=searchIndex(records);
