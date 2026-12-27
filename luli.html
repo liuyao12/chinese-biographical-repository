@@ -35,7 +35,16 @@
     <fieldset class="geography"><legend data-i18n="Region, prefecture and county">省、府、州縣</legend>
       <div id="geo"></div>
     </fieldset>
-    <fieldset class="geography"><legend data-i18n="Banner affiliation">旗分</legend><div id="banner-filter"></div></fieldset>
+    <fieldset class="geography">
+      <legend data-i18n="Banner affiliation">旗分</legend>
+      <div id="banner-filter"></div>
+      <p data-i18n="A person can appear in several groups. For bondservants, the upper three banners suggest the Imperial Household, the lower five a princely household.">同人各卷所屬或異。包衣依上三旗、下五旗推定分屬內務府、王公府。</p>
+    </fieldset>
+    <details id="garrisons" hidden>
+      <summary><span data-i18n="Garrison (match any)">駐防地（可複選）</span><small></small></summary>
+      <p data-i18n="Includes place names preceding a banner in abbreviated entries.">含旗籍簡錄所冠地名。</p>
+      <div id="station-options"></div>
+    </details>
     <details id="years"><summary data-i18n="Exam year (match any)">科年（可複選）</summary></details>
     <fieldset class="born"><legend data-i18n="Birth year (CE)">生年（西元）</legend>
       <div><input id="bornFrom" type="number" inputmode="numeric" aria-label="最早生年" data-i18n-aria-label="Earliest birth year" placeholder="起" data-i18n-placeholder="From">–<input id="bornTo" type="number" inputmode="numeric" aria-label="最晚生年" data-i18n-aria-label="Latest birth year" placeholder="迄" data-i18n-placeholder="To"></div>

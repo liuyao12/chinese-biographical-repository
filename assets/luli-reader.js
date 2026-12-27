@@ -197,7 +197,7 @@ function affiliation(r) {
   const before=at<0?r.banner:r.banner.slice(0,at);
   const flag=before.match(/[正鑲][黃白紅藍]旗/);
   let text=flag?h(before.slice(0,flag.index))+
-    filterButtons([{text:flag[0],key:'旗籍/'+flag[0]}]):'';
+    filterButtons([{text:flag[0],key:geoPath(r).slice(0,3).join('/')}]):'';
   const prefix=flag?before.slice(flag.index+flag[0].length):before;
   // 慧成 names a second officer before the acting command. Link the
   // attested wording to members without assigning a numbered unit.
@@ -357,6 +357,35 @@ async function open() {
   const state=Object.fromEntries(controls.map(input=>[input.id,params.get(input.id)||'']));
   state.surname=clans.canonical(state.surname);
   state.geo=[...new Set(params.getAll('geo').filter(Boolean).map(canonicalGeoKey))];
+  state.garrison=[...new Set(params.getAll('garrison').filter(Boolean))];
+  const stations=el('garrisons'),stationOptions=el('station-options');
+  stations.open=!!state.garrison.length;
+  function drawStations(items,total) {
+    stations.hidden=!items.length;
+    stations.querySelector('summary small').textContent=total;
+    const focus=document.activeElement;
+    stationOptions.replaceChildren(...items.map(([place,n])=>{
+      const label=document.createElement('label'),box=document.createElement('input'),count=document.createElement('small');
+      box.type='checkbox';
+      box.name='garrison';
+      box.value=place;
+      box.checked=state.garrison.includes(place);
+      count.textContent=n;
+      label.append(box,place,count);
+      return label;
+    }));
+    if(focus?.name==='garrison')Array.from(stationOptions.querySelectorAll('input')).find(b=>b.value===focus.value)?.focus({preventScroll:true});
+    for(const place of state.garrison){
+      const button=document.createElement('button');
+      button.type='button';
+      button.innerHTML=ui('Garrison · {place}',{place});
+      button.onclick=event=>{
+        state.garrison=state.garrison.filter(item=>item!==place);
+        update(event);
+      };
+      el('chosen').append(button);
+    }
+  }
   const legacy=['sheng','fu','district'].filter(k=>params.get(k));
   if(!state.geo.length && legacy.length) {
     const matches=filterRows(rows,Object.fromEntries(legacy.map(k=>[k,params.get(k)]))).hits;
@@ -367,7 +396,7 @@ async function open() {
     }))];
     if(!state.geo.length) state.geo=[legacy.map(k=>params.get(k)).join('/')];
   }
-  const expanded=new Set();
+  const expanded=new Set(['旗籍']);
   for(const key of state.geo) {
     const path=key.split('/');
     for(let i=1;i<path.length;i++) expanded.add(path.slice(0,i).join('/'));
@@ -463,6 +492,7 @@ async function open() {
       };
       return button;
     }));
+    drawStations(options.garrison,result.stationed);
     if(degreeYear||degreeKind){
       const clear=document.createElement('button');
       clear.type='button';
@@ -509,6 +539,13 @@ async function open() {
     if(!event || event.target===scope) {
       state.geo=[];
       expanded.clear();
+      expanded.add('旗籍');
+    }
+    if(!event){
+      state.garrison=[];
+      stations.open=false;
+    }else if(event.target.name==='garrison'){
+      state.garrison=Array.from(stationOptions.querySelectorAll('input:checked'),box=>box.value);
     }
     if(key) state.geo=selectPath(state.geo,key,event.target.checked);
     for(const input of controls) state[input.id]=input.value;
@@ -516,7 +553,8 @@ async function open() {
     url.hash='';
     if(state.place) url.searchParams.set('place',state.place);
     else url.searchParams.delete('place');
-    for(const k of ['geo','sheng','fu','district','ji']) url.searchParams.delete(k);
+    for(const k of ['geo','sheng','fu','district','ji','garrison']) url.searchParams.delete(k);
+    for(const name of state.garrison)url.searchParams.append('garrison',name);
     url.searchParams.delete('year');
     for(const [name,value] of [['degreeYear',degreeYear],['degree',degreeKind]]){
       if(value)url.searchParams.set(name,value);
@@ -533,6 +571,10 @@ async function open() {
     render();
   }
   clearPlace.addEventListener('click',update);
+  function centerSelection(tree) {
+    const selected=tree.querySelector('input:checked');
+    if(selected?.offsetWidth)tree.scrollTop+=selected.getBoundingClientRect().top-tree.getBoundingClientRect().top-tree.clientHeight/2;
+  }
   el('results').addEventListener('click',event=>{
     const pick=event.target.closest('button.geo-pick');
     if(!pick) return;
@@ -543,8 +585,7 @@ async function open() {
     for(let i=1;i<=levels.length;i++) expanded.add(levels.slice(0,i).join('/'));
     update(event);
     const tree=el(levels[0]==='旗籍'?'banner-filter':'geo');
-    const selected=tree.querySelector('input:checked');
-    if(selected) tree.scrollTop+=selected.getBoundingClientRect().top-tree.getBoundingClientRect().top-tree.clientHeight/2;
+    centerSelection(tree);
     const active=el('chosen').querySelector('button');
     active?.focus({preventScroll:true});
     el('count').scrollIntoView({block:'nearest'});
@@ -552,6 +593,7 @@ async function open() {
   const toggle=el('toggle-filters');
   toggle.addEventListener('click',()=>{
     toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'));
+    centerSelection(el('banner-filter'));
   });
   form.addEventListener('input',event=>{
     update(event);
@@ -570,6 +612,7 @@ async function open() {
     if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
   });
   render();
+  centerSelection(el('banner-filter'));
   narrowChart.addEventListener('change',render);
   phoneChart.addEventListener('change',render);
   watchLuli(snapshot=>{

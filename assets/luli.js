@@ -113,10 +113,49 @@ function jurisdiction(name,i) {
 export function canonicalGeoKey(key) {
   return key.startsWith('旗籍/') ? key : key.split('/').map(jurisdiction).join('/');
 }
+const colors=['鑲黃旗','正黃旗','正白旗','正紅旗','鑲白旗','鑲紅旗','正藍旗','鑲藍旗'];
+const divisions=['八旗滿洲','八旗蒙古','八旗漢軍','內務府','王公府屬','宗室','未詳'];
+const flagColor=s=>s.match(/[正鑲][黃白紅藍]旗/)?.[0];
+const oldBannerKey=s=>[...new Set(['旗籍',flagColor(s),s].filter(Boolean))].join('/');
+// Keep the command heading (e.g. 滿洲都統) distinct from a personal
+// description at the end of the line. Never supply a person's ancestry.
+function bannerPath(p) {
+  const s=p.banner, flag=flagColor(s);
+  const household=/內務府|內府/.test(s), princely=/王公府|王府|公府/.test(s);
+  const bond=s.includes('包衣');
+  const heading=s.match(/(滿洲|蒙古|漢軍)都統/)?.[1];
+  const personal=s.replace(/(滿洲|蒙古|漢軍)都統/g,'').match(/滿洲|蒙古|漢軍/)?.[0];
+  let division='未詳';
+  if(household)division='內務府';
+  else if(princely)division='王公府屬';
+  else if(bond){
+    // Upper three banner booi belonged to the household, the lower five
+    // to princely households. A bare 包衣 does not identify either.
+    if(flag)division=colors.indexOf(flag)<3?'內務府':'王公府屬';
+  }else if(s.includes('宗室'))division='宗室';
+  else if(heading||personal)division='八旗'+(heading||personal);
+  const path=['旗籍',division,flag||(s==='黃旗'?'黃旗（正鑲未詳）':'旗色未詳')];
+  if(household||princely||bond)path.push(personal||(bond?'包衣':'類別未詳'));
+  const regiment=s.match(/第[一二三四五六七八九十百廿卅〇零兩\d]+參領/)?.[0];
+  if(regiment)path.push(regiment);
+  const c=p.command;
+  if(c?.officer&&c.office&&s.includes(c.officer+c.office+'下'))path.push(c.officer+c.office);
+  return path;
+}
+// These are the station names attested in the banner field, including
+// short forms like 杭州正藍旗蒙古. Do not borrow an adjacent county,
+// an officer's location (在京), or an ancestral address.
+const stationPrefix=/^(廣州|杭州|江寧|荊州|京口|成都|福州|青州|密雲|綏遠城|盛京|錦州|河南|四川)(?=駐防|內務府|[正鑲]|漢軍|滿洲|蒙古|$)/u;
+export function garrison(p) {
+  const s=p.banner;
+  if(!s)return '';
+  const text=s.replace(/^.*下駐防|^駐防|^湖北(?=荊州駐防)/u,'');
+  return text.match(stationPrefix)?.[1]||'';
+}
 // Region paths are built from each single attested place. An ancestor's
 // province never supplies a missing component of the candidate's location.
 export function geoPath(p) {
-  if(p.banner) return [...new Set(['旗籍',p.banner.match(/[正鑲][黃白紅藍]旗/)?.[0],p.banner].filter(Boolean))];
+  if(p.banner) return bannerPath(p);
   const local=p.district||p.xian||p.ting;
   const fu=p.fu==='順天'?'順天府':p.fu;
   const levels=[p.group_sheng||p.sheng||'地域未詳',fu,p.zhou,local||(!fu&&!p.zhou&&p.place)];
@@ -195,6 +234,11 @@ export function zhouBranches(rows) {
 }
 export function within(p,choices) {
   if(!choices?.length) return true;
+  // Bookmarks made before the hierarchy used colour and the full inscription.
+  if(p.banner){
+    const old=oldBannerKey(p.banner);
+    if(choices.some(k=>old===k||old.startsWith(k+'/')))return true;
+  }
   return pathsFor(p).some(parts=>{
     const key=parts.join('/');
     return choices.some(path=>key===path||key.startsWith(path+'/')||
@@ -220,12 +264,21 @@ export function geographyTree(matches,selected,branches) {
       (node.directIds??=new Set()).add(id);
     }
   }
-  for(const {place,id} of matches) for(const path of pathsFor(place)) insert(path,id);
+  const legacy=selected.filter(k=>k.startsWith('旗籍/')&&!divisions.includes(k.split('/')[1]));
+  for(const {place,id} of matches) {
+    for(const path of pathsFor(place)) insert(path,id);
+    if(legacy.length&&place.banner){
+      const old=oldBannerKey(place.banner);
+      for(const key of legacy)if(old===key||old.startsWith(key+'/'))insert(key.split('/'),id);
+    }
+  }
   for(const key of selected) insert(key.split('/'));
-  function sorted(level) {
-    return [...level.values()].sort((a,b)=>b.ids.size-a.ids.size||a.name.localeCompare(b.name,'zh-Hant'))
+  function sorted(level,parent='') {
+    const order=parent==='旗籍'?divisions:/^旗籍\/[^/]+$/.test(parent)?colors:[];
+    const rank=name=>order.includes(name)?order.indexOf(name):order.length;
+    return [...level.values()].sort((a,b)=>rank(a.name)-rank(b.name)||b.ids.size-a.ids.size||a.name.localeCompare(b.name,'zh-Hant'))
       .map(({name,key,ids,children,directIds})=>{
-        let items=sorted(children);
+        let items=sorted(children,key);
         if(branches?.has(key) || (children.size && isZhou(key))) {
           const direct=directName(name);
           // A selected path can already have inserted an empty placeholder.
@@ -352,11 +405,27 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const choices=[state.year].flat().filter(Boolean).map(String);
   if(state.bornFrom||state.bornTo) rows=rows.filter(r=>r.birth_year!=null &&
     (!state.bornFrom||r.birth_year>=Number(state.bornFrom)) && (!state.bornTo||r.birth_year<=Number(state.bornTo)));
-  const candidates=rows.map(r=>({r,places:matchPlaces(r,state.scope,terms,people).filter(p=>!state.place||address(p)===state.place)}));
+  const selected=Object.keys(fields);
   const agrees=(p,r,selected)=>within(p,state.geo)&&selected.every(k=>k==='ji'
     ? !types.length || fields.ji(p,r).some(t=>types.includes(t)) : !state[k] || fields[k](p,r)===state[k]);
+  const stations=new Set([state.garrison].flat().filter(Boolean));
+  const stationCounts=new Map([...stations].map(name=>[name,new Set()]));
+  const stationed=new Set();
+  const candidates=[];
+  for(const r of rows){
+    const places=matchPlaces(r,state.scope,terms,people).filter(p=>!state.place||address(p)===state.place);
+    const station=garrison(r);
+    if(station&&(!choices.length||choices.includes(examYear(r)))&&
+       places.some(p=>agrees(p,r,selected))){
+      if(!stationCounts.has(station))stationCounts.set(station,new Set());
+      stationCounts.get(station).add(r.person_id);
+      stationed.add(r.person_id);
+    }
+    if(!stations.size||stations.has(station))candidates.push({r,places});
+  }
   const matches=choices.length?candidates.filter(({r})=>choices.includes(examYear(r))):candidates;
-  const options={};
+  const options={garrison:[...stationCounts].map(([name,ids])=>[name,ids.size])
+    .sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh-Hant'))};
   for (const [field,get] of Object.entries(fields)) {
     const counts=new Map();
     if(field==='ji') for (const key of [...Object.keys(registrationKeys),'未載']) counts.set(key,new Set());
@@ -372,7 +441,6 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
     if (field!=='ji' && state[field] && !counts.has(state[field])) counts.set(state[field],new Set());
     options[field]=[...counts].map(([name,people])=>[name,people.size]).sort((a,b)=>a[0].localeCompare(b[0],'zh-Hant'));
   }
-  const selected=Object.keys(fields);
   const {years,reigns}=yearCounts(candidates.filter(({r,places})=>places.some(p=>agrees(p,r,selected))).map(({r})=>r));
   const hits=[], placesByName=new Map();
   for(const {r,places} of matches) {
@@ -403,7 +471,7 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
       geoMatches.push({place:p,id:r.person_id});
     }
   }
-  return {hits,options,addresses,years,reigns,tree:geographyTree(geoMatches,state.geo||[],state.zhouBranches)};
+  return {hits,options,addresses,years,reigns,stationed:stationed.size,tree:geographyTree(geoMatches,state.geo||[],state.zhouBranches)};
 }
 
 export function searchIndex(rows) {

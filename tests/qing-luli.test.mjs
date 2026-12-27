@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
-import {degreeHistogram,reignBands,sourceGroups,bookLabel,zhouBranches,canonicalGeoKey,within} from '../assets/luli.js';
+import {degreeHistogram,reignBands,sourceGroups,bookLabel,zhouBranches,canonicalGeoKey,within,garrison} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
@@ -229,7 +229,8 @@ test('preliminary native places distinguish counties, prefectures and banner pos
   assert.equal(registration(jiang),'浙江杭州府富陽縣民籍');
   assert.deepEqual(geoPath(jiang),['浙江','杭州府','富陽縣']);
   const rui=lookup('瑞恒 正藍旗蒙古').find(r=>r.id==='jc-292-295');
-  assert.deepEqual(geoPath(rui),['旗籍','正藍旗','杭州正藍旗蒙古']);
+  assert.deepEqual(geoPath(rui),['旗籍','八旗蒙古','正藍旗']);
+  assert.equal(garrison(rui),'杭州');
   assert.equal(filterRows([rui],{sheng:'浙江'}).hits.length,0);
   const zhang=lookup('張元善 吉安府').find(r=>r.id==='jc-415-135');
   assert.deepEqual(geoPath(zhang),['江西','吉安府']);
@@ -656,12 +657,56 @@ test('address counts use distinct people, separate sources, and matched places o
   assert.equal(filterRows(rows,{scope:'all',sheng:'安徽'},'苑馝桂').addresses[0].name,'安徽池州府貴池縣');
   assert.equal(filterRows(rows,{ji:['竈籍']}).addresses[0].name,'浙江嘉興府海鹽縣');
 });
+test('banner branches follow administration, keep household descriptions and preserve the printed line',()=>{
+  const path=banner=>geoPath({banner});
+  assert.deepEqual(path('正白旗滿洲都統內府漢軍明福管領下'),['旗籍','內務府','正白旗','漢軍']);
+  assert.deepEqual(path('鑲藍旗滿洲都統浦蓮佐領下漢軍'),['旗籍','八旗滿洲','鑲藍旗']);
+  assert.deepEqual(path('正藍旗滿洲包衣'),['旗籍','王公府屬','正藍旗','滿洲']);
+  assert.deepEqual(path('正黃旗包衣'),['旗籍','內務府','正黃旗','包衣']);
+  assert.deepEqual(path('滿洲包衣').slice(0,3),['旗籍','未詳','旗色未詳']);
+  assert.deepEqual(path('鑲藍旗宗室'),['旗籍','宗室','鑲藍旗']);
+  assert.deepEqual(path('正白旗'),['旗籍','未詳','正白旗']);
+  assert.deepEqual(path('正白旗蒙古第三參領'),['旗籍','八旗蒙古','正白旗','第三參領']);
+  const flags=corpus.filter(r=>r.banner);
+  const {tree}=filterRows(flags,{});
+  const root=tree.find(n=>n.name==='旗籍');
+  assert.equal(root.n,byPerson(flags).size);
+  for(const section of root.children){
+    assert.equal(section.n,byPerson(filterRows(flags,{geo:[section.key]}).hits).size);
+  }
+  for(const r of flags){
+    if(r.command)assert.equal(geoPath(r).at(-1),r.command.officer+r.command.office,r.id);
+    assert.ok(within(r,[geoPath(r).join('/')]));
+    if(r.banner.includes('駐防'))assert.ok(garrison(r),r.id);
+  }
+  const old='旗籍/正藍旗';
+  const saved=filterRows(flags,{geo:[old]});
+  assert.deepEqual(saved.hits,flags.filter(r=>r.banner.includes('正藍旗')));
+  assert.equal(saved.tree.find(n=>n.name==='旗籍').children.find(n=>n.key===old).n,byPerson(saved.hits).size);
+});
+test('garrisons intersect the same witness and count people once across witnesses',()=>{
+  const a=corpus.find(r=>r.banner==='杭州正藍旗蒙古');
+  const b={...a,banner:'湖北荊州駐防鑲紅旗滿洲'};
+  const c={...b,person_id:'different'};
+  const f=filterRows([a,a,b,c],{garrison:['杭州','荊州']});
+  assert.equal(f.stationed,2);
+  assert.deepEqual(f.options.garrison,[['荊州',2],['杭州',1]]);
+  assert.equal(filterRows([a,b],{geo:['旗籍/八旗蒙古'],garrison:['荊州']}).hits.length,0);
+  assert.deepEqual(filterRows([a,b],{geo:['旗籍/八旗蒙古'],garrison:['杭州']}).hits,[a]);
+  assert.equal(garrison({banner:'滿洲鑲黃旗在京經餘佐領下駐防杭州'}),'杭州');
+  assert.equal(garrison({banner:'江寧駐防正黃旗滿洲在京德運佐領下'}),'江寧');
+  assert.equal(garrison({banner:'駐防廣州正白旗漢軍'}),'廣州');
+  assert.equal(garrison({banner:'正藍旗',fu:'杭州府'}),'');
+  assert.equal(garrison({banner:'濟南府旗籍'}),'');
+  assert.ok(within(a,['旗籍/正藍旗/杭州正藍旗蒙古']));
+});
 test('geography tree expands by jurisdiction and filters whole paths',()=>{
   const {tree}=filterRows(rows,{});
   const branch=(nodes,name)=>nodes.find(node=>node.name===name);
   const zj=branch(tree,'浙江'), jh=branch(zj.children,'金華府');
   assert.equal(branch(jh.children,'東陽縣').n,9);
-  assert.equal(branch(branch(tree,'旗籍').children,'鑲藍旗').children.find(g=>g.name.includes('和倫')).n,2);
+  const manchu=branch(branch(tree,'旗籍').children,'八旗滿洲');
+  assert.equal(branch(branch(manchu.children,'鑲藍旗').children,'和倫佐領').n,2);
   const geo=selectPath(['浙江','直隸/順天府/大興縣'],'浙江/金華府/東陽縣',true);
   assert.equal(byPerson(filterRows(rows,{geo}).hits).size,15);
   assert.deepEqual(selectPath(geo,'浙江',true),['直隸/順天府/大興縣','浙江']);
@@ -983,7 +1028,7 @@ test('new volumes retain printed forms, supplied geography and distinct registra
   assert.equal(lookup('慧成 秋穀')[0].birth_year,undefined);
   assert.equal(lookup('慶祥')[0].command.office,'署佐領');
   assert.equal(lookup('昌祿')[0].command.has_comparison,true);
-  assert.deepEqual(geoPath(lookup('昌祿')[0]).slice(0,2),['旗籍','正黃旗']);
+  assert.deepEqual(geoPath(lookup('昌祿')[0]),['旗籍','內務府','正黃旗','漢軍','清泰管領']);
   assert.deepEqual(filterRows(batch,{surname:'他他拉'}).hits.map(r=>r.name),['毓科','廣勇','毓檢']);
   const wang=lookup('王啟曾')[0];
   assert.equal(registration(wang,true),'山東登州府蓬萊民籍');
