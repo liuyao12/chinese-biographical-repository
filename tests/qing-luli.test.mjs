@@ -1664,6 +1664,10 @@ test('keep correction history private and permit accepted character variants',()
   assert.deepEqual(lookup('蕭銘卣').map(r=>r.id).sort(),['dw1835-001-020-2','jc-097-177','jz-026-115']);
   assert.ok(xiao.every(r=>r.name==='蕭銘卣'&&r.label==='〔福山〕蕭銘卣'&&!r.pending_review));
   for(const wrong of ['蕭銘白','蕭銘占'])assert.equal(lookup(wrong).length,0);
+  const xu=corpus.filter(r=>r.person_id==='llp-10064');
+  assert.deepEqual(xu.map(r=>r.id),['jc-021-077','jz-003-451']);
+  assert.ok(xu.every(r=>r.name==='徐爾麐'&&r.label==='〔仁和〕徐爾麐'&&!r.pending_review));
+  for(const wrong of ['徐爾馨','徐爾賡'])assert.equal(searchIndex(xu)(wrong).length,0);
   const shang=corpus.find(r=>r.id==='jz-091-026');
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
