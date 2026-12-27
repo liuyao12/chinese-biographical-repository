@@ -15,6 +15,18 @@ const yearNames=new Map();
 let branches;
 const degreeKinds=Object.keys(degreeLabels);
 const narrowChart=window.matchMedia('(max-width:1220px)');
+// The independent viewer owns the draft. Only count its item keys here.
+function showDraftCount() {
+  const badge=el('draft-count');
+  if(!badge) return;
+  try {
+    const n=Object.keys(localStorage).filter(key=>key.startsWith('qing-luli:correction:v1:')).length;
+    badge.textContent=n?' ('+n+')':'';
+  } catch { badge.textContent=''; }
+}
+window.addEventListener('storage',showDraftCount);
+window.addEventListener('pageshow',showDraftCount);
+showDraftCount();
 function degreeEvidence(r) {
   return (r.degrees||[]).map(d=>'<details class="degree-evidence"><summary>'+
     ui(degreeLabels[d.degree])+' '+h(d.year)+'</summary>'+h(d.basis)+'</details>').join('');

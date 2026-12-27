@@ -448,7 +448,7 @@ export function citation(r) {
   return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
 }
 const viewerBase="https://liuyao12.github.io/qing-luli/";
-// A shared leaf has one physical key. A correction always targets one witness.
+// A shared leaf has one physical key. An optional correction reference uses the witness ID.
 export function openingPage(r,small=false) {
   const key=/^(jc|jz)-(\d{3})-(\d{3})(?:-\d+)?$/.exec(r.id);
   if(!key || key[1]!==r.book_id) return '';

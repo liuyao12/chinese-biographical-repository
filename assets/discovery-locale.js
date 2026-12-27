@@ -18,6 +18,7 @@ export default {
   'Select a year to see its people. Each person counts once per degree across all sources. Jinshi use the actual palace exam or degree roll year. Undated degrees and metropolitan passes alone are excluded.':'點選年份查看人物。合查入選人物的各卷，每人每種科名只計一次。進士依實際殿試或題名年，僅見會試及科名年份未詳者不計。',
   'Jinshi and Juren':'進士、舉人',
   'First page and corrections':'首頁書影與勘誤',
+  'Correction draft':'勘誤清單',
   'Report a correction':'提出勘誤',
   'Not yet transcribed':'待錄',
   'Registration pending':'籍貫待核',
