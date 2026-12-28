@@ -9,14 +9,14 @@ import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,regis
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 test('corrected Jicheng headings retain both editions and distinct examinations',()=>{
   const lookup=searchIndex(corpus);
-  for(const name of '嚴辰 胥瑞瑢 唐啟蔭 潘自彊 劉溎年 王榮琯 蔣啟勛 李瓘輝 曹秉濬 黃紹薪 文澂 李銘霍 夏子鐊 張建勲 黃中瓚 歐陽烜 施錫衞 慕榮榦 張文璿 歐陽銜 羅德綍 胡喬年'.split(' ')){
+  for(const name of '嚴辰 胥瑞瑢 唐啟蔭 潘自彊 劉溎年 王榮琯 蔣啟勛 李瓘輝 曹秉濬 黃紹薪 文澂 李銘霍 夏子鐊 張建勲 黃中瓚 歐陽烜 施錫衞 慕榮榦 張文璿 歐陽銜 羅德綍 胡喬年 沈鎔經'.split(' ')){
     const hits=lookup(name);
     assert.equal(new Set(hits.map(r=>r.person_id)).size,1,name);
     assert.ok(hits.every(r=>r.name===name),name);
     assert.equal(groupReprints(hits).length,['潘自彊','黃紹薪'].includes(name)?2:1,name);
     assert.deepEqual(new Set(hits.map(r=>r.book_id)),new Set(name==='胡喬年'?['jc']:['jc','jz']),name);
   }
-  for(const misread of '殷辰 晉瑞璋 胥瑞璐 唐啓隆 潘自強 潘自疆 劉桂年 劉湘年 王榮琦 王榮瑄 李璿輝 李璀輝 曹秉濟 黃紹新 文徵 李銘震 夏子錫 黃中璜 歐陽炬 歐陽垣 施錫衢 慕榮幹 張文瑢 歐陽衍 羅德緯 胡喬午'.split(' ')) assert.equal(lookup(misread).length,0,misread);
+  for(const misread of '殷辰 晉瑞璋 胥瑞璐 唐啓隆 潘自強 潘自疆 劉桂年 劉湘年 王榮琦 王榮瑄 李璿輝 李璀輝 曹秉濟 黃紹新 文徵 李銘震 夏子錫 黃中璜 歐陽炬 歐陽垣 施錫衢 慕榮幹 張文瑢 歐陽衍 羅德緯 胡喬午 沈銘經'.split(' ')) assert.equal(lookup(misread).length,0,misread);
   assert.equal(lookup('蔣啟勛 天門').length,2);
   for(const spelling of ['施錫衞','施錫衛','施锡卫']){
     assert.deepEqual(lookup(spelling).map(r=>r.id),['jc-028-223','jz-005-305']);
