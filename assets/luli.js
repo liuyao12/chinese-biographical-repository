@@ -810,27 +810,31 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
   const others=new Set();
   let dated=0;
   for(const id of new Set(hits.map(r=>r.person_id))) {
-    const degrees=new Map(),known=new Set();
+    const degrees=new Map(),known=new Set(),supplementary=new Set();
     const witnesses=people.get(id)||[];
     for(const r of witnesses) for(const {year,degree} of r.degrees||[]) {
       if(degree==='翰林'||!Object.hasOwn(totals,degree))continue;
       if(year===null){known.add(degree);continue;}
       if(!Number.isInteger(year))continue;
+      // A candidate may appear on more than one 副榜 before passing.
+      if(degree==='副貢'){supplementary.add(year);continue;}
       if(!degrees.has(degree)) degrees.set(degree,year);
       else if(degrees.get(degree)!==year) degrees.set(degree,null);
     }
     // Hanlin belongs to the verified Jinshi cohort, even after an external posting.
     if(degrees.get('進士')&&witnesses.some(r=>r.hanlin))degrees.set('翰林',degrees.get('進士'));
     let included=false;
-    for(const [degree,year] of degrees) {
+    const counted=new Set();
+    for(const [degree,year] of [...degrees,...Array.from(supplementary,y=>['副貢',y])]) {
       if(!year)continue;
       if(!years.has(year))years.set(year,Object.fromEntries(Object.keys(totals).map(k=>[k,new Set()])));
       years.get(year)[degree].add(id);
-      totals[degree]++;
+      if(!counted.has(degree))totals[degree]++;
+      counted.add(degree);
       included=true;
     }
     for(const degree of known){
-      if(degrees.get(degree))continue;
+      if(counted.has(degree))continue;
       if(!undated.has(degree))undated.set(degree,new Set());
       undated.get(degree).add(id);
       totals[degree]++;
