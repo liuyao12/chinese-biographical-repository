@@ -74,7 +74,8 @@ test('either source leads to a single row with the available opening',()=>{
   for(const book of ['jz','dg1822']){
     const groups=groupReprints([...all].reverse(),inSource(all,book));
     assert.equal(groups.length,1);
-    assert.equal(groups[0].sources.find(r=>openingPage(r)).id,'jz-093-147');
+    assert.equal(groups[0].sources.find(r=>openingPage(r)).id,'dg1822-001-061');
+    assert.ok(groups[0].sources.every(r=>openingPage(r)));
     assert.equal(groups[0].id,'dg1822-001-061');
   }
 });

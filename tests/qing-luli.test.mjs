@@ -331,7 +331,18 @@ test('a correction refers to a specific witness even on a shared page',()=>{
   assert.equal(openingPage(r,true),'https://liuyao12.github.io/qing-luli/jz/008/247-s.webp');
   assert.equal(viewerURL(corpus.find(r=>r.book_id==='dg1822')),'https://liuyao12.github.io/qing-luli/?id=dg1822-001-025');
   assert.equal(openingPage({...r,id:'../unrelated'}),'');
-  assert.equal(openingPage(corpus.find(r=>r.book_id==='dg1822')),'');
+  assert.match(openingPage(corpus.find(r=>r.book_id==='dg1822')),/dg1822\/001\/025.webp$/);
+});
+test('register openings retain column and side IDs, without exposing private rosters',()=>{
+  for(const r of corpus.filter(r=>r.locator_kind==='scan')){
+    const path=r.id.replace(/^([a-z0-9]+)-(\d+)-/,'$1/$2/');
+    for(const small of [true,false]){
+      assert.equal(openingPage(r,small),'https://liuyao12.github.io/qing-luli/'+path+(small?'-s':'')+'.webp');
+    }
+  }
+  for(const book_id of ['dg1832','dg1840','unpublished']){
+    assert.equal(openingPage({book_id,id:book_id+'-001-001'}),'');
+  }
 });
 test('陸慶勳 has an explicit county and registration on the final exam page',()=>{
   const lu=searchIndex(corpus)('陆庆勋 上海县 顺天乡试第152名')[0];
