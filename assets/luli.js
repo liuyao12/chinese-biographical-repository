@@ -5,6 +5,7 @@ const variants = new Map(pairs.map(([from,to])=>[from,to]));
 variants.set('罗','羅');
 variants.set('尔','爾');
 variants.set('诂','詁');
+variants.set('𢋫','賡');
 export const schoolMatches=(name,query)=>fold(name).includes(fold(query.trim()));
 const fold = s => Array.from(foldVariants(s.normalize('NFC')), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -168,7 +169,9 @@ export function garrison(p) {
   if(!s)return '';
   const trailing=s.match(/(?:佐領|管領)下(滄州|盛京金州)駐防$/u);
   if(trailing)return trailing[1];
+  if(s.startsWith('廣東駐防'))return '廣東';
   const text=s.replace(/^.*下駐防|^駐防|^湖北(?=荊州府?駐防)|^陝西(?=西安府?[正鑲])/u,'')
+    .replace(/^廣州府(?=漢軍|滿洲|蒙古|[正鑲])/u,'廣州')
     .replace(/^西安府(?=[正鑲])/u,'西安');
   return text.match(stationPrefix)?.[1]||(/旗(?:滿洲|蒙古|漢軍)?駐防$/u.test(s)?'駐地未詳':'');
 }
@@ -895,12 +898,13 @@ const registerGroup=r=>r.locator_kind!=='scan'?'':r.book.includes('同官')?'ton
 // re-edition have individual sessions in 1799 or 1801.
 function registerYear(r) {
   if(r.locator_kind!=='scan'||r.book.includes('同官'))return;
+  if(r.book_id==='yz1735')return 1734;
   return ['cd1802','jq1802'].includes(r.book_id)?1802:r.session_year;
 }
 export function bookLabel(r) {
   // 江南江寧同官錄 I, images 2 and 7. 曾國藩 and 李元華 overlap in
   // 同治六年七月至七年七月 (江蘇省通志稿·職官志 21). No exam year.
-  const date=r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
+  const date=r.book_id==='yz1735'?'1734–1735':r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
   return (date?date+' ':'')+'《'+r.book+'》';
 }
 export function sourceGroups(rows) {

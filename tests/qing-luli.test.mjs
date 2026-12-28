@@ -176,7 +176,8 @@ test('register titles use the session of the book, independent of individual deg
       assert.equal(label,'1867–1868（據任職推定） 《江南江寧同官錄》');
       assert.equal(r.session_year,undefined);
     }else if(r.locator_kind==='scan'){
-      assert.equal(label,r.book_id.slice(-4)+' 《'+r.book+'》');
+      const years=r.book_id==='yz1735'?'1734–1735':r.book_id.slice(-4);
+      assert.equal(label,years+' 《'+r.book+'》');
     }else assert.equal(label,'《'+r.book+'》');
   }
   const earlier=corpus.find(r=>r.book_id==='cd1802'&&r.session_year===1799);
@@ -476,13 +477,17 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
           assert.equal(prev.id,'hjx1820-001-023');
           assert.equal(r.printed_last,prev.printed_last);
           assert.deepEqual([prev.name,r.name],['李雲棟','李雲松']);
+        }else if(!r.scan_part&&r.book_id==='kx1682'){
+          assert.equal(prev.scan_part,'right');
+          assert.equal(prev.printed_last,r.printed_first);
+          assert.ok(r.printed_last>r.printed_first);
         }else assert.ok((r.scan_part||r.book_id==='sd1651'&&r.printed_last>r.printed_first) && prev.scan_part);
         const a=Number(prev.id.split('-')[3]||1),b=Number(r.id.split('-')[3]||1);
         const left=prev.scan_column??a,right=r.scan_column??b;
@@ -1882,6 +1887,31 @@ test('keep correction history private and permit accepted character variants',()
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
   assert.deepEqual(searchIndex(namesakes)('陳偉').map(r=>r.id),namesakes.filter(r=>r.name==='陳偉').map(r=>r.id));
+});
+
+test('Qing registers keep distinct sessions, martial examinations, banner identities and parallel editions',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const sx=inSource(corpus,'shx1651'),kx=inSource(corpus,'kx1682');
+  const yz=inSource(corpus,'yz1735'),gd=inSource(corpus,'gdw1861');
+  assert.deepEqual([sx.length,kx.length,yz.length,gd.length],[91,151,101,173]);
+  assert.equal(new Set(sx.map(r=>r.person_id)).size,91);
+  assert.equal(item('shx1651-001-008-2').xian,'富平縣');
+  const late=item('kx1682-001-008-2');
+  assert.equal(late.session_year,1682);
+  assert.equal(late.degrees.find(x=>x.degree==='進士').year,1685);
+  assert.ok(!item('kx1682-001-040-2').degrees?.some(x=>x.degree==='進士'));
+  assert.ok(gd.every(r=>r.exam_type==='武鄉試'&&!r.degrees?.some(d=>d.degree==='舉人')));
+  assert.equal(gd.filter(r=>r.banner&&!r.sheng&&!r.xian).length,15);
+  assert.equal(garrison(item('gdw1861-001-007-2')),'廣州');
+  assert.equal(garrison(item('gdw1861-001-052-2')),'廣東');
+  assert.ok(yz.every(r=>bookLabel(r).startsWith('1734–1735 ')));
+  assert.equal(item('yz1735-001-002').session_year,undefined);
+  assert.equal(item('jz-091-247').same_as,'yz1735-001-005');
+  assert.equal(item('jz-091-247').xian,'陽穀縣');
+  assert.equal(item('jz-091-287').name,'王兆鵬');
+  for(const form of ['王日賡','王日𢋫','王日赓'])assert.equal(searchIndex(yz)(form)[0].name,'王日𢋫');
+  assert.equal(item('dw1835-001-021-4').name,'陳勃');
+  assert.equal(searchIndex(inSource(corpus,'dc1844'))('延曼')[0].name,'辛本梴');
 });
 
 test('1844 mixed rolls use the district lists and preserve changed names across sources',()=>{
