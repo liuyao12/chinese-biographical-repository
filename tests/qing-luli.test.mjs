@@ -176,7 +176,7 @@ test('register titles use the session of the book, independent of individual deg
       assert.equal(label,'1867–1868（據任職推定） 《江南江寧同官錄》');
       assert.equal(r.session_year,undefined);
     }else if(r.locator_kind==='scan'){
-      const years=r.book_id==='yz1735'?'1734–1735':r.book_id.slice(-4);
+      const years=r.book_id==='yz1735'?'1734–1735':r.book_id.match(/\d{4}/)[0];
       assert.equal(label,years+' 《'+r.book+'》');
     }else assert.equal(label,'《'+r.book+'》');
   }
@@ -477,7 +477,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -1519,6 +1519,20 @@ test('the Nanjing copy keeps its own sequence and the gap before Lin Yu',()=>{
   assert.equal(copies[138].name,'溫秉貞');
   assert.ok(copies.every(r=>r.scan_part==='full'&&r.printed_first===r.printed_last));
   assert.equal(copies.find(r=>r.name==='彭昌運').session_year,1799);
+});
+
+test('the 1822 alternate copy cites reordered panels without duplicating biographies',()=>{
+  const other=inSource(corpus,'dg1822nlc'),revised=inSource(corpus,'dg1822');
+  assert.equal(other.length,106);
+  assert.equal(new Set(other.map(r=>r.same_as)).size,106);
+  assert.equal(groupReprints([...revised,...other]).length,revised.length);
+  assert.equal(other.filter(r=>r.printed_last>r.printed_first).length,15);
+  assert.ok(other.every(r=>r.session_year===1822&&r.exam_type==='會試'&&r.same_as.startsWith('dg1822-')));
+  assert.equal(other[0].same_as,'dg1822-001-055');
+  assert.equal(other[3].same_as,'dg1822-002-033');
+  assert.equal(other.at(-1).same_as,'dg1822-002-002');
+  assert.equal(other.at(-1).printed_last,131);
+  assert.ok(!other.some(r=>r.name==='舒夢齡'));
 });
 
 test('reprints point directly to a public source for the same person and exam',()=>{
