@@ -337,7 +337,7 @@ test('register openings retain column and side IDs, without exposing private ros
   for(const r of corpus.filter(r=>r.locator_kind==='scan')){
     const path=r.id.replace(/^([a-z0-9]+)-(\d+)-/,'$1/$2/');
     for(const small of [true,false]){
-      assert.equal(openingPage(r,small),'https://liuyao12.github.io/qing-luli/'+path+(small?'-s':'')+'.webp');
+      assert.equal(openingPage(r,small),'https://liuyao12.github.io/qing-luli/owner/'+path+(small?'-s':'')+'.webp');
     }
   }
   for(const book_id of ['dg1832','dg1840','unpublished']){

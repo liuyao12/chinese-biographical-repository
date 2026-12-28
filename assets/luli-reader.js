@@ -208,7 +208,7 @@ function reviewButton(r) {
   const thumb=openingPage(r,true);
   return '<a class="report" target="_blank" rel="noopener noreferrer" href="'+h(viewerURL(r))+'">'+
     (thumb?'<img loading="lazy" decoding="async" alt="" src="'+h(thumb)+'">':'')+
-    ui(thumb?'First page and corrections':'Report a correction')+'</a>';
+    ui(!thumb?'Report a correction':r.locator_kind==='scan'?'Personal details and corrections':'First page and corrections')+'</a>';
 }
 function officerLink(command) {
   return '<a class="officer" href="'+h(bannerURL(command))+'">'+properNameHTML(command.officer)+'</a>';

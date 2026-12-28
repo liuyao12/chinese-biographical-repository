@@ -583,7 +583,7 @@ export function citation(r) {
   return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
 }
 const viewerBase="https://liuyao12.github.io/qing-luli/";
-// Only add registers whose first pages have been published on the facsimile site.
+// Only add registers whose owner panels have been published on the facsimile site.
 const registerOpenings=new Set((
   'bg1850 cd1802 dc1844 dg1822 dg1822nlc dw1835 gd1849 gd1873 gd1894 gd1897 gd1898 gd1903 '+
   'gdw1861 gz1849 hjx1820 hxb1789 jn1783 jn1879 jn1885 jq1802 jq1816 jq1819 kx1682 mj1861 '+
@@ -596,7 +596,8 @@ export function openingPage(r,small=false) {
   // columns or facing pages for each part of a scan.
   const register=registerOpenings.has(r.book_id);
   if(!register&&r.book_id!=='jc'&&r.book_id!=='jz')return '';
-  return viewerBase+key.slice(1,4).join('/')+(register&&key[4]||'')+(small?'-s':'')+'.webp';
+  const leaf=key.slice(1,4).join('/');
+  return viewerBase+(register?'owner/'+leaf+(key[4]||''):leaf)+(small?'-s':'')+'.webp';
 }
 export function viewerURL(r) {
   const url=new URL(viewerBase);
