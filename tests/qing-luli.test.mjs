@@ -1034,15 +1034,36 @@ test('distinguish missing registration types, school status, and a separately re
   assert.equal(zhao.ji,'民籍');
   assert.equal(zhao.places.find(p=>p.place==='直隸天津').ji,null);
 });
+test('compatible openings share a profile but keep the separate source records',()=>{
+  const pair=corpus.filter(r=>['jc-019-015','xf1856-003-085'].includes(r.id));
+  assert.equal(pair.length,2);
+  for(const order of [pair,[...pair].reverse()]){
+    const {compatible,info,placeRow}=comparePerson(order,registration);
+    assert.ok(compatible);
+    assert.equal(info.title,'〔昆明〕龔嘉儁');
+    assert.equal(info.place,'雲南雲南府昆明縣民籍');
+    assert.equal(placeRow.xian,'昆明縣');
+    assert.deepEqual(info.names.map(n=>n.kind+n.form),['字幼安','號幼安']);
+  }
+  assert.equal(pair[1].xian,undefined);
+  for(const change of [{xian:'呈貢縣'},{ji:'軍籍'},{rank_text:'行二'},{birth_year:1829}]){
+    assert.equal(comparePerson([pair[0],{...pair[1],...change}],registration).compatible,false);
+  }
+  const yu=comparePerson(corpus.filter(r=>r.name==='余撰'&&r.book_id==='jc'),registration);
+  assert.equal(yu.compatible,false);
+  assert.equal(yu.info.year,null);
+  assert.deepEqual([...yu.variants.values()].map(v=>v.year).sort(),[1821,1825]);
+});
 test('a common profile never overwrites divergent readings',()=>{
   const compare=name=>comparePerson(find(name),r=>registration({...r,ji:null}));
   const gu=compare('顧元愷');
-  assert.deepEqual(gu.info.names,[{kind:'號',form:'杏樓'}]);
-  assert.equal(gu.info.place,'江蘇蘇州府長洲縣');
+  assert.deepEqual(gu.info.names,[{kind:'號',form:'杏樓'},{kind:'又號',form:'賓四'}]);
+  assert.equal(gu.info.place,'江蘇蘇州府長洲縣民籍');
   assert.equal(gu.info.rank,'行一');
   assert.equal(gu.info.year,1792);
   assert.deepEqual([...gu.variants.values()].map(v=>v.names[0].form),['輔虞','佐虞']);
-  assert.deepEqual([...gu.variants.values()].map(v=>v.place),['民籍','籍別未載']);
+  assert.deepEqual([...gu.variants.values()].map(v=>v.place),['','']);
+  assert.equal(gu.compatible,false);
   const xu=compare('徐棟');
   assert.equal(xu.info.year,null);
   assert.deepEqual([...xu.variants.values()].map(v=>v.year),[1793,1792]);

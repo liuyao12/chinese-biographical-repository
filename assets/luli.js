@@ -611,40 +611,53 @@ export function citeBiography(r,ui) {
   return info.first===info.last ? ui('Vol. {volume}, image {first} (left)',info)
     : ui('Vol. {volume}, images {first} (left)–{last} (right)',info);
 }
-// The summary is an intersection of readings, never a preferred witness.
-// Retain each spelling and any extra or conflicting details on its own line.
+// A blank is not a competing reading. Use only an attested address, never
+// a synthetic combination of fragments from unrelated jurisdictions.
 export function comparePerson(rows,location) {
   const first=rows[0];
   const same=f=>rows.every(r=>f(r)===f(first));
-  const common=first.names.filter(n=>rows.every(r=>r.names.some(m=>m.kind===n.kind&&m.form===n.form)));
+  const values=f=>[...new Set(rows.map(f).filter(Boolean))];
+  const ranks=values(r=>r.rank_text),ages=values(r=>r.age_text),types=values(r=>r.ji);
+  const allNames=rows.flatMap(r=>r.names);
+  const common=allNames.filter((n,i)=>allNames.findIndex(m=>m.kind===n.kind&&m.form===n.form)===i &&
+    rows.every(r=>!r.names.some(m=>m.kind===n.kind)||r.names.some(m=>m.kind===n.kind&&m.form===n.form)));
   const sameName=same(r=>r.name), sameLabel=same(r=>r.label);
-  const rank=same(r=>r.rank_text);
-  const place=same(location);
-  const ji=place&&same(r=>r.ji);
-  const birthday=r=>(r.birth_text||'').replace('年','');
+  const address=r=>location({...r,ji:null});
+  const places=rows.filter(r=>address(r)).map(row=>({row,path:geoPath(row)}));
+  const best=places.reduce((a,b)=>a.path.length>=b.path.length?a:b,places[0]);
+  const place=places.every(({path})=>path.every((part,i)=>best.path[i]===part))&&same(r=>r.banner);
+  const ji=place&&types.length<=1;
+  const placeRow=place&&best?best.row:first;
+  const sharedTitle=sameLabel||(sameName&&place&&best&&!first.banner&&
+    rows.every(r=>r.label===placeRow.label||!address(r)||geoPath(r).length<best.path.length));
+  const birthday=r=>(r.birth_text||'').replace('年','').replace(/生$/u,'');
+  const hour=r=>birthday(r).match(/.時$/u)?.[0]||'';
   const date=r=>birthday(r).replace(/.時$/u,'');
-  const day=same(date)&&same(r=>r.birth_year)&&same(r=>r.birth_basis);
-  const time=day&&same(birthday);
-  const age=same(r=>r.age_text);
+  const dob=rows.reduce((a,b)=>birthday(a).length>=birthday(b).length?a:b);
+  const day=values(r=>r.birth_year).length<=1&&values(r=>r.birth_basis).length<=1&&
+    rows.every(r=>!date(r)||date(r)===date(dob)||(/^[^月日]+年$/u.test(r.birth_text)&&date(dob).startsWith(date(r))));
+  const time=day&&values(hour).length<=1;
   const info={
-    title:sameLabel?first.label:sameName?first.name:[...new Set(rows.map(r=>r.name))].join('／'),
+    title:sharedTitle?placeRow.label:sameName?first.name:values(r=>r.name).join('／'),
     names:common,
-    place:place?location(first)+(ji&&first.ji||''):'',
-    rank:rank?first.rank_text:'',
-    year:day?first.birth_year:null,basis:day?first.birth_basis:null,
-    birth:time?first.birth_text:day?first.birth_text?.replace(/.時$/u,''):'',
-    age:age?first.age_text:''
+    place:place?address(placeRow)+(ji&&types[0]||''):'',
+    rank:ranks.length===1?ranks[0]:'',
+    year:day?values(r=>r.birth_year)[0]??null:null,basis:day?values(r=>r.birth_basis)[0]:null,
+    birth:time?dob.birth_text:day?dob.birth_text?.replace(/.時生?$/u,''):'',
+    age:ages.length===1?ages[0]:''
   };
   const variants=new Map(rows.map(r=>[r.id,{
-    title:sameLabel?'':r.label,
+    title:sharedTitle?'':r.label,
     names:r.names.filter(n=>!common.some(m=>m.kind===n.kind&&m.form===n.form)),
-    place:place?(ji?'':r.ji||(r.short_place?'籍別待錄':'籍別未載')):location(r)+(r.ji||''),
-    rank:rank?'':r.rank_text,
+    place:place?(ji?'':r.ji||''):address(r)+(r.ji||''),
+    rank:ranks.length<=1?'':r.rank_text,
     year:day?null:r.birth_year,basis:day?null:r.birth_basis,
-    birth:time?'':day?r.birth_text?.match(/.時$/u)?.[0]:r.birth_text,
-    age:age?'':r.age_text
+    birth:time?'':day?hour(r):r.birth_text,
+    age:ages.length<=1?'':r.age_text
   }]));
-  return {info,variants};
+  const compatible=sharedTitle&&ji&&time&&ranks.length<=1&&ages.length<=1&&
+    [...variants.values()].every(v=>!v.names.length);
+  return {info,variants,placeRow,compatible};
 }
 export function volumeCoverage(rows) {
   const books=new Map();

@@ -249,28 +249,55 @@ function article(id,hits,rows) {
   const r=all[0];
   // Older cached catalogues used the affiliation as the bracketed place.
   const titles=all.map(x=>x.banner&&x.short_place?{...x,label:x.name}:x);
-  const {info,variants}=comparePerson(titles,x=>registration({...x,ji:null}));
+  const {info,variants,placeRow,compatible}=comparePerson(titles,registration);
   const multi=all.length>1;
+  const combined=multi&&compatible;
   const person='<small><a href="?q='+encodeURIComponent(r.person_id)+'">'+h(r.person_id)+
     (multi?' · '+ui('Compare biographies'):'')+'</a>'+
     (r.cbr_id?' · <a href="person.html#'+encodeURIComponent(r.cbr_id)+'">CBR '+h(r.cbr_id)+' ↗</a>':'')+'</small>';
-  function fields(data,heading,notes='',pending=false,row=r) {
+  function fields(data,heading,notes='',pending=false,row=placeRow) {
     const comparisons=row.external||[];
     const rank=data.rank?'<span class="sibling-order">'+h(data.rank)+'</span>':'';
     const title=heading?'<h2>'+h(data.title||id)+rank+'</h2>':
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
-    return '<div lang="zh-Hant">'+title+names+later+((!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+    return '<div lang="zh-Hant">'+title+names+later+((combined||!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
   }
+  const parts=visible.map(row=>witnessParts(row,multi,timeline,combined));
+  if(combined){
+    const profile={...placeRow,sources:visible.flatMap(row=>row.sources),external:visible.flatMap(row=>row.external||[])};
+    const notes=[...new Set(parts.map(p=>p.notes))].join('');
+    const exams=new Map();
+    for(const part of parts){
+      const key=JSON.stringify([part.row.session_year,part.row.exam_type,part.row.exam_district,part.session]);
+      if(!exams.has(key))exams.set(key,[]);
+      exams.get(key).push(part);
+    }
+    const sessions=[...exams.values()].map(group=>{
+      const {heading,session,row}=group[0];
+      const sources=group.flatMap(p=>p.row.sources);
+      const directories=[...new Set(group.map(p=>p.directory))].join('');
+      if(!session)return rankDetails({sources},heading,directories);
+      return timeline?rankDetails({sources},heading,session+directories):
+        '<div>'+session+rankDetails({sources},ui('Exam and rank details'),directories)+'</div>';
+    }).join('');
+    const sources=parts.map(({row,source})=>'<div class="source-group" id="'+h(row.id)+'">'+source+'</div>').join('');
+    return '<article data-person="'+h(id)+'"><div class="witness">'+
+      fields(info,true,notes,visible.some(row=>row.pending_review),profile)+
+      '<div class="session" lang="zh-Hant">'+timeline+sessions+'</div>'+
+      '<div class="source">'+sources+'</div></div></article>';
+  }
   const summary=multi?'<div class="profile">'+fields(info,true)+(timeline?'<div class="session" lang="zh-Hant">'+timeline+'</div>':'')+'</div>':'';
   return '<article data-person="'+h(id)+'">'+summary+
-    visible.map(row=>witness(row,multi?variants.get(row.id):info,multi,fields,timeline)).join('')+'</article>';
+    parts.map(({row,notes,summary,source})=>'<div class="witness" id="'+h(row.id)+'">'+
+      fields(multi?variants.get(row.id):info,!multi,notes,row.pending_review,row)+
+      '<div class="session" lang="zh-Hant">'+summary+'</div><div class="source">'+source+'</div></div>').join('')+'</article>';
 }
-function witness(r,data,multi,fields,timeline) {
+function witnessParts(r,multi,timeline,combined) {
   const checks=r.external?'<details class="register"><summary>'+ui('Register comparisons')+'</summary>'+
     r.external.map(c=>'<p>'+h(sourceLabels.get(c.source)??'《'+c.source+'》')+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
@@ -284,7 +311,7 @@ function witness(r,data,multi,fields,timeline) {
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
-  const notes=affiliation(r)+supplement+grouping+places+checks;
+  const notes=affiliation(r)+(combined?'':supplement+grouping)+places+checks;
   const session=h((r.session_label||r.session||'')+(r.session_year?'('+r.session_year+')':'')+
     (r.exam_district||'')+(r.exam_type||''));
   const ref=r.kenian;
@@ -300,9 +327,8 @@ function witness(r,data,multi,fields,timeline) {
       h([s.name,...s.names.map(n=>n.kind+n.form),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place,...(s.schools||[]).map(x=>x.wording)].filter(Boolean).join('、'))+
       (s.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+'</p>').join('')+'</details>':'';
   const preview=r.sources.find(s=>openingPage(s))||r;
-  return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
-    '<div class="session" lang="zh-Hant">'+summary+'</div>'+
-    '<div class="source">'+citations+raw+reviewButton(preview)+'</div></div>';
+  return {row:r,notes,summary,heading,session,directory,
+    source:citations+raw+(combined?supplement+grouping:'')+reviewButton(preview)};
 }
 
 function showCoverage(rows,groups) {
