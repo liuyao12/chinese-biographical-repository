@@ -786,6 +786,7 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
 // A metropolitan session alone never supplies a palace degree date.
 export function degreeHistogram(hits,people=byPerson(hits)) {
   const years=new Map(), totals={'進士':0,'翰林':0,'舉人':0,'拔貢':0,'優貢':0};
+  const others=new Set();
   let dated=0;
   for(const id of new Set(hits.map(r=>r.person_id))) {
     const degrees=new Map();
@@ -806,15 +807,18 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
       included=true;
     }
     if(included)dated++;
+    else others.add(id);
   }
-  return {years:new Map([...years].sort(([a],[b])=>a-b)),totals,dated};
+  return {years:new Map([...years].sort(([a],[b])=>a-b)),totals,dated,others};
 }
 
 // A person qualifies when any selected degree was attained in the selected
 // year. One person may have several degrees and several source entries.
-export function degreePeople({years,totals},year,kinds) {
-  const people=new Set();
-  const selected=kinds.length?kinds:Object.keys(totals);
+export function degreePeople({years,totals,others},year,kinds) {
+  // A register date does not establish a degree year for an undated person.
+  const people=new Set(!year&&kinds.includes('其他')?others:[]);
+  const selected=kinds.length?kinds.filter(k=>k!=='其他'):Object.keys(totals);
+  if(!selected.length)return people;
   for(const [date,group] of years){
     if(year&&year!==date)continue;
     for(const kind of selected)for(const id of group[kind])people.add(id);

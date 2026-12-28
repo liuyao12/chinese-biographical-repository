@@ -15,7 +15,7 @@ const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','舉人':'Juren','拔貢
 const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
 let branches;
-const degreeKinds=Object.keys(degreeLabels);
+const degreeKinds=[...Object.keys(degreeLabels),'其他'];
 const allSelected=kinds=>kinds.length===degreeKinds.length;
 const degreeBoxes=[...el('degree-key').querySelectorAll('input')];
 const toolbar=el('degree-tools');
@@ -87,13 +87,13 @@ function degreeCoverage(hits,years) {
   coverage.innerHTML=notes.join(' ');
 }
 
-function drawDegrees({years,totals,dated},hits,year,kinds) {
+function drawDegrees({years,totals,dated,others},hits,year,kinds) {
   const chart=el('degree-chart'),plot=el('degree-plot'),picker=el('degree-year');
   const tip=el('degree-tip');
   tip.hidden=true;
-  chart.hidden=!years.size||!kinds.length;
+  const series=kinds.filter(kind=>kind!=='其他');
+  chart.hidden=!years.size||!series.length;
   el('degree-tools').hidden=false;
-  const series=kinds;
   const nested=series.includes('進士')&&series.includes('翰林');
   const bars=nested?series.filter(kind=>kind!=='翰林'):series;
   degreeCoverage(hits,years);
@@ -109,7 +109,7 @@ function drawDegrees({years,totals,dated},hits,year,kinds) {
   function readout(y) {
     const group=years.get(y);
     for(const box of degreeBoxes){
-      const count=y?(group?.[box.value].size??0):totals[box.value];
+      const count=y?(group?.[box.value]?.size??0):box.value==='其他'?others.size:totals[box.value];
       box.parentElement.querySelector('.degree-count').textContent=count;
     }
   }
@@ -597,13 +597,6 @@ async function open() {
     drawSchools('school',options.school,result.studied);
     drawSchools('schoolRegister',options.schoolRegister,result.registered);
     narrowSchools();
-    if(!allSelected(selectedDegrees)) for(const kind of selectedDegrees){
-      const clear=document.createElement('button');
-      clear.type='button';
-      clear.innerHTML=ui(degreeLabels[kind]);
-      clear.onclick=event=>{selectedDegrees=selectedDegrees.filter(d=>d!==kind);update(event);};
-      el('chosen').append(clear);
-    }
     if(degreeYear){
       const clear=document.createElement('button');
       clear.type='button';

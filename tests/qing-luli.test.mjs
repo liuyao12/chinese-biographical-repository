@@ -166,6 +166,20 @@ test('degree filters accept any checked degree, deduplicate people, and scope th
   assert.deepEqual(ids(0,'拔貢','優貢'),['c','d']);
   assert.deepEqual(ids(1810,'進士','拔貢'),[]);
   assert.deepEqual(ids(1810),['a','d']);
+  assert.deepEqual(ids(0,'其他'),['e']);
+  assert.deepEqual(ids(0,'其他','進士'),['a','e']);
+  assert.deepEqual(ids(1817,'其他','進士'),['a']);
+  assert.deepEqual(ids(1817,'其他'),[]);
+});
+test('officials with dated degrees in other sources are excluded from Others',()=>{
+  const officials=inSource(corpus,'tongguan');
+  const chart=degreeHistogram(officials,byPerson(corpus));
+  const dated=degreePeople(chart,0,[]);
+  const others=degreePeople(chart,0,['其他']);
+  assert.ok(others.size && dated.size);
+  assert.equal(others.size+dated.size,byPerson(officials).size);
+  for(const id of others)assert.ok(!dated.has(id));
+  for(const year of chart.years.keys())assert.equal(degreePeople(chart,year,['其他']).size,0);
 });
 test('register titles use the session of the book, independent of individual degree dates',()=>{
   const groups=sourceGroups([...corpus].reverse());
