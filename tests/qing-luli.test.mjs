@@ -7,6 +7,21 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('Anqing corrections keep orthographic variants and exclude misreadings',()=>{
+  const lookup=searchIndex(corpus);
+  for(const [spelling,name] of [['徐飚','徐飈'],['陳衍庻','陳衍庶'],['吳崇矩','吳崇榘']]){
+    const hits=lookup(spelling);
+    assert.deepEqual(hits.map(r=>r.id),lookup(name).map(r=>r.id));
+    assert.equal(new Set(hits.map(r=>r.person_id)).size,1);
+    assert.ok(hits.every(r=>r.name===name));
+  }
+  for(const wrong of ['張望','張笙','陳衍庚','徐聰','徐颺','楊洽鑒'])
+    assert.ok(!lookup(wrong).some(r=>['llp-12306','llp-12499','llp-12774','llp-12800'].includes(r.person_id)));
+  assert.deepEqual(degreeTimeline(lookup('楊洛鑒')).map(e=>e.year),[1888]);
+  assert.equal(lookup('王璠 衛籍').length,2);
+  assert.equal(lookup('吳望曾 寧國府 涇縣').length,2);
+  assert.equal(lookup('吳望曾 懷寧').length,0);
+});
 test('a degree match restores all witnesses and keeps palace and metropolitan years distinct',()=>{
   const people=byPerson(corpus),calendar=degreeCalendar(corpus);
   const lu=corpus.find(r=>r.name==='盧炳濤'&&r.book_id==='cd1802');

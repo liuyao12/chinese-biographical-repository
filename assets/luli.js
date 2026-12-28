@@ -6,6 +6,9 @@ variants.set('罗','羅');
 variants.set('尔','爾');
 variants.set('诂','詁');
 variants.set('𢋫','賡');
+variants.set('飚','飈');
+variants.set('庻','庶');
+variants.set('榘','矩');
 export const schoolMatches=(name,query)=>fold(name).includes(fold(query.trim()));
 const fold = s => Array.from(foldVariants(s.normalize('NFC')), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
