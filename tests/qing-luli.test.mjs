@@ -1997,7 +1997,8 @@ test('1816 provincial rolls distinguish supplementary sections and respect sourc
   const item=id=>corpus.find(r=>r.id===id);
   const passed=id=>!!item('jq1816-001-'+id).degrees?.some(d=>d.year===1816&&d.degree==='舉人');
   for(const id of ['047','075-6','097','114-4','134','146-5'])assert.ok(passed(id),id);
-  for(const id of ['047-3','076-2','114-6','134-3','147-2'])assert.ok(!passed(id),id);
+  for(const id of ['047-3','076-2','076-4','114-6','134-3','147-2'])assert.ok(!passed(id),id);
+  assert.equal(item('jq1816-001-076-4').label,'〔婺源〕王延鎬');
   assert.equal(item('jq1816-001-016-4').name,'盧籥南');
   assert.equal(item('jq1816-001-017').name,'郭大釐');
   assert.equal(item('jq1816-001-043').name,'李希曾');
