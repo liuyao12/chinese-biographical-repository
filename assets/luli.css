@@ -82,7 +82,8 @@ article h2 .sibling-order,.witness-name + .sibling-order { margin-inline-start:.
 .geo-pick { padding:0; border:0; color:var(--rw-ink); font:inherit; vertical-align:baseline; white-space:nowrap }
 /* Measure the name itself. The unmarked suffix remains part of the button.
    Reading marks set the insets only at touching ends on the same line. */
-#results button.geo-pick:has(.geo-name) { background-image:none; text-decoration:none }
+/* Override the shared reading mark on the button, including the suffix. */
+#results button.geo-pick[data-path]:has(.geo-name) { background-image:none; text-decoration:none }
 #results .geo-name {
   display:inline-block;
   background:linear-gradient(currentColor,currentColor) var(--rw-before,0px) calc(50% + .60em) /
