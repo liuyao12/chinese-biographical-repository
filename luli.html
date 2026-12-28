@@ -102,7 +102,12 @@
         <label class="degree-legend" data-degree="舉人"><input type="checkbox" name="degree" value="舉人"><span data-i18n="Juren">舉人</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="拔貢"><input type="checkbox" name="degree" value="拔貢"><span data-i18n="Bagong">拔貢</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="優貢"><input type="checkbox" name="degree" value="優貢"><span data-i18n="Yougong">優貢</span><span class="degree-count"></span></label>
-        <label class="degree-legend" data-degree="其他" title="合查各卷，尚未查得上述任一科名及其年份的人物。" data-i18n-title="People without a confirmed year for any of the listed degrees across all sources."><input type="checkbox" name="degree" value="其他"><span data-i18n="Others">其他</span><span class="degree-count"></span></label>
+        <label class="degree-legend" data-degree="副貢"><input type="checkbox" name="degree" value="副貢"><span data-i18n="Fugong">副貢</span><span class="degree-count"></span></label>
+        <label class="degree-legend" data-degree="歲貢"><input type="checkbox" name="degree" value="歲貢"><span data-i18n="Suigong">歲貢</span><span class="degree-count"></span></label>
+        <label class="degree-legend" data-degree="恩貢"><input type="checkbox" name="degree" value="恩貢"><span data-i18n="Engong">恩貢</span><span class="degree-count"></span></label>
+        <label class="degree-legend" data-degree="武舉人"><input type="checkbox" name="degree" value="武舉人"><span data-i18n="Military Juren">武舉人</span><span class="degree-count"></span></label>
+        <label class="degree-legend" data-degree="拔優待分"><input type="checkbox" name="degree" value="拔優待分"><span data-i18n="Bagong or Yougong">拔優待分</span><span class="degree-count"></span></label>
+        <label class="degree-legend" data-degree="其他" title="合查各卷，尚未查得上述科名的人物。" data-i18n-title="People without any of the listed qualifications across all sources."><input type="checkbox" name="degree" value="其他"><span data-i18n="Others">其他</span><span class="degree-count"></span></label>
       </div>
       <label><span data-i18n="Select a year">選年</span> <select id="degree-year"></select></label>
     </div>
@@ -115,7 +120,7 @@
     </div>
     <p id="degree-coverage" hidden></p>
     <p id="hanlin-note" hidden data-i18n="Red within each Jinshi bar shows documented Hanlin by Jinshi year. Direct first-class appointments and all selected Shujishi count, including those later posted elsewhere. Coverage is incomplete.">進士柱內的朱紅部分為已核翰林，按進士科年統計。含一甲直授及入選庶吉士者，散館後外任亦計。名單仍在補錄。</p>
-    <p data-i18n="Select a year to see its people. Each person counts once per degree across all sources. Jinshi use the actual palace exam or degree roll year. Undated degrees and metropolitan passes alone are excluded.">點選年份查看人物。合查入選人物的各卷，每人每種科名只計一次。進士依實際殿試或題名年，僅見會試及科名年份未詳者不計。</p>
+    <p data-i18n="Counts include people whose degree year is unknown. Selecting a year excludes them. Jinshi use the palace exam or degree roll year. Supplementary lists count as Fugong. Unresolved Bagong or Yougong entries are separate.">科名按人合計，點選年份只列科年已知者。進士按實際殿試或題名年計。副榜列副貢，拔貢與優貢尚無法區分者另列。</p>
   </details>
   <details id="address-counts">
     <summary></summary>

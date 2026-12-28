@@ -185,8 +185,8 @@ test('the histogram counts each person once per degree across witnesses and skip
   const pending={...r,person_id:'three'};
   const chart=degreeHistogram([r,b,pending],byPerson([r,a,a,b,pending]));
   assert.deepEqual([...chart.years.keys()],[1810,1817]);
-  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','翰林','舉人','拔貢','優貢']);
-  assert.deepEqual(chart.totals,{進士:1,翰林:0,舉人:2,拔貢:0,優貢:0});
+  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','翰林','舉人','拔貢','優貢','副貢','歲貢','恩貢','武舉人','拔優待分']);
+  assert.deepEqual(chart.totals,{進士:1,翰林:0,舉人:2,拔貢:0,優貢:0,副貢:0,歲貢:0,恩貢:0,武舉人:0,拔優待分:0});
   assert.equal(chart.dated,2);
   assert.equal(degreeHistogram([a,{...r,degrees:[{degree:'進士',year:1814}]}]).totals.進士,0);
   const people=byPerson(corpus);
@@ -239,6 +239,21 @@ test('degree filters accept any checked degree, deduplicate people, and scope th
   assert.deepEqual(ids(1817,'其他','進士'),['a']);
   assert.deepEqual(ids(1817,'其他'),[]);
 });
+test('confirmed undated qualifications filter by person without borrowing a register year',()=>{
+  const a={person_id:'A',session_year:1735,degrees:[{degree:'拔貢',year:null,basis:'寅卯'}]};
+  const b={person_id:'B',degrees:[{degree:'武舉人',year:1861}]};
+  const chart=degreeHistogram([a,a,b]);
+  assert.equal(chart.dated,1);
+  assert.equal(chart.others.size,0);
+  assert.equal(chart.totals.拔貢,1);
+  assert.equal(chart.totals.舉人,0);
+  assert.deepEqual([...degreePeople(chart,0,['拔貢'])],['A']);
+  assert.equal(degreePeople(chart,1735,['拔貢']).size,0);
+  assert.equal(degreeTimeline([a])[0].title,'科年未詳');
+  const c={person_id:'A',degrees:[{degree:'拔貢',year:1734}]};
+  assert.equal(degreeHistogram([a,c]).totals.拔貢,1);
+  assert.deepEqual(degreeTimeline([a,c]).map(e=>e.year),[1734]);
+});
 test('officials with dated degrees in other sources are excluded from Others',()=>{
   const officials=inSource(corpus,'tongguan');
   const chart=degreeHistogram(officials,byPerson(corpus));
@@ -286,7 +301,7 @@ test('register groups preserve separate book and person counts',()=>{
   const row={person_id:'A',degrees:[{degree:'拔貢',year:1789},{degree:'優貢',year:1788}]};
   const chart=degreeHistogram([row,row]);
   assert.equal(chart.dated,1);
-  assert.deepEqual(chart.totals,{進士:0,翰林:0,舉人:0,拔貢:1,優貢:1});
+  assert.deepEqual(chart.totals,{進士:0,翰林:0,舉人:0,拔貢:1,優貢:1,副貢:0,歲貢:0,恩貢:0,武舉人:0,拔優待分:0});
 });
 test('the 1856 register separates the exam session from later and disputed degrees',()=>{
   const source=inSource(corpus,'xf1856');

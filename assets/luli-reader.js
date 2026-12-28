@@ -11,7 +11,8 @@ const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
 const sourceLabels=new Map();
-const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong'};
+const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong',
+  '副貢':'Fugong','歲貢':'Suigong','恩貢':'Engong','武舉人':'Military Juren','拔優待分':'Bagong or Yougong'};
 const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
 let branches;
@@ -97,7 +98,7 @@ function drawDegrees({years,totals,dated,others},hits,year,kinds) {
   const nested=series.includes('進士')&&series.includes('翰林');
   const bars=nested?series.filter(kind=>kind!=='翰林'):series;
   degreeCoverage(hits,years);
-  if(!series.includes('拔貢'))el('degree-coverage').hidden=true;
+  if(!series.some(d=>['拔貢','拔優待分'].includes(d)))el('degree-coverage').hidden=true;
   el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total:byPerson(hits).size});
   const options=[...years.keys()];
   if(year&&!years.has(year))options.push(year);

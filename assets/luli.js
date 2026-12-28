@@ -61,7 +61,7 @@ function rowKeys(row) {
       row.kenian&&!row.session_year?'科份不詳':'',
       row.exam_district&&row.exam_district+row.exam_type,
       row.assignment?.wording,
-      ...(row.degrees||[]).flatMap(d=>[d.year+d.degree,d.degree+d.year,d.palace]),
+      ...(row.degrees||[]).flatMap(d=>d.year?[d.year+d.degree,d.degree+d.year,d.palace]:[d.degree]),
       ...(row.exam_ranks||[]).flatMap(x=>[
         x.label,x.reading,x.stage+'第'+x.position+'名',x.stage+x.division+'第'+x.position+'名',
         x.district&&x.district+x.stage,x.year&&x.year+x.stage
@@ -725,7 +725,7 @@ export function degreeGroups(hits,people,active) {
   return [...groups];
 }
 
-const stages={舉人:'鄉試',進士:'會試',拔貢:'拔貢',優貢:'優貢'};
+const stages={舉人:'鄉試',進士:'會試',拔貢:'拔貢',優貢:'優貢',副貢:'鄉試',武舉人:'武鄉試',拔優待分:'選拔'};
 export function degreeCalendar(rows) {
   const calendar=new Map();
   for(const r of rows)if(r.session_year&&r.session_label)
@@ -754,7 +754,7 @@ export function examDate(label,year) {
 export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
   const events=new Map(),ranks=rows.flatMap(r=>r.exam_ranks||[]);
   const unique=list=>[...new Set(list.filter(Boolean))];
-  const order=['拔貢','優貢','進士','舉人'];
+  const order=['歲貢','恩貢','拔貢','優貢','拔優待分','進士','舉人','副貢','武舉人'];
   for(const row of rows)for(const d of row.degrees||[]){
     const key=d.degree+d.year;
     if(!events.has(key))events.set(key,{degree:d.degree,year:d.year,sources:[]});
@@ -769,15 +769,19 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
     if(event)(event.assignments??=[]).push(row);
     else events.set(row.id,{degree:'會試',year:row.session_year,sources:[],assignments:[row]});
   }
-  return [...events.values()].sort((a,b)=>a.year-b.year||order.indexOf(a.degree)-order.indexOf(b.degree))
+  for(const [key,event] of events)if(!event.year&&event.sources.length){
+    const dated=[...events.values()].filter(e=>e.year&&e.degree===event.degree);
+    if(dated.length===1){dated[0].sources.push(...event.sources);events.delete(key);}
+  }
+  return [...events.values()].sort((a,b)=>(a.year||Infinity)-(b.year||Infinity)||order.indexOf(a.degree)-order.indexOf(b.degree))
     .map(({degree,year,sources,assignments=[]})=>{
-      const stage=stages[degree]||degree,label=cohortLabel(year,stage,calendar);
+      const stage=stages[degree]||degree,label=year?cohortLabel(year,stage,calendar):'科年未詳';
       const title=examDate(label,year);
       const provincial=ranks.filter(x=>x.stage==='鄉試'&&x.year===year&&x.division==='正榜');
       const districts=unique([...provincial.map(x=>x.district),
         ...sources.map(({row:r})=>r.exam_type==='鄉試'&&r.session_year===year?r.exam_district:null)]);
       const area=districts.length===1?districts[0]:'';
-      const exam=degree==='舉人'?area+'鄉試舉人':degree;
+      const exam=degree==='舉人'?(year?area+'鄉試舉人':'舉人'):degree;
       let rank='',more=[];
       if(degree==='進士'||degree==='會試'){
         const palace=unique([...ranks.filter(x=>x.stage==='殿試'&&x.year===year).map(x=>x.label),
@@ -790,6 +794,9 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
       }else if(degree==='舉人'){
         if(provincial.some(x=>x.position===1))rank='第一名（解元）';
         more=unique(provincial.filter(x=>x.position!==1).map(x=>x.label));
+      }else if(degree==='副貢'||degree==='武舉人'){
+        more=unique(ranks.filter(x=>x.stage===stage&&x.year===year&&
+          x.division===(degree==='副貢'?'副榜':'正榜')).map(x=>x.label));
       }
       return {degree,year,title,exam,rank,more,sources,assignments};
     });
@@ -798,14 +805,17 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
 // Match people via the active source and facets, then consult all their witnesses.
 // A metropolitan session alone never supplies a palace degree date.
 export function degreeHistogram(hits,people=byPerson(hits)) {
-  const years=new Map(), totals={'進士':0,'翰林':0,'舉人':0,'拔貢':0,'優貢':0};
+  const years=new Map(), totals={'進士':0,'翰林':0,'舉人':0,'拔貢':0,'優貢':0,'副貢':0,'歲貢':0,'恩貢':0,'武舉人':0,'拔優待分':0};
+  const undated=new Map();
   const others=new Set();
   let dated=0;
   for(const id of new Set(hits.map(r=>r.person_id))) {
-    const degrees=new Map();
+    const degrees=new Map(),known=new Set();
     const witnesses=people.get(id)||[];
     for(const r of witnesses) for(const {year,degree} of r.degrees||[]) {
-      if(degree==='翰林'||!Number.isInteger(year)||!Object.hasOwn(totals,degree))continue;
+      if(degree==='翰林'||!Object.hasOwn(totals,degree))continue;
+      if(year===null){known.add(degree);continue;}
+      if(!Number.isInteger(year))continue;
       if(!degrees.has(degree)) degrees.set(degree,year);
       else if(degrees.get(degree)!==year) degrees.set(degree,null);
     }
@@ -819,19 +829,26 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
       totals[degree]++;
       included=true;
     }
+    for(const degree of known){
+      if(degrees.get(degree))continue;
+      if(!undated.has(degree))undated.set(degree,new Set());
+      undated.get(degree).add(id);
+      totals[degree]++;
+    }
     if(included)dated++;
-    else others.add(id);
+    else if(!known.size)others.add(id);
   }
-  return {years:new Map([...years].sort(([a],[b])=>a-b)),totals,dated,others};
+  return {years:new Map([...years].sort(([a],[b])=>a-b)),totals,dated,others,undated};
 }
 
 // A person qualifies when any selected degree was attained in the selected
 // year. One person may have several degrees and several source entries.
-export function degreePeople({years,totals,others},year,kinds) {
+export function degreePeople({years,totals,others,undated},year,kinds) {
   // A register date does not establish a degree year for an undated person.
   const people=new Set(!year&&kinds.includes('其他')?others:[]);
   const selected=kinds.length?kinds.filter(k=>k!=='其他'):Object.keys(totals);
   if(!selected.length)return people;
+  if(!year)for(const kind of selected)for(const id of undated?.get(kind)||[])people.add(id);
   for(const [date,group] of years){
     if(year&&year!==date)continue;
     for(const kind of selected)for(const id of group[kind])people.add(id);

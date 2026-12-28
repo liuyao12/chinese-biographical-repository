@@ -230,6 +230,11 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 [data-degree="舉人"] { --series:var(--juren) }
 [data-degree="拔貢"] { --series:#4168a4 }
 [data-degree="優貢"] { --series:#944e80 }
+[data-degree="副貢"] { --series:#76602e }
+[data-degree="歲貢"] { --series:#236a83 }
+[data-degree="恩貢"] { --series:#6d588f }
+[data-degree="武舉人"] { --series:#853926 }
+[data-degree="拔優待分"] { --series:#56666f }
 #degree-plot i[data-degree] { background:var(--series) }
 #degree-tip { position:fixed; max-width:calc(100vw - 12px); box-sizing:border-box; z-index:20; pointer-events:none; background:#173f36; color:white; border-radius:4px; padding:.35rem .65rem; box-shadow:0 2px 8px #0002; font-size:.85rem }
 .degree-figure { --height:9rem; display:grid; grid-template-columns:2.1rem minmax(0,1fr); gap:.5rem; color:var(--rw-muted); font-size:.76rem }
