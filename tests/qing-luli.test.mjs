@@ -820,6 +820,11 @@ test('garrisons intersect the same witness and count people once across witnesse
   assert.equal(garrison({banner:'滿洲鑲黃旗在京經餘佐領下駐防杭州'}),'杭州');
   assert.equal(garrison({banner:'江寧駐防正黃旗滿洲在京德運佐領下'}),'江寧');
   assert.equal(garrison({banner:'駐防廣州正白旗漢軍'}),'廣州');
+  assert.equal(garrison({banner:'密雲縣駐防正黃旗滿洲札法安佐領下'}),'密雲');
+  assert.equal(garrison({banner:'荊州府駐防鑲白旗滿洲'}),'荊州');
+  assert.equal(garrison({banner:'陝西西安府鑲白旗滿洲'}),'西安');
+  assert.equal(garrison({banner:'太原駐防正藍旗滿洲成麟佐領下'}),'太原');
+  assert.equal(garrison({banner:'正黃旗滿洲駐防',exam_district:'福建'}),'駐地未詳');
   assert.equal(garrison({banner:'正藍旗',fu:'杭州府'}),'');
   assert.equal(garrison({banner:'濟南府旗籍'}),'');
   assert.ok(within(a,['旗籍/正藍旗/杭州正藍旗蒙古']));
@@ -1808,7 +1813,7 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-10981','仁和','吳寶鎔','吳寶銘',['jc-075-259','jc-272-259','jz-018-531'],[1892,1885]],
     ['llp-11151','仁和','陸懋勳','陸懋勛',['jc-087-145','jc-279-201','jz-022-013'],[1898,1889]],
     ['llp-11206','錢塘','樓思誥','樓思詰',['jc-090-461','jz-023-001']],
-    ['llp-13837','錢塘','吳敬羲','吳敬義',['jc-237-227','jz-079-181']],
+    ['llp-13837','錢塘','吳敬羲','吳敬義',['jc-237-227','jz-079-181','dw1835-001-139-3']],
     ['llp-13889','仁和','周日旿','周日昕',['jc-240-041']],
     ['llp-13999','錢塘','王錞','王錚',['jc-245-193']],
     ['llp-14012','仁和','魏大縉','魏大綸',['jc-246-109']],
@@ -1829,7 +1834,8 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-11424','無錫','嵇有慶','稅有慶 稽有慶',['jc-105-137','jz-027-557']],
     ['llp-11541','無錫','薛福庚','薛福辰',['jc-112-001','jz-029-311']],
     ['llp-11716','無錫','楊壽棫','楊壽楠 楊壽樾',['jc-123-251','jz-025-365']],
-    ['llp-11950','武進','莊縉度','莊緒度 莊績度',['jc-136-009','jz-032-199']],
+    ['llp-11950','陽湖','莊縉度','莊緒度 莊績度',['jc-136-009','jz-032-199','dw1835-001-094-4']],
+    ['llp-15877','陽湖','管貽萼','管貽尊',['jc-353-339','jz-046-105','dw1835-001-068-4']],
     ['llp-12085','武進','陳亮疇','陳亮曦',['jc-141-403','jz-033-431']],
     ['llp-12102','無錫','陳熭之','陳慧之 陳荽之',['jc-142-271','jz-033-547']],
     ['llp-12175','金匱','錢福煒','錢福煇',['jc-145-381','jz-034-451']],
@@ -1858,6 +1864,27 @@ test('keep correction history private and permit accepted character variants',()
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
   assert.deepEqual(searchIndex(namesakes)('陳偉').map(r=>r.id),namesakes.filter(r=>r.name==='陳偉').map(r=>r.id));
+});
+
+test('1835 provincial family forms separate the supplementary rolls and keep later degrees',()=>{
+  const rows=corpus.filter(r=>r.book_id==='dw1835');
+  assert.ok(rows.length>=1186);
+  assert.equal(new Set(rows.map(r=>r.person_id)).size,rows.length);
+  assert.equal(new Set(rows.map(r=>r.exam_district)).size,11);
+  const passed=r=>r.degrees?.some(d=>d.year===1835&&d.degree==='舉人')||false;
+  for(const [i,col] of [[64,1],[105,1],[134,3],[163,1],[192,1],[210,1],[225,1],[247,1],[269,1],[289,1],[309,1]]){
+    const boundary='dw1835-001-'+String(i).padStart(3,'0')+(col===1?'':'-'+col);
+    const index=rows.findIndex(r=>r.id===boundary);
+    assert.ok(index>0,boundary);
+    assert.ok(passed(rows[index-1]),boundary);
+    assert.ok(!passed(rows[index]),boundary);
+  }
+  const zhu=rows.find(r=>r.name==='朱履恒');
+  assert.equal(zhu.person_id,corpus.find(r=>r.id==='tgjn-001-021').person_id);
+  assert.deepEqual(zhu.degrees.map(d=>[d.degree,d.year]),[['舉人',1839]]);
+  assert.ok(rows.every(r=>r.printed_first!==168));
+  assert.equal(rows.find(r=>r.name==='王文勳').xian,'懷遠縣');
+  assert.equal(rows.find(r=>r.name==='祥恩').command.officer,'慶麟');
 });
 
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
