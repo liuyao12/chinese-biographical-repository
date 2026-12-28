@@ -7,21 +7,28 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
-test('verified headings in volumes 22–28 retain both editions and distinct examinations',()=>{
+test('corrected Jicheng headings retain both editions and distinct examinations',()=>{
   const lookup=searchIndex(corpus);
-  for(const name of '嚴辰 胥瑞瑢 唐啟蔭 潘自彊 劉溎年 王榮琯 蔣啟勛 李瓘輝 曹秉濬 黃紹薪 文澂 李銘霍 夏子鐊 張建勲 黃中瓚 歐陽烜 施錫衞'.split(' ')){
+  for(const name of '嚴辰 胥瑞瑢 唐啟蔭 潘自彊 劉溎年 王榮琯 蔣啟勛 李瓘輝 曹秉濬 黃紹薪 文澂 李銘霍 夏子鐊 張建勲 黃中瓚 歐陽烜 施錫衞 慕榮榦 張文璿 歐陽銜 羅德綍 胡喬年'.split(' ')){
     const hits=lookup(name);
     assert.equal(new Set(hits.map(r=>r.person_id)).size,1,name);
     assert.ok(hits.every(r=>r.name===name),name);
     assert.equal(groupReprints(hits).length,['潘自彊','黃紹薪'].includes(name)?2:1,name);
-    assert.deepEqual(new Set(hits.map(r=>r.book_id)),new Set(['jc','jz']),name);
+    assert.deepEqual(new Set(hits.map(r=>r.book_id)),new Set(name==='胡喬年'?['jc']:['jc','jz']),name);
   }
-  for(const misread of '殷辰 晉瑞璋 胥瑞璐 唐啓隆 潘自強 潘自疆 劉桂年 劉湘年 王榮琦 王榮瑄 李璿輝 李璀輝 曹秉濟 黃紹新 文徵 李銘震 夏子錫 黃中璜 歐陽炬 歐陽垣 施錫衢'.split(' ')) assert.equal(lookup(misread).length,0,misread);
+  for(const misread of '殷辰 晉瑞璋 胥瑞璐 唐啓隆 潘自強 潘自疆 劉桂年 劉湘年 王榮琦 王榮瑄 李璿輝 李璀輝 曹秉濟 黃紹新 文徵 李銘震 夏子錫 黃中璜 歐陽炬 歐陽垣 施錫衢 慕榮幹 張文瑢 歐陽衍 羅德緯 胡喬午'.split(' ')) assert.equal(lookup(misread).length,0,misread);
   assert.equal(lookup('蔣啟勛 天門').length,2);
   for(const spelling of ['施錫衞','施錫衛','施锡卫']){
     assert.deepEqual(lookup(spelling).map(r=>r.id),['jc-028-223','jz-005-305']);
   }
   assert.equal(lookup('蔣啟勛 大興').length,0);
+  for(const spelling of ['陳啟泰','陳啓泰']){
+    const rows=lookup(spelling);
+    assert.deepEqual(new Set(rows.map(r=>r.person_id)),new Set(['llp-10212','llp-83348']));
+    assert.ok(rows.every(r=>r.name==='陳啟泰'));
+    assert.deepEqual(lookup(spelling+' 長沙').map(r=>r.id),['jc-029-001','jz-005-381']);
+    assert.deepEqual(lookup(spelling+' 婺川').map(r=>r.id),['hxb1789-004-077-3']);
+  }
   assert.equal(lookup('文澂').filter(r=>r.label==='〔費莫〕文澂'&&r.command?.officer==='吉順').length,2);
 });
 test('Anqing corrections keep orthographic variants and exclude misreadings',()=>{
@@ -64,7 +71,8 @@ test('register assignments quote only sourced wording, after the three exam stag
     assert.deepEqual(Object.keys(r.assignment).sort(),['locator','wording']);
     assert.match(r.assignment.wording,/^[\p{Script=Han}]+$/u);
     if(r.book_id==='jc'){
-      const exam=r.exam_ranks.find(x=>x.stage==='朝考')??r.exam_ranks.find(x=>x.stage==='殿試');
+      const exam=r.exam_ranks.find(x=>x.stage==='朝考')??r.exam_ranks.find(x=>x.stage==='殿試')
+        ??r.exam_ranks.find(x=>x.stage==='會試'&&/^殿試[一二三]甲/.test(x.note));
       assert.ok(exam.page>=r.printed_first&&exam.page<=r.printed_last);
       assert.equal(r.assignment.locator,'頁'+exam.page+'（履歷末）');
       continue;
@@ -73,6 +81,10 @@ test('register assignments quote only sourced wording, after the three exam stag
     assert.equal(r.assignment.locator,r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
   const li=corpus.find(r=>r.id==='jc-025-107');
+  const luo=corpus.find(r=>r.id==='jc-030-235');
+  assert.equal(luo.assignment.wording,'欽點內閣中書');
+  assert.equal(luo.exam_ranks[0].note,'殿試三甲、朝考入選');
+  assert.ok(luo.degrees.some(d=>d.degree==='進士'&&d.year===1868));
   assert.equal(li.assignment.wording,'欽點即用知縣');
   assert.ok(!li.exam_ranks.some(x=>x.stage==='朝考'));
   const liu=corpus.find(r=>r.id==='xf1856-002-069');
