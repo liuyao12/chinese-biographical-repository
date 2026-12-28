@@ -111,6 +111,11 @@ test('source notes resolve to cited records and retain calendar and event distin
         const id={11:9458582,12:9458583,13:9458887,20:9458947,21:9458978,22:9458982,24:9458889,
           28:9458933,36:9458918,40:9458963,55:9458911,56:9458921,57:9458924,64:9458893,65:9458897}[e.ref.slice(1)];
         assert.ok(id && r.title.includes('太宗文皇帝實錄'));
+        const volume=Number(e.ref.slice(1));
+        const digits='〇一二三四五六七八九';
+        const tens=Math.floor(volume/10);
+        const label=(tens===1?'':digits[tens])+'十'+(volume%10?digits[volume%10]:'');
+        assert.ok(r.title.includes('卷'+label+' ·'),e.ref);
         assert.equal(r.url,'https://zh.wikisource.org/w/index.php?oldid='+id);
       } else {
         assert.match(r.url,/^https:\/\/(github\.com\/garychowcmu\/daizhigev20\/blob\/[a-f0-9]{40}\/.+#L\d+|catalog\.digitalarchives\.tw\/item\/.+\.html)$/u);
