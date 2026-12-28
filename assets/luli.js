@@ -181,6 +181,10 @@ export function geoPath(p) {
 // Separate only an actual administrative ending. 州 belongs to the name
 // in 貴州 and in the abbreviated 蘇州 (蘇州府).
 export function placeStem(text,key) {
+  // 直隸 can precede the name or follow it before 州/廳. Provincial
+  // names (直隸, 南直隸) have no such administrative ending.
+  const direct=text.match(/^(?:直隸(.+)|(.+)直隸)[州廳]$/u);
+  if(direct) return direct[1]||direct[2];
   const level=key.split('/').at(-1);
   if(!/.[府州縣县]$/u.test(text) || /^[貴贵]州$/u.test(text) ||
      (level.slice(0,-1)===text && /[府州縣县廳]$/u.test(level))) return text;

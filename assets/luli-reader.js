@@ -194,8 +194,9 @@ function filterButtons(parts,scope='') {
     const path=part.key.split('/').join(' › ');
     const params={place:path.endsWith(part.text)?path:part.text+' · '+path};
     const stem=placeStem(part.text,part.key);
+    const start=part.text.indexOf(stem);
     return '<button type="button" class="geo-pick" data-path="'+h(part.key)+'" data-scope="'+h(scope)+'" data-i18n-aria-label="Filter by {place}" data-i18n-params="'+h(JSON.stringify(params))+'" aria-label="'+h(t('Filter by {place}',params))+'" title="'+h(path)+'">'+
-      '<span class="geo-name">'+h(stem)+'</span>'+h(part.text.slice(stem.length))+'</button>';
+      h(part.text.slice(0,start))+'<span class="geo-name">'+h(stem)+'</span>'+h(part.text.slice(start+stem.length))+'</button>';
   }).join('');
 }
 function placeButtons(p,text) {

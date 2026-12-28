@@ -972,6 +972,9 @@ test('Yan Heng’s 1838 biography excludes references to the column roster',()=>
 });
 test('the marked part ends at the proper name and preserves 州 in abbreviations',()=>{
   for(const [text,key,stem] of [
+    ['直隸','直隸','直隸'],['南直隸','安徽','南直隸'],
+    ['直隸霍州','山西/霍州','霍'],['直隸六安州','安徽/六安州/（六安州）','六安'],
+    ['太倉直隸州','江蘇/太倉州','太倉'],['永北直隸廳','雲南/永北直隸廳','永北'],
     ['蘇州府','江蘇/蘇州府','蘇州'],['蘇州','江蘇/蘇州府','蘇州'],['全州','廣西/桂林府/全州','全'],
     ['貴州','貴州','貴州'],['吳縣','江蘇/蘇州府/吳縣','吳'],['正白旗','旗籍/正白旗','正白旗']
   ]) assert.equal(placeStem(text,key),stem);
