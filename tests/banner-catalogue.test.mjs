@@ -103,6 +103,10 @@ test('source notes resolve to cited records and retain calendar and event distin
         assert.equal(r.year,1729);
         assert.equal(r.url,'https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/94417df7-e424-47aa-b1b9-e88b39c1167b/content#page='+(row<=35?27:28));
         assert.ok(r.title.includes('185058-'+e.ref.slice(1)));
+      } else if(e.ref.startsWith('太')) {
+        const id={11:9458582,12:9458583,13:9458887,20:9458947,21:9458978,22:9458982,24:9458889,36:9458918,57:9458924}[e.ref.slice(1)];
+        assert.ok(id && r.title.includes('太宗文皇帝實錄'));
+        assert.equal(r.url,'https://zh.wikisource.org/w/index.php?oldid='+id);
       } else {
         assert.match(r.url,/^https:\/\/(github\.com\/garychowcmu\/daizhigev20\/blob\/[a-f0-9]{40}\/.+#L\d+|catalog\.digitalarchives\.tw\/item\/.+\.html)$/u);
       }
@@ -111,7 +115,7 @@ test('source notes resolve to cited records and retain calendar and event distin
       const [a,b]=num.split('十');
       const n=num==='元'?1:b===undefined?digits.indexOf(a):(a?digits.indexOf(a):1)*10+digits.indexOf(b);
       assert.equal(r.year,eras[r.text.slice(0,2)]+n-1,e.ref);
-      if(e.kind==='death') assert.ok(['故','陣亡'].includes(x.reason));
+      if(e.kind==='death') assert.ok(['故','陣亡','出征陣亡','従征陣亡'].includes(x.reason));
     }
     for(const key of ['start','end']) {
       const d=termDate(u,x,key,references);
@@ -121,7 +125,7 @@ test('source notes resolve to cited records and retain calendar and event distin
     }
   }
   assert.equal(used.size,Object.keys(references).length);
-  assert.deepEqual(dated,{start:95,end:64});
+  assert.deepEqual(dated,{start:98,end:75});
 });
 
 test('external dates stay with the identified branch and term',()=>{
@@ -140,6 +144,19 @@ test('external dates stay with the identified branch and term',()=>{
   assert.deepEqual(span('13-012',5),undated);
   assert.deepEqual(span('6-006',3),[1634,1657]);
   assert.deepEqual(span('6-006',4),undated);
+  assert.deepEqual(span('6-006',1),[undefined,1621]);
+  assert.deepEqual(span('6-006',2),[undefined,1627]);
+  assert.deepEqual(span('13-032',1),[undefined,1631]);
+  assert.deepEqual(span('13-032',2),[undefined,1634]);
+  assert.deepEqual(span('13-032',3),[1634,undefined]);
+  assert.deepEqual(span('14-036',3),undated);
+  assert.deepEqual(span('14-036',6),[undefined,1635]);
+  assert.deepEqual(span('14-046',1),[undefined,1632]);
+  assert.deepEqual(span('14-046',2),[1633,1651]);
+  assert.deepEqual(span('4-042',9),undated);
+  assert.deepEqual(span('12-023',2),[undefined,1637]);
+  assert.deepEqual(span('16-005',2),undated);
+  assert.deepEqual(readings(byId('bq-v13-032').holders[2]).map(v=>v.form),['傅喀蟾','富哈禪','富喀禪','福喀禪']);
   assert.deepEqual(span('23-033',4),[1662,undefined]);
   assert.deepEqual(span('23-001',4),undated);
   assert.deepEqual(span('28-001',1),[1640,undefined]);
