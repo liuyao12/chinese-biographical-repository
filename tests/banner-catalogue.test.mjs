@@ -97,13 +97,21 @@ test('source notes resolve to cited records and retain calendar and event distin
       const r=references[e.ref];
       used.add(e.ref);
       assert.ok(r && r.title && zh[evidenceKinds[e.kind]] && e.note,u.id);
-      assert.match(r.url,/^https:\/\/(github\.com\/garychowcmu\/daizhigev20\/blob\/[a-f0-9]{40}\/.+#L\d+|catalog\.digitalarchives\.tw\/item\/.+\.html)$/u);
+      if(e.ref.startsWith('冊')) {
+        const row=Number(e.ref.slice(1));
+        assert.ok(row>=1 && row<=42 && u.volume===23 && e.kind==='office');
+        assert.equal(r.year,1729);
+        assert.equal(r.url,'https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/94417df7-e424-47aa-b1b9-e88b39c1167b/content#page='+(row<=35?27:28));
+        assert.ok(r.title.includes('185058-'+e.ref.slice(1)));
+      } else {
+        assert.match(r.url,/^https:\/\/(github\.com\/garychowcmu\/daizhigev20\/blob\/[a-f0-9]{40}\/.+#L\d+|catalog\.digitalarchives\.tw\/item\/.+\.html)$/u);
+      }
       const digits='〇一二三四五六七八九';
       const num=r.text.slice(2,-1);
       const [a,b]=num.split('十');
       const n=num==='元'?1:b===undefined?digits.indexOf(a):(a?digits.indexOf(a):1)*10+digits.indexOf(b);
       assert.equal(r.year,eras[r.text.slice(0,2)]+n-1,e.ref);
-      if(e.kind==='death') assert.equal(x.reason,'故');
+      if(e.kind==='death') assert.ok(['故','陣亡'].includes(x.reason));
     }
     for(const key of ['start','end']) {
       const d=termDate(u,x,key,references);
@@ -113,7 +121,41 @@ test('source notes resolve to cited records and retain calendar and event distin
     }
   }
   assert.equal(used.size,Object.keys(references).length);
-  assert.deepEqual(dated,{start:63,end:41});
+  assert.deepEqual(dated,{start:95,end:64});
+});
+
+test('external dates stay with the identified branch and term',()=>{
+  const span=(id,n)=>{
+    const u=byId('bq-v'+id);
+    return ['start','end'].map(k=>termDate(u,u.holders[n-1],k,references)?.year);
+  };
+  const undated=[undefined,undefined];
+  assert.deepEqual(span('16-029',7),[1713,1757]);
+  assert.deepEqual(span('15-026',11),undated);
+  assert.deepEqual(span('2-012',9),[1725,1731]);
+  assert.deepEqual(span('2-008',6),undated);
+  assert.deepEqual(span('7-023',6),[1744,1785]);
+  assert.deepEqual(span('6-017',10),undated);
+  assert.deepEqual(span('13-012',3),[undefined,1702]);
+  assert.deepEqual(span('13-012',5),undated);
+  assert.deepEqual(span('6-006',3),[1634,1657]);
+  assert.deepEqual(span('6-006',4),undated);
+  assert.deepEqual(span('23-033',4),[1662,undefined]);
+  assert.deepEqual(span('23-001',4),undated);
+  assert.deepEqual(span('28-001',1),[1640,undefined]);
+  const u=byId('bq-v28-001');
+  assert.equal(u.dates[u.formation].year,1634);
+  assert.equal(all.filter(x=>x.evidence?.some(e=>e.ref.startsWith('冊'))).length,34);
+  assert.ok(!all.filter(x=>x.name==='金繼祖').some(x=>x.evidence?.some(e=>e.ref==='冊032')));
+  for(const unit of units) for(const x of unit.holders) {
+    const start=termDate(unit,x,'start',references)?.year;
+    const end=termDate(unit,x,'end',references)?.year;
+    if(start && end) assert.ok(start<=end,unit.id);
+    for(const e of x.evidence||[]) if(e.kind==='office') {
+      const year=references[e.ref].year;
+      assert.ok((!start || start<=year) && (!end || year<=end),unit.id);
+    }
+  }
 });
 
 test('kinship and name forms resolve within their specific term and witness',()=>{
