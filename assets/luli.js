@@ -725,7 +725,19 @@ export function degreeGroups(hits,people,active) {
   return [...groups];
 }
 
-const stages={舉人:'鄉試',進士:'會試',拔貢:'拔貢',優貢:'優貢',副貢:'鄉試',武舉人:'武鄉試',拔優待分:'選拔'};
+const stages={舉人:'鄉試',進士:'會試',拔貢:'拔貢',優貢:'優貢',副貢:'鄉試',武舉人:'武鄉試',武進士:'武會試'};
+// The catalogue and UI are released separately. Older snapshots used a
+// provisional category solely for the 1861 Mingjing tongpu.
+function qualification(row,d) {
+  return row.book_id==='mj1861'&&d.degree==='拔優待分'
+    ?{degree:'拔貢',year:d.year,basis:'辛酉《明經通譜》暫依全書列拔貢。'}:d;
+}
+// An examination is a source event, never an inferred degree. Suppress
+// the pending label when another witness establishes the palace result.
+function pendingMetropolitan(rows) {
+  if(rows.some(r=>r.degrees?.some(d=>d.degree==='進士')))return [];
+  return rows.filter(r=>r.book_id&&r.exam_type==='會試'&&r.session_year&&!r.same_as);
+}
 export function degreeCalendar(rows) {
   const calendar=new Map();
   for(const r of rows)if(r.session_year&&r.session_label)
@@ -754,18 +766,24 @@ export function examDate(label,year) {
 export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
   const events=new Map(),ranks=rows.flatMap(r=>r.exam_ranks||[]);
   const unique=list=>[...new Set(list.filter(Boolean))];
-  const order=['歲貢','恩貢','拔貢','優貢','拔優待分','進士','舉人','副貢','武舉人'];
-  for(const row of rows)for(const d of row.degrees||[]){
+  const order=['歲貢','恩貢','拔貢','優貢','會試','進士','舉人','副貢','武進士','武舉人'];
+  for(const row of rows)for(const raw of row.degrees||[]){
+    const d=qualification(row,raw);
     const key=d.degree+d.year;
     if(!events.has(key))events.set(key,{degree:d.degree,year:d.year,sources:[]});
     events.get(key).sources.push({row,d});
+  }
+  for(const row of pendingMetropolitan(rows)){
+    const year=row.session_year,key='會試'+year;
+    if(!events.has(key))events.set(key,{degree:'會試',year,sources:[]});
+    events.get(key).sources.push({row,d:{basis:row.book+' · '+(row.session_label||year)+'會試，殿試結果待核。'}});
   }
   // The register can give an appointment without a verified Jinshi year.
   const assignments=rows.filter(r=>r.assignment);
   const palaceEvents=[...events.values()].filter(e=>e.degree==='進士');
   for(const row of assignments){
     const event=palaceEvents.find(e=>e.year===row.session_year)||
-      (palaceEvents.length===1?palaceEvents[0]:null);
+      (palaceEvents.length===1?palaceEvents[0]:events.get('會試'+row.session_year));
     if(event)(event.assignments??=[]).push(row);
     else events.set(row.id,{degree:'會試',year:row.session_year,sources:[],assignments:[row]});
   }
@@ -781,9 +799,10 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
       const districts=unique([...provincial.map(x=>x.district),
         ...sources.map(({row:r})=>r.exam_type==='鄉試'&&r.session_year===year?r.exam_district:null)]);
       const area=districts.length===1?districts[0]:'';
-      const exam=degree==='舉人'?(year?area+'鄉試舉人':'舉人'):degree;
+      const exam=degree==='舉人'?(year?area+'鄉試舉人':'舉人'):
+        degree==='會試'&&sources.length?'會試（殿試待核）':degree;
       let rank='',more=[];
-      if(degree==='進士'||degree==='會試'){
+      if(degree==='進士'||degree==='會試'||degree==='武進士'){
         const palace=unique([...ranks.filter(x=>x.stage==='殿試'&&x.year===year).map(x=>x.label),
           ...sources.map(({d})=>d.palace)]);
         rank=palace.join('／');
@@ -805,14 +824,15 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
 // Match people via the active source and facets, then consult all their witnesses.
 // A metropolitan session alone never supplies a palace degree date.
 export function degreeHistogram(hits,people=byPerson(hits)) {
-  const years=new Map(), totals={'進士':0,'翰林':0,'舉人':0,'拔貢':0,'優貢':0,'副貢':0,'歲貢':0,'恩貢':0,'武舉人':0,'拔優待分':0};
+  const years=new Map(), totals={'進士':0,'翰林':0,'舉人':0,'拔貢':0,'優貢':0,'副貢':0,'歲貢':0,'恩貢':0,'武進士':0,'武舉人':0,'會試':0};
   const undated=new Map();
   const others=new Set();
   let dated=0;
   for(const id of new Set(hits.map(r=>r.person_id))) {
     const degrees=new Map(),known=new Set(),supplementary=new Set();
     const witnesses=people.get(id)||[];
-    for(const r of witnesses) for(const {year,degree} of r.degrees||[]) {
+    for(const r of witnesses) for(const d of r.degrees||[]) {
+      const {year,degree}=qualification(r,d);
       if(degree==='翰林'||!Object.hasOwn(totals,degree))continue;
       if(year===null){known.add(degree);continue;}
       if(!Number.isInteger(year))continue;
@@ -825,7 +845,8 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
     if(degrees.get('進士')&&witnesses.some(r=>r.hanlin))degrees.set('翰林',degrees.get('進士'));
     let included=false;
     const counted=new Set();
-    for(const [degree,year] of [...degrees,...Array.from(supplementary,y=>['副貢',y])]) {
+    const pending=pendingMetropolitan(witnesses).map(r=>['會試',r.session_year]);
+    for(const [degree,year] of [...degrees,...Array.from(supplementary,y=>['副貢',y]),...pending]) {
       if(!year)continue;
       if(!years.has(year))years.set(year,Object.fromEntries(Object.keys(totals).map(k=>[k,new Set()])));
       years.get(year)[degree].add(id);

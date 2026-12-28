@@ -12,7 +12,7 @@ const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
 const sourceLabels=new Map();
 const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong',
-  '副貢':'Fugong','歲貢':'Suigong','恩貢':'Engong','武舉人':'Military Juren','拔優待分':'Bagong or Yougong'};
+  '副貢':'Fugong','歲貢':'Suigong','恩貢':'Engong','武進士':'Military Jinshi','武舉人':'Military Juren','會試':'Metropolitan exam (palace result pending)'};
 const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
 let branches;
@@ -81,8 +81,7 @@ function degreeCoverage(hits,years) {
   const covered=count(selection,1789);
   if(covered)notes.push(ui('Of {total} Bagong in 1789, {count} appear in the all-province register. We provisionally count the entire register as Bagong.',
     {total:years.get(1789).拔貢.size.toLocaleString('en-US'),count:covered.toLocaleString('en-US')}));
-  if(mixed.size)notes.push(ui('The 1861 Mingjing tongpu preface mentions both Bagong and Yougong. Of {listed} people matched in this book, {verified} have evidence for Bagong that year.',
-    {listed:mixed.size,verified:count(mixed,1861)}));
+  if(mixed.size)notes.push(ui('We provisionally count all {listed} matching people in the 1861 Mingjing tongpu as Bagong. Provincial headings identify the selection. Individual evidence is cited separately.',{listed:mixed.size}));
   const coverage=el('degree-coverage');
   coverage.hidden=!notes.length;
   coverage.innerHTML=notes.join(' ');
@@ -98,7 +97,7 @@ function drawDegrees({years,totals,dated,others},hits,year,kinds) {
   const nested=series.includes('進士')&&series.includes('翰林');
   const bars=nested?series.filter(kind=>kind!=='翰林'):series;
   degreeCoverage(hits,years);
-  if(!series.some(d=>['拔貢','拔優待分'].includes(d)))el('degree-coverage').hidden=true;
+  if(!series.includes('拔貢'))el('degree-coverage').hidden=true;
   el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total:byPerson(hits).size});
   const options=[...years.keys()];
   if(year&&!years.has(year))options.push(year);
@@ -539,7 +538,7 @@ async function open() {
   }
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   let degreeYear=/^1[6-9][0-9]{2}$/.test(params.get('degreeYear'))?Number(params.get('degreeYear')):0;
-  const requested=degreeKinds.filter(d=>params.getAll('degree').includes(d));
+  const requested=degreeKinds.filter(d=>params.getAll('degree').includes(d)||(d==='拔貢'&&params.getAll('degree').includes('拔優待分')));
   let selectedDegrees=requested.length?requested:params.get('degree')==='none'?[]:degreeKinds;
   el('degree-year').onchange=event=>{degreeYear=Number(event.target.value);update(event);};
   el('degree-key').onchange=event=>{
