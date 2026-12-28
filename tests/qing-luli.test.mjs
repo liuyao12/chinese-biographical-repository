@@ -477,7 +477,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -949,10 +949,12 @@ test('former names retrieve every linked source without joining namesakes',()=>{
   assert.deepEqual(lookup('湯復蓀 茯生').map(r=>r.id),['jc-358-293']);
   for(const query of ['更名珩','改名珩','鄂卓氏珩'])
     assert.deepEqual(lookup(query).map(r=>r.id),['jc-006-327','dg1822-002-028','jz-009-161']);
-  assert.deepEqual(lookup('王藻').map(r=>r.name),['王璪','王藻墀','王藻','王璪','王藻墀']);
+  assert.deepEqual(lookup('王藻').map(r=>r.name),['王璪','王藻墀','王藻','王璪','王藻墀','王藻']);
   assert.equal(byPerson(lookup('王藻')).size,3);
   assert.deepEqual(lookup('王藻 懷寧').map(r=>r.name),['王璪','王璪']);
-  assert.deepEqual(lookup('王藻 通州').map(r=>r.name),['王藻']);
+  const tongzhou=lookup('王藻 通州');
+  assert.deepEqual(tongzhou.map(r=>r.id),['dg1822-002-006','jq1816-001-063-2']);
+  assert.equal(byPerson(tongzhou).size,1);
 });
 test('later names from cited comparisons are searchable but separate from the printed heading',()=>{
   const lookup=searchIndex(corpus);
@@ -1915,6 +1917,29 @@ test('Qing registers keep distinct sessions, martial examinations, banner identi
   assert.equal(item('yz1735-001-101').degrees.find(x=>x.degree==='進士').palace,'殿試二甲第21名');
   assert.equal(item('dw1835-001-021-4').name,'陳勃');
   assert.equal(searchIndex(inSource(corpus,'dc1844'))('延曼')[0].name,'辛本梴');
+});
+
+test('1816 provincial rolls distinguish supplementary sections and respect source-specific names and places',()=>{
+  const rows=corpus.filter(r=>r.book_id==='jq1816');
+  assert.ok(rows.length>=786);
+  assert.ok(rows.every(r=>r.session_year===1816&&r.exam_type==='鄉試'&&r.scan_part==='column'));
+  assert.deepEqual(new Set(rows.map(r=>r.exam_district)),new Set(['順天','江南','江西','浙江','福建','湖北']));
+  const item=id=>corpus.find(r=>r.id===id);
+  const passed=id=>!!item('jq1816-001-'+id).degrees?.some(d=>d.year===1816&&d.degree==='舉人');
+  for(const id of ['047','075-6','097','114-4','134','146-5'])assert.ok(passed(id),id);
+  for(const id of ['047-3','076-2','114-6','134-3','147-2'])assert.ok(!passed(id),id);
+  assert.equal(item('jq1816-001-016-4').name,'盧籥南');
+  assert.equal(item('jq1816-001-017').name,'郭大釐');
+  assert.equal(item('jq1816-001-043').name,'李希曾');
+  assert.equal(item('jq1816-001-043').person_id,item('dg1822-002-114').person_id);
+  assert.equal(item('jq1816-001-004-5').label,'〔宗室〕成朗');
+  assert.equal(item('jq1816-001-011-2').person_id,item('dg1822-001-125').person_id);
+  assert.ok(item('jq1816-001-011-2').names.some(n=>n.kind==='更名'&&n.form==='潤'));
+  assert.equal(item('jq1816-001-032-5').person_id,item('jc-094-113').person_id);
+  assert.equal(item('jq1816-001-032-5').xian,'青浦縣');
+  assert.equal(item('jc-094-113').xian,'上海縣');
+  assert.notEqual(item('jq1816-001-026-2').person_id,item('jq1816-001-042-2').person_id);
+  assert.ok(item('jq1816-001-111-6').degrees.some(d=>d.year===1820&&d.degree==='進士'));
 });
 
 test('1844 mixed rolls use the district lists and preserve changed names across sources',()=>{
