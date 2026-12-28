@@ -7,7 +7,7 @@
 <script type="importmap">
 {"imports":{
   "./assets/luli.js":"./assets/luli.js?v=20261227-8",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-8"
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=zuoling-28"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>清代硃卷及齒錄履歷 · 人文</title>
 <link rel="stylesheet" href="assets/ren-wen.css">
-<link rel="stylesheet" href="assets/luli.css?v=20261227-8">
+<link rel="stylesheet" href="assets/luli.css?v=zuoling-28">
 </head>
 <body class="library-home">
 <header>
@@ -145,13 +145,57 @@
       <button id="show-members" aria-controls="banner-members"></button>
       <button id="show-units" aria-controls="units"></button>
     </div>
-    <div id="member-panel">
+    <div id="member-panel" hidden>
       <p data-i18n="Grouped by the affiliation recorded in each biography. Select a citation to read the entry. Matching officer names alone cannot establish a numbered unit.">按履歷所載佐領、署佐領或管領分列。點選冊頁可查履歷。僅憑官員同名，尚不能確定所隸第幾佐領或管領。</p>
       <div id="banner-members" aria-live="polite"></div>
     </div>
-    <div id="unit-panel" hidden>
-      <p data-i18n="Order follows the register. Kinship is shown only where stated. A matching name alone does not identify an officer.">依志書所載管理先後排列。親屬關係只列明文。同名者尚待比定。</p>
+    <div id="unit-panel">
+      <p data-i18n="Register, vols. 2–29. Entries follow the text, including former units and parallel lines. A shared name alone does not establish identity.">據《欽定八旗通志》卷二至二十九，依原書次序，含舊設、裁汰及並列各支。同名者尚待比定。</p>
+      <div class="unit-tools">
+        <select id="unit-banner" aria-label="旗分" data-i18n-aria-label="Banner">
+          <option value="" data-i18n="All banners">全部旗分</option>
+        </select>
+        <select id="unit-division" aria-label="類別" data-i18n-aria-label="Division">
+          <option value="" data-i18n="All divisions">全部類別</option>
+        </select>
+        <select id="unit-office" aria-label="職別" data-i18n-aria-label="Office">
+          <option value="" data-i18n="All offices">全部職別</option>
+        </select>
+        <select id="unit-feature" aria-label="篩選任次" data-i18n-aria-label="Filter terms">
+          <option value="" data-i18n="All terms">全部任次</option>
+          <option value="kin" data-i18n="Terms with kinship to prior holder">與前任有親稱</option>
+          <option value="forms" data-i18n="Name variants and changes">異寫及改名</option>
+          <option value="renamed" data-i18n="Renamed">改名</option>
+          <option value="roll" data-i18n="Banner roll cited in the note">按語引旗冊</option>
+        </select>
+        <select id="unit-event" aria-label="紀年範圍" data-i18n-aria-label="Date scope">
+          <option value="" data-i18n="All entries">全部條目</option>
+          <option value="dated" data-i18n="Dated changes">有紀年的任免</option>
+          <option value="start" data-i18n="Dated appointments">接管有年</option>
+          <option value="end" data-i18n="Dated departures or vacancies">離任或出缺有年</option>
+          <option value="both" data-i18n="Both dates recorded">起訖俱有年</option>
+          <option value="still" data-i18n="Still in charge">仍管</option>
+          <option value="inaugural" data-i18n="Inaugural term, formation dated">首任有編立年</option>
+          <option value="sources" data-i18n="All archival evidence">實錄與檔目考證</option>
+          <option value="transfer" data-i18n="Related appointments">陞調新職有年</option>
+          <option value="context" data-i18n="All dates in the text">條內所有紀年</option>
+        </select>
+        <input id="unit-year" type="search" placeholder="西元年或原紀年" aria-label="西元年或原紀年" data-i18n-placeholder="CE or reign year" data-i18n-aria-label="CE or reign year">
+      </div>
+      <div class="unit-actions">
+        <div id="term-count" role="status"></div>
+        <button id="download-register" disabled data-i18n="Download all rows (CSV)">下載全表 CSV</button>
+        <button id="download-evidence" disabled data-i18n="Download archival evidence (CSV)">下載考證 CSV</button>
+      </div>
+      <details class="unit-key">
+      <summary data-i18n="How to read the dates and kinship">任期、親稱與考證說明</summary>
+      <p data-i18n="Year searches cover dated changes by default. Other dates include unit formation and transfers. CE labels mark the start of the Chinese year. Unknown years are left open.">年份預設查任免。查編立、改隸等請選「條內所有紀年」。西元年取原曆年起始年。未詳者不據前後任推年。</p>
+      <p class="unit-key" data-i18n="Expand a source note to check the evidence. Nominations, vacancy reports, related appointments and uncertain matches appear only under archival evidence. AI readings of digital texts and catalogue abstracts await image verification.">展開考證可查出處。擬補、報缺、陞調新職及存疑比定另列於「實錄與檔目考證」，不據以補任免年。AI 初讀數位本及檔案目錄摘要，未核書影。</p>
+      <p class="unit-key" data-i18n="Kinship describes the incoming holder. The previous term follows the register’s order. Separate commands and gaps are marked.">親稱指接管者與前任的關係。前任依志書敘次，分管、改編或中間闕任另標。</p>
+      <p class="unit-key" data-i18n="Dates marked “即” or “時” link the appointment to a dated event. Formation alone does not date a first term.">標「即」「時」者據同句所記事件繫年。僅有編立年者，首任接管年仍留缺。</p>
+      </details>
       <div id="units" aria-live="polite"></div>
+      <button id="more-units" hidden data-i18n="Show more units">顯示更多條目</button>
     </div>
   </section>
 </main>
@@ -170,6 +214,6 @@
     console.error(error);
   }).finally(()=>clearTimeout(slow));
 </script>
-<script type="module" src="assets/banner-units.js?v=20261227-2"></script>
+<script type="module" src="assets/banner-units.js?v=zuoling-28"></script>
 </body>
 </html>
