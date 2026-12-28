@@ -204,7 +204,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261228-year').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261228-hanlin').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{

@@ -40,10 +40,10 @@ function career(rows) {
   return degreeTimeline(rows,calendar).map(e=>{
     const evidence=[...new Set(e.sources.map(({d})=>d.basis))];
     const han=e.degree==='進士'&&admission;
-    const quotes=e.assignments.filter(r=>/翰林院|^授職編修/u.test(r.assignment.wording));
-    const headline=quotes.length?quotes.map(r=>'「'+h(r.assignment.wording)+'」').join('、'):han?ui('Hanlin'):'';
+    const hanlinPosts=e.assignments.filter(r=>/翰林院|^授職編修/u.test(r.assignment.wording));
+    const headline=hanlinPosts.length?hanlinPosts.map(r=>h(r.assignment.wording)).join('、'):han?ui('Hanlin'):'';
     const appointments=e.assignments.map(r=>'<div class="assignment">'+
-      '「'+h(r.assignment.wording)+'」'+
+      (hanlinPosts.includes(r)?h(r.assignment.wording):'「'+h(r.assignment.wording)+'」')+
       '<small>'+h(bookLabel(r))+' · 第'+h(r.volume)+'冊 '+h(r.assignment.locator)+'</small></div>').join('');
     const reference=han&&!e.assignments.some(r=>han.basis.includes(r.book))?
       '<div>'+ui(han.route==='庶吉士'?'Shujishi':'Direct appointment (first class)')+' · '+h(han.basis)+'</div>':'';
