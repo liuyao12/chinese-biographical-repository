@@ -1899,7 +1899,8 @@ test('Qing registers keep distinct sessions, martial examinations, banner identi
   const late=item('kx1682-001-008-2');
   assert.equal(late.session_year,1682);
   assert.equal(late.degrees.find(x=>x.degree==='進士').year,1685);
-  assert.ok(!item('kx1682-001-040-2').degrees?.some(x=>x.degree==='進士'));
+  assert.equal(item('kx1682-001-040-2').degrees.find(x=>x.degree==='進士').year,1688);
+  assert.ok(!item('kx1682-001-062-2').degrees?.some(x=>x.degree==='進士'));
   assert.ok(gd.every(r=>r.exam_type==='武鄉試'&&!r.degrees?.some(d=>d.degree==='舉人')));
   assert.equal(gd.filter(r=>r.banner&&!r.sheng&&!r.xian).length,15);
   assert.equal(garrison(item('gdw1861-001-007-2')),'廣州');
@@ -1909,7 +1910,9 @@ test('Qing registers keep distinct sessions, martial examinations, banner identi
   assert.equal(item('jz-091-247').same_as,'yz1735-001-005');
   assert.equal(item('jz-091-247').xian,'陽穀縣');
   assert.equal(item('jz-091-287').name,'王兆鵬');
-  for(const form of ['王日賡','王日𢋫','王日赓'])assert.equal(searchIndex(yz)(form)[0].name,'王日𢋫');
+  for(const form of ['王曰賡','王曰𢋫','王曰赓'])assert.equal(searchIndex(yz)(form)[0].name,'王曰𢋫');
+  assert.equal(searchIndex(yz)('王日賡').length,0);
+  assert.equal(item('yz1735-001-101').degrees.find(x=>x.degree==='進士').palace,'殿試二甲第21名');
   assert.equal(item('dw1835-001-021-4').name,'陳勃');
   assert.equal(searchIndex(inSource(corpus,'dc1844'))('延曼')[0].name,'辛本梴');
 });
