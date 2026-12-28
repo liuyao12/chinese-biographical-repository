@@ -1934,6 +1934,21 @@ test('Qing registers keep distinct sessions, martial examinations, banner identi
   assert.equal(searchIndex(inSource(corpus,'dc1844'))('延曼')[0].name,'辛本梴');
 });
 
+test('the 1819 metropolitan register counts one exposure per biography and separates delayed palace exams',()=>{
+  const rows=inSource(corpus,'jq1819');
+  assert.deepEqual([1,2].map(v=>rows.filter(r=>r.volume===v).length),[113,118]);
+  assert.equal(new Set(rows.map(r=>r.person_id)).size,231);
+  assert.ok(rows.every(r=>r.exam_type==='會試'&&r.session_year===1819&&r.session_kind==='恩科'));
+  assert.equal(rows.filter(r=>r.name==='席光縉').length,1);
+  assert.equal(rows.at(-1).printed_last,119);
+  const person=name=>corpus.filter(r=>r.person_id===rows.find(r=>r.name===name).person_id);
+  for(const [name,year] of [['張枋',1820],['史積新',1822],['鄭允修',1822]]){
+    const degrees=person(name).flatMap(r=>r.degrees||[]).filter(d=>d.degree==='進士');
+    assert.deepEqual(new Set(degrees.map(d=>d.year)),new Set([year]));
+  }
+  assert.ok(person('沈彥方').some(r=>r.name==='沈福清'));
+});
+
 test('1816 provincial rolls distinguish supplementary sections and respect source-specific names and places',()=>{
   const rows=corpus.filter(r=>r.book_id==='jq1816');
   assert.ok(rows.length>=786);
