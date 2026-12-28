@@ -148,12 +148,12 @@ function compareNames(unit,rows) {
 // The full site carries the JSON locally. During independent reader releases
 // the older site may still contain only the eight-entry pilot.
 async function loadRegister() {
-  const pin='51098c02846378fe3613c380d56e5ca812286ad9';
+  const pin='81590a1afa91971cd86d2ab15dfa6ffdc99c0191';
   const path='data/qing-banner-units.json';
   const local=await fetch(path).then(r=>r.ok?r.json():null).catch(()=>null);
   if(local?.units?.[0]?.volumeRevision) return local;
   const response=await fetch('https://raw.githubusercontent.com/liuyao12/chinese-biographical-repository/'+pin+'/'+path,{
-    integrity:'sha256-hJJUYStip1O4tgjxjYX9QM7TBf3/AP7iTklTxUDVUn0=',referrerPolicy:'no-referrer'
+    integrity:'sha256-a1zSG5iNrADnEnmKzFd2hmGOcVd62iABDq6CFe3YpeI=',referrerPolicy:'no-referrer'
   });
   if(!response.ok) throw Error('Missing banner register');
   return response.json();
