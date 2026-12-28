@@ -732,6 +732,12 @@ function cohortLabel(year,stage,calendar) {
 
 // The session of a metropolitan paper may precede the person's palace exam.
 // Do not promote an undated pass, a supplementary list or a native place.
+export function examDate(label,year) {
+  if(!year)return label;
+  const ad='('+year+')';
+  return label.includes('年')?label.replace('年','年'+ad):label+ad;
+}
+
 export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
   const events=new Map(),ranks=rows.flatMap(r=>r.exam_ranks||[]);
   const unique=list=>[...new Set(list.filter(Boolean))];
@@ -753,7 +759,7 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
   return [...events.values()].sort((a,b)=>a.year-b.year||order.indexOf(a.degree)-order.indexOf(b.degree))
     .map(({degree,year,sources,assignments=[]})=>{
       const stage=stages[degree]||degree,label=cohortLabel(year,stage,calendar);
-      const title=degree==='進士'?label.replace('年','年('+year+')'):label+'('+year+')';
+      const title=examDate(label,year);
       const provincial=ranks.filter(x=>x.stage==='鄉試'&&x.year===year&&x.division==='正榜');
       const districts=unique([...provincial.map(x=>x.district),
         ...sources.map(({row:r})=>r.exam_type==='鄉試'&&r.session_year===year?r.exam_district:null)]);

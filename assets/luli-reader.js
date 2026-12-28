@@ -1,5 +1,5 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
-import {degreeCalendar,degreeTimeline,degreeGroups} from './luli.js';
+import {degreeCalendar,degreeTimeline,degreeGroups,examDate} from './luli.js';
 import {ui,bindText,t} from './i18n.js';
 import {schoolMatches,sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
@@ -312,7 +312,7 @@ function witnessParts(r,multi,timeline,combined) {
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const notes=affiliation(r)+(combined?'':supplement+grouping)+places+checks;
-  const session=h((r.session_label||r.session||'')+(r.session_year?'('+r.session_year+')':'')+
+  const session=h(examDate(r.session_label||r.session||'',r.session_year)+
     (r.exam_district||'')+(r.exam_type||''));
   const ref=r.kenian;
   const directory=ref?'<small lang="zh-Hant">科年目錄 · 第一冊頁'+h(ref.page)+' 人名第'+h(ref.column)+'欄'+

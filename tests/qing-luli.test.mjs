@@ -18,6 +18,7 @@ test('a degree match restores all witnesses and keeps palace and metropolitan ye
   const events=degreeTimeline(rows,calendar);
   assert.deepEqual(events.map(e=>e.year),[1801,1801,1802]);
   assert.equal(events[1].exam,'浙江鄉試舉人');
+  assert.equal(events[1].title,'嘉慶六年(1801)辛酉科');
   assert.equal(events[2].title,'嘉慶七年(1802)壬戌科');
   assert.deepEqual(events[2].more,['會試第117名','殿試二甲第62名']);
   const shen=degreeTimeline(people.get(corpus.find(r=>r.name==='沈我皆').person_id),calendar).at(-1);
@@ -477,7 +478,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
