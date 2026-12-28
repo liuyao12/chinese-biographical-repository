@@ -6,8 +6,8 @@
      Bump these asset versions together when their interface changes. -->
 <script type="importmap">
 {"imports":{
-  "./assets/luli.js":"./assets/luli.js?v=20261227-5",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-5"
+  "./assets/luli.js":"./assets/luli.js?v=20261227-6",
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261227-6"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>清代硃卷及齒錄履歷 · 人文</title>
 <link rel="stylesheet" href="assets/ren-wen.css">
-<link rel="stylesheet" href="assets/luli.css?v=20261227-5">
+<link rel="stylesheet" href="assets/luli.css?v=20261227-6">
 </head>
 <body class="library-home">
 <header>
@@ -94,9 +94,7 @@
   <small data-i18n="Preliminary records include names, native places and page references. Regional groupings and links across volumes are provisional.">初錄以姓名、籍貫及冊頁為主。省府歸類及跨卷同人比定待覆核。</small>
   <div id="chosen"></div>
   <button id="remove-place" type="button" hidden></button>
-  <details id="degree-chart" open hidden>
-    <summary><span class="chart-heading" data-i18n="Degrees by year">歷年科名人數</span><span id="degree-totals"></span></summary>
-    <div class="degree-tools">
+    <div class="degree-tools" id="degree-tools" hidden>
       <div id="degree-key" role="group" aria-label="科名（可複選）" data-i18n-aria-label="Degrees (match any)">
         <button type="button" id="all-degrees" data-i18n="All degrees">全部科名</button>
         <label class="degree-legend" data-degree="進士"><input type="checkbox" name="degree" value="進士"><span data-i18n="Jinshi">進士</span><span class="degree-count"></span></label>
@@ -107,6 +105,8 @@
       </div>
       <label><span data-i18n="Select a year">選年</span> <select id="degree-year"></select></label>
     </div>
+  <details id="degree-chart" open hidden>
+    <summary><span class="chart-heading" data-i18n="Degrees by year">歷年科名人數</span><span id="degree-totals"></span></summary>
     <div class="degree-figure">
       <div id="degree-axis" aria-hidden="true"></div>
       <div id="degree-tip" role="tooltip" hidden></div>
@@ -125,7 +125,7 @@
       </table>
     </div>
   </details>
-  <div class="head"><span data-i18n="Names, aliases and sibling order">姓名、字號與排行</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth date">出生日期</span><span data-i18n="Exam session and ranks">科年與名次</span><span data-i18n="Biography source">履歷出處</span></div>
+  <div class="head"><span data-i18n="Names, aliases and sibling order">姓名、字號與排行</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth date">出生日期</span><span data-i18n="Degrees and appointments">科名與授職</span><span data-i18n="Biography source">履歷出處</span></div>
   <section id="results"></section>
   <nav id="pager" hidden></nav>
   </div>
@@ -160,7 +160,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261227-5').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261227-6').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{

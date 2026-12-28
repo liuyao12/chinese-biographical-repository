@@ -55,7 +55,8 @@ function rowKeys(row) {
       ...(row.schools||[]).filter(s=>s.kind!=='兼考').flatMap(s=>[s.wording,...s.names]),
       row.kenian&&!row.session_year?'科份不詳':'',
       row.exam_district&&row.exam_district+row.exam_type,
-      ...(row.degrees||[]).flatMap(d=>[d.year+d.degree,d.degree+d.year]),
+      row.assignment?.wording,
+      ...(row.degrees||[]).flatMap(d=>[d.year+d.degree,d.degree+d.year,d.palace]),
       ...(row.exam_ranks||[]).flatMap(x=>[
         x.label,x.reading,x.stage+'第'+x.position+'名',x.stage+x.division+'第'+x.position+'名',
         x.district&&x.district+x.stage,x.year&&x.year+x.stage
@@ -679,6 +680,77 @@ export function reignBands(first,last) {
   return reigns.map(([name,origin],i)=>({
     name,origin,start:Math.max(first,origin),end:Math.min(last,(reigns[i+1]?.[1]??1912)-1)
   })).filter(b=>b.start<=b.end);
+}
+
+// Match the people using the active facets, then show all of their witnesses.
+export function degreeGroups(hits,people,active) {
+  const groups=byPerson(hits);
+  if(active)for(const id of groups.keys())groups.set(id,people.get(id));
+  return [...groups];
+}
+
+const stages={舉人:'鄉試',進士:'會試',拔貢:'拔貢',優貢:'優貢'};
+export function degreeCalendar(rows) {
+  const calendar=new Map();
+  for(const r of rows)if(r.session_year&&r.session_label)
+    calendar.set(r.exam_type+r.session_year,r.session_label);
+  return calendar;
+}
+
+function cohortLabel(year,stage,calendar) {
+  const printed=calendar.get(stage+year);
+  if(printed)return printed;
+  const [era,start]=reigns.findLast(([,origin])=>origin<=year);
+  const n=year-start+1,digits='〇一二三四五六七八九';
+  const number=n===1?'元':(n>=20?digits[Math.floor(n/10)]:'')+(n>=10?'十':'')+(n%10?digits[n%10]:'');
+  const cycle='甲乙丙丁戊己庚辛壬癸'[(year-4)%10]+'子丑寅卯辰巳午未申酉戌亥'[(year-4)%12];
+  return era+number+'年'+cycle+'科';
+}
+
+// The session of a metropolitan paper may precede the person's palace exam.
+// Do not promote an undated pass, a supplementary list or a native place.
+export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
+  const events=new Map(),ranks=rows.flatMap(r=>r.exam_ranks||[]);
+  const unique=list=>[...new Set(list.filter(Boolean))];
+  const order=['拔貢','優貢','進士','舉人'];
+  for(const row of rows)for(const d of row.degrees||[]){
+    const key=d.degree+d.year;
+    if(!events.has(key))events.set(key,{degree:d.degree,year:d.year,sources:[]});
+    events.get(key).sources.push({row,d});
+  }
+  // The register can give an appointment without a verified Jinshi year.
+  const assignments=rows.filter(r=>r.assignment);
+  const palaceEvents=[...events.values()].filter(e=>e.degree==='進士');
+  for(const row of assignments){
+    const event=palaceEvents.find(e=>e.year===row.session_year)||
+      (palaceEvents.length===1?palaceEvents[0]:null);
+    if(event)(event.assignments??=[]).push(row);
+    else events.set(row.id,{degree:'會試',year:row.session_year,sources:[],assignments:[row]});
+  }
+  return [...events.values()].sort((a,b)=>a.year-b.year||order.indexOf(a.degree)-order.indexOf(b.degree))
+    .map(({degree,year,sources,assignments=[]})=>{
+      const stage=stages[degree]||degree,label=cohortLabel(year,stage,calendar);
+      const title=degree==='進士'?label.replace('年','年('+year+')'):label+'('+year+')';
+      const provincial=ranks.filter(x=>x.stage==='鄉試'&&x.year===year&&x.division==='正榜');
+      const districts=unique([...provincial.map(x=>x.district),
+        ...sources.map(({row:r})=>r.exam_type==='鄉試'&&r.session_year===year?r.exam_district:null)]);
+      const area=districts.length===1?districts[0]:'';
+      const exam=degree==='舉人'?area+'鄉試舉人':degree;
+      let rank='',more=[];
+      if(degree==='進士'||degree==='會試'){
+        const palace=unique([...ranks.filter(x=>x.stage==='殿試'&&x.year===year).map(x=>x.label),
+          ...sources.map(({d})=>d.palace)]);
+        rank=palace.join('／');
+        const rankAt=stage=>unique(ranks.filter(x=>x.stage===stage&&
+          (stage==='會試'?x.year&&x.year<=year:!x.year||x.year===year))
+          .map(x=>(x.year&&x.year!==year?x.year+'年':'')+x.label));
+        more=[...rankAt('會試'),...palace,...rankAt('朝考')];
+      }else if(degree==='舉人'){
+        if(provincial.some(x=>x.position===1))rank='第一名（解元）';
+        more=unique(provincial.filter(x=>x.position!==1).map(x=>x.label));
+      }
+      return {degree,year,title,exam,rank,more,sources,assignments};
+    });
 }
 
 // Match people via the active source and facets, then consult all their witnesses.

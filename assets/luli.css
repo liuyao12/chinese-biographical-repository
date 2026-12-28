@@ -91,7 +91,7 @@ article h2 .sibling-order,.witness-name + .sibling-order { margin-inline-start:.
 #results :is(.geo-pick,.officer):focus-visible { outline:2px solid currentColor; outline-offset:1px }
 .profile { padding-bottom:.55rem }
 .profile+.witness,.witness+.witness { border-top:1px dashed var(--rw-rule); background:rgba(224,234,225,.25); padding-block:.55rem }
-.session { white-space:nowrap; font-size:1rem }
+.session { min-width:0; overflow-wrap:anywhere; font-size:1rem; line-height:1.55 }
 .session small,.session>span:not(.mobile-label) { display:block }
 .session small { font-variant-numeric:tabular-nums; font-size:.85rem }
 .mobile-label { display:none }
@@ -111,18 +111,13 @@ article h2 .sibling-order,.witness-name + .sibling-order { margin-inline-start:.
 h2 { font-size:1.25rem }
 article h2, .witness-name { font-weight:400; text-decoration:none }
 article { font:1.08rem/1.65 var(--rw-song); border-bottom:1px solid var(--rw-rule) }
-.witness { scroll-margin-top:1rem; text-wrap:pretty }
-.rank-list { margin-top:.32rem; white-space:normal; font: .87rem/1.55 system-ui,sans-serif; font-variant-numeric:tabular-nums }
-.rank-notes { grid-column:1/-1; white-space:normal }
+article,.witness,.source-citation,#results { scroll-margin-top:var(--tools-height,6rem) }
+.witness { text-wrap:pretty }
 .rank-notes summary { width:fit-content; cursor:pointer }
-.rank-list span { display:block; overflow-wrap:anywhere }
 .rank-notes ul { margin:.35rem 0 0; padding:0; list-style:none; white-space:normal }
 .rank-notes li+li { margin-top:.45rem; padding-top:.45rem; border-top:1px solid var(--rw-rule) }
-.rank-notes b { color:inherit; font-weight:600 }
 @media(min-width:1001px) {
-  .head,.witness,.profile {grid-template-columns:1.26fr 1.1fr .83fr minmax(8.3rem,1fr) 1fr}
-  .rank-notes ul { columns:2; column-gap:2rem }
-  .rank-notes li { break-inside:avoid }
+  .head,.witness,.profile {grid-template-columns:1.12fr 1.06fr .8fr minmax(12rem,1.52fr) 1fr}
 }
 :is(.witness,.profile)>div:first-child>span { display:inline-block }
 #chosen { display:flex; gap:.35rem; flex-wrap:wrap }
@@ -142,7 +137,7 @@ footer { margin:2rem 0 4rem; font-size:.9rem }
   .witness,.profile { grid-template-columns:1fr 1fr; gap:.35rem 1rem }
   .witness>div:first-child,.profile>div:first-child { grid-column:1/-1 }
   .witness>div:empty,.profile>div:empty { display:none }
-  .session { grid-column:1; font-family:system-ui,sans-serif; font-size:.9rem; color:var(--rw-muted) }
+  .session { grid-column:1/-1; font-size:.95rem }
   .mobile-label,.session>span:not(.mobile-label) { display:inline }
   .session { white-space:normal }
   .session small { display:inline; margin-left:.6rem }
@@ -203,12 +198,15 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 @media(max-width:600px){#units ol { grid-template-columns:1fr 1fr }}
 #remove-place { margin:0 0 .7rem; font-size:.92rem }
 #address-counts { margin-bottom:1rem }
-#degree-chart { --jinshi:#206458; --juren:#b35e27; margin-block:.8rem; padding-block:.6rem; border-block:1px solid var(--rw-rule); font-variant-numeric:tabular-nums }
+#degree-chart,.degree-tools { --jinshi:#206458; --juren:#b35e27; font-variant-numeric:tabular-nums }
+#degree-chart { margin-bottom:.8rem; padding-block:.6rem; border-bottom:1px solid var(--rw-rule) }
 #degree-chart summary { cursor:pointer; color:var(--rw-ink) }
 #degree-chart .chart-heading { font:400 1.08rem var(--rw-song) }
 #degree-totals { margin-inline-start:.9rem; display:inline-block; font-size:.82rem; color:var(--rw-muted) }
 .degree-tools,#degree-key,.degree-legend { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem }
-.degree-tools { margin:.5rem 0 .8rem; font-size:.85rem }
+.degree-tools { position:sticky; top:0; z-index:10; margin-top:.65rem; padding:.48rem .15rem; background:#f8faf6; border-block:1px solid var(--rw-rule); font-size:.86rem; gap:.32rem }
+.degree-tools[hidden] { display:none }
+.degree-tools>label { display:flex; align-items:center; gap:.4rem; white-space:nowrap }
 .degree-tools select { padding:.16rem .38rem; line-height:1.5 }
 #degree-key { margin-right:auto; gap:.35rem .58rem }
 #all-degrees { padding:.22rem .55rem }
@@ -217,15 +215,17 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .degree-legend input { width:1rem; height:1rem; margin:0; accent-color:var(--series); cursor:pointer }
 .degree-legend span:first-of-type { color:var(--series) }
 .degree-count { min-width:4ch; text-align:right }
-#degree-chart [data-degree="進士"] { --series:var(--jinshi) }
-#degree-chart [data-degree="翰林"] { --series:#a63837 }
+[data-degree="進士"] { --series:var(--jinshi) }
+[data-degree="翰林"] { --series:#a63837 }
 #hanlin-choice[hidden] { display:none }
 #degree-plot i>span { display:block; background:var(--series); min-height:1px }
-#results .hanlin { font-size:.85rem; line-height:1.55; margin-block:.24rem; overflow-wrap:anywhere }
-#results .hanlin summary { color:#a63837; font-weight:400; cursor:pointer }
-#degree-chart [data-degree="舉人"] { --series:var(--juren) }
-#degree-chart [data-degree="拔貢"] { --series:#4168a4 }
-#degree-chart [data-degree="優貢"] { --series:#944e80 }
+#results .hanlin { display:block; color:#a63837; font:400 .94rem/1.55 var(--rw-song); text-indent:0 }
+@media(min-width:1121px) { .profile .session { grid-column:4/-1 } }
+.session .exam-name { display:inline-block; text-indent:0 }
+.session .assignment { color:var(--rw-ink); font-size:.95rem }
+[data-degree="舉人"] { --series:var(--juren) }
+[data-degree="拔貢"] { --series:#4168a4 }
+[data-degree="優貢"] { --series:#944e80 }
 #degree-plot i[data-degree] { background:var(--series) }
 #degree-tip { position:fixed; max-width:calc(100vw - 12px); box-sizing:border-box; z-index:20; pointer-events:none; background:#173f36; color:white; border-radius:4px; padding:.35rem .65rem; box-shadow:0 2px 8px #0002; font-size:.85rem }
 .degree-figure { --height:9rem; display:grid; grid-template-columns:2.1rem minmax(0,1fr); gap:.5rem; color:var(--rw-muted); font-size:.76rem }
@@ -258,12 +258,24 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 #degree-coverage { border-left:2px solid #4168a4; padding-left:.6rem }
 #degree-coverage>span { display:block }
 .session .degree-evidence { white-space:normal; overflow-wrap:anywhere; font-variant-numeric:tabular-nums }
-.session .degree-evidence summary { font-weight:600; color:#206458 }
+.session .degree-evidence summary { font:400 1rem/1.5 var(--rw-song); color:#206458; padding-left:.95rem; text-indent:-.95rem; cursor:pointer }
+.session .degree-evidence>div { padding-left:.85rem }
+.session .exam-standing { display:block; text-indent:0; color:var(--rw-muted); font-size:.94rem }
+.degree-evidence[open] .exam-standing { display:none }
+#results .degree-evidence[open]:has(.assignment) .hanlin { display:none }
+.session .other-ranks { color:var(--rw-ink); font-size:.95rem }
+.session .milestone+.milestone { margin-top:.36rem }
+.session .milestone + details { margin-top:.3rem }
+.session .exam-date { font-variant-numeric:tabular-nums }
+.degree-figure { margin-top:.7rem }
 @media(max-width:600px) {
   .reign-axis { font-size:.74rem }
-  #degree-key { width:100%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)) }
-  #all-degrees { grid-column:1/-1; justify-self:start }
-  .degree-count { margin-left:auto }
+  .degree-tools { padding-block:.3rem; font-size:.8rem; gap:.15rem; justify-content:space-between }
+  #degree-key { display:contents }
+  #all-degrees { padding:.13rem .3rem }
+  .degree-legend { gap:.2rem; padding:.28rem .14rem }
+  .degree-count { min-width:0 }
+  .degree-tools>label { margin-left:auto }
   #degree-totals { margin-left:.5rem }
   .degree-figure { --height:7rem }
 }

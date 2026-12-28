@@ -1,4 +1,5 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
+import {degreeCalendar,degreeTimeline,degreeGroups} from './luli.js';
 import {ui,bindText,t} from './i18n.js';
 import {schoolMatches,sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
@@ -16,6 +17,8 @@ const yearNames=new Map();
 let branches;
 const degreeKinds=Object.keys(degreeLabels);
 const degreeBoxes=[...el('degree-key').querySelectorAll('input')];
+const toolbar=el('degree-tools');
+new ResizeObserver(()=>toolbar.parentElement.style.setProperty('--tools-height',toolbar.offsetHeight+12+'px')).observe(toolbar);
 const narrowChart=window.matchMedia('(max-width:1220px)');
 const phoneChart=window.matchMedia('(max-width:600px)');
 // The independent viewer owns the draft. Only count its item keys here.
@@ -30,9 +33,26 @@ function showDraftCount() {
 window.addEventListener('storage',showDraftCount);
 window.addEventListener('pageshow',showDraftCount);
 showDraftCount();
-function degreeEvidence(r) {
-  return (r.degrees||[]).map(d=>'<details class="degree-evidence"><summary>'+
-    ui(degreeLabels[d.degree])+' '+h(d.year)+'</summary>'+h(d.basis)+'</details>').join('');
+let calendar;
+function career(rows) {
+  const admission=rows.find(r=>r.hanlin)?.hanlin;
+  return degreeTimeline(rows,calendar).map(e=>{
+    const evidence=[...new Set(e.sources.map(({d})=>d.basis))];
+    const han=e.degree==='進士'&&admission;
+    const quotes=e.assignments.filter(r=>/翰林院|^授職編修/u.test(r.assignment.wording));
+    const headline=quotes.length?quotes.map(r=>'「'+h(r.assignment.wording)+'」').join('、'):han?ui('Hanlin'):'';
+    const appointments=e.assignments.map(r=>'<div class="assignment">'+
+      '「'+h(r.assignment.wording)+'」'+
+      '<small>'+h(bookLabel(r))+' · 第'+h(r.volume)+'冊 '+h(r.assignment.locator)+'</small></div>').join('');
+    const reference=han&&!e.assignments.some(r=>han.basis.includes(r.book))?
+      '<div>'+ui(han.route==='庶吉士'?'Shujishi':'Direct appointment (first class)')+' · '+h(han.basis)+'</div>':'';
+    return '<div class="milestone"><details class="degree-evidence"><summary>'+
+      '<span class="exam-date">'+h(e.title)+'</span><wbr><span class="exam-name">'+h(e.exam)+'</span>'+
+      (e.rank?'<span class="exam-standing">'+h(e.rank)+'</span>':'')+
+      (headline?'<span class="hanlin">'+headline+'</span>':'')+'</summary>'+
+      (e.more.length?'<div class="other-ranks">'+e.more.map(h).join('<br>')+'</div>':'')+
+      appointments+evidence.map(s=>'<div>'+h(s)+'</div>').join('')+reference+'</details></div>';
+  }).join('');
 }
 
 function reignAxis(first,last,width) {
@@ -71,6 +91,7 @@ function drawDegrees({years,totals,dated},hits,year,kinds) {
   const tip=el('degree-tip');
   tip.hidden=true;
   chart.hidden=!years.size&&!year&&!kinds.length;
+  el('degree-tools').hidden=chart.hidden;
   const series=kinds.length?kinds:degreeKinds;
   const nested=series.includes('進士')&&series.includes('翰林');
   const bars=nested?series.filter(kind=>kind!=='翰林'):series;
@@ -157,23 +178,15 @@ function drawDegrees({years,totals,dated},hits,year,kinds) {
     buttons[next].focus();
   };
 }
-function rankDetails(r) {
-  const list=r.exam_ranks||[];
-  if(!list.length)return {labels:'',details:''};
-  const brief=list.filter(x=>['鄉試','會試','殿試'].includes(x.stage)||x.stage===r.exam_type);
-  const labels=(brief.length?brief:list).map(x=>{
-    const year=x.year&&x.year!==r.session_year?x.year+' ':'';
-    return '<span>'+h(year+x.label)+(x.supplement?' 〔碑錄補〕':'')+'</span>';
-  }).join('');
-  const evidence=list.map(x=>{
+function rankDetails(r,heading,body) {
+  const evidence=r.sources.flatMap(s=>(s.exam_ranks||[]).map(x=>{
     const ref=x.supplement?'《'+x.supplement+'》頁'+x.page+'（影像'+x.supplement_scan+'）':
-      '第'+x.witness_volume+'冊'+(r.locator_kind==='scan'?'影像':'頁')+x.page;
-    return '<li><b>'+h([x.year,x.label].filter(Boolean).join(' '))+'</b>　'+h(ref)+
+      bookLabel(s)+'第'+x.witness_volume+'冊'+(s.locator_kind==='scan'?'影像':'頁')+x.page;
+    return '<li>'+h([x.year,x.label].filter(Boolean).join(' '))+'　'+h(ref)+
       '<br>'+h(x.reading)+(x.note?'<br>'+h(x.note):'')+'</li>';
-  }).join('');
-  return {labels:'<div class="rank-list">'+labels+'</div>',
-    details:'<details class="rank-notes"><summary>'+ui('Rank evidence')+
-      ' ('+list.length+')</summary><ul>'+evidence+'</ul></details>'};
+  }));
+  return evidence.length||body?'<details class="rank-notes"><summary>'+heading+
+    '</summary>'+body+(evidence.length?'<ul>'+evidence.join('')+'</ul>':'')+'</details>':'';
 }
 function filterButtons(parts,scope='') {
   return parts.map(part=>{
@@ -229,11 +242,7 @@ function schoolLines(row){
 }
 function article(id,hits,rows) {
   const all=groupReprints(rows,hits);
-  const owner=rows.find(row=>row.hanlin);
-  const admission=owner?'<details class="hanlin"><summary>'+ui('Hanlin')+' · '+
-    ui(owner.hanlin.route==='庶吉士'?'Shujishi':'Direct appointment (first class)')+'</summary>'+
-    ui('Jinshi cohort · {year}',{year:owner.degrees.find(d=>d.degree==='進士').year})+
-    '<br>'+h(owner.hanlin.basis)+'</details>':'';
+  const timeline=career(rows);
   const visible=all.filter(row=>row.matched);
   const r=all[0];
   // Older cached catalogues used the affiliation as the bracketed place.
@@ -250,24 +259,16 @@ function article(id,hits,rows) {
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
-    return '<div lang="zh-Hant">'+title+names+later+(heading?admission:'')+((!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+    return '<div lang="zh-Hant">'+title+names+later+((!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
   }
-  // A source filter can hide the only witness documenting a person's degree.
-  const shown=new Set(visible.flatMap(r=>(r.degrees||[]).map(d=>d.degree)));
-  const other=all.map(row=>{
-    const degrees=(row.degrees||[]).filter(d=>!shown.has(d.degree));
-    for(const d of degrees)shown.add(d.degree);
-    return degreeEvidence({degrees:degrees.map(d=>({...d,basis:bookLabel(row)+
-      row.volume+'冊'+(row.locator_kind==='scan'?'影':'頁')+row.printed_first+' · '+d.basis}))});
-  }).join('');
-  const summary=multi?'<div class="profile">'+fields(info,true)+(other?'<div class="session">'+other+'</div>':'')+'</div>':'';
+  const summary=multi?'<div class="profile">'+fields(info,true)+(timeline?'<div class="session" lang="zh-Hant">'+timeline+'</div>':'')+'</div>':'';
   return '<article data-person="'+h(id)+'">'+summary+
-    visible.map(row=>witness(row,multi?variants.get(row.id):info,multi,fields)).join('')+'</article>';
+    visible.map(row=>witness(row,multi?variants.get(row.id):info,multi,fields,timeline)).join('')+'</article>';
 }
-function witness(r,data,multi,fields) {
+function witness(r,data,multi,fields,timeline) {
   const checks=r.external?'<details class="register"><summary>'+ui('Register comparisons')+'</summary>'+
     r.external.map(c=>'<p>'+h(sourceLabels.get(c.source)??'《'+c.source+'》')+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
   const grouping = r.region_basis ? '<details><summary>'+ui('Indexed under {region}',{region:r.group_sheng})+
@@ -282,13 +283,14 @@ function witness(r,data,multi,fields) {
   const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const notes=affiliation(r)+supplement+grouping+places+checks;
-  const session=r.book.includes('同官')&&!r.session?'—':r.session_label?
-    '<span>'+h(r.session_label.split('年')[0])+'年</span><span>'+h(r.session_label.split('年')[1])+'</span>':
-    r.session?h(r.session):r.kenian?'科份不詳':ui(r.book_id==='jz'?'Not yet transcribed':'Not recorded');
+  const session=h((r.session_label||r.session||'')+(r.session_year?'('+r.session_year+')':'')+
+    (r.exam_district||'')+(r.exam_type||''));
   const ref=r.kenian;
   const directory=ref?'<small lang="zh-Hant">科年目錄 · 第一冊頁'+h(ref.page)+' 人名第'+h(ref.column)+'欄'+
     (ref.year&&ref.year!==r.session_year?'（目錄列'+h(ref.year)+'）':'')+'</small>':'';
-  const ranks=rankDetails(r);
+  const heading=multi&&r.exam_type?h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' ')):ui('Exam and rank details');
+  const summary=timeline?(multi?'':timeline)+rankDetails(r,heading,session+directory):
+    (session||ui(r.book_id==='jz'?'Not yet transcribed':'Not recorded'))+rankDetails(r,ui('Exam and rank details'),directory);
   const citations=r.sources.map(s=>'<div class="source-citation"'+(s.id===r.id?'':' id="'+h(s.id)+'"')+'>'+
     h(bookLabel(s))+'<br>'+cite(s)+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
   const raw=multi||r.sources.length>1?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
@@ -297,10 +299,8 @@ function witness(r,data,multi,fields) {
       (s.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+'</p>').join('')+'</details>':'';
   const preview=r.sources.find(s=>openingPage(s))||r;
   return '<div class="witness" id="'+h(r.id)+'">'+fields(data,!multi,notes,r.pending_review,r)+
-    '<div class="session"><span class="mobile-label">'+ui('Exam session')+' · </span>'+session+
-      (r.exam_type?'<small>'+h([r.session_year,(r.exam_district||'')+r.exam_type].filter(Boolean).join(' · '))+'</small>':'')+
-      degreeEvidence(r)+directory+ranks.labels+'</div>'+
-    '<div class="source">'+citations+raw+reviewButton(preview)+'</div>'+ranks.details+'</div>';
+    '<div class="session" lang="zh-Hant">'+summary+'</div>'+
+    '<div class="source">'+citations+raw+reviewButton(preview)+'</div></div>';
 }
 
 function showCoverage(rows,groups) {
@@ -344,6 +344,7 @@ async function open() {
   let countBiographies=biographyCounter(rows);
   let allDegrees=degreeHistogram(rows,people);
   function books() {
+    calendar=degreeCalendar(rows);
     const groups=sourceGroups(rows);
     showCoverage(rows,groups);
     yearNames.clear();
@@ -599,14 +600,16 @@ async function open() {
       update(event);
       clearPlace.focus();
     };
-    groups=[...byPerson(hits)];
+    const wholePeople=degreeYear||selectedDegrees.length;
+    groups=degreeGroups(hits,people,wholePeople);
     el('count').innerHTML=groups.length ? ui('People · {people}',{people:groups.length}) : ui('No matching biographies.');
-    el('biography-count').innerHTML=groups.length ? ' · '+ui('Biographies · {count}',{count:countBiographies(hits)}) : '';
+    el('biography-count').innerHTML=groups.length ? ' · '+ui('Biographies · {count}',{count:countBiographies(wholePeople?groups.flatMap(([,list])=>list):hits)}) : '';
     const target=location.hash.slice(1);
     const idx=target?groups.findIndex(([,group])=>group.some(r=>r.id===target)):-1;
     showPage(idx<0?0:Math.floor(idx/pageSize));
   }
   function update(event) {
+    const atResults=toolbar.contains(event?.target||null)&&el('results').getBoundingClientRect().top<toolbar.offsetHeight;
     if(!event || event.target===book) volumes();
     const key=event?.target.dataset.geo;
     if(!event || event.target===scope || key || event.currentTarget===clearPlace) state.place='';
@@ -654,6 +657,7 @@ async function open() {
     }
     history.replaceState(null,'',url);
     render();
+    if(atResults)el('results').scrollIntoView({block:'start'});
   }
   clearPlace.addEventListener('click',update);
   function centerSelection(tree) {

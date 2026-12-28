@@ -1,5 +1,7 @@
 export default {
   'Degrees by year':'歷年科名人數',
+  'Degrees and appointments':'科名與授職',
+  'Exam and rank details':'卷題與名次',
   'Dated · {people} of {total} people':'已知科名年份 {people} 人，共 {total} 人',
   'Select a year':'選年',
   'All years':'全部年份',

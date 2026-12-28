@@ -1,11 +1,47 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {degreeCalendar,degreeTimeline,degreeGroups,groupReprints} from '../assets/luli.js';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranches,canonicalGeoKey,within,garrison} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('a degree match restores all witnesses and keeps palace and metropolitan years distinct',()=>{
+  const people=byPerson(corpus),calendar=degreeCalendar(corpus);
+  const lu=corpus.find(r=>r.name==='盧炳濤'&&r.book_id==='cd1802');
+  assert.equal(degreeGroups([lu],people,false)[0][1].length,1);
+  const rows=degreeGroups([lu],people,true)[0][1];
+  assert.equal(rows.length,5);
+  assert.equal(groupReprints(rows).length,4);
+  const events=degreeTimeline(rows,calendar);
+  assert.deepEqual(events.map(e=>e.year),[1801,1801,1802]);
+  assert.equal(events[1].exam,'浙江鄉試舉人');
+  assert.equal(events[2].title,'嘉慶七年(1802)壬戌科');
+  assert.deepEqual(events[2].more,['會試第117名','殿試二甲第62名']);
+  const shen=degreeTimeline(people.get(corpus.find(r=>r.name==='沈我皆').person_id),calendar).at(-1);
+  assert.equal(shen.year,1826);
+  assert.deepEqual(shen.more,['1822年會試第94名','殿試二甲第67名']);
+  assert.equal(shen.assignments[0].assignment.wording,'欽點即用知縣');
+  assert.equal(degreeTimeline(people.get('llp-10893'),calendar).at(-1).year,1892);
+});
+test('register assignments quote only sourced wording, after the three exam stages',()=>{
+  for(const r of corpus.filter(r=>r.assignment)){
+    assert.deepEqual(Object.keys(r.assignment).sort(),['locator','wording']);
+    assert.ok(['xf1856','cd1802','dg1822'].includes(r.book_id));
+    assert.match(r.assignment.wording,/^[\p{Script=Han}]+$/u);
+    assert.equal(r.assignment.locator,r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
+  }
+  const liu=corpus.find(r=>r.id==='xf1856-002-069');
+  assert.equal(liu.printed_last,70);
+  assert.equal(liu.assignment.wording,'欽點翰林院庶吉士');
+  assert.deepEqual(degreeTimeline([liu]).at(-1).more,['會試第85名','殿試二甲第61名','朝考一等第14名']);
+  assert.equal(corpus.find(r=>r.id==='xf1856-002-077').assignment,undefined);
+  assert.ok(filterRows(corpus,{},'欽點主事籤分戶部').hits.some(r=>r.name==='毛繡虎'));
+  assert.equal(corpus.find(r=>r.id==='xf1856-003-083').assignment.wording,'欽點翰林院修撰');
+  assert.equal(corpus.find(r=>r.id==='xf1856-004-062').assignment.wording,'欽授翰林院編修');
+  assert.equal(degreeHistogram([{...liu,degrees:[]}]).totals.進士,0);
+});
 test('the two editions agree on the distinct surnames of 朱福基 and 宋培之',()=>{
   const rows=corpus.filter(r=>['llp-10158','llp-11284'].includes(r.person_id));
   for(const name of ['朱福基','宋培之']){
@@ -223,7 +259,11 @@ test('places and degree evidence are attached to the correct witnesses',()=>{
   }
   const seen=new Map();
   for(const r of corpus) for(const d of r.degrees||[]){
-    assert.deepEqual(Object.keys(d).sort(),['basis','degree','year']);
+    assert.deepEqual(Object.keys(d).sort(),d.palace?['basis','degree','palace','year']:['basis','degree','year']);
+    if(d.palace){
+      assert.equal(d.degree,'進士');
+      assert.match(d.palace,/^殿試[一二三]甲第[1-9]\d*名$/u);
+    }
     assert.ok(['舉人','進士','拔貢','優貢'].includes(d.degree)&&Number.isInteger(d.year)&&d.basis);
     const key=r.person_id+d.degree;
     if(seen.has(key)) assert.equal(d.year,seen.get(key));
@@ -403,6 +443,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('same_as');
   allowed.add('degrees');
   allowed.add('hanlin');
+  allowed.add('assignment');
   allowed.add('schools');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
