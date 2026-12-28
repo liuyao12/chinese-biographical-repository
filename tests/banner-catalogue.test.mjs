@@ -103,8 +103,13 @@ test('source notes resolve to cited records and retain calendar and event distin
         assert.equal(r.year,1729);
         assert.equal(r.url,'https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/94417df7-e424-47aa-b1b9-e88b39c1167b/content#page='+(row<=35?27:28));
         assert.ok(r.title.includes('185058-'+e.ref.slice(1)));
+      } else if(e.ref.startsWith('祖')) {
+        assert.equal(e.ref,'祖8-'+r.year);
+        assert.ok([1622,1623].includes(r.year) && r.title.includes('太祖高皇帝實錄'));
+        assert.equal(r.url,'https://zh.wikisource.org/w/index.php?oldid=11118799');
       } else if(e.ref.startsWith('太')) {
-        const id={11:9458582,12:9458583,13:9458887,20:9458947,21:9458978,22:9458982,24:9458889,36:9458918,57:9458924}[e.ref.slice(1)];
+        const id={11:9458582,12:9458583,13:9458887,20:9458947,21:9458978,22:9458982,24:9458889,
+          28:9458933,36:9458918,40:9458963,55:9458911,56:9458921,57:9458924,64:9458893,65:9458897}[e.ref.slice(1)];
         assert.ok(id && r.title.includes('太宗文皇帝實錄'));
         assert.equal(r.url,'https://zh.wikisource.org/w/index.php?oldid='+id);
       } else {
@@ -115,7 +120,7 @@ test('source notes resolve to cited records and retain calendar and event distin
       const [a,b]=num.split('十');
       const n=num==='元'?1:b===undefined?digits.indexOf(a):(a?digits.indexOf(a):1)*10+digits.indexOf(b);
       assert.equal(r.year,eras[r.text.slice(0,2)]+n-1,e.ref);
-      if(e.kind==='death') assert.ok(['故','陣亡','出征陣亡','従征陣亡'].includes(x.reason));
+      if(e.kind==='death') assert.ok(['故','軍前病故','陣亡','出征陣亡','従征陣亡'].includes(x.reason));
     }
     for(const key of ['start','end']) {
       const d=termDate(u,x,key,references);
@@ -125,7 +130,7 @@ test('source notes resolve to cited records and retain calendar and event distin
     }
   }
   assert.equal(used.size,Object.keys(references).length);
-  assert.deepEqual(dated,{start:98,end:75});
+  assert.deepEqual(dated,{start:113,end:95});
 });
 
 test('external dates stay with the identified branch and term',()=>{
@@ -134,6 +139,32 @@ test('external dates stay with the identified branch and term',()=>{
     return ['start','end'].map(k=>termDate(u,u.holders[n-1],k,references)?.year);
   };
   const undated=[undefined,undefined];
+  assert.deepEqual(span('6-001',1),[undefined,1623]);
+  assert.deepEqual(span('6-001',2),undated);
+  assert.deepEqual(span('6-001',3),[undefined,1650]);
+  assert.deepEqual(span('6-001',4),[1651,1678]);
+  assert.deepEqual(readings(byId('bq-v6-001').holders[3]).map(v=>v.form),['伊理布','宜理布']);
+  assert.deepEqual(span('6-001',5),undated);
+  assert.deepEqual(span('2-045',4),[1664,undefined]);
+  assert.deepEqual(span('2-045',5),[undefined,1704]);
+  assert.deepEqual(span('2-046',1),[1672,undefined]);
+  assert.deepEqual(span('19-019',7),undated);
+  assert.deepEqual(span('19-019',8),undated);
+  assert.deepEqual(span('9-001',3),[undefined,1661]);
+  assert.deepEqual(span('6-020',2),[undefined,1661]);
+  assert.deepEqual(span('6-020',3),undated);
+  assert.deepEqual(span('27-029',2),[1649,undefined]);
+  assert.deepEqual(span('3-024',1),[1624,1634]);
+  assert.deepEqual(span('3-002',17),[1780,1793]);
+  assert.deepEqual(span('22-025',6),[1686,undefined]);
+  assert.deepEqual(span('25-024',1),undated);
+  assert.deepEqual(span('22-013',4),[1695,undefined]);
+  assert.deepEqual(span('22-029',10),undated);
+  assert.deepEqual(span('16-009',3),undated);
+  assert.deepEqual(span('16-031',1),[undefined,1699]);
+  assert.deepEqual(span('27-011',1),[1642,undefined]);
+  assert.deepEqual(span('27-012',1),undated);
+  assert.deepEqual(span('27-027',3),undated);
   assert.deepEqual(span('16-029',7),[1713,1757]);
   assert.deepEqual(span('15-026',11),undated);
   assert.deepEqual(span('2-012',9),[1725,1731]);
