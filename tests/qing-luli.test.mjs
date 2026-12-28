@@ -476,7 +476,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -828,6 +828,8 @@ test('garrisons intersect the same witness and count people once across witnesse
   assert.equal(garrison({banner:'正黃旗滿洲駐防',exam_district:'福建'}),'駐地未詳');
   assert.equal(garrison({banner:'正藍旗',fu:'杭州府'}),'');
   assert.equal(garrison({banner:'濟南府旗籍'}),'');
+  assert.equal(garrison({banner:'鑲白旗蒙古成林佐領下滄州駐防'}),'滄州');
+  assert.equal(garrison({banner:'正黃旗漢軍喬有源佐領下盛京金州駐防'}),'盛京金州');
   assert.ok(within(a,['旗籍/正藍旗/杭州正藍旗蒙古']));
 });
 test('geography tree expands by jurisdiction and filters whole paths',()=>{
@@ -1880,6 +1882,27 @@ test('keep correction history private and permit accepted character variants',()
   assert.equal(searchIndex([shang])('尚沖翰').length,1);
   const namesakes=corpus.filter(r=>r.name==='陳偉'||r.id==='jc-021-107');
   assert.deepEqual(searchIndex(namesakes)('陳偉').map(r=>r.id),namesakes.filter(r=>r.name==='陳偉').map(r=>r.id));
+});
+
+test('1844 mixed rolls use the district lists and preserve changed names across sources',()=>{
+  const rows=corpus.filter(r=>r.book_id==='dc1844');
+  assert.ok(rows.length>=1386);
+  assert.equal(new Set(rows.map(r=>r.exam_district)).size,16);
+  assert.ok(rows.every(r=>r.session_year===1844&&r.session_kind==='恩科'&&r.volume>1));
+  const passed=r=>!!r.degrees?.some(d=>d.year===1844&&d.degree==='舉人');
+  const item=id=>corpus.find(r=>r.id===id);
+  assert.ok(!passed(item('dc1844-002-004')));
+  assert.ok(passed(item('dc1844-002-004-2')));
+  assert.ok(!passed(item('dc1844-003-022-6')));
+  assert.equal(item('dc1844-003-049').person_id,item('dc1844-003-051-5').person_id);
+  for(const ids of [['dc1844-003-038','jc-241-337','jc-014-311','jz-079-449'],
+      ['dc1844-003-036-4','jc-018-021'],['dc1844-002-043-5','jc-099-265','jz-026-395']]){
+    assert.equal(new Set(ids.map(id=>item(id).person_id)).size,1);
+  }
+  for(const id of ['dc1844-002-043-5','jc-099-265','jz-026-395'])assert.equal(item(id).name,'陳家𨧨');
+  const cao=corpus.filter(r=>r.person_id===item('dc1844-002-021-6').person_id);
+  assert.deepEqual(new Set(cao.flatMap(r=>r.degrees||[]).map(d=>d.year+d.degree)),
+    new Set(['1837拔貢','1844舉人','1847進士']));
 });
 
 test('1835 provincial family forms separate the supplementary rolls and keep later degrees',()=>{

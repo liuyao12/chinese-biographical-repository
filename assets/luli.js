@@ -166,6 +166,8 @@ const stationPrefix=/^(廣州|杭州|江寧|荊州|京口|成都|福州|青州|�
 export function garrison(p) {
   const s=p.banner;
   if(!s)return '';
+  const trailing=s.match(/(?:佐領|管領)下(滄州|盛京金州)駐防$/u);
+  if(trailing)return trailing[1];
   const text=s.replace(/^.*下駐防|^駐防|^湖北(?=荊州府?駐防)|^陝西(?=西安府?[正鑲])/u,'')
     .replace(/^西安府(?=[正鑲])/u,'西安');
   return text.match(stationPrefix)?.[1]||(/旗(?:滿洲|蒙古|漢軍)?駐防$/u.test(s)?'駐地未詳':'');
