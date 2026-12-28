@@ -30,11 +30,26 @@ test('a degree match restores all witnesses and keeps palace and metropolitan ye
 test('register assignments quote only sourced wording, after the three exam stages',()=>{
   for(const r of corpus.filter(r=>r.assignment)){
     assert.deepEqual(Object.keys(r.assignment).sort(),['locator','wording']);
-    assert.ok(['xf1856','cd1802','dg1822'].includes(r.book_id));
     assert.match(r.assignment.wording,/^[\p{Script=Han}]+$/u);
+    if(r.book_id==='jc'){
+      const exam=r.exam_ranks.find(x=>x.stage==='朝考');
+      assert.ok(exam.page>=r.printed_first&&exam.page<=r.printed_last);
+      assert.equal(r.assignment.locator,'頁'+exam.page+'（履歷末）');
+      continue;
+    }
+    assert.ok(['xf1856','cd1802','dg1822'].includes(r.book_id));
     assert.equal(r.assignment.locator,r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
   const liu=corpus.find(r=>r.id==='xf1856-002-069');
+  const he=corpus.filter(r=>r.name==='何聲灝');
+  assert.equal(new Set(he.map(r=>r.person_id)).size,1);
+  assert.equal(groupReprints(he).length,3);
+  assert.deepEqual(degreeTimeline(he).map(e=>e.year),[1885,1890]);
+  assert.equal(he.find(r=>r.hanlin).assignment.wording,'欽點翰林院庶吉士');
+  const zhao=corpus.find(r=>r.id==='jc-066-305');
+  assert.equal(zhao.name,'趙繼泰');
+  assert.equal(zhao.assignment.wording,'欽點主事籤分刑部');
+  assert.deepEqual(degreeTimeline([zhao]).at(-1).more,['會試第267名','殿試二甲第102名','朝考一等第51名']);
   assert.equal(liu.printed_last,70);
   assert.equal(liu.assignment.wording,'欽點翰林院庶吉士');
   assert.deepEqual(degreeTimeline([liu]).at(-1).more,['會試第85名','殿試二甲第61名','朝考一等第14名']);
