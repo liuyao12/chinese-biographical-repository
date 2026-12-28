@@ -893,7 +893,7 @@ const registerGroup=r=>r.locator_kind!=='scan'?'':r.book.includes('同官')?'ton
 // re-edition have individual sessions in 1799 or 1801.
 function registerYear(r) {
   if(r.locator_kind!=='scan'||r.book.includes('同官'))return;
-  return r.book_id==='cd1802'?1802:r.session_year;
+  return ['cd1802','jq1802'].includes(r.book_id)?1802:r.session_year;
 }
 export function bookLabel(r) {
   // 江南江寧同官錄 I, images 2 and 7. 曾國藩 and 李元華 overlap in

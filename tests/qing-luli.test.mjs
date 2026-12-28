@@ -12,7 +12,8 @@ test('a degree match restores all witnesses and keeps palace and metropolitan ye
   const lu=corpus.find(r=>r.name==='盧炳濤'&&r.book_id==='cd1802');
   assert.equal(degreeGroups([lu],people,false)[0][1].length,1);
   const rows=degreeGroups([lu],people,true)[0][1];
-  assert.equal(rows.length,5);
+  assert.equal(rows.length,6);
+  assert.equal(rows.find(r=>r.id==='jq1802-001-025').same_as,lu.id);
   assert.equal(groupReprints(rows).length,4);
   const events=degreeTimeline(rows,calendar);
   assert.deepEqual(events.map(e=>e.year),[1801,1801,1802]);
@@ -475,7 +476,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -1494,6 +1495,21 @@ test('family forms remain searchable without transcribed relatives, column roste
   assert.equal(byPerson(searchIndex(corpus)('書綸').filter(r=>r.name==='書綸')).size,1);
   assert.equal(ids.get('jz-093-147').person_id,ids.get('dg1822-001-061').person_id);
   assert.deepEqual(corpus.filter(r=>r.name==='延恒').map(r=>r.id),['jc-010-363','jz-010-037']);
+});
+
+test('the Nanjing copy keeps its own sequence and the gap before Lin Yu',()=>{
+  const copies=inSource(corpus,'jq1802');
+  assert.equal(copies.length,255);
+  assert.equal(new Set(copies.map(r=>r.same_as)).size,255);
+  const originals=inSource(corpus,'cd1802');
+  const ids=new Set(copies.map(r=>r.same_as));
+  assert.deepEqual(originals.filter(r=>!ids.has(r.id)).map(r=>r.name),['劉德銓','林軒開']);
+  assert.equal(groupReprints([...originals,...copies]).length,257);
+  assert.equal(copies[0].name,'申啟鑣');
+  assert.equal(copies[61].name,'林鈺');
+  assert.equal(copies[138].name,'溫秉貞');
+  assert.ok(copies.every(r=>r.scan_part==='full'&&r.printed_first===r.printed_last));
+  assert.equal(copies.find(r=>r.name==='彭昌運').session_year,1799);
 });
 
 test('reprints point directly to a public source for the same person and exam',()=>{
