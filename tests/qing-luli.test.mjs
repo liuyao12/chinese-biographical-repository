@@ -1152,7 +1152,7 @@ test('volume-one headings follow each individual, including shared and deferred 
   assert.ok(lookup('潘祖蔭 咸豐二年 會試').some(r=>r.id==='jc-017-129'));
   assert.deepEqual(jc.find(r=>r.id==='jc-017-129').kenian,{page:37,column:5,year:1852});
   assert.equal(jc.filter(r=>r.kenian).length,7751);
-  assert.deepEqual(lookup('科份不詳').map(r=>r.name),['武傳習','劉寶書','程嘉勛','毛振揚']);
+  assert.deepEqual(lookup('科份不詳').map(r=>r.name),['武傳習','劉寶書','程嘉勳','毛振揚']);
   assert.equal(filterRows(jc,{year:'unspecified'}).hits.length,4);
   assert.equal(filterRows(jc,{year:'unknown'}).hits.length,2);
   assert.ok(lookup('吳縣 道光 會試').some(r=>r.name==='吳鍾駿'));
