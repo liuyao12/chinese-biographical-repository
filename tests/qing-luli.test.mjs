@@ -478,7 +478,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819','yn1889'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -1932,6 +1932,21 @@ test('Qing registers keep distinct sessions, martial examinations, banner identi
   assert.equal(item('yz1735-001-101').degrees.find(x=>x.degree==='進士').palace,'殿試二甲第21名');
   assert.equal(item('dw1835-001-021-4').name,'陳勃');
   assert.equal(searchIndex(inSource(corpus,'dc1844'))('延曼')[0].name,'辛本梴');
+});
+
+test('1889 Yunnan uses the cyclical year on the title and includes only the 62 complete family forms',()=>{
+  const rows=inSource(corpus,'yn1889');
+  assert.equal(rows.length,62);
+  assert.equal(new Set(rows.map(r=>r.person_id)).size,62);
+  assert.ok(rows.every(r=>r.exam_type==='鄉試' && r.exam_district==='雲南' &&
+    r.session_year===1889 && r.session_label==='光緒十五年己丑恩科'));
+  assert.equal(new Set(rows.map(r=>r.exam_ranks[0].position)).size,62);
+  assert.equal(rows.find(r=>r.name==='楊實').exam_ranks[0].position,1);
+  assert.equal(rows.find(r=>r.name==='李潤堉').xian,'太和縣');
+  assert.equal(rows.find(r=>r.name==='王秉鈞').xian,'昆明縣');
+  assert.equal(rows.find(r=>r.name==='周暐').xian,'麗江縣');
+  assert.equal(rows.find(r=>r.name==='李懷忠').places[0].district,'上元縣');
+  assert.equal(rows.find(r=>r.name==='趙鶴齡').person_id,corpus.find(r=>r.id==='jc-084-045').person_id);
 });
 
 test('the 1819 metropolitan register counts one exposure per biography and separates delayed palace exams',()=>{
