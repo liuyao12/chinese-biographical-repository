@@ -757,6 +757,10 @@ test('later names lead the person heading while individual exam names stay searc
   const xiu=corpus.find(r=>r.id==='jc-004-271');
   assert.equal(comparePerson([xiu],registration).info.title,'〔他塔喇〕秀堃');
   assert.equal(xiu.name,'秀寧');
+  const tian=corpus.find(r=>r.id==='dc1844-003-033-6');
+  assert.equal(tian.name,'田俊千');
+  assert.equal(tian.xian,'上虞縣');
+  assert.equal(comparePerson([tian],registration).info.title,'〔上虞〕田士畇');
   const wang=corpus.filter(r=>r.person_id==='llp-11338');
   assert.equal(comparePerson(wang,registration).info.title,'〔天津〕王汝湄');
   assert.ok(wang.some(r=>r.name==='王鼎源'&&r.session_year===1835));
