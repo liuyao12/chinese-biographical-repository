@@ -21,6 +21,7 @@ test('reviewed names and native places agree across their printed witnesses',()=
   const ma=row('dw1835-001-044-3');
   assert.equal(ma.label,'〔宛平〕馬鏄');
   for(const name of ['馬鏄','馬鑄']) assert.deepEqual(searchIndex([ma])(name),[ma]);
+  assert.equal(row('dc1844-002-032-2').label,'〔宛平〕劉輅');
   for(const id of ['jc-174-001','jz-040-453','jn1885-001-097']){
     const r=row(id);
     assert.equal(r.name,'詹鼐');
