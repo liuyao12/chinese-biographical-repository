@@ -1013,7 +1013,9 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.deepEqual(Object.keys(r.kenian).sort(),['column','page','year']);
     assert.ok(Number.isInteger(page)&&page>=23&&page<=384);
     assert.ok(Number.isInteger(column)&&column>=1&&column<=24);
-    assert.equal(year,r.id==='jc-417-327'?1865:(r.session_year??null));
+    const directoryYear = {'jc-417-327':1865,'jc-102-193':1852}[r.id];
+    assert.equal(year,directoryYear??r.session_year??null);
+    if (r.id==='jc-102-193') assert.equal(r.session_year,1855);
   }
   const last=new Map();
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
