@@ -1028,18 +1028,19 @@ export function bannerURL(command,view=command.has_comparison?'units':'members')
   return '?'+new URLSearchParams({officer:[command.banner_name,command.office,command.officer].join(' '),
     view})+'#banners';
 }
-const registerGroup=r=>r.locator_kind!=='scan'?'':r.book.includes('同官')?'tongguan':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
+const registerGroup=r=>r.locator_kind!=='scan'?'':(r.book_id==='bq1881'||r.book.includes('同官'))?'tongguan':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
 // A register's heading describes the cohort. Some people in the 1802
 // re-edition have individual sessions in 1799 or 1801.
 function registerYear(r) {
   if(r.locator_kind!=='scan'||r.book.includes('同官'))return;
+  if(r.book_id==='bq1881')return 1881; // 光緒辛巳正月開雕
   if(r.book_id==='yz1735')return 1734;
   return ['cd1802','jq1802'].includes(r.book_id)?1802:r.session_year;
 }
 export function bookLabel(r) {
   // 江南江寧同官錄 I, images 2 and 7. 曾國藩 and 李元華 overlap in
   // 同治六年七月至七年七月 (江蘇省通志稿·職官志 21). No exam year.
-  const date=r.book_id==='yz1735'?'1734–1735':r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
+  const date=r.book_id==='bq1881'?'1881（序）':r.book_id==='yz1735'?'1734–1735':r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
   return (date?date+' ':'')+'《'+r.book+'》';
 }
 export function sourceGroups(rows) {
