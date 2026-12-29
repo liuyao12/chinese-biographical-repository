@@ -6,8 +6,8 @@
      Bump these asset versions together when their interface changes. -->
 <script type="importmap">
 {"imports":{
-  "./assets/luli.js":"./assets/luli.js?v=20261229-search",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261229-founders"
+  "./assets/luli.js":"./assets/luli.js?v=20261229-relatives",
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261229-relatives"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -15,7 +15,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>清代硃卷及齒錄履歷 · 人文</title>
 <link rel="stylesheet" href="assets/ren-wen.css">
-<link rel="stylesheet" href="assets/luli.css?v=20261229-gongsheng">
+<link rel="stylesheet" href="assets/luli.css?v=20261229-relatives">
 </head>
 <body class="library-home">
 <header>
@@ -143,7 +143,7 @@
       </table>
     </div>
   </details>
-  <div class="head"><span data-i18n="Names, aliases and sibling order">姓名、字號與排行</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Birth date">出生日期</span><span data-i18n="Degrees and appointments">科名與授職</span><span data-i18n="Biography source">履歷出處</span></div>
+  <div class="head"><span data-i18n="Names, aliases and sibling order">姓名、字號與排行</span><span data-i18n="Registration or banner">籍貫／旗籍</span><span data-i18n="Relatives">親屬</span><span data-i18n="Degrees and appointments">科名與授職</span><span data-i18n="Biography source">履歷出處</span></div>
   <section id="results"></section>
   <nav id="pager" hidden></nav>
   </div>
@@ -222,7 +222,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261229-search').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261229-relatives').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{

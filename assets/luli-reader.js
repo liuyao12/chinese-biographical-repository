@@ -302,6 +302,19 @@ function founderLines(sources){
     [...lines.values()].map(f=>'<div>'+h(f.heading)+' '+h(f.name)+
       '<small>'+f.refs.join('<br>')+'</small></div>').join('')+'</details>';
 }
+function relativeList(rows) {
+  const kin=rows.find(row=>row.relations?.length)?.relations;
+  if(!kin)return '<div></div>';
+  const entry=k=>{
+    const name=k.id?'<a href="?q='+encodeURIComponent(k.id)+'">'+h(k.name)+'</a>':h(k.name);
+    const dates=k.degrees.map(d=>h(String(d.year))+' '+h(d.degree)).join('、');
+    return '<div class="kin-entry">'+h(k.relation)+' '+name+'<small>'+dates+'</small></div>';
+  };
+  return '<div lang="zh-Hant" class="kin-list"><span class="mobile-label">'+ui('Relatives')+'</span>'+
+    kin.slice(0,3).map(entry).join('')+(kin.length>3?'<details><summary><span class="more">'+
+    ui('More ({count})',{count:kin.length-3})+'</span><span class="less">'+ui('Fewer relatives')+
+    '</span></summary>'+kin.slice(3).map(entry).join('')+'</details>':'')+'</div>';
+}
 function article(id,hits,rows) {
   const all=groupReprints(rows,hits);
   const timeline=career(rows);
@@ -322,10 +335,12 @@ function article(id,hits,rows) {
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
-    return '<div lang="zh-Hant">'+title+names+later+((combined||!multi||!heading)?schoolLines(row)+founderLines(row.sources):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+    const birth=[data.year?'['+data.year+']':'',data.birth||data.age].filter(Boolean).join(' ');
+    return '<div lang="zh-Hant">'+title+names+later+
+      (birth?'<small class="person-birth">'+h(birth)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+
+      ((combined||!multi||!heading)?schoolLines(row)+founderLines(row.sources):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
-      '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
-      (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';
+      (heading?relativeList(rows):'<div></div>');
   }
   const parts=visible.map(row=>witnessParts(row,multi,timeline,combined));
   if(combined){

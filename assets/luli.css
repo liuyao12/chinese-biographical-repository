@@ -76,7 +76,13 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 #coverage nav a:hover { border-color:var(--rw-ochre) }
 #coverage nav small { color:var(--rw-muted) }
 #count,#biography-count { color:var(--rw-ochre); font-size:1.15rem; font-weight:400; font-variant-numeric:tabular-nums; white-space:nowrap }
-.head,.witness,.profile { display:grid; grid-template-columns:1.29fr 1.16fr .85fr 6.35rem 1.03fr; align-items:baseline; gap:.85rem; padding:.9rem .65rem }
+.head,.witness,.profile { display:grid; grid-template-columns:1.25fr 1.06fr 1.17fr 6.35rem 1fr; align-items:baseline; gap:.8rem; padding:.9rem .65rem }
+.kin-list { min-width:0; overflow-wrap:anywhere; font-size:.94rem; line-height:1.5 }
+.kin-entry + .kin-entry,.kin-list details { margin-top:.44rem }
+.kin-entry small,.person-birth { font-weight:400; font-variant-numeric:tabular-nums }
+.kin-list summary { color:var(--rw-ochre); cursor:pointer; font-weight:400 }
+.kin-list details[open] .more,.kin-list details:not([open]) .less { display:none }
+.kin-list details[open] summary { margin-bottom:.44rem }
 .sibling-order { display:inline-block; font-size:.95rem; font-weight:400; color:var(--rw-muted) }
 article h2 .sibling-order,.witness-name + .sibling-order { margin-inline-start:.8em }
 .geo-pick { padding:0; border:0; color:var(--rw-ink); font:inherit; vertical-align:baseline; white-space:nowrap }
