@@ -7,6 +7,24 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('the 1876 register separates adjacent owners and connects independently identified kin',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const owner=row('gx1876h-001-052');
+  assert.equal(owner.label,'〔武昌〕阮佩蘭');
+  assert.notEqual(owner.person_id,row('gx1876h-001-050').person_id);
+  for(const [id,relation,year,degree] of [
+    ['xf1859c-001-115','族兄',1859,'進士'],
+    ['mj1861-003-032-4','族姪',1861,'拔貢']
+  ]){
+    assert.ok(owner.relations.some(r=>r.id===row(id).person_id && r.relation===relation &&
+      r.degrees.some(d=>d.year===year && d.degree===degree)));
+  }
+  const lu=row('gx1876h-003-089');
+  assert.equal(lu.label,'〔太倉〕陸寶忠');
+  assert.equal(lu.person_id,row('jc-039-333').person_id);
+  assert.equal(lu.same_as,'jc-039-333');
+  for(const r of [lu,owner]) for(const field of ['volume','printed_first','printed_last']) assert.ok(!(field in r));
+});
 test('reviewed names and native places agree across their printed witnesses',()=>{
   const row=id=>corpus.find(r=>r.id===id);
   for(const id of ['jc-118-001','jz-030-561']){
