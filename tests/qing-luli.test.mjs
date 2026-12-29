@@ -7,6 +7,27 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('1889 register distinguishes shared pages, a fragment and later palace examinations',()=>{
+  const rows=inSource(corpus,'gx1889h');
+  assert.equal(byPerson(rows).size,258);
+  assert.equal(new Set(rows.map(r=>r.volume+'/'+r.printed_first)).size,257);
+  assert.deepEqual(rows.filter(r=>r.volume===2&&r.printed_first===243).map(r=>r.name),['高樹','高枏']);
+  assert.ok(rows.every(r=>r.session_year===1889&&r.exam_type==='會試'&&(r.sheng||r.banner)));
+  const z=rows.find(r=>r.id==='gx1889h-002-218');
+  assert.equal(garrison(rows.find(r=>r.name==='葆平')),'西安');
+  assert.equal(z.name,'鄭籛');
+  assert.equal(z.printed_last,228);
+  assert.ok(z.exam_ranks.some(t=>t.stage==='會試'&&t.position===143));
+  for(const [name,year] of [['董康',1890],['袁用賓',1891],['王雲清',1892],['招翰昭',1894]]){
+    const r=rows.find(r=>r.name===name);
+    assert.ok(r.palace_absence);
+    assert.ok(r.degrees.some(d=>d.degree==='進士'&&d.year===year));
+  }
+  for(const [name,xian] of [['喻兆蕃','萍鄉縣'],['錢駿祥','嘉興縣'],['鄭籛','閩縣']]){
+    const p=corpus.filter(r=>r.person_id===rows.find(t=>t.name===name).person_id);
+    assert.ok(p.length>=3&&p.every(r=>r.xian===xian));
+  }
+});
 test('1844 metropolitan register has its own locators and links to prior provincial witnesses',()=>{
   const rows=inSource(corpus,'dg1844h');
   assert.deepEqual([1,2,3,4].map(n=>rows.filter(r=>r.volume===n).length),[57,56,50,59]);
@@ -554,7 +575,7 @@ test('a correction refers to a specific witness even on a shared page',()=>{
 });
 test('register openings retain column and side IDs, without exposing private rosters',()=>{
   for(const r of corpus.filter(r=>r.locator_kind==='scan')){
-    if(['gx1890h','dg1835h','dg1844h','bq1881'].includes(r.book_id)){
+    if(['gx1890h','dg1835h','dg1844h','gx1889h','bq1881'].includes(r.book_id)){
       for(const small of [true,false])assert.equal(openingPage(r,small),'');
       continue;
     }
@@ -754,7 +775,7 @@ test('each biography has its own source locator and text-only public fields',()=
         (page>r.printed_last||(r.book_id==='dg1835h'&&page<r.printed_first))));
     }
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819','yn1889','gx1890h','dg1835h','dg1844h','bq1881'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819','yn1889','gx1890h','dg1835h','dg1844h','gx1889h','bq1881'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
