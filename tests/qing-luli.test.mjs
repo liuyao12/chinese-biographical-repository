@@ -7,6 +7,21 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('degree mentions preserve kin names, different registration counties and cross-witness links',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const lu=row('jc-058-033');
+  assert.equal(lu.xian,'山陰縣');
+  const father=lu.relations.find(r=>r.relation==='本生父' && r.name==='陸寶樞');
+  assert.equal(father.id,row('dc1844-003-026').person_id);
+  assert.equal(father.short_place,'仁和');
+  assert.ok(father.degrees.some(d=>d.degree==='舉人' && d.year===1844));
+  const zhu=row('jc-041-353').relations.find(r=>r.name==='朱乃恭');
+  assert.equal(zhu.id,row('tz1868h-003-137').person_id);
+  assert.equal(zhu.relation,'從堂兄');
+  const wu=row('jc-008-165').relations.find(r=>r.name==='吳應寬');
+  assert.equal(wu.id,row('jc-015-079').person_id);
+  assert.ok(wu.degrees.some(d=>d.degree==='舉人' && d.year===1825));
+});
 test('the 1876 register separates adjacent owners and connects independently identified kin',()=>{
   const row=id=>corpus.find(r=>r.id===id);
   const owner=row('gx1876h-001-052');
