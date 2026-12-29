@@ -6,8 +6,8 @@
      Bump these asset versions together when their interface changes. -->
 <script type="importmap">
 {"imports":{
-  "./assets/luli.js":"./assets/luli.js?v=20261229-gongsheng",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261229-gongsheng"
+  "./assets/luli.js":"./assets/luli.js?v=20261229-founders",
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261229-founders"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -31,7 +31,7 @@
     <button type="button" id="toggle-filters" aria-controls="filters" aria-expanded="false" data-i18n="Search and filter">搜尋與篩選</button>
     <form role="search" id="filters">
       <div class="filter-title"><h2 data-i18n="Search and filter">搜尋與篩選</h2><button type="reset" data-i18n="Clear filters">清除條件</button></div>
-    <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字、號或籍貫" data-i18n-aria-label="Search names, courtesy names, sobriquets or registration" placeholder="姓名、字、號、府縣或旗籍" data-i18n-placeholder="Name, zi, hao, county or banner">
+    <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字號、籍貫、旗籍、始祖或始遷祖" data-i18n-aria-label="Search names, aliases, native places, banners or founding ancestors" placeholder="姓名、字號、籍貫、旗籍、始祖或始遷祖" data-i18n-placeholder="Name, place, banner or founder">
     <select id="scope" aria-label="籍貫範圍" data-i18n-aria-label="Search by place role">
       <option value="" data-i18n="Candidate registration">本人籍貫</option>
       <option value="all" data-i18n="Include ancestors">全部（含先世）</option>
@@ -222,7 +222,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261229-gongsheng').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261229-founders').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{

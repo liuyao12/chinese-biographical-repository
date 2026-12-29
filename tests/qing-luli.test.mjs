@@ -612,6 +612,22 @@ test('the 1822 register preserves the roles of reviewed aliases and separates ra
   assert.equal(lv.names.find(n=>n.form==='筠浦').kind,'號');
   assert.ok(lv.external.some(x=>x.reading.includes('字筠浦')));
 });
+test('founders are searchable by role and printed heading on the cited witness only',()=>{
+  const find=searchIndex(corpus);
+  const expected=['陸光熙','陸鍾渭','陸錫蕃'].sort();
+  for(const q of ['陸怡','始迁祖 陆怡','始遷祖：陸怡','始祖陆贽','遷蕭一世祖陸怡','蕭山 始祖 陸贄 始遷祖 陸怡']){
+    const found=find(q).filter(r=>r.xian==='蕭山縣'&&r.surname==='陸');
+    assert.deepEqual([...new Set(found.map(r=>r.name))].sort(),expected,q);
+    assert.equal(groupReprints(found).length,3);
+    assert.equal(found.length,5);
+  }
+  for(const q of ['始祖 陸怡','始遷祖陸贄','始祖 陸怡 始遷祖 陸贄','始祖汪虛中'])
+    assert.equal(find(q).length,0,q);
+  assert.ok(find('始遷祖汪虛中').some(r=>r.id==='jc-419-363'));
+  const lu=corpus.find(r=>r.id==='jc-091-061');
+  const other={...lu,id:'other',founders:undefined};
+  assert.deepEqual(filterRows([lu,other],{},'始遷祖 陸怡').hits,[lu]);
+});
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
   const allowed=new Set('id person_id book_volumes volume_reviewed short_place exam_district age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text exam_ranks birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
@@ -625,6 +641,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('assignment');
   allowed.add('palace_absence');
   allowed.add('schools');
+  allowed.add('founders');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
     const {page,column,year}=r.kenian;
@@ -637,6 +654,11 @@ test('each biography has its own source locator and text-only public fields',()=
   assert.equal(new Set(rows.map(r=>r.id)).size,rows.length);
   for (const r of rows) {
     assert.ok(Object.keys(r).every(k=>allowed.has(k)));
+    for(const f of r.founders||[]){
+      assert.deepEqual(Object.keys(f).sort(),['heading','kind','name','page']);
+      assert.ok(['始祖','始遷祖'].includes(f.kind)&&f.heading&&f.name);
+      assert.ok(Number.isInteger(f.page)&&r.printed_first<=f.page&&f.page<=r.printed_last);
+    }
     for(const school of r.schools||[]){
       assert.deepEqual(Object.keys(school).sort(),['kind','names','wording']);
       assert.ok(['學籍','肄業','兼考'].includes(school.kind));

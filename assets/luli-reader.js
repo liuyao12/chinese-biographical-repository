@@ -285,6 +285,21 @@ function schoolLines(row){
   return lines.join('')+'<details class="school-evidence"><summary>'+ui('Opening text')+
     '</summary>'+h(excerpts.join('，'))+'</details>';
 }
+function founderLines(sources){
+  const lines=new Map();
+  for(const s of sources)for(const f of s.founders||[]){
+    const key=JSON.stringify([f.kind,f.heading,f.name]);
+    if(!lines.has(key))lines.set(key,{...f,refs:[]});
+    const page=ui(s.locator_kind==='scan'?'Vol. {volume}, image {first}':'Vol. {volume}, p. {first}',
+      {volume:s.volume,first:f.page});
+    lines.get(key).refs.push(h(bookLabel(s))+page);
+  }
+  if(!lines.size)return '';
+  return '<details class="founders"><summary>'+
+    [...lines.values()].map(f=>h(f.kind)+' '+h(f.name)).join('、')+'</summary>'+
+    [...lines.values()].map(f=>'<div>'+h(f.heading)+' '+h(f.name)+
+      '<small>'+f.refs.join('<br>')+'</small></div>').join('')+'</details>';
+}
 function article(id,hits,rows) {
   const all=groupReprints(rows,hits);
   const timeline=career(rows);
@@ -305,7 +320,7 @@ function article(id,hits,rows) {
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
-    return '<div lang="zh-Hant">'+title+names+later+((combined||!multi||!heading)?schoolLines(row):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
+    return '<div lang="zh-Hant">'+title+names+later+((combined||!multi||!heading)?schoolLines(row)+founderLines(row.sources):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
       '<div lang="zh-Hant">'+(data.year?'['+h(data.year)+'] ':'')+
       (data.birth||data.age?'<small>'+h(data.birth||data.age)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+'</div>';

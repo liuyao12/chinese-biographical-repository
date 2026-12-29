@@ -10,6 +10,7 @@ variants.set('飚','飈');
 variants.set('庻','庶');
 variants.set('榘','矩');
 variants.set('衞','衛');
+variants.set('贽','贄');
 export const schoolMatches=(name,query)=>fold(name).includes(fold(query.trim()));
 const fold = s => Array.from(foldVariants(s.normalize('NFC')), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -101,6 +102,17 @@ function identityNames(r) {
 }
 const identityCache=new WeakMap();
 function matchPlaces(r,scope,terms,people) {
+  // Restrict a role query to the corresponding assertion in this witness.
+  // A migration heading such as 遷居始祖 must not match a bare 始祖.
+  const roles=terms.filter(t=>t==='始祖'||t==='始遷祖');
+  const founders=r.founders||[];
+  if(roles.some(kind=>!founders.some(f=>f.kind===kind)))return [];
+  const matchesFounder=(t,i)=>founders.some(f=>{
+    if(t.startsWith('始祖')||t.startsWith('始遷祖'))return fold(f.kind+f.name).startsWith(t);
+    if(roles.includes(terms[i-1])&&f.kind!==terms[i-1])return false;
+    if(roles.length&&!roles.includes(f.kind))return false;
+    return fold(f.heading+f.name).includes(t);
+  });
   const {common,places}=rowKeys(r);
   const group=people.get(r.person_id)||[r];
   if(terms.length && !identityCache.has(group)){
@@ -115,9 +127,11 @@ function matchPlaces(r,scope,terms,people) {
   const names=identityCache.get(group)||'';
   // A stage on its own selects the source rubric. More specific terms can match earlier results.
   if(terms.length===1 && ['鄉試','會試'].includes(terms[0]) && r.exam_type!==terms[0])return [];
-  return locations(r,scope).filter(p=>terms.every(t=>common.includes(t)||names.includes(t)||places.get(p).includes(t)));
+  return locations(r,scope).filter(p=>terms.every((t,i)=>
+    /^(始祖|始遷祖)/u.test(t)?matchesFounder(t,i):
+    common.includes(t)||names.includes(t)||places.get(p).includes(t)||matchesFounder(t,i)));
 }
-const termsFor=query=>fold(query.trim()).split(/\s+/u).filter(Boolean).map(t=>
+const termsFor=query=>fold(query.trim()).replace(/(始遷祖|始祖)[:：]\s*/gu,'$1').split(/\s+/u).filter(Boolean).map(t=>
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
 
 const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':p.fu||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
