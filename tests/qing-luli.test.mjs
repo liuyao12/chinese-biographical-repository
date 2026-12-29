@@ -792,6 +792,40 @@ test('the Peng marriage joins the 1835 classmates and keeps the two cousins dist
   assert.equal(get('jc-008-295').relations.find(k=>k.relation==='父').id,get('hxb1789-001-057-3').person_id);
   assert.equal(get('jc-094-113').relations.find(k=>k.relation==='父').name,'陸錫熊');
 });
+test('later Guo heading and 1835 father and son retain the register readings',()=>{
+  const get=id=>corpus.find(r=>r.id===id);
+  const guo=get('dw1835-001-034-4');
+  const info=comparePerson([guo],registration).info;
+  assert.equal(info.title,'〔蘭谿〕郭鳳恩');
+  assert.equal(info.examName,'郭鳳峻');
+  assert.deepEqual(guo.names.map(x=>x.kind+x.form),['改名鳳恩','字廷秀','號亦梧']);
+  for (const name of ['郭鳳峻','郭鳳恩']) assert.ok(searchIndex(corpus)(name).some(x=>x.id===guo.id));
+  const father=get('dw1835-001-037-2'),son=get('dw1835-001-039-2');
+  assert.equal(father.relations.find(k=>k.id===son.person_id).relation,'子');
+  assert.equal(son.relations.find(k=>k.id===father.person_id).relation,'父');
+  assert.equal(son.banner,'正藍旗滿洲保常佐領下');
+  assert.deepEqual(son.names.map(x=>x.kind+x.form),['改名崇恩','字綸堂','號粹臣']);
+  assert.equal(get('dw1835-001-050').preferred_name,'伍煌');
+  assert.deepEqual(get('dw1835-001-050-2').names.map(x=>x.form),['翼堂','雲翔']);
+  assert.equal(get('dw1835-001-057-2').places[0].role,'祖籍');
+  assert.ok(get('dw1835-001-061').names.some(n=>n.form==='葆初'));
+});
+test('1835 supplementary list records the printed class separately from school and registration',()=>{
+  const get=id=>corpus.find(r=>r.id===id);
+  const cao=get('dw1835-001-064'),zhu=get('dw1835-001-065-3');
+  assert.match(cao.degrees[0].basis,/順天鄉試副榜/);
+  assert.deepEqual(degreeTimeline([cao]).map(x=>[x.year,x.degree]),[[1835,'副貢']]);
+  const counts=degreeHistogram([cao,zhu]).totals;
+  assert.equal(counts.副貢,2);
+  assert.equal(counts.舉人,0);
+  assert.deepEqual(zhu.schools[0].names,['欽天監算學']);
+  assert.equal(zhu.ji,'民籍');
+  assert.equal(zhu.names.find(n=>n.kind==='改名').form,'霽英');
+  const ren=get('dw1835-001-065-4');
+  assert.equal(ren.names.find(n=>n.kind==='號').form,'馥堂');
+  assert.deepEqual(degreeTimeline([ren]).map(e=>e.year),[1835,1839,1843]);
+  assert.equal(degreeHistogram([ren]).totals.副貢,1);
+});
 test('reviewed identities retain both registers and separate examination years',()=>{
   const ids=['jq1816-001-060-5','dg1822-002-064'];
   for(const id of ids)assert.equal(corpus.find(r=>r.id===id).person_id,'llp-00258');
