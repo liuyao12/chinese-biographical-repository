@@ -54,7 +54,7 @@ function career(rows) {
     const headline=hanlinPosts.length?hanlinPosts.map(r=>h(r.assignment.wording)).join('、'):han?ui('Hanlin'):'';
     const appointments=e.assignments.map(r=>'<div class="assignment">'+
       (hanlinPosts.includes(r)?h(r.assignment.wording):'「'+h(r.assignment.wording)+'」')+
-      '<small>'+h(bookLabel(r))+' · 第'+h(r.volume)+'冊 '+h(r.assignment.locator)+'</small></div>').join('');
+      '<small>'+h(bookLabel(r))+(r.volume==null?' · ':' · 第'+h(r.volume)+'冊 ')+h(r.assignment.locator)+'</small></div>').join('');
     const reference=han&&!e.assignments.some(r=>han.basis.includes(r.book))?
       '<div>'+ui(han.route==='庶吉士'?'Shujishi':'Direct appointment (first class)')+' · '+h(han.basis)+'</div>':'';
     return '<div class="milestone"><details class="degree-evidence"><summary>'+
@@ -227,7 +227,7 @@ function drawDegrees(histogram,hits,year,kinds) {
 function rankDetails(r,heading,body) {
   const evidence=r.sources.flatMap(s=>(s.exam_ranks||[]).map(x=>{
     const ref=x.supplement?'《'+x.supplement+'》頁'+x.page+'（影像'+x.supplement_scan+'）':
-      bookLabel(s)+'第'+x.witness_volume+'冊'+(s.locator_kind==='scan'?'影像':'頁')+x.page;
+      s.volume==null?bookLabel(s):bookLabel(s)+'第'+x.witness_volume+'冊'+(s.locator_kind==='scan'?'影像':'頁')+x.page;
     return '<li>'+h([x.year,x.label].filter(Boolean).join(' '))+'　'+h(ref)+
       '<br>'+h(x.reading)+(x.note?'<br>'+h(x.note):'')+'</li>';
   }));
@@ -292,7 +292,7 @@ function founderLines(sources){
   for(const s of sources)for(const f of s.founders||[]){
     const key=JSON.stringify([f.kind,f.heading,f.name]);
     if(!lines.has(key))lines.set(key,{...f,refs:[]});
-    const page=ui(s.locator_kind==='scan'?'Vol. {volume}, image {first}':'Vol. {volume}, p. {first}',
+    const page=s.volume==null?'':ui(s.locator_kind==='scan'?'Vol. {volume}, image {first}':'Vol. {volume}, p. {first}',
       {volume:s.volume,first:f.page});
     lines.get(key).refs.push(h(bookLabel(s))+page);
   }
@@ -387,7 +387,7 @@ function witnessParts(r,multi,timeline,combined) {
     r.group_basis || registration(r,true)!==registration(r) ? '<details><summary>'+
     (supplied?ui('Supplied {region}',{region:supplied}):ui('Indexed under {region}',{region:r.sheng}))+
     '</summary>'+ui('As printed')+' · '+h(registration(r,true))+(r.group_basis?'<br>'+h(r.group_basis):'')+'</details>' : '';
-  const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page})+
+  const places=(r.places||[]).map(p=>'<small>'+h(p.wording)+' · '+placeButtons(p,p.place)+(p.page==null?'':' · '+ui(r.locator_kind==='scan'?'image {page}':'p. {page}',{page:p.page}))+
     (p.ji?' '+h(p.ji):'')+'</small>').join('');
   const notes=affiliation(r)+(combined?'':supplement+grouping)+places+checks;
   const session=h(examDate(r.session_label||r.session||'',r.session_year)+
@@ -399,7 +399,7 @@ function witnessParts(r,multi,timeline,combined) {
   const summary=timeline?(multi?'':timeline)+rankDetails(r,heading,session+directory):
     (session||ui(r.book_id==='jz'?'Not yet transcribed':'Not recorded'))+rankDetails(r,ui('Exam and rank details'),directory);
   const citations=r.sources.map(s=>'<div class="source-citation"'+(s.id===r.id?'':' id="'+h(s.id)+'"')+'>'+
-    h(bookLabel(s))+'<br>'+cite(s)+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
+    h(bookLabel(s))+(s.volume==null?'':'<br>'+cite(s))+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
   const raw=multi||r.sources.length>1?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     r.sources.map(s=>'<p>'+(r.sources.length>1?h(bookLabel(s))+cite(s)+' · ':'')+
       h([s.name,...s.names.map(n=>n.kind+n.form),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place,...(s.schools||[]).map(x=>x.wording)].filter(Boolean).join('、'))+
@@ -414,9 +414,10 @@ function showCoverage(rows,groups) {
   const opened=new Set([...panel.querySelectorAll('details[open]')].map(d=>d.dataset.book));
   const coverage=new Map(volumeCoverage(rows).map(item=>[item.id,item]));
   function showBook({id,label}){
-    const {total,reviewed,selected,people,complete}=coverage.get(id);
+    const {total,reviewed,selected,people,complete,titleOnly}=coverage.get(id);
     const url='?book='+encodeURIComponent(id);
-    const name='<b lang="zh-Hant">'+h(label)+'</b>';
+    const name='<span lang="zh-Hant">'+h(label)+'</span>';
+    if(titleOnly)return '<a href="'+url+'">'+name+' '+ui('People · {people}',{people})+'</a>';
     const count=ui(complete?'People · {people}':'Fully reviewed · {people} people',{people});
     const indexed=ui('Indexed {count} volumes · {people} people',{
       count:reviewed.length+selected.length,people:byPerson(inSource(rows,id)).size
@@ -487,7 +488,7 @@ async function open() {
   books();
   function volumes() {
     volume.length=1;
-    for (const v of [...new Set(inSource(rows,book.value).map(r=>r.volume))].sort((a,b)=>a-b)) {
+    for (const v of [...new Set(inSource(rows,book.value).map(r=>r.volume).filter(Number.isInteger))].sort((a,b)=>a-b)) {
       const option=new Option('',String(v));
       bindText(option,'Vol. {volume}',{volume:v});
       volume.add(option);

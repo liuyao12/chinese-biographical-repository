@@ -192,6 +192,8 @@ export function garrison(p) {
   const trailing=s.match(/(?:佐領下|管領下|旗(?:滿洲|蒙古|漢軍)?)(滄州|盛京金州|京口|荊州|河南|廣州|西安)駐防$/u);
   if(trailing)return trailing[1];
   if(s.startsWith('廣東駐防'))return '廣東';
+  const afterFlag=s.match(/旗(?:滿洲|蒙古|漢軍)?駐防(.+)$/u)?.[1]?.match(stationPrefix)?.[1];
+  if(afterFlag)return afterFlag;
   const text=s.replace(/^.*下駐防|^駐防|^湖北(?=荊州府?駐防)|^陝西(?=西安府?[正鑲])/u,'')
     .replace(/^廣州府(?=漢軍|滿洲|蒙古|[正鑲])/u,'廣州')
     .replace(/^西安府(?=[正鑲])/u,'西安');
@@ -641,13 +643,17 @@ export function watchLuli(listener) {
   window.setInterval(check,60000);
 }
 export function citation(r) {
+  if(r.volume==null)return {book:r.book};
   return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
 }
 const viewerBase="https://liuyao12.github.io/qing-luli/";
 // Only add registers whose owner panels have been published on the facsimile site.
+const unpaginatedRegisters=new Set('dg1835c xf1859c tz1865h tz1868h tz1871h gx1876h gx1877u gx1883h gx1886u gx1895h dg1835h dg1844h gx1889h gx1890h bq1881 gx1880n'.split(' '));
+const proofArchive='https://raw.githubusercontent.com/liuyao12/qing-luli/register-proofs/';
 const registerOpenings=new Set((
   'bg1850 cd1802 dc1844 dg1822 dg1822nlc dw1835 gd1849 gd1873 gd1894 gd1897 gd1898 gd1903 '+
   'gdw1861 gz1849 hjx1820 hxb1789 jn1783 jn1879 jn1885 jq1802 jq1816 jq1819 kx1682 mj1861 '+
+
   'sd1651 shx1651 sx1862 sx1875 tgjn xf1856 yn1889 yz1735'
 ).split(' '));
 export function openingPage(r,small=false) {
@@ -655,10 +661,11 @@ export function openingPage(r,small=false) {
   if(!key || key[1]!==r.book_id) return '';
   // The collections share a leaf across parts. Registers may have different
   // columns or facing pages for each part of a scan.
-  const register=registerOpenings.has(r.book_id);
+  const downloaded=unpaginatedRegisters.has(r.book_id);
+  const register=downloaded||registerOpenings.has(r.book_id);
   if(!register&&r.book_id!=='jc'&&r.book_id!=='jz')return '';
   const leaf=key.slice(1,4).join('/');
-  return viewerBase+(register?'owner/'+leaf+(key[4]||''):leaf)+(small?'-s':'')+'.webp';
+  return (downloaded?proofArchive:viewerBase)+(register?'owner/'+leaf+(key[4]||''):leaf)+(small?'-s':'')+'.webp';
 }
 export function viewerURL(r) {
   const url=new URL(viewerBase);
@@ -666,6 +673,7 @@ export function viewerURL(r) {
   return url.href;
 }
 export function citeBiography(r,ui) {
+  if(r.locator_kind==='scan' && r.volume==null)return '';
   const info=citation(r);
   if(r.locator_kind!=='scan') {
     if(r.supplement_pages?.length) info.last=[info.last,...r.supplement_pages].join('、');
@@ -751,6 +759,8 @@ export function volumeCoverage(rows) {
   }
   return [...books].map(([id,{title,total,volumes}])=>{
     const list=[...volumes.values()].sort((a,b)=>a.number-b.number);
+    if(list.length===1&&list[0].number==null)
+      return {id,title,total,reviewed:[],selected:[],people:list[0].people.size,titleOnly:true,complete:false};
     const reviewed=list.filter(v=>v.reviewed),selected=list.filter(v=>!v.reviewed);
     const people=new Set(reviewed.flatMap(v=>[...v.people])).size;
     const complete=reviewed.length===total && !selected.length &&
@@ -1049,7 +1059,7 @@ export function bookLabel(r) {
   // 江南江寧同官錄 I, images 2 and 7. 曾國藩 and 李元華 overlap in
   // 同治六年七月至七年七月 (江蘇省通志稿·職官志 21). No exam year.
   const date=r.book_id==='bq1881'?'1881（序）':r.book_id==='yz1735'?'1734–1735':r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
-  return (date?date+' ':'')+'《'+r.book+'》';
+  return (date?date+' ':'')+'《'+r.book+'》'+(r.book_id==='dg1835h'?'（哈佛大學藏本）':'');
 }
 export function sourceGroups(rows) {
   const groups=new Map(['','huishi','xiangshi','other','tongguan'].map(id=>[id,{id,books:[],people:new Set()}]));
