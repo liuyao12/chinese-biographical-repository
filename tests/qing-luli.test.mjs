@@ -16,6 +16,7 @@ test('reviewed names and native places agree across their printed witnesses',()=
   assert.equal(row('hxb1789-001-042-4').label,'〔宛平〕李烜');
   assert.notEqual(row('hxb1789-001-042-4').person_id,row('hxb1789-001-040-4').person_id);
   assert.equal(row('tgjn-003-051').label,'〔宛平〕葉祖咸');
+  assert.equal(row('xf1856-001-031').label,'〔宛平〕翁延緒');
   for(const id of ['jc-174-001','jz-040-453','jn1885-001-097']){
     const r=row(id);
     assert.equal(r.name,'詹鼐');
