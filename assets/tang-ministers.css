@@ -1,0 +1,52 @@
+main { width:min(1480px,94vw); grid-template-columns:252px minmax(0,1fr); gap:3.2vw; margin:2rem auto }
+aside { display:flex; flex-direction:column; padding-right:.45rem }
+aside > * { flex:none }
+h1 { font-size:1.75rem; margin-bottom:1rem }
+input,select { color:inherit; background:var(--paper); font:inherit; border:1px solid #abbcae; width:100%; padding:.45rem; margin-bottom:.45rem }
+output { padding:0 0 .45rem; font-size:.92rem }
+nav { flex:1 1 auto; overflow:auto; min-height:8rem }
+nav a { gap:.4rem; font-size:1.1rem; padding:.6rem .4rem }
+nav a small { font-size:.78rem }
+summary { cursor:pointer; color:var(--red); padding:.4rem 0 }
+#method { border-bottom:1px solid var(--rule); padding-bottom:.35rem }
+#method p { font-size:.96rem; max-width:52rem }
+h2 { font-size:2.25rem }
+h2 small { margin-left:.6rem; font-size:1rem }
+.review { margin:.2rem 0 .6rem }
+.sources { background:#f0efe5; padding:.7rem 1rem; margin-bottom:1rem }
+.sources p { font-size:.98rem; margin:.25rem 0 }
+.columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem }
+section { padding-top:.7rem; min-width:0 }
+section h3 { display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; flex-wrap:wrap }
+section small { font: .9rem system-ui,sans-serif; color:var(--red) }
+figure { margin-top:.6rem; border-top:1px solid var(--rule); padding:.8rem 1rem; overflow-wrap:anywhere }
+figcaption { margin:0 0 .5rem; font-size:.85rem }
+.lines { max-height:68dvh; overflow:auto; padding-right:.4rem; scrollbar-gutter:stable }
+.lines p { color:#262d27; font:1.23rem/1.92 var(--serif); text-align:justify; margin:0 0 .75em }
+.lines .title { font-size:1.05rem; color:var(--red) }
+.lines sup { color:#627c72; font: .72rem system-ui,sans-serif; margin-right:.55em }
+.lines pre { white-space:pre-wrap; font:1rem/1.8 var(--serif) }
+.tools { display:flex; align-items:center; flex-wrap:wrap; gap:.35rem; margin:.6rem 0; font-size:.93rem }
+.tools button { font-size:inherit }
+.lines mark { color:inherit; background:transparent }
+.kin mark[data-tag="kin"],.office mark[data-tag="office"],.time mark[data-tag="time"],.life mark[data-tag="life"] { background:#fce4af; border-bottom:1px solid #b89352 }
+.sources figure { margin:.25rem 0; padding:.5rem .7rem }
+.sources .lines { max-height:12rem }
+.sources .lines p { font-size:1.04rem }
+@media(max-width:1000px){
+ main { display:block }
+ aside { display:block }
+ input,select { width:48%; font-size:16px }
+ nav { display:flex; max-height:7rem; min-height:0; flex-wrap:nowrap; margin-bottom:1rem }
+ nav a { flex:none; flex-direction:column; padding:.5rem .65rem; min-width:5rem }
+ .columns { gap:.6rem }
+}
+@media(max-width:700px){
+ header { font-size:.83rem }
+ main { margin-top:.8rem }
+ h1 { margin:.2rem 0 .65rem }
+ .columns { display:block }
+ .lines { max-height:55dvh }
+ nav { margin-bottom:.5rem }
+ figure { padding:.75rem }
+}

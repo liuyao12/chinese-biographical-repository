@@ -2,6 +2,9 @@ import {bindText, t, ui} from './i18n.js';
 import {escapeHTML as h, safeURL} from './core.js';
 import {nativeProfileURL} from './native-table-links.js';
 import {sourcePassageURL} from './corpus-reader.js';
+import paired from './tang-minister-data.js';
+
+const pairedCells = new Map(paired.rows.flatMap(r=>(r.cells||[]).map(([,id])=>[id,r.name])));
 import {assembleTables, layout, reveal, findCells, lineAt} from './chancellor-grid.js';
 
 const $ = selector => document.querySelector(selector);
@@ -205,6 +208,7 @@ function inspect(cell) {
   $('#detail-title').textContent = `${table.source.title.split('/').at(-1)} · ${fragment.heading}`;
   $('#detail').innerHTML = `${ui('Source line {line} · column {column}',{line:cell.row.source.source_row,column:cell.column+1})}
     <blockquote lang="zh-Hant">${marked(cell)}</blockquote>
+    ${pairedCells.has(cell.id) ? `<p><a href="tang-ministers.html#${encodeURIComponent(pairedCells.get(cell.id))}" style="font-weight:400">${ui('Tang chancellors in both histories')} · ${h(pairedCells.get(cell.id))} →</a></p>` : ''}
     ${cell.biography ? `<p>${biographyLink(cell.biography)} ${ui(cell.biography.original_link ? 'Transcription link' : 'Editorial link')}<br>${h(cell.biography.note)}</p>` : ''}
     <ul>${cell.parts.filter(p=>p.mark).map(({value,mark}) => `<li>${mark.person_id
       ? `<a href="${h(profile(cell,mark))}">${h(value)}</a> · ${ui('Provisional identification')}`
@@ -239,6 +243,7 @@ function biographies() {
   const links = Array.from(grid.cells.values()).filter(c=>c.biography);
   links.sort((a,b)=>a.biography.target.book_id.localeCompare(b.biography.target.book_id));
   $('#detail').innerHTML = `<a href="ministers.html" style="font-weight:400">${ui('Compare biographies')} · ${ui('Chancellors and senior officials')} →</a>
+    <p><a href="tang-ministers.html" style="font-weight:400">${ui('Tang chancellors in both histories')} →</a></p>
     <p>${ui('Biography links open at the cited paragraph. Excerpts cover only the selected text.')}</p>`;
   for (const cell of links) {
     const {biography:bio} = cell;
