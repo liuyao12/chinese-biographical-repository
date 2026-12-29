@@ -208,6 +208,8 @@ export const chronologyWitnesses = {
   "清19:240": ["清史稿/卷19",2630077,240],
   "清1:230": ["清史稿/卷1",2589312,230,216],
   "清20:318": ["清史稿/卷20",2433519,318],
+  "清214:120": ["清史稿/卷214",2549848,120,114],
+  "清214:207": ["清史稿/卷214",2549848,207],
   "清214:280": ["清史稿/卷214",2549848,280],
   "清214:315": ["清史稿/卷214",2549848,315],
   "清214:480": ["清史稿/卷214",2549848,480],
@@ -587,6 +589,8 @@ export const chronologyWitnesses = {
 // The CBR paragraph anchors the identity. An event key identifies a native
 // death record. Age is nominal at the recorded event (death unless specified).
 export const chronology = {
+  "wdv_sir_mbd_A": {"label":"博爾濟吉特氏","paragraph":"c-qingshigao-214-qx-imperial:l033-c000","death":{"year":1687,"era":"康熙二十六年十二月己巳","references":["清214:120"]},"reported_age":{"references":["清214:120"],"age":75,"at":1687}},
+  "y3i_hc9_72w": {"label":"赫舍里氏","paragraph":"c-qingshigao-214-qx-imperial:l058-c012","death":{"year":1674,"era":"康熙十三年五月丙寅","references":["清214:207"]},"reported_age":{"references":["清214:207"],"age":22,"at":1674}},
   "1mk_b23_h61_AAAAA": {"label":"房喬","paragraph":"c-jiutangshu-003-clans:fang","reported_age":{"references":["舊66:43","舊3:340"],"age":70,"at":648}},
   "r79_nmy_bv0_AAA": {"label":"竇軌","paragraph":"c-jiutangshu-061-clans:gui","death":{"year":630,"era":"貞觀四年","references":["舊61:29"]}},
   "r79_nmy_bv0_BAB": {"label":"竇璡","paragraph":"c-jiutangshu-061-clans:jin","death":{"year":633,"era":"貞觀七年","references":["舊61:52"]}},
@@ -668,7 +672,7 @@ export const chronology = {
   "qwt_zhw_3ki_AD": {"label":"李智雲","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":617,"era":"大業十三年","references":["通183:154"]},"reported_age":{"references":["新79:50"],"age":14,"at":617}},
   "qwt_zhw_3ki_AF": {"label":"李元景","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":653,"era":"永徽四年","references":["舊64:43"]}},
   "qwt_zhw_3ki_AG": {"label":"李元昌","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":643,"era":"貞觀十七年四月六日","references":["舊64:47"],"study":["漢王李元昌墓誌","孫英剛〈李承乾與普光寺僧團〉，第六頁","https://iahs.fudan.edu.cn/__local/3/2E/3C/126B7E489CDAB1F8158A88581FC_F9E6D559_967BD.pdf?e=.pdf#page=6"],"note":"卒日據引文，報齡異讀見報齡條。"},"reported_age":{"age":25,"at":643,"transcription":"https://zh.wikipedia.org/wiki/李元昌","study":["唐故元昌墓誌銘","孫英剛〈李承乾與普光寺僧團〉，第六頁","https://iahs.fudan.edu.cn/__local/3/2E/3C/126B7E489CDAB1F8158A88581FC_F9E6D559_967BD.pdf?e=.pdf#page=6"],"note":"線上錄文作廿有五，孫文轉引作十有五。武德三年已受封，後一讀法與封年不合。暫取廿五，待核拓片。"}},
-  "qwt_zhw_3ki_AE": {"label":"李元亨","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":632,"era":"貞觀六年","references":["舊64:51"]},"reported_age":{"age":14,"at":632,"era":"貞觀六年六月十日","references":["舊64:51"],"study":["酆王李元亨墓誌","龐鐵寧，2024年，《歷史學研究》12卷3期，頁192","https://doi.org/10.12677/ojhs.2024.123030"],"note":"據龐鐵寧引墓誌，春秋十四。"}},
+  "qwt_zhw_3ki_AE": {"label":"李元亨","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":632,"era":"貞觀六年","references":["舊64:51"]},"reported_age":{"age":14,"at":632,"context":"at_death","era":"貞觀六年六月十日","references":["舊64:51"],"study":["酆王李元亨墓誌","龐鐵寧，2024年，《歷史學研究》12卷3期，頁192","https://doi.org/10.12677/ojhs.2024.123030"],"note":"據龐鐵寧引墓誌，春秋十四。"}},
   "qwt_zhw_3ki_AU": {"label":"李元方","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":629,"era":"貞觀三年","references":["舊64:55"]}},
   "qwt_zhw_3ki_AM": {"label":"李元禮","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":672,"era":"咸亨三年","references":["舊64:59"]}},
   "qwt_zhw_3ki_AH": {"label":"李元嘉","paragraph":"c-jiutangshu-064-guanlong:sons","death":{"year":688,"era":"垂拱四年","references":["舊6:67"]}},

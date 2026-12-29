@@ -107,7 +107,7 @@ export async function generator(root) {
  const [
    {traceFamily},
    {summarizeNameComponents, nameAliases, displayPersonalName},
-   {summarizeLife, ageLabel, lifeYearLabel, sourceDateLabel}
+   {summarizeLife, ageLabel, lifeYearLabel, sourceDateLabel, birthFromDeath}
  ] = await Promise.all(
    ['person-family.js', 'name-components.js', 'person-life.js'].map(mod)
  );
@@ -281,7 +281,7 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   out.life=out.life_summary;
 delete out.life_summary;
 if(p.death_bounds?.length && !out.life.death?.length)out.life.death_bounds=p.death_bounds;
-  // Preserve dated reports as evidence. Only the tree may turn an age into a layout year.
+  // Keep the dated report separate from the conclusion it may support.
   if (dates?.reported_age) {
     const {age,at,era,alternatives,note} = dates.reported_age;
     out.life.reported_age = {age,at,era,note,
@@ -366,6 +366,16 @@ delete out.identity_distinctions_present;
   }
   out.life.ages=out.life.ages.filter(e=>e.label);
   chronologySources(p,own,life,out,editorial);
+  if (!out.life.birth.length && out.life.death.length===1 && !out.life.death[0].choice) {
+    const basis=birthFromDeath(life,dates,Number(publishedYear(out.life.death)));
+    const sources=out.timeline_sources;
+    if (basis && sources?.death0?.length && basis.age_keys.every(k=>sources[k]?.length)) {
+      out.life.birth.push({year_label:'西元'+(basis.year<0?'前':'')+Math.abs(basis.year)+'年（中國曆年）',
+        status:'confirmed_from_death_age',source_date:'據卒年及卒時虛歲核定',basis});
+      const refs=['death0',...basis.age_keys].flatMap(k=>sources[k]);
+      sources.birth0=[...new Map(refs.map(r=>[JSON.stringify(r),r])).values()];
+    }
+  }
   return out;
  }
  return {load,project,assertSourceReadings() {

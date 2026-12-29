@@ -1,7 +1,7 @@
 import {escapeHTML as h} from './core.js';
 import {sourcePassageURL} from './corpus-reader.js';
 import {nativeTableURL} from './native-table-links.js';
-import {collectionKeys,undatedEvents} from './jiapu-event-index.js';
+import {collectionKeys,undatedEvents,datedAttestations} from './jiapu-event-index.js';
 import {compactYears} from './year-display.js';
 import {t,ui} from './i18n.js';
 import {getEventColors,normalizeEventColorName} from './jiapu/layout/event-colors.js';
@@ -90,6 +90,10 @@ export function profileRows(p,profile) {
   for (const row of undatedEvents[profile.id] || []) {
     add(null,row.label,{evidence:row.evidence});
   }
+  for (const row of datedAttestations[profile.id] || []) {
+    const evidence=row.table_id?[row,{...row,table_cell_id:row.year_cell_id}]:[row];
+    add(row.year,row.label,{note:row.source_year,evidence});
+  }
   const covered = new Set(), linked = new Set();
   for (const row of profile.name_changes || []) {
     for (const [field,value] of Object.entries(row.before)) covered.add(field + ':' + value);
@@ -173,7 +177,7 @@ function evidenceLinks(row) {
         (e.heading ? '，年題第' + h(e.heading) + '行' : '') +
         (e.month_line ? '，月分見第' + h(e.month_line) + '行' : '') + '）';
     }
-    if (e.url?.startsWith('https://')) return '<a href="' + h(e.url) + '">' + h(e.label.replace(/(\d{4})年(\d+)月(\d+)日/g,'$1.$2.$3')) + '</a>';
+    if (e.url?.startsWith('https://')) return '<a href="' + h(e.url) + '">' + h((e.publication||e.label).replace(/(\d{4})年(\d+)月(\d+)日/g,'$1.$2.$3')) + '</a>';
     const url = e.table_cell_id ? nativeTableURL(e) : e.paragraph_id && sourcePassageURL(e);
     return url ? '<a href="' + h(url) + '">' + ui('Sources') +
       (row.evidence.length > 1 ? ' ' + (i+1) : '') + '</a>' : '';

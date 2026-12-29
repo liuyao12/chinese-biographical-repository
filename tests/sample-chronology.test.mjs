@@ -6,6 +6,20 @@ import {chronologyReading, editorialYear, chineseYearForDate} from '../assets/di
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {profilePanel} from '../assets/jiapu-profile-panel.js';
 import {layoutBirth,timelineProfile} from '../assets/cbr-timeline-events.js';
+import {birthFromDeath,inclusiveBirthYear} from '../assets/person-life.js';
+
+test('inclusive birth years require a death age and skip civil year zero',async()=>{
+  const s=await data('summaries','qwt_zhw_3ki_AA');
+  const {year,death_year,age}=s.life.birth[0].basis;
+  assert.deepEqual([year,death_year,age],[589,626,38]);
+  for(const key of ['death0','reported_age']) for(const ref of s.timeline_sources[key])
+    assert(s.timeline_sources.birth0.some(r=>JSON.stringify(r)===JSON.stringify(ref)));
+  assert.equal(inclusiveBirthYear(1,2),-1);
+  assert.equal(inclusiveBirthYear(-1,1),-1);
+  const life={birth:[],death:[],ages:[]};
+  for(const report of [{era:'即位日'},{alternatives:[{age:37}]},{at:625}])
+    assert.equal(birthFromDeath(life,{reported_age:{age,at:death_year,...report}},death_year),null);
+});
 
 async function data(group, id) {
   return JSON.parse(await fs.readFile(new URL('../data/corpus/' + group + '/' + id + '.json',import.meta.url),'utf8'));
@@ -25,7 +39,15 @@ test('each chronological reading identifies a person and a traceable witness', a
         assert(!('year' in d) && Number.isInteger(d.at) && d.age>0);
         assert.equal(summary.life.reported_age.age,d.age);
         assert(summary.timeline_sources.reported_age.length);
-        assert(!summary.life.birth.length && !summary.timeline_sources.birth0,id);
+        const birth=summary.life.birth[0];
+        if (birth) {
+          assert.equal(birth.status,'confirmed_from_death_age',id);
+          assert.equal(birth.basis.death_year,d.at,id);
+          assert.equal(birth.basis.age,d.age,id);
+          assert(summary.timeline_sources.birth0.length,id);
+          assert.equal(layoutBirth(summary),null);
+        } else assert(!summary.timeline_sources.birth0,id);
+        if (d.alternatives || d.era?.includes('即位')) assert(!birth,id);
         if (!d.era) assert.equal(String(d.at),publishedYear(summary.life.death),id);
       } else {
         assert(Number.isSafeInteger(d.year) && d.year !== 0 && d.era);
@@ -56,7 +78,10 @@ test('a changed witness, a dated field or an unresolved choice prevents projecti
   assert.equal(editorialYear({...birth,year:504},[]),null);
   assert.equal(editorialYear(birth,[{year_label:'西元505年'}]),null);
   assert.equal(editorialYear(birth,[{choice:'unresolved'}]),null);
-  assert.match(profilePanel(timelineProfile(await data('summaries',p.id)),p.id,''),/約504/);
+  const panel=profilePanel(timelineProfile(await data('summaries',p.id)),p.id,'');
+  assert.match(panel,/504 甲申/);
+  assert.match(panel,/據卒年及卒時虛歲核定/);
+  assert.doesNotMatch(panel,/約504/);
 });
 
 test('an inscription and later histories can disagree without losing the alternatives', () => {

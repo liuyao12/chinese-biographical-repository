@@ -11,7 +11,39 @@ export function sourceDateLabel(event) {
   return raw && raw !== resolved ? `${resolved}（${t('Source wording: {text}', {text:raw})}）` : resolved;
 }
 
-// Birth/death summaries use typed events, never office dates or age arithmetic.
+// A confirmed civil year is a conclusion from two claims, never a new
+// source assertion. Traditional age counts the birth year as year one.
+export function birthFromDeath(life, chronology, year) {
+  const report=chronology?.reported_age;
+  if (!Number.isSafeInteger(year) || !year || life.birth.length ||
+      report?.alternatives?.length || chronology?.death?.alternatives?.length ||
+      life.death.some(e=>e.choice || e.normalized_date_range)) return null;
+  const reports=[];
+  if (report && report.at===year && (!report.era || report.context==='at_death'))
+    reports.push([report.age,'reported_age']);
+  for (const a of life.ages) {
+    if (a.age_context?.kind!=='at_death' || a.status!=='source_attested' ||
+        a.reporting_status==='qualified_report' || a.approximation || a.bounds ||
+        !a.evidence?.length || !['unspecified_source_age','nominal_age'].includes(a.counting)) continue;
+    const death=life.death.find(e=>e.id===a.age_context.life_event_id &&
+      e.person_id===a.person_id && e.evidence?.length);
+    const date=death?.chinese_civil_year || death?.normalized_date;
+    if (date?.calendar==='chinese_civil' && date.year_numbering==='astronomical' &&
+        date.precision==='year' && date.year===(year<0 ? year+1 : year))
+      reports.push([a.value,a.id]);
+  }
+  const age=reports[0]?.[0];
+  if (!Number.isSafeInteger(age) || age<=0 || reports.some(([n])=>n!==age)) return null;
+  return {year:inclusiveBirthYear(year,age), death_year:year, age,
+    counting:'inclusive_chinese_civil_year', age_keys:reports.map(([,id])=>id)};
+}
+
+export function inclusiveBirthYear(year,age) {
+  if (!Number.isSafeInteger(year) || !year || !Number.isSafeInteger(age) || age<1) return null;
+  const birth=(year<0 ? year+1 : year)-age+1;
+  return birth<=0 ? birth-1 : birth;
+}
+
 export function ageLabel(age) {
   if (age.approximation?.kind === 'adjacent_age_numbers' && typeof age.source_number === 'string') return `${age.source_number}歲`;
   if (!Number.isInteger(age.value) || age.reporting_status === 'qualified_report') return age.qualified_source_term || age.source_term || '來源報齡未定';
