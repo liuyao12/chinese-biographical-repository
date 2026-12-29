@@ -70,9 +70,7 @@ def validate_household(chapter, records, binding):
     assert age['value'] == 78 and age['source_term'] == '春秋七十八'
     assert age['source_number'] == '七十八' and age['birth_year'] is None
     assert age['age_context']['life_event_id'] == death['id']
-    birth = age['birth_year_derivation']
-    assert birth['kind'] == 'inclusive_chinese_year_count' and birth['year'] == 579
-    assert birth['death_event_id'] == death['id']
+    assert 'birth_year_derivation' not in age
 
     names = by_kind['person_name_component_set']['records']
     main, = [n for n in names if n['person_id'] == subject]

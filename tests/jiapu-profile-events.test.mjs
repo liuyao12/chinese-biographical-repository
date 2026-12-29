@@ -23,7 +23,8 @@ test('dated and undated former names, lifetime events and honours stay distinct'
   assert.deepEqual(timeline('175_99c_b41_AA').rows.map(r=>[r.start,r.label]),
     [[266,'卒'],[266,'諡元'],[267,'贈司空公']]);
   assert.deepEqual(timeline('q7m_r8k_2vn_ABAE').rows.map(r=>[r.start,r.label]),
-    [[575,'卒'],[584,'改葬'],[null,'諡恭子']]);
+    [[513,'生'],[575,'卒'],[584,'改葬'],[null,'諡恭子']]);
+  assert(timeline('q7m_r8k_2vn_ABAE').rows[0].derived);
   assert(timeline('tp8_bk2_zv1').rows.some(r=>r.label === '初名如願，後改為信' && r.start===null));
   assert(timeline('fum_370_iq6_AAAA').rows.some(r=>r.label==='本字元休，後改為延慶' && r.start===null));
 });

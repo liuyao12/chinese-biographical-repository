@@ -32,5 +32,5 @@ class TangJianEpitaph(unittest.TestCase):
 
     def test_reject_exclusive_age_derivation(self):
         age, = self.chapter['annotation']['age_assertions']
-        age['birth_year_derivation']['year'] = 578
+        age['birth_year_derivation'] = {'year': 578}
         self.assertTrue(self.errors())

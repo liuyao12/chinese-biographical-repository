@@ -1,3 +1,4 @@
+import {layoutBirth} from '../assets/cbr-timeline-events.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -23,10 +24,11 @@ test('the epitaph age uses the death year and excludes the subsequent burial', a
     ['vcz_cx7_88z_AAB', '保定四年闰十二月十九日', 504],
     ['m6g_q90_4ks_AAAA', '显庆元年十月三日', 579],
   ]) {
-    const {life} = await read(id);
+    const summary = await read(id);
+    const {life} = summary;
     assert.equal(life.death[0].source_date, date);
-    assert.equal(life.birth[0].status, 'editorial_derivation');
-    assert.ok(life.birth[0].year_label.includes(String(birth)));
+    assert.deepEqual(life.birth,[]);
+    assert.equal(layoutBirth(summary).year,birth);
   }
 });
 

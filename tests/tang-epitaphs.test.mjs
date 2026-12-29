@@ -18,7 +18,7 @@ test('a single wedding appears on both biographies without becoming a tree date'
   for (const [princess,groom,year,detail] of [
     ['ИR','a16_d7f_d7e_AAACAAAA',633,''],['ИP','nsp_6nq_wdq_ABAB',637,''],['Ω','j6g_mp4_jyy',644,''],
     ['ИΨH','u7b_5aq_5wa_AAC',681,'七月'],['ИΨH','vj9_8nt_v30',690,'七月'],
-    ['ИΨKG','vfy_bek_4n1_B',703,'十一月'],['ИΨKG','s6a_2u6_j6l_B',708,'十一月己卯'],
+    ['ИΨKG','vfy_bek_4n1_B',null,'長安中'],['ИΨKG','s6a_2u6_j6l_B',708,'十一月己卯'],
   ]) {
     const bride = root+princess;
     const ids = [];
@@ -33,8 +33,11 @@ test('a single wedding appears on both biographies without becoming a tree date'
       assert.match(row.label,/^與.+成婚$/u);
       assert.equal(row.start,year);
       assert.equal(row.when,detail);
-      assert.equal(row.estimatedDate,year===703);
-      if (year===703) assert.match(eventTimeline(p,dated),/約<button[^>]+>703<.*趙建明/u);
+      assert.equal(row.estimatedDate,false);
+      if (year===null) {
+        assert.match(eventTimeline(p,dated),/趙建明/u);
+        assert(!profile.person_events.some(e=>e.year===703));
+      }
       if (year===633) {
         assert.equal(row.evidence[0].work_id,'w-epitaph-changle');
         assert.equal(row.evidence[1].work_id,'w-tanghuiyao');

@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {activeIds} from './export_person_summaries.mjs';
 
 const root = fileURLToPath(new URL('../',import.meta.url));
@@ -16,8 +17,22 @@ function years(event) {
 export async function collections() {
   const {collections} = await read('index'), {bindings}=await read('display');
   const active = new Set(await activeIds(root));
-  const snapshots={}, events={}, ages={}, deaths={}, witnesses={}, targets={}, citedEvents={};
-  const profiles=new Map();
+  const snapshots={}, events={}, deaths={}, witnesses={}, targets={}, citedEvents={};
+  const undated={};
+  const profiles=new Map(), dated=new Set(), tables=new Map();
+  async function tableYear({table_id,table_cell_id,year_cell_id}) {
+    expect(/^shiji-01[457]$/.test(table_id),table_id);
+    if(!tables.has(table_id)) {
+      const table=JSON.parse(await fs.readFile(path.join(root,'data/historical-tables',table_id+'.json'),'utf8'));
+      expect(table.id===table_id,table_id);
+      tables.set(table_id,table.fragments.flatMap(f=>f.rows));
+    }
+    const row=tables.get(table_id).find(r=>r.year?.source_cell_id===year_cell_id);
+    expect(row?.cells.some(c=>c.id===table_cell_id && c.text),table_cell_id);
+    return row.year.era==='BCE' ? -row.year.value : row.year.value;
+  }
+  const witness=r=>r.url ? r.scope==='start' && r.url.startsWith('https://') && r.label :
+    r.page && Number.isInteger(r.revision) && r.revision>0 && Number.isInteger(r.line) && r.line>0;
   for (const item of collections) {
     const group=await read(item.key);
     const {workspace, references}=group;
@@ -31,7 +46,27 @@ export async function collections() {
       for (const link of [p.bioFatherId,p.motherId,p.adoptiveFatherId,...(p.adoptiveFatherIds||[]),
         ...p.children,...p.spouses].filter(Boolean)) expect(workspace.people[link],link);
       expect(new Set(p.events.map(e=>e.id)).size===p.events.length,id);
-      p.events.forEach(years);
+      expect(!('age' in p),id);
+      if (ref.person_id) expect(ref.identity_passages?.length,id);
+      const summary=ref.person_id && !ref.candidate && JSON.parse(await fs.readFile(
+        path.join(root,'data/corpus/summaries',ref.person_id+'.json'),'utf8'));
+      for(const [field,kind] of [['bYear','birth'],['dYear','death']]) {
+        const keys=ref.facts?.[field];
+        if (!(field in p) && !keys) continue;
+        expect(summary && summary.id===ref.person_id && p[field] && keys?.length &&
+          publishedYear(summary.life[kind])===p[field] && keys.every(key=>{
+            const m=/^(birth|death)([0-9]+)$/.exec(key);
+            const row=m && m[1]===kind && summary.life[kind][Number(m[2])];
+            return row && ['source_attested','editorial_provisional'].includes(row.status) &&
+              row.choice!=='alternative' && publishedYear([row])===p[field] && summary.timeline_sources?.[key]?.length;
+          }),id+'/'+field);
+      }
+      for(const [key,refs] of Object.entries(ref.undated_events || {})) {
+        const e=p.events.find(event=>event.id===key);
+        expect(summary && e && !('year' in e) && refs.length && refs.every(witness),key);
+        (undated[ref.person_id]??=[]).push({label:e.title||e.name,evidence:refs});
+      }
+      for(const e of p.events) if('year' in e) dated.add(e);
       count+=p.events.length;
       expect(!profiles.has(id),id);
       // A collection entry isn't a user's saved CBR copy. In particular, a
@@ -39,38 +74,47 @@ export async function collections() {
       profiles.set(id,{p,ref,key:item.key});
     }
     expect(count===item.events,item.key);
-    for(const e of workspace.timelineEvents) expect(references[e.id],e.id);
+    for(const e of workspace.timelineEvents) {
+      const ref=references[e.id];
+      expect(ref,e.id);
+      if ('year' in e) {
+        const [start,end]=years(e);
+        if (ref.tables) {
+          const anchors=await Promise.all(ref.tables.map(tableYear));
+          expect(anchors.length && start===anchors[0] && end===anchors.at(-1),e.id);
+        } else expect(ref.witnesses?.some(r=>!r.scope && witness(r)),e.id);
+      }
+    }
     snapshots[item.key]=workspace;
   }
   for (const [id,row] of Object.entries(bindings)) {
     expect(active.has(id),id);
     const get=source=>profiles.get(source.split('/')[1]);
     const match=get(row.source);
+    expect(!('layout' in row || 'layout_year' in row),id);
     if (row.periods) events[id]=[row.source,row.title,row.periods];
     if (row.event_forms) {
       expect(match?.ref.person_id===id,id);
       const items=match.p.events;
-      expect(items.length===row.event_forms.length && new Set(row.event_forms.map(r=>r[0])).size===items.length,id);
+      expect(new Set(row.event_forms.map(r=>r[0])).size===row.event_forms.length,id);
       const periods=row.event_forms.map(([key,kind,...rest])=>{
         const event=items.find(e=>e.id===key);
-        expect(event,key);
+        expect(event && dated.delete(event),key);
         return [kind,...years(event),...rest];
       });
       events[id]=[row.source,row.title,periods];
     }
-    if (row.evidence) {
-      for(const [j,refs]of Object.entries(row.evidence)) {
-        expect(events[id][2][j] && refs.every(r=>r.url ? r.scope==='start' && r.url.startsWith('https://') && r.label :
-          r.page && r.revision>0 && r.line>0),id);
+    if (events[id]) {
+      expect(row.evidence && events[id][2].length===Object.keys(row.evidence).length,id);
+      for(const [j,[,start,end]] of events[id][2].entries()) {
+        const refs=row.evidence[j];
+        expect(Number.isInteger(start) && Number.isInteger(end) && start && end && start<=end &&
+          refs?.length && refs.every(r=>witness(r) && (!r.scope || r.scope==='start')) &&
+          (start===end || refs.some(r=>!r.scope)),id+'/'+j);
       }
       witnesses[id]=row.evidence;
       if (row.event_forms) citedEvents[row.source.split('/')[1]]=Object.fromEntries(
         Object.keys(row.evidence).map(j=>[row.event_forms[j][0],Number(j)]));
-    }
-    if (row.layout) {
-      const year=row.layout_year || Number(get(row.layout)?.p.bYear);
-      expect(Number.isInteger(year) && year && (row.layout_year || get(row.layout)?.ref.person_id===id),id);
-      ages[id]=[year,row.layout];
     }
     if (row.death_bound) {
       expect(match?.ref.person_id===id && Number(match.p.dYear),id);
@@ -78,17 +122,18 @@ export async function collections() {
     }
     if (match?.ref.person_id===id) targets[id]=match.key;
   }
-  return {snapshots,events,ages,deaths,witnesses,targets,citedEvents};
+  expect(!dated.size,[...dated][0]?.id);
+  return {snapshots,events,deaths,witnesses,targets,citedEvents,undated};
 }
 
 const generated='// Generated from data/jiapu by scripts/export_jiapu_collections.mjs.\n';
 const moduleText=(name,obj)=>'export const '+name+' = {\n'+Object.entries(obj).map(([k,v]) =>
   '  '+JSON.stringify(k)+': '+JSON.stringify(v)+',\n').join('')+'};\n';
 export async function exportCollections(mode,directory) {
-  const {snapshots,events,ages,deaths,witnesses,targets,citedEvents}=await collections();
+  const {snapshots,events,deaths,witnesses,targets,citedEvents,undated}=await collections();
   const outputs={
-    'jiapu-event-index.js':generated+moduleText('jiapuEventIndex',events)+moduleText('periodWitnesses',witnesses)+moduleText('collectionKeys',targets)+moduleText('citedEvents',citedEvents),
-    'jiapu-sibling-years.js':generated+moduleText('jiapuSiblingYears',ages)+moduleText('jiapuParentDeathYears',deaths)
+    'jiapu-event-index.js':generated+moduleText('jiapuEventIndex',events)+moduleText('periodWitnesses',witnesses)+moduleText('collectionKeys',targets)+moduleText('citedEvents',citedEvents)+moduleText('undatedEvents',undated),
+    'jiapu-sibling-years.js':generated+moduleText('jiapuParentDeathYears',deaths)
   };
   for(const [file,body] of Object.entries(outputs)) {
     const dest=path.join(root,'assets',file);
@@ -96,6 +141,11 @@ export async function exportCollections(mode,directory) {
     else expect(await fs.readFile(dest,'utf8')===body,file);
   }
   if(mode==='--mini') {
+    // Undated leads stay in the research inventory, outside the dated tree cache.
+    for (const workspace of Object.values(snapshots)) {
+      for (const p of Object.values(workspace.people)) p.events=p.events.filter(e=>e.year);
+      workspace.timelineEvents=workspace.timelineEvents.filter(e=>e.year);
+    }
     const dest=path.join(directory,'utils/cbr-collection-cache.js');
     const body=generated+'const data = '+JSON.stringify(snapshots)+';\nmodule.exports = key => JSON.parse(JSON.stringify(data[key]));\n';
     await fs.writeFile(dest,body);

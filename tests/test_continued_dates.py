@@ -25,7 +25,9 @@ class ContinuedDates(unittest.TestCase):
             nd = event['normalized_date']
             self.assertEqual(year, nd['year'])
             record, = chapter['annotation']['age_assertions']
-            self.assertEqual(record['birth_year_derivation']['year'], year - age + 1)
+            self.assertEqual(record['value'], age)
+            self.assertEqual(record['age_context']['life_event_id'],event['id'])
+            self.assertNotIn('birth_year_derivation',record)
             self.assertTrue(valid(nd, event, chapters))
             self.assertFalse(valid(dict(nd, year=year + 1), event, chapters))
 

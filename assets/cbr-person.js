@@ -115,15 +115,16 @@ function witnessLink({page,revision,line,heading}) {
 
 function chronologyEvidence(reading, key, date) {
   const claim = reading?.[key];
-  if (!date) return '';
-  const {age,at,era,note,references,study,transcription} = claim;
+  if (!date && !(key === 'reported_age' && claim)) return '';
+  const {age,at,era,note,study,transcription} = claim;
+  const references = [...new Set([claim,...(claim.alternatives || [])].flatMap(r => r.references || []))];
   const links = (references || []).map(ref => {
     const [page,revision,line,heading] = chronologyWitnesses[ref];
     return witnessLink({page,revision,line,heading});
   });
   if (study) links.unshift(h(study[0]) + ' · <a href="' + h(study[2]) +
     '" target="_blank" rel="noopener">' + h(study[1]) + '</a>');
-  if (transcription) links.push('<a href="' + h(transcription) + '" target="_blank" rel="noopener">墓誌錄文</a>');
+  if (transcription && !transcription.includes('wikipedia.org')) links.push('<a href="' + h(transcription) + '" target="_blank" rel="noopener">墓誌錄文</a>');
   if (claim.gregorian) {
     const table = 'https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/' + claim.gregorian.slice(0,4) + '.pdf';
     links.push('公曆 ' + h(claim.gregorian) + ' · <a href="' + h(table) +
@@ -133,11 +134,11 @@ function chronologyEvidence(reading, key, date) {
   }
   const url = sourcePassageURL(reading.source);
   const native = url ? '<a href="' + h(url) + '">' + (reading.event ? '記事原文' : '人物原文') + '</a>' : '';
-  const basis = age ? '據' + (era || '卒時') + '（' + (at < 0 ? '前' : '') + Math.abs(at) +
-    '）所記年齡推算，當時' + agePhrase(age) + '。' : '';
-  return '<dt>' + (key === 'birth' ? '生' : '卒') + '</dt><dd class="chronology-evidence"><strong>' +
-    (age ? '約' : '') + h(yearWithCycle(date.year_label)) + '</strong>' + (age ? ' · 推算' : ' · ' + h(era)) +
-    '<details><summary>紀年依據 · 暫定</summary>' + (basis ? '<p>' + h(basis) + '</p>' : '') +
+  const label = age ? '報齡' : key === 'birth' ? '生' : '卒';
+  const value = age ? yearWithCycle(at) + ' · ' + (era || '卒時') + ' · ' + agePhrase(age)
+    : yearWithCycle(date.year_label) + ' · ' + era;
+  return '<dt>' + label + '</dt><dd class="chronology-evidence">' + h(value) +
+    '<details><summary>紀年依據 · 暫定</summary>' +
     (note ? '<p>' + h(compactYears(note)) + '</p>' : '') + native +
     links.map(link => '<p>' + link + '</p>').join('') + '</details></dd>';
 }
@@ -422,9 +423,10 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   const directoryDate = directoryDeath(reading, eventDates(life.death));
   const birthEvidence = chronologyEvidence(chronology, 'birth', born);
   const deathEvidence = chronologyEvidence(chronology, 'death', died);
+  const ageEvidence = chronologyEvidence(chronology, 'reported_age');
   const lifeRows = birthEvidence + lifeRow(birthEvidence ? '原記' : '生', life.birth)
     + directoryEvidence(reading, directoryDate, heading) + deathEvidence
-    + lifeRow(directoryDate || deathEvidence ? '原記' : '卒', life.death) + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(compactAge(ageLabel(e)))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
+    + lifeRow(directoryDate || deathEvidence ? '原記' : '卒', life.death) + ageEvidence + (ages.length ? `<dt>年齡</dt><dd>${ages.map(e => `${h(compactAge(ageLabel(e)))}${ageApproximation(e)}${ageWhen(e)}<details><summary>報齡原文</summary>${(e.evidence || []).map(x => `<blockquote>${h(x.quote)}</blockquote>${evidenceLinks([x])}`).join('')}</details>`).join('')}</dd>` : '');
   // Use only the displayed, unambiguous years. Keep every reported age independent.
   const endpoint = (key, projected) => {
     if (projected) return projected;

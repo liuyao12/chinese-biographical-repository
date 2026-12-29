@@ -3,7 +3,7 @@ import copy
 import json
 import unittest
 from pathlib import Path
-from scripts.age_context import age_context_valid, birth_year_derivation_valid
+from scripts.age_context import age_context_valid
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -48,36 +48,19 @@ class SourceAgeContext(unittest.TestCase):
         self.assertIsNone(age['birth_year'])
         self.assertNotIn('normalized_date', age)
 
-    def test_epitaph_derivation_uses_the_linked_chinese_civil_death_year(self):
-        for slug, year in [('changle', 621), ('duanjianbi', 617), ('wenan', 623)]:
+    def test_epitaph_records_the_death_and_age_without_a_birth_estimate(self):
+        for slug in ('changle', 'duanjianbi', 'wenan'):
             with self.subTest(inscription=slug):
                 prefix = ROOT / f'corpus/epitaph-{slug}'
                 chapter = json.loads((prefix / 'excerpts.json').read_text())
                 age, = chapter['annotation']['age_assertions']
                 death, = json.loads((prefix / 'excerpts-life-events.json').read_text())['events']
                 events = {death['id']: death}
-                self.assertEqual(age['birth_year_derivation']['year'], year)
-                self.assertIsNone(age['birth_year'])
-                self.assertTrue(birth_year_derivation_valid(age, events))
-                malformed = copy.deepcopy(age)
-                malformed['birth_year_derivation']['year'] -= 1
-                self.assertFalse(birth_year_derivation_valid(malformed, events))
-                self.assertFalse(birth_year_derivation_valid(dict(age, reporting_status='qualified_report'), events))
-                unrelated = dict(death, person_id='other')
-                self.assertFalse(birth_year_derivation_valid(age, {death['id']: unrelated}))
-                gregorian = dict(death, normalized_date=dict(death['normalized_date'], calendar='gregorian'))
-                self.assertFalse(birth_year_derivation_valid(age, {death['id']: gregorian}))
-                gregorian['chinese_civil_year'] = death['normalized_date']
-                self.assertTrue(birth_year_derivation_valid(age, {death['id']: gregorian}))
-
-    def test_derivation_across_the_bce_ce_boundary(self):
-        path = ROOT / 'corpus/epitaph-changle'
-        age, = json.loads((path / 'excerpts.json').read_text())['annotation']['age_assertions']
-        death, = json.loads((path / 'excerpts-life-events.json').read_text())['events']
-        death['normalized_date'].update(era='CE', era_year=1, year=1)
-        age['value'] = 2
-        age['birth_year_derivation']['year'] = 0  # 1 BCE in astronomical numbering.
-        self.assertTrue(birth_year_derivation_valid(age, {death['id']: death}))
+                self.assertEqual(age['age_context']['life_event_id'], death['id'])
+                self.assertTrue(age_context_valid(age, events))
+                self.assertFalse(age_context_valid(dict(age,birth_year_derivation={'year':621}), events))
+                self.assertFalse(age_context_valid(dict(age,birth_year=621), events))
+                self.assertFalse(age_context_valid(age, {death['id']: dict(death, person_id='other')}))
 
 if __name__ == '__main__':
     unittest.main()

@@ -5,7 +5,7 @@ import {chronology, chronologyWitnesses} from '../assets/sample-chronology.js';
 import {chronologyReading, editorialYear, chineseYearForDate} from '../assets/directory-reading.js';
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {profilePanel} from '../assets/jiapu-profile-panel.js';
-import {timelineProfile} from '../assets/cbr-timeline-events.js';
+import {layoutBirth,timelineProfile} from '../assets/cbr-timeline-events.js';
 
 async function data(group, id) {
   return JSON.parse(await fs.readFile(new URL('../data/corpus/' + group + '/' + id + '.json',import.meta.url),'utf8'));
@@ -17,18 +17,20 @@ test('each chronological reading identifies a person and a traceable witness', a
     const p = await data('profiles',id);
     const summary = await data('summaries',id);
     assert.equal(chronologyReading(p)?.source.paragraph_id,claim.paragraph,id);
-    for (const field of ['birth','death']) {
+    for (const field of ['birth','death','reported_age']) {
       const d = claim[field];
       if (!d) continue;
-      assert(Number.isSafeInteger(d.year) && d.year !== 0);
       assert(claim.event || d.study || d.references?.length, id);
-      assert.equal(publishedYear(summary.life[field]),String(d.year),id);
-      if (d.age) {
-        assert.equal(field,'birth');
-        assert.equal(d.year,d.at - d.age + (d.at * d.year > 0 ? 1 : 0),id);
+      if (field==='reported_age') {
+        assert(!('year' in d) && Number.isInteger(d.at) && d.age>0);
+        assert.equal(summary.life.reported_age.age,d.age);
+        assert(summary.timeline_sources.reported_age.length);
+        assert(!summary.life.birth.length && !summary.timeline_sources.birth0,id);
         if (!d.era) assert.equal(String(d.at),publishedYear(summary.life.death),id);
-        assert.equal(summary.life.birth[0].status,'editorial_derivation');
-      } else assert(d.era);
+      } else {
+        assert(Number.isSafeInteger(d.year) && d.year !== 0 && d.era);
+        assert.equal(publishedYear(summary.life[field]),String(d.year),id);
+      }
       for (const ref of [d,...(d.alternatives || [])].flatMap(x => x.references || [])) {
         used.add(ref);
         const [title,revision,line,heading] = chronologyWitnesses[ref];
@@ -50,28 +52,40 @@ test('a changed witness, a dated field or an unresolved choice prevents projecti
   assert.match(chronologyReading(p).paragraph,/epitaph/);
   assert.equal(chronologyReading({...p,life_events:[]}),null);
   assert.equal(chronologyReading({...p,label:'獨孤信母'}),null);
-  const {birth} = chronologyReading(p);
+  const {reported_age:birth} = chronologyReading(p);
+  assert.equal(editorialYear({...birth,year:504},[]),null);
   assert.equal(editorialYear(birth,[{year_label:'西元505年'}]),null);
   assert.equal(editorialYear(birth,[{choice:'unresolved'}]),null);
   assert.match(profilePanel(timelineProfile(await data('summaries',p.id)),p.id,''),/約504/);
 });
 
 test('an inscription and later histories can disagree without losing the alternatives', () => {
-  const {death,birth} = chronology['qwt_zhw_3ki_AИA'];
+  const {death,reported_age:birth} = chronology['qwt_zhw_3ki_AИA'];
   assert.match(death.study[0], /墓誌/);
   assert.deepEqual([death,...death.alternatives].map(d=>d.year),[643,644,645]);
   assert.equal(birth.at,626);
-  assert.equal(birth.year,619);
+  assert.equal(birth.age,8);
   assert.equal(chronology['qvt_eq1_lcf_AIJ'].birth.year,501);
 });
 
 test('accession ages and conflicting annals remain reviewable', () => {
-  const {birth} = chronology.qxk_set_wow;
-  assert.deepEqual([birth.at,birth.age,birth.year],[710,16,695]);
-  assert.equal(birth.alternatives[0].year,698);
+  const {reported_age:r} = chronology.qxk_set_wow;
+  assert.deepEqual([r.at,r.age],[710,16]);
+  assert.deepEqual([r.alternatives[0].at,r.alternatives[0].age],[714,17]);
+  assert.equal(layoutBirth({life:{reported_age:r},timeline_sources:{reported_age:[{}]}}),null);
   const {death} = chronology['dad_b77_b38_C'];
   assert.equal(death.year,260);
   assert.equal(death.alternatives[0].year,237);
+});
+
+test('only the tree estimates a birth across the era boundary',()=>{
+  const profile={life:{reported_age:{at:1,age:2,era:'即位'}},timeline_sources:{reported_age:[{paragraph_id:'p'}]}};
+  assert.equal(layoutBirth(profile).year,-1);
+  assert.equal(layoutBirth({...profile,timeline_sources:{}}),null);
+  assert.equal(layoutBirth({...profile,life:{...profile.life,birth:[{choice:'unresolved'}]}}),null);
+  assert.equal(publishedYear(timelineProfile(profile).life.birth),'-1');
+  assert.equal(profile.life.birth,undefined);
+  assert.equal(profile.timeline_sources.birth0,undefined);
 });
 
 test('modern dates use the lunar year, retaining Gregorian evidence', () => {

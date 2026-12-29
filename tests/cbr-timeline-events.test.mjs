@@ -39,11 +39,11 @@ test('all bundled reigns reach the chart with their original endpoints, includin
 test('imperial honours, titles without dates and actual reigns remain distinct', async () => {
   const source = {heading:'蕭順之',name:{surname:'蕭',ming:'順之'}};
   const {profile, reigns} = await render('qvt_eq1_lcf_A',source);
-  assert.equal(timelineName(profile),'梁文帝 蕭順之');
-  assert(profile.posthumousImperial);
+  assert.equal(timelineName(profile),'蕭順之');
+  assert(!profile.posthumousImperial);
   assert.equal(reigns.length,0);
   assert(!source.name.title);
-  for (const id of ['qwt_zhw_3ki','dad_b77_b38','7t3_isp_x7f_A','qvt_eq1_lcf_AIJ']) {
+  for (const id of ['7t3_isp_x7f','7t3_isp_x7f_A','qwt_zhw_3ki_AИΨI']) {
     const result = await render(id);
     assert(result.profile.posthumousImperial);
     assert.equal(result.reigns.length,0);
@@ -63,15 +63,15 @@ test('imperial honours, titles without dates and actual reigns remain distinct',
 
 test('Jiāpu colours, office points, consort transitions and dated sources survive projection', async () => {
   const yu = await render('qvt_eq1_lcf_AIJBAZ');
-  assert.equal(yu.marks.length,6);
-  assert(yu.marks.every(mark => mark.fillColor === '#cce05c'));
-  assert.equal(yu.marks.filter(mark => mark.isSingleYear).length,2);
+  assert.equal(yu.marks.length,0); // no evidence for the six sample tenures
+  const start=await render('sun_iqk_5jk_AAAD');
+  assert.deepEqual(start.reigns.map(m=>[m.startYear,m.endYear]),[[264,264]]);
   const wu = await render('53v_rdd_jrj');
   assert.equal(wu.marks.find(mark => mark.name === '皇后').edgeColor,'#e9a85c');
   assert.equal(wu.marks.find(mark => mark.name === '皇太后').edgeColor,'#efbe85');
   assert.equal(wu.reigns[0].startYear,690);
   const xiao = await render('qvt_eq1_lcf_AIJBA');
-  assert.equal(xiao.marks[0].edgeColor,'#29c2b8');
+  assert.equal(xiao.marks.length,0);
   const quan = await render('sun_iqk_5jk_AA',{title_holdings:[
     {id:'attested',title:'皇帝',kind:'imperial_rank',start_year:229,end_year:252}
   ]});
