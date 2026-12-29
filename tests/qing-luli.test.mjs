@@ -20,6 +20,13 @@ test('reviewed names and native places agree across their printed witnesses',()=
   const sun=row('jz-093-097');
   assert.deepEqual([sun.sheng,sun.fu,sun.xian],['山東','登州府','萊陽縣']);
   assert.equal(sun.xian,row('dg1822-001-035').xian);
+  const li=row('jz-093-083');
+  assert.deepEqual([li.label,li.sheng,li.zhou],['〔遵化〕李登螭','直隸','遵化州']);
+  for(const id of ['dg1822-001-028','dg1822nlc-001-030']){
+    assert.equal(li.person_id,row(id).person_id);
+    assert.equal(li.zhou,row(id).zhou);
+  }
+  assert.doesNotMatch(JSON.stringify(li),/江蘇|廩膳生/);
 });
 test('1889 register distinguishes shared pages, a fragment and later palace examinations',()=>{
   const rows=inSource(corpus,'gx1889h');
