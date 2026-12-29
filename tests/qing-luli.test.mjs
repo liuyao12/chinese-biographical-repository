@@ -7,6 +7,41 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('1844 metropolitan register has its own locators and links to prior provincial witnesses',()=>{
+  const rows=inSource(corpus,'dg1844h');
+  assert.deepEqual([1,2,3,4].map(n=>rows.filter(r=>r.volume===n).length),[57,56,50,59]);
+  assert.equal(byPerson(rows).size,217);
+  assert.ok(rows.every(r=>r.session_year===1844&&r.exam_type==='會試'&&(r.sheng||r.banner)));
+  assert.equal(rows.find(r=>r.name==='魏源').person_id,corpus.find(r=>r.id==='jc-094-289').person_id);
+  const z=rows.find(r=>r.name==='趙元模');
+  assert.equal(z.printed_last,z.printed_first);
+  assert.equal(rows.find(r=>r.name==='蔡廷蘭').ting,'澎湖廳');
+  assert.match(corpus.find(r=>r.id==='jc-066-071').palace_absence,/八旗奉直宦浙同鄉錄.*268/);
+});
+test('Harvard 1835 and the Zhejiang directory keep shared openings, multiple places and service dates distinct',()=>{
+  const exam=inSource(corpus,'dg1835h'), officials=inSource(corpus,'bq1881');
+  assert.equal(exam.length,256);
+  const qi=exam.find(r=>r.name==='戚維禮');
+  assert.deepEqual(qi.supplement_pages,[243,244]);
+  assert.match(citeBiography(qi,(_,d)=>d.first),/239–240、243、244/);
+  assert.equal(exam.find(r=>r.name==='英淳').printed_last,242);
+  assert.deepEqual(exam.find(r=>r.name==='張緒').supplement_pages,[69,70]);
+  assert.equal(byPerson(exam).size,254);
+  assert.equal(new Set(exam.map(r=>r.volume+'/'+r.printed_first)).size,255);
+  assert.ok(exam.every(r=>r.session_year===1835&&r.exam_type==='會試'));
+  assert.equal(officials.length,156);
+  assert.equal(inSource(officials,'tongguan').length,156);
+  assert.ok([...exam,...officials].every(r=>r.banner||r.sheng));
+  const at=n=>officials.find(r=>r.printed_first===n);
+  assert.equal(at(150).name,'尹溎');
+  assert.equal(at(332).xian,'大興縣');
+  assert.equal(at(332).places[0].district,'長洲縣');
+  assert.equal(at(336).places[0].role,'寄籍');
+  assert.equal(at(268).person_id,corpus.find(r=>r.id==='jc-066-071').person_id);
+  assert.deepEqual(at(268).degrees.map(d=>d.year).sort(),[1885,1892]);
+  assert.equal(garrison(at(160)),'杭州');
+  assert.equal(garrison(at(288)),'廣州');
+});
 test('Harvard metropolitan register and dated family evidence stay separate from review notes',()=>{
   const people=byPerson(corpus);
   const gx=corpus.filter(r=>r.book_id==='gx1890h');
@@ -346,7 +381,7 @@ test('confirmed undated qualifications filter by person without borrowing a regi
   assert.deepEqual(degreeTimeline([a,c]).map(e=>e.year),[1734]);
 });
 test('officials with dated degrees in other sources are excluded from Others',()=>{
-  const officials=inSource(corpus,'tongguan');
+  const officials=inSource(corpus,'tongguan').filter(r=>r.book_id!=='bq1881');
   const chart=degreeHistogram(officials,byPerson(corpus));
   const dated=degreePeople(chart,0,[]);
   const others=degreePeople(chart,0,['其他']);
@@ -361,7 +396,10 @@ test('register titles use the session of the book, independent of individual deg
   for(const r of corpus){
     const label=bookLabel(r);
     assert.equal(label,labels.get(r.book_id));
-    if(r.book_id==='tgjn'){
+    if(r.book_id==='bq1881'){
+      assert.equal(label,'1881（序） 《八旗奉直宦浙同鄉錄》');
+      assert.equal(r.session_year,undefined);
+    }else if(r.book_id==='tgjn'){
       assert.equal(label,'1867–1868（據任職推定） 《江南江寧同官錄》');
       assert.equal(r.session_year,undefined);
     }else if(r.locator_kind==='scan'){
@@ -516,7 +554,7 @@ test('a correction refers to a specific witness even on a shared page',()=>{
 });
 test('register openings retain column and side IDs, without exposing private rosters',()=>{
   for(const r of corpus.filter(r=>r.locator_kind==='scan')){
-    if(r.book_id==='gx1890h'){
+    if(['gx1890h','dg1835h','dg1844h','bq1881'].includes(r.book_id)){
       for(const small of [true,false])assert.equal(openingPage(r,small),'');
       continue;
     }
@@ -710,9 +748,13 @@ test('each biography has its own source locator and text-only public fields',()=
     }
     const prev=last.get(locator);
     assert.ok(r.printed_last>=r.printed_first);
-    if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
+    if(r.supplement_pages) {
+      const extras=r.supplement_pages;
+      assert.ok(extras.every((page,i)=>Number.isInteger(page)&&page>0&&(!i||page>extras[i-1])&&
+        (page>r.printed_last||(r.book_id==='dg1835h'&&page<r.printed_first))));
+    }
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819','yn1889','gx1890h'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819','yn1889','gx1890h','dg1835h','dg1844h','bq1881'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -1648,7 +1690,7 @@ test('Commons registers preserve identity, degree year, source position and divi
   for(const [id,n] of Object.entries({gd1849:64,gd1894:79,gd1903:76,cd1802:257,sx1875:82,jn1783:118,gd1898:41,gd1873:114,sd1651:57,hxb1789:1357})){
     assert.equal(byPerson(inSource(corpus,id)).size,n,id);
   }
-  const officials=inSource(corpus,'tongguan');
+  const officials=inSource(corpus,'tongguan').filter(r=>r.book_id!=='bq1881');
   assert.deepEqual(officials,inSource(corpus,'tgjn'));
   assert.deepEqual([1,2,3,4,5,6].map(n=>inSource(officials,'tgjn',n).length),[82,64,84,60,87,92]);
   assert.equal(volumeCoverage(officials)[0].complete,true);
