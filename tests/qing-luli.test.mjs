@@ -7,6 +7,35 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('Harvard metropolitan register and dated family evidence stay separate from review notes',()=>{
+  const people=byPerson(corpus);
+  const gx=corpus.filter(r=>r.book_id==='gx1890h');
+  assert.equal(new Set(gx.map(r=>r.person_id)).size,233);
+  assert.equal(new Set(gx.map(r=>r.volume+'/'+r.printed_first)).size,232);
+  assert.deepEqual(gx.filter(r=>r.volume===1&&r.printed_first===318).map(r=>r.name),['陳寶瑨','陳寶璐']);
+  for(const r of gx){
+    assert.ok(r.banner||registration(r));
+    assert.equal(r.session_year,1890);
+    assert.ok(r.exam_ranks.some(t=>t.stage==='會試'&&t.position&&t.witness_volume===1));
+  }
+  for(const [n,y] of [['李華芬',1892],['林檉藩',1894]]){
+    const r=gx.find(r=>r.name===n);
+    assert.ok(r.degrees.some(d=>d.degree==='進士'&&d.year===y));
+    assert.ok(r.palace_absence);
+  }
+  const withKin=corpus.filter(r=>r.relations);
+  assert.ok(withKin.some(r=>r.relations.length>3));
+  assert.equal(withKin.length,new Set(withKin.map(r=>r.person_id)).size);
+  for(const row of withKin)for(const k of row.relations){
+    assert.ok(Object.keys(k).every(key=>['name','relation','degrees','id'].includes(key)));
+    assert.ok(k.name&&k.relation&&k.degrees.length&&!/[□？?]|待核/.test(k.name+k.relation));
+    if(k.id)assert.ok(people.has(k.id)&&k.id!==row.person_id);
+    for(const d of k.degrees){
+      assert.deepEqual(Object.keys(d).sort(),['degree','year']);
+      assert.ok(Number.isInteger(d.year)&&d.degree);
+    }
+  }
+});
 test('Gongsheng joins the five filters, deduplicates people, and stacks only selected kinds',()=>{
   const a={person_id:'a',degrees:[{degree:'拔貢',year:1849},{degree:'副貢',year:1846}]};
   const b={person_id:'b',degrees:[{degree:'優貢',year:1849},{degree:'恩貢',year:1849}]};
@@ -145,7 +174,8 @@ test('register assignments quote only sourced wording, after the three exam stag
   const liu=corpus.find(r=>r.id==='xf1856-002-069');
   const he=corpus.filter(r=>r.name==='何聲灝');
   assert.equal(new Set(he.map(r=>r.person_id)).size,1);
-  assert.equal(groupReprints(he).length,3);
+  assert.equal(groupReprints(he).length,4);
+  assert.equal(he.filter(r=>r.book_id==='gx1890h').length,1);
   assert.deepEqual(degreeTimeline(he).map(e=>e.year),[1885,1890]);
   assert.equal(he.find(r=>r.hanlin).assignment.wording,'欽點翰林院庶吉士');
   const zhao=corpus.find(r=>r.id==='jc-066-305');
@@ -486,6 +516,10 @@ test('a correction refers to a specific witness even on a shared page',()=>{
 });
 test('register openings retain column and side IDs, without exposing private rosters',()=>{
   for(const r of corpus.filter(r=>r.locator_kind==='scan')){
+    if(r.book_id==='gx1890h'){
+      for(const small of [true,false])assert.equal(openingPage(r,small),'');
+      continue;
+    }
     const path=r.id.replace(/^([a-z0-9]+)-(\d+)-/,'$1/$2/');
     for(const small of [true,false]){
       assert.equal(openingPage(r,small),'https://liuyao12.github.io/qing-luli/owner/'+path+(small?'-s':'')+'.webp');
@@ -642,6 +676,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('palace_absence');
   allowed.add('schools');
   allowed.add('founders');
+  allowed.add('relations');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
     const {page,column,year}=r.kenian;
@@ -677,7 +712,7 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.ok(r.printed_last>=r.printed_first);
     if(r.supplement_pages) assert.ok(r.supplement_pages.every((page,i,a)=>Number.isInteger(page)&&page>(i?a[i-1]:r.printed_last)));
     if(r.locator_kind==='scan'){
-      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819','yn1889'].includes(r.book_id));
+      assert.ok(['dg1822','sx1862','sx1875','gd1849','gd1894','gd1903','cd1802','jq1802','jn1783','jn1879','jn1885','gd1873','gd1898','sd1651','hxb1789','tgjn','xf1856','hjx1820','gz1849','gd1897','bg1850','mj1861','dw1835','dc1844','shx1651','kx1682','yz1735','gdw1861','jq1816','dg1822nlc','jq1819','yn1889','gx1890h'].includes(r.book_id));
       if(r.book_id==='dg1822') assert.ok(r.printed_last-r.printed_first<=1);
       if(prev && r.printed_first===prev.printed_first) {
         if(r.id==='hjx1820-001-023-2'){
@@ -719,6 +754,8 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.equal(r.birth_basis,'按科年及虛歲推算');
     } else if (r.birth_text?.startsWith('同治二年')) {
       assert.equal(r.birth_year,1863);
+    } else if (r.birth_text?.startsWith('咸豐六年')) {
+      assert.equal(r.birth_year,1856);
     } else if (r.birth_year) {
       const cycle='甲乙丙丁戊己庚辛壬癸'[(r.birth_year-4)%10]+'子丑寅卯辰巳午未申酉戌亥'[(r.birth_year-4)%12];
       assert.ok(r.birth_text.includes(cycle));
@@ -2058,7 +2095,7 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-10292','仁和','孫汝贊','孫汝寶',['jc-032-369','jz-006-349']],
     ['llp-10367','錢塘','諸可炘','諸可忻',['jc-036-357','jz-007-361']],
     ['llp-10426','仁和','馮崧生','馮松生',['jc-040-001','jz-099-203']],
-    ['llp-10861','仁和','姚文倬','姚文偉',['jc-067-403','jc-278-375','jz-016-501'],[1890,1889]],
+    ['llp-10861','仁和','姚文倬','姚文偉',['jc-067-403','jc-278-375','jz-016-501','gx1890h-002-303'],[1890,1889]],
     ['llp-10981','仁和','吳寶鎔','吳寶銘',['jc-075-259','jc-272-259','jz-018-531'],[1892,1885]],
     ['llp-11151','仁和','陸懋勳','陸懋勛',['jc-087-145','jc-279-201','jz-022-013'],[1898,1889]],
     ['llp-11206','錢塘','樓思誥','樓思詰',['jc-090-461','jz-023-001']],
