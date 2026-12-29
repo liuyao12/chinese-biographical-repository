@@ -676,7 +676,7 @@ export function citeBiography(r,ui) {
     }
     const label=({right:'Right page',left:'Left page',upper:'Upper half',lower:'Lower half',full:''})[r.scan_part];
     if(label!==undefined) {
-      const span=info.first===info.last?info.first:info.first+'–'+info.last;
+      const span=[info.first===info.last?info.first:info.first+'–'+info.last,...(r.supplement_pages||[])].join('、');
       return ui('Vol. {volume}, image {first}',{...info,first:span})+(label?' · '+ui(label):'');
     }
   }
