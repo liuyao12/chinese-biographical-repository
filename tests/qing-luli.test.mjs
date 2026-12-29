@@ -766,6 +766,21 @@ test('later names lead the person heading while individual exam names stay searc
   assert.ok(wang.some(r=>r.name==='王鼎源'&&r.session_year===1835));
   assert.ok(wang.some(r=>r.name==='王汝湄'&&r.session_year===1843&&r.names.some(n=>n.kind==='原名'&&n.form==='鼎源')));
 });
+test('the Peng marriage joins the 1835 classmates and keeps the two cousins distinct',()=>{
+  const get=id=>corpus.find(r=>r.id===id);
+  const kin=get('jc-157-209').relations;
+  assert.equal(kin.find(k=>k.relation==='父').id,get('dg1835h-001-187').person_id);
+  const ye=get('dg1835h-003-231');
+  assert.equal(kin.find(k=>k.relation==='妻葉氏之父').id,ye.person_id);
+  assert.deepEqual(ye.degrees.map(d=>[d.degree,d.year]),[['副貢',1825],['舉人',1831],['進士',1835]]);
+  assert.equal(ye.exam_ranks.find(r=>r.stage==='殿試').position,21);
+  assert.equal(kin.find(k=>k.name==='彭祖彝').relation,'胞兄');
+  assert.equal(kin.find(k=>k.name==='彭毓棻').relation,'堂兄');
+  assert.equal(get('jc-135-373').name,'楊世麒');
+  assert.equal(get('dw1835-001-089').name,'楊世麒');
+  assert.equal(get('dw1835-001-063').person_id,get('jc-013-169').person_id);
+  assert.equal(get('dw1835-001-063').preferred_name,'張逢辛');
+});
 test('reviewed identities retain both registers and separate examination years',()=>{
   const ids=['jq1816-001-060-5','dg1822-002-064'];
   for(const id of ids)assert.equal(corpus.find(r=>r.id===id).person_id,'llp-00258');
