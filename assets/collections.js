@@ -62,7 +62,8 @@ async function show() {
   const sources=k=>refs(claimSources(profile,summary,ref,k));
   const detail=['bYear','dYear'].map(k=>{
     const direct=ref.vital_sources?.[k];
-    const evidence=direct ? refs([ref.attestations[direct.index]]) : sources(k);
+    const evidence=direct ? refs([direct.index,direct.age_index].filter(Number.isInteger)
+      .map(i=>ref.attestations[i])) : sources(k);
     const year=direct ? p[k] : publishedYear(summary?.life[k==='bYear'?'birth':'death']);
     const basis=k==='bYear' && (direct?.basis || summary?.life.birth[0]?.basis);
     const method=basis?'（據卒年及卒時虛歲'+h(basis.age)+'歲核定）':'';
@@ -88,6 +89,7 @@ async function show() {
       (note?'<br><small>'+h(note)+'</small>':'')+'</li>';
   }
   const datedAge=summary?.life.reported_age;
+  const alternative=summary?.life.death[0]?.alternative;
   const age=datedAge && !ref.candidate && summary.timeline_sources?.reported_age?.length ?
     '<p>'+h(yearWithCycle(datedAge.at)+'　'+(datedAge.era||'卒時')+'報齡'+datedAge.age+'歲')+
     '　'+refs(summary.timeline_sources.reported_age)+'</p>'+h(datedAge.note) : '';
@@ -98,7 +100,7 @@ async function show() {
   }).join('');
   const sub=(title,body)=>body?'<h3>'+title+'</h3>'+body:'';
   const records=(ref.attestations||[]).map(a=>{
-    const docs=a.table_id?[a,{...a,table_cell_id:a.year_cell_id}]:[a];
+    const docs=a.year_cell_id?[a,{...a,table_cell_id:a.year_cell_id}]:[a];
     const date=a.calendar==='gregorian' ? a.source_year.replace('公曆','公曆'+a.year+'年') :
       [a.year && yearWithCycle(a.year),a.source_year].filter(Boolean).join('　');
     return '<li>'+h([date,a.label].filter(Boolean).join('　'))+
@@ -109,6 +111,7 @@ async function show() {
       p.events?'<small>尚未確認 CBR 身份</small>':'')+
     (person?sub(ref.candidate?'候選人物原文':'人物原文',sources('identity')):'')+
     (ref.identity_note?'<p>'+h(ref.identity_note)+'</p>':'')+
+    (alternative?'<p>'+h('異記　'+alternative.year_label+'　'+alternative.note)+'</p>':'')+
     detail+age+sub(ref.candidate?'候選記錄的陳述':'逐項出處',claims?'<ul>'+claims+'</ul>':'')+
     sub('文獻所見',records.length?(ref.witness_name?'<p>原書稱名　'+h(ref.witness_name)+'</p>':'')+
       '<ul>'+records.join('')+'</ul>':'')+

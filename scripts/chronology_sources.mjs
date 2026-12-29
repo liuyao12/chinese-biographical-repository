@@ -58,6 +58,7 @@ export function chronologySources(p, own, life, summary, editorial) {
           return {page,revision,line,heading};
         });
         if (reading.study) refs.unshift({url:reading.study[2],label:reading.study[1]});
+        if (reading.preferred_over) refs.push({...reading.source,note:reading.note});
         if (reading.dateSource) refs.push({url:reading.dateSource[1],label:reading.dateSource[0]});
         if (reading.gregorian) refs.push({url:'https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/' +
           reading.gregorian.slice(0,4) + '.pdf',label:'香港天文台曆表'});

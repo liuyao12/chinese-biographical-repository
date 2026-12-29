@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {activeIds} from './export_person_summaries.mjs';
 import {inclusiveBirthYear} from '../assets/person-life.js';
+import {nativeTableURL} from '../assets/native-table-links.js';
 
 const root = fileURLToPath(new URL('../',import.meta.url));
 const read = async k => JSON.parse(await fs.readFile(path.join(root,'data/jiapu',k+'.json'),'utf8'));
@@ -30,14 +31,17 @@ export async function collections() {
     expect(c.id===a.chapter_id && c.work_id===a.work_id && c.book_id===a.book_id &&
       c.paragraphs.some(p=>p.id===a.paragraph_id && p.text),a.paragraph_id);
   }
-  async function tableYear({table_id,table_cell_id,year_cell_id}) {
-    expect(/^shiji-01[457]$/.test(table_id),table_id);
+  async function tableRows(table_id) {
     if(!tables.has(table_id)) {
       const table=JSON.parse(await fs.readFile(path.join(root,'data/historical-tables',table_id+'.json'),'utf8'));
       expect(table.id===table_id,table_id);
       tables.set(table_id,table.fragments.flatMap(f=>f.rows));
     }
-    const row=tables.get(table_id).find(r=>r.year?.source_cell_id===year_cell_id);
+    return tables.get(table_id);
+  }
+  async function tableYear({table_id,table_cell_id,year_cell_id}) {
+    expect(/^shiji-01[457]$/.test(table_id),table_id);
+    const row=(await tableRows(table_id)).find(r=>r.year?.source_cell_id===year_cell_id);
     expect(row?.cells.some(c=>c.id===table_cell_id && c.text),table_cell_id);
     return row.year.era==='BCE' ? -row.year.value : row.year.value;
   }
@@ -60,7 +64,12 @@ export async function collections() {
       if (ref.person_id) expect(ref.identity_passages?.length,id);
       for(const a of ref.attestations||[]) {
         expect(a.label && (!('year' in a) || (Number.isInteger(a.year) && a.year!==0)),id);
-        if (a.table_id) expect(a.year===await tableYear(a),id);
+        if (a.table_id?.startsWith('xintangshu-')) {
+          expect(nativeTableURL(a).startsWith('chancellors.html#') && !a.cell_id &&
+            !('year' in a) && !('year_cell_id' in a),id);
+          const rows=await tableRows(a.table_id);
+          expect(rows.some(r=>r.cells.some(c=>c.id===a.table_cell_id && c.text)),id);
+        } else if (a.table_id) expect(a.year===await tableYear(a),id);
         else if (a.paragraph_id) await checkPassage(a);
         else expect((a.url ? a.publication && a.url.startsWith('https://') : witness(a)) &&
           (!a.year || a.source_year),id);
@@ -79,8 +88,11 @@ export async function collections() {
         if (direct) {
           const a=ref.attestations?.[direct.index], basis=direct.basis;
           expect(!ref.person_id && !ref.candidate && !keys && a?.year && !a.calendar && Number.isInteger(direct.index),id);
+          if ('age_index' in direct) expect(basis && Number.isInteger(direct.age_index),id);
           if (basis) {
-            expect(kind==='birth' && a.kind==='death' && a.age_at_death===basis.age &&
+            const report=ref.attestations[direct.age_index ?? direct.index];
+            expect(kind==='birth' && a.kind==='death' && report?.age_at_death===basis.age &&
+              (report===a || (report.kind==='death_age' && !report.year)) &&
               basis.counting==='inclusive_chinese_civil_year' && basis.death_year===a.year &&
               ref.vital_sources.dYear?.index===direct.index && basis.year===inclusiveBirthYear(a.year,basis.age) &&
               basis.year && String(basis.year)===p[field],id);

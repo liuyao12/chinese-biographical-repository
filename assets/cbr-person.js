@@ -419,7 +419,7 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
   const ageApproximation = age => ['adjacent_age_numbers', 'quoted_kin_age_designation'].includes(age.approximation?.kind) ? `（${ui('Source age approximation')}）` : '';
   const eventDates = events => events.map(e => ({year_label:lifeYearLabel(e), choice:e.choice}));
   const born = editorialYear(chronology?.birth, eventDates(life.birth));
-  const died = editorialYear(chronology?.death, eventDates(life.death));
+  const died = editorialYear(chronology?.death, eventDates(life.death), life.death);
   const directoryDate = directoryDeath(reading, eventDates(life.death));
   const birthEvidence = chronologyEvidence(chronology, 'birth', born);
   const deathEvidence = chronologyEvidence(chronology, 'death', died);
