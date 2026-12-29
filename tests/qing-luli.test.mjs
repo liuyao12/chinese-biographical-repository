@@ -1858,6 +1858,9 @@ test('Commons registers preserve identity, degree year, source position and divi
   assert.deepEqual([1,2,3,4,5,6].map(n=>inSource(officials,'tgjn',n).length),[82,64,84,60,87,92]);
   assert.equal(volumeCoverage(officials)[0].complete,true);
   assert.equal(byPerson(officials).size,469);
+  const chen=one('tgjn','陳文烺');
+  assert.deepEqual([chen.id,chen.label,chen.xian],['tgjn-001-066','〔昌樂〕陳文烺','昌樂縣']);
+  assert.ok(!chen.pending_review);
   assert.equal(one('tgjn','王治和').person_id,index.get('jc-140-347').person_id);
   assert.notEqual(one('tgjn','姚德煥').person_id,one('tgjn','姚德彰').person_id);
   assert.equal(one('tgjn','張華書').xian,'宛平縣');
