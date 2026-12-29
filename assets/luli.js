@@ -181,11 +181,11 @@ function bannerPath(p) {
 // These are the station names attested in the banner field, including
 // short forms like 杭州正藍旗蒙古. Do not borrow an adjacent county,
 // an officer's location (在京), or an ancestral address.
-const stationPrefix=/^(廣州|杭州|江寧|荊州|京口|成都|福州|青州|密雲|綏遠城|盛京|錦州|河南|四川|太原|西安)(?=[縣府]?駐防|內務府|[正鑲]|漢軍|滿洲|蒙古|滿營|$)/u;
+const stationPrefix=/^(廣州|杭州|江寧|荊州|京口|成都|福州|青州|密雲|綏遠城|盛京|錦州|河南|四川|太原|西安)(?=[縣府]?駐防|係在京|內務府|[正鑲]|漢軍|滿洲|蒙古|滿營|$)/u;
 export function garrison(p) {
   const s=p.banner;
   if(!s)return '';
-  const trailing=s.match(/(?:佐領|管領)下(滄州|盛京金州)駐防$/u);
+  const trailing=s.match(/(?:佐領下|管領下|旗(?:滿洲|蒙古|漢軍)?)(滄州|盛京金州|京口|荊州|河南|廣州)駐防$/u);
   if(trailing)return trailing[1];
   if(s.startsWith('廣東駐防'))return '廣東';
   const text=s.replace(/^.*下駐防|^駐防|^湖北(?=荊州府?駐防)|^陝西(?=西安府?[正鑲])/u,'')
