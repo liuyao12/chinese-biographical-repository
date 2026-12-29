@@ -1,5 +1,5 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
-import {degreeCalendar,degreeTimeline,degreeGroups,examDate} from './luli.js';
+import {degreeCalendar,degreeTimeline,degreeGroups,examDate,gongshengKinds,gongshengStack} from './luli.js';
 import {ui,bindText,t} from './i18n.js';
 import {schoolMatches,sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
@@ -18,7 +18,14 @@ const yearNames=new Map();
 let branches;
 const degreeKinds=[...Object.keys(degreeLabels),'其他'];
 const allSelected=kinds=>kinds.length===degreeKinds.length;
-const degreeBoxes=[...el('degree-key').querySelectorAll('input')];
+const degreeBoxes=[...el('degree-key').querySelectorAll('input[name="degree"]')];
+const gongshengAll=el('gongsheng-all'),gongshengToggle=el('gongsheng-toggle');
+function expandGongsheng(open){
+  el('gongsheng-kinds').hidden=!open;
+  gongshengToggle.setAttribute('aria-expanded',String(open));
+}
+gongshengToggle.onclick=()=>expandGongsheng(el('gongsheng-kinds').hidden);
+const groupedKinds=kinds=>[...new Set(kinds.map(k=>gongshengKinds.includes(k)?'貢生':k))];
 const toolbar=el('degree-tools');
 new ResizeObserver(()=>toolbar.parentElement.style.setProperty('--tools-height',toolbar.offsetHeight+12+'px')).observe(toolbar);
 const narrowChart=window.matchMedia('(max-width:1220px)');
@@ -87,7 +94,8 @@ function degreeCoverage(hits,years) {
   coverage.innerHTML=notes.join(' ');
 }
 
-function drawDegrees({years,totals,dated,others},hits,year,kinds) {
+function drawDegrees(histogram,hits,year,kinds) {
+  const {years,totals,dated,others}=histogram;
   const chart=el('degree-chart'),plot=el('degree-plot'),picker=el('degree-year');
   const tip=el('degree-tip');
   tip.hidden=true;
@@ -95,10 +103,18 @@ function drawDegrees({years,totals,dated,others},hits,year,kinds) {
   chart.hidden=!years.size||!series.length;
   el('degree-tools').hidden=false;
   const nested=series.includes('進士')&&series.includes('翰林');
-  const bars=nested?series.filter(kind=>kind!=='翰林'):series;
+  const bars=groupedKinds(nested?series.filter(kind=>kind!=='翰林'):series);
+  const stacks=new Map();
+  if(bars.includes('貢生'))for(const [y,group] of years)stacks.set(y,gongshengStack(group,series));
+  const size=(y,kind)=>kind==='貢生'?stacks.get(y).total:years.get(y)[kind].size;
   degreeCoverage(hits,years);
   if(!series.includes('拔貢'))el('degree-coverage').hidden=true;
-  el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people:dated,total:byPerson(hits).size});
+  el('palace-note').hidden=!series.includes('進士')&&!series.includes('未殿試');
+  el('hanlin-note').hidden=!series.includes('翰林')||!totals.翰林;
+  const complete=allSelected(kinds);
+  const total=complete?byPerson(hits).size:degreePeople(histogram,0,kinds).size;
+  const people=complete?dated:degreePeople({...histogram,undated:null},0,series).size;
+  el('degree-totals').innerHTML=ui('Dated · {people} of {total} people',{people,total});
   const options=[...years.keys()];
   if(year&&!years.has(year))options.push(year);
   picker.innerHTML='<option value="" data-i18n="All years">'+h(t('All years'))+'</option>'+
@@ -106,15 +122,21 @@ function drawDegrees({years,totals,dated,others},hits,year,kinds) {
   picker.value=year?String(year):'';
   bindText(el('all-degrees'),allSelected(kinds)?'Deselect all':'Select all');
   for(const box of degreeBoxes)box.checked=kinds.includes(box.value);
+  const selected=gongshengKinds.filter(k=>kinds.includes(k)).length;
+  gongshengAll.checked=selected===gongshengKinds.length;
+  gongshengAll.indeterminate=selected>0&&!gongshengAll.checked;
+  const gongshengTotal=degreePeople(histogram,0,['貢生']).size;
   function readout(y) {
     const group=years.get(y);
+    gongshengAll.parentElement.querySelector('.degree-count').textContent=
+      y?(group?gongshengStack(group).total:0):gongshengTotal;
     for(const box of degreeBoxes){
       const count=y?(group?.[box.value]?.size??0):box.value==='其他'?others.size:totals[box.value];
       box.parentElement.querySelector('.degree-count').textContent=count;
     }
   }
   readout(year);
-  const peak=Math.max(0,...[...years.values()].flatMap(pair=>series.map(d=>pair[d].size)));
+  const peak=Math.max(0,...[...years.keys()].flatMap(y=>bars.map(d=>size(y,d))));
   plot.closest('.degree-figure').hidden=!peak;
   plot.replaceChildren();
   if(!peak)return;
@@ -130,7 +152,8 @@ function drawDegrees({years,totals,dated,others},hits,year,kinds) {
   const margin=Math.ceil(minStep*1.3);
   plot.style.setProperty('--levels',levels);
   plot.style.setProperty('--columns',width);
-  const markup=[];
+  const markup=[],tips=new Map();
+  const groups=groupedKinds(series);
   for(let y=first;y<=last;y++){
     const column=(y-first)%width,remaining=Math.min(width-column-1,last-y);
     if(!column)markup.push('<div class="degree-strip">');
@@ -138,11 +161,19 @@ function drawDegrees({years,totals,dated,others},hits,year,kinds) {
     if(pair&&series.some(d=>pair[d].size)){
       const era=reignBands(y,y)[0];
       const date=yearNames.get(y)||(era?era.name+(y-era.origin+1)+'年':'');
-      const label=[y,date,...series.filter(d=>pair[d].size).map(d=>t(degreeLabels[d])+' '+pair[d].size)].filter(Boolean).join(' · ');
-      markup.push('<button type="button" '+at+' data-year="'+y+'" aria-label="'+label+'" aria-pressed="'+
+      const labels=groups.filter(d=>size(y,d)).map(d=>
+        t(d==='貢生'?'Gongsheng':degreeLabels[d])+' '+size(y,d));
+      const title=[y,date,...labels].filter(Boolean).join(' · ');
+      const segments=stacks.get(y)?.segments||[];
+      const details=segments.map(s=>t(degreeLabels[s.kind])+' '+s.count);
+      tips.set(y,{title,segments,details});
+      const label=[title,...details].join(' · ');
+      markup.push('<button type="button" '+at+' data-year="'+y+'" aria-label="'+h(label)+'" aria-pressed="'+
         (year===y)+'" tabindex="-1">'+bars.map(d=>{
-          const count=pair[d].size;
-          const part=nested&&d==='進士'&&pair.翰林.size?
+          const count=size(y,d);
+          const part=d==='貢生'?stacks.get(y).segments.map(({kind,count:n})=>
+            '<span data-degree="'+kind+'" data-count="'+n+'" style="flex-grow:'+n+'"></span>').join(''):
+            nested&&d==='進士'&&pair.翰林.size?
             '<span data-degree="翰林" data-count="'+pair.翰林.size+'" style="height:'+100*pair.翰林.size/count+'%"></span>':'';
           return '<i data-degree="'+d+'" data-count="'+count+'" style="height:'+100*count/ceiling+'%">'+part+'</i>';
         }).join('')+'</button>');
@@ -159,7 +190,19 @@ function drawDegrees({years,totals,dated,others},hits,year,kinds) {
     readout(b?Number(b.dataset.year):year);
     tip.hidden=!b;
     if(!b)return;
-    tip.textContent=b.getAttribute('aria-label');
+    const {title,segments,details}=tips.get(Number(b.dataset.year));
+    tip.textContent=title;
+    if(segments.length){
+      const key=document.createElement('div');
+      key.className='gongsheng-key';
+      segments.forEach(({kind},i)=>{
+        const chip=document.createElement('span');
+        chip.dataset.degree=kind;
+        chip.textContent=details[i];
+        key.append(chip);
+      });
+      tip.append(key);
+    }
     const rect=b.getBoundingClientRect();
     const x=rect.left+(rect.width-tip.offsetWidth)/2;
     tip.style.left=Math.max(5,Math.min(x,innerWidth-tip.offsetWidth-5))+'px';
@@ -538,10 +581,16 @@ async function open() {
   }
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   let degreeYear=/^1[6-9][0-9]{2}$/.test(params.get('degreeYear'))?Number(params.get('degreeYear')):0;
-  const requested=degreeKinds.filter(d=>params.getAll('degree').includes(d)||(d==='拔貢'&&params.getAll('degree').includes('拔優待分'))||(d==='進士'&&params.getAll('degree').includes('會試')));
+  const queryDegrees=params.getAll('degree');
+  const requested=degreeKinds.filter(d=>queryDegrees.includes(d)||(d==='拔貢'&&queryDegrees.includes('拔優待分'))||(d==='進士'&&queryDegrees.includes('會試'))||
+    (queryDegrees.includes('貢生')&&gongshengKinds.includes(d)));
   let selectedDegrees=requested.length?requested:params.get('degree')==='none'?[]:degreeKinds;
+  expandGongsheng(requested.some(d=>gongshengKinds.includes(d)));
   el('degree-year').onchange=event=>{degreeYear=Number(event.target.value);update(event);};
   el('degree-key').onchange=event=>{
+    if(event.target===gongshengAll){
+      for(const box of degreeBoxes)if(gongshengKinds.includes(box.value))box.checked=gongshengAll.checked;
+    }
     selectedDegrees=degreeBoxes.filter(box=>box.checked).map(box=>box.value);
     update(event);
   };
@@ -558,7 +607,7 @@ async function open() {
     el('degree-plot').querySelector('[data-year="'+y+'"]')?.focus({preventScroll:true});
   };
   function render() {
-    el('hanlin-choice').hidden=el('hanlin-note').hidden=!allDegrees.totals.翰林;
+    el('hanlin-choice').hidden=!allDegrees.totals.翰林;
     const matched=inSource(rows,book.value,volume.value);
     const facets={...state,zhouBranches:branches,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
     let result=filterRows(matched,facets,q.value,people);
@@ -676,7 +725,10 @@ async function open() {
     else url.searchParams.delete('degreeYear');
     url.searchParams.delete('degree');
     if(!selectedDegrees.length)url.searchParams.set('degree','none');
-    else if(!allSelected(selectedDegrees))for(const kind of selectedDegrees)url.searchParams.append('degree',kind);
+    else if(!allSelected(selectedDegrees)){
+      const groups=gongshengKinds.every(k=>selectedDegrees.includes(k))?groupedKinds(selectedDegrees):selectedDegrees;
+      for(const kind of groups)url.searchParams.append('degree',kind);
+    }
     for(const key of picker.selected()) url.searchParams.append('year',key);
     for(const key of state.geo) url.searchParams.append('geo',key);
     for(const name of selectedTypes()) url.searchParams.append('ji',name);

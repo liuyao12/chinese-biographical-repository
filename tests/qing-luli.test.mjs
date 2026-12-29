@@ -1,12 +1,32 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {degreeCalendar,degreeTimeline,degreeGroups,groupReprints} from '../assets/luli.js';
+import {degreeCalendar,degreeTimeline,degreeGroups,groupReprints,gongshengKinds,gongshengStack} from '../assets/luli.js';
 import {volumeCoverage,volumeRanges,bannerMembers,bannerURL,registrationParts,placeStem,citeBiography,openingPage,viewerURL} from '../assets/luli.js';
 import {readFileSync} from 'node:fs';
 import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranches,canonicalGeoKey,within,garrison} from '../assets/luli.js';
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('Gongsheng joins the five filters, deduplicates people, and stacks only selected kinds',()=>{
+  const a={person_id:'a',degrees:[{degree:'拔貢',year:1849},{degree:'副貢',year:1846}]};
+  const b={person_id:'b',degrees:[{degree:'優貢',year:1849},{degree:'恩貢',year:1849}]};
+  const c={person_id:'c',degrees:[{degree:'歲貢',year:null}]};
+  const chart=degreeHistogram([a,a,b,c,{person_id:'other'}]);
+  assert.deepEqual([...degreePeople(chart,0,['貢生'])].sort(),['a','b','c']);
+  assert.deepEqual([...degreePeople(chart,1846,['貢生'])],['a']);
+  const group=chart.years.get(1849);
+  assert.deepEqual(gongshengStack(group),{total:2,segments:[{kind:'拔貢',count:1},{kind:'優貢',count:1}]});
+  assert.deepEqual(gongshengStack(group,['恩貢']),{total:1,segments:[{kind:'恩貢',count:1}]});
+  assert.equal(gongshengStack(group,[]).total,0);
+  assert.deepEqual(degreeTimeline([a]).map(d=>d.degree),['副貢','拔貢']);
+  const all=degreeHistogram(corpus);
+  assert.deepEqual(degreePeople(all,0,['貢生']),degreePeople(all,0,gongshengKinds));
+  for(const [year,group] of all.years){
+    const stack=gongshengStack(group);
+    assert.equal(stack.total,degreePeople(all,year,['貢生']).size);
+    assert.equal(stack.segments.reduce((n,s)=>n+s.count,0),stack.total);
+  }
+});
 test('only a documented absence excludes a presumed pass at a metropolitan session',()=>{
   const pending={book_id:'jc',person_id:'x',exam_type:'會試',session_year:1844};
   const absent={...pending,palace_absence:'甲辰會試乙巳補殿試'};

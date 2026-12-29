@@ -9,6 +9,8 @@ export default {
   'Deselect all':'全不選',
   'Degrees (match any)':'科名（可複選）',
   'Degree year · {year}':'科名年份 · {year}',
+  'Gongsheng':'貢生',
+  'Gongsheng categories':'貢生類別',
   'Bagong':'拔貢',
   'Yougong':'優貢',
   'Others':'其他',

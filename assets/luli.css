@@ -228,6 +228,19 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .session .exam-name { display:inline-block; text-indent:0 }
 .session .assignment { color:var(--rw-ink); font-size:.95rem }
 [data-degree="舉人"] { --series:var(--juren) }
+[data-degree="貢生"] { --series:#375d91 }
+.gongsheng-group { display:flex; align-items:center; gap:.12rem }
+.gongsheng-group:has(:indeterminate) label { background:#e6ece6 }
+#gongsheng-toggle { display:grid; place-items:center; padding:0; width:1.75rem; height:1.95rem;
+  border:0; background:transparent; border-radius:4px; color:#375d91 }
+#gongsheng-toggle:is(:hover,[aria-expanded=true]) { background:#e2e9f2 }
+#gongsheng-toggle::before { content:""; width:.46rem; height:.46rem; border:solid currentColor;
+  border-width:0 1.5px 1.5px 0; transform:translateY(-15%) rotate(45deg) }
+#gongsheng-toggle[aria-expanded=true]::before { transform:translateY(20%) rotate(225deg) }
+#gongsheng-kinds:not([hidden]) { order:1; display:flex; flex:1 0 100%; flex-wrap:wrap; gap:.15rem .6rem;
+  padding:.15rem .5rem; border-left:2px solid #7894b5; background:#f1f4f8 }
+#gongsheng-kinds .degree-count { min-width:3ch }
+#gongsheng-kinds label:has(:checked) { background:#e2e9f2 }
 [data-degree="拔貢"] { --series:#4168a4 }
 [data-degree="優貢"] { --series:#944e80 }
 [data-degree="副貢"] { --series:#76602e }
@@ -244,7 +257,14 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 .jinshi-children .degree-count { min-width:3ch; margin-left:auto }
 #palace-note { font-size:.86rem; line-height:1.5; margin:.4rem 0 }
 #degree-plot i[data-degree] { background:var(--series) }
+#degree-plot i[data-degree="貢生"]:not([data-count="0"]) { display:flex; flex-direction:column-reverse; background:transparent }
+#degree-plot i[data-degree="貢生"]>span { flex-basis:0; min-height:0 }
 #degree-tip { position:fixed; max-width:calc(100vw - 12px); box-sizing:border-box; z-index:20; pointer-events:none; background:#173f36; color:white; border-radius:4px; padding:.35rem .65rem; box-shadow:0 2px 8px #0002; font-size:.85rem }
+.gongsheng-key { display:flex; flex-wrap:wrap; gap:.2rem .85rem; background:#fafcf9; color:#243834;
+  margin:.3rem -.65rem -.35rem; padding:.35rem .65rem; border-radius:0 0 4px 4px }
+.gongsheng-key span { white-space:nowrap; font-variant-numeric:tabular-nums }
+.gongsheng-key span::before { content:""; display:inline-block; width:.72em; height:.72em;
+  background:var(--series); margin-right:.32em; border-radius:1px }
 .degree-figure { --height:9rem; display:grid; grid-template-columns:2.1rem minmax(0,1fr); gap:.5rem; color:var(--rw-muted); font-size:.76rem }
 .degree-figure[hidden] { display:none }
 #degree-axis,#degree-plot { display:grid; row-gap:3.8rem; padding:.45rem 0 3.15rem }
@@ -289,6 +309,8 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
   .reign-axis { font-size:.74rem }
   .degree-tools { padding-block:.3rem; font-size:.8rem; gap:.15rem; justify-content:space-between }
   #degree-key { display:contents }
+  #gongsheng-kinds:not([hidden]) { gap:.08rem .45rem; padding:.15rem .3rem }
+  #gongsheng-kinds .degree-count { min-width:0 }
   #all-degrees { padding:.13rem .3rem }
   .degree-legend { gap:.2rem; padding:.28rem .14rem }
   .degree-count { min-width:0 }

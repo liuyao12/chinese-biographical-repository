@@ -869,12 +869,26 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
   return {years:new Map([...years].sort(([a],[b])=>a-b)),totals,dated,others,undated};
 }
 
+// 貢生 is a union for filtering and plotting. Never add a sixth qualification
+// to a person's timeline. One person occupies at most one segment per year.
+export const gongshengKinds=['拔貢','優貢','副貢','歲貢','恩貢'];
+export function gongshengStack(group,selected=gongshengKinds) {
+  const seen=new Set(),segments=[];
+  for(const kind of gongshengKinds){
+    if(!selected.includes(kind))continue;
+    const start=seen.size;
+    for(const id of group[kind])seen.add(id);
+    if(seen.size>start)segments.push({kind,count:seen.size-start});
+  }
+  return {total:seen.size,segments};
+}
+
 // A person qualifies when any selected degree was attained in the selected
 // year. One person may have several degrees and several source entries.
 export function degreePeople({years,totals,others,undated},year,kinds) {
   // A register date does not establish a degree year for an undated person.
   const people=new Set(!year&&kinds.includes('其他')?others:[]);
-  const selected=kinds.length?kinds.filter(k=>k!=='其他'):Object.keys(totals);
+  const selected=kinds.length?kinds.filter(k=>k!=='其他').flatMap(k=>k==='貢生'?gongshengKinds:k):Object.keys(totals);
   if(!selected.length)return people;
   if(!year)for(const kind of selected)for(const id of undated?.get(kind)||[])people.add(id);
   for(const [date,group] of years){
