@@ -69,8 +69,8 @@ export function personalEvents(profile, own) {
     if (!date.date_expression || (date.year !== null && !year(date.year))) continue;
     const study = date.year === null && date.reconstruction?.status === 'editorial_derivation' &&
       year(date.reconstruction.year) ? date.reconstruction : null;
-    rows.push({id:r.id,type:'marriage',year:study?.year ?? date.year,date:date.date_expression,
-      reconstruction:study || undefined,
+    rows.push({id:r.id,type:'marriage',year:date.year,date:date.date_expression,
+      study:study && {url:study.url,author:study.author,title:study.title,publication:study.publication},
       alternative:date.alternative && {...anchor(date.alternative),source_term:date.alternative.source_term},
       spouse_id:subject ? r.object_person_id : r.subject_person_id,...anchor(evidence)});
   }

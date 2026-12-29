@@ -1,3 +1,4 @@
+import {layoutBirth} from '../assets/cbr-timeline-events.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -11,8 +12,8 @@ test('Dou Dan has separate birth, death and dated appointments', async () => {
   const person = await read(id);
   assert.equal(person.name.title,'莘安公');
   assert.equal(person.birth_order.ordinal,3);
-  assert.equal(person.life.birth[0].status,'editorial_derivation');
-  assert.match(person.life.birth[0].year_label,/581/);
+  assert.equal(person.life.birth[0].basis.year,581);
+  assert.equal(layoutBirth(person),null);
   assert.match(person.life.death[0].year_label,/648/);
   assert.equal(person.life.death[0].source_date,'廿二年');
   assert.deepEqual(person.family.ancestors.map(row => row[0].label),['竇抗','竇榮定','竇善']);

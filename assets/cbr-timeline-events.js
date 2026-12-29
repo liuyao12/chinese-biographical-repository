@@ -1,6 +1,6 @@
-import {cbrTitleEvents} from './jiapu/layout/cbr-tree.js';
+import {cbrTitleEvents,publishedYear} from './jiapu/layout/cbr-tree.js';
 import {jiapuEventIndex,periodWitnesses,collectionKeys} from './jiapu-event-index.js';
-import {jiapuSiblingYears, jiapuParentDeathYears} from './jiapu-sibling-years.js';
+import {jiapuParentDeathYears} from './jiapu-sibling-years.js';
 
 // The CBR titles in 史記卷六 have relative dates. Keep this year-scale
 // interpretation separate from normalized dates and from the Jiāpu sample.
@@ -19,7 +19,40 @@ const undatedHonours = {
   '7t3_isp_x7f_A':['北史卷一', 'reader.html#work=w-beishi&chapter=c-beishi-001-tuoba-yuan&book=b-beishi-001&passage=c-beishi-001-tuoba-yuan%3Ashi'],
 };
 
+// Inclusive civil-year reckoning is a layout assumption. Never mutate a
+// summary, persist the result in a collection, or use a burial as a death.
+export function layoutBirth(profile) {
+  const {birth,death,reported_age:report,ages=[]}=profile.life || {};
+  if (birth?.length) return null;
+  const end=Number(publishedYear(death));
+  const candidates=[];
+  if (report && !report.alternatives?.length && (report.era || report.at===end))
+    candidates.push([report.at,report.age,'reported_age']);
+  for (const a of ages) {
+    if (end && a.context==='at_death' && a.death_event_id && !a.approximate &&
+        a.status==='source_attested' && a.reporting_status!=='qualified_report')
+      candidates.push([end,a.value,a.age_assertion_id]);
+  }
+  const years=new Set(), evidence=[];
+  for (const [at,age,key] of candidates) {
+    const refs=profile.timeline_sources?.[key];
+    if (!refs?.length || !Number.isInteger(at) || !at || !Number.isInteger(age) || age<=0) continue;
+    const year=(at<0 ? at+1 : at)-age+1;
+    years.add(year<=0 ? year-1 : year);
+    evidence.push(...refs);
+  }
+  if (years.size!==1 || report?.alternatives?.length) return null;
+  return {year:[...years][0],evidence};
+}
+
 export function timelineProfile(profile) {
+  const estimate=layoutBirth(profile);
+  if (estimate) {
+    const year=estimate.year;
+    profile={...profile,life:{...profile.life,birth:[{
+      year_label:(year<0?'前':'')+Math.abs(year),status:'editorial_derivation',source_date:'繪圖時按虛歲推算'}]},
+      timeline_sources:{...profile.timeline_sources,birth0:estimate.evidence}};
+  }
   const timelineEvents = cbrTitleEvents(profile);
   for (const event of timelineEvents) {
     const date = profile.title_holdings.find(h => h.id === event.cbrHoldingId)?.start_date;
@@ -64,9 +97,7 @@ export function timelineProfile(profile) {
   const honourSource = Object.hasOwn(undatedHonours, profile.id) ? undatedHonours[profile.id] : null;
   const posthumousImperial = (!!honourSource || timelineEvents.some(e => e.posthumous && /帝$/.test(e.title)))
     && !timelineEvents.some(e => e.name === '皇帝');
-  const sampleBirth = !profile.life?.birth?.length && Object.hasOwn(jiapuSiblingYears, profile.id)
-    ? jiapuSiblingYears[profile.id] : null;
   const parentDeathBound = Object.hasOwn(jiapuParentDeathYears, profile.id)
     ? jiapuParentDeathYears[profile.id] : undefined;
-  return {...profile, timelineEvents, timelineTitle, posthumousImperial, honourSource, sampleBirth, parentDeathBound};
+  return {...profile, timelineEvents, timelineTitle, posthumousImperial, honourSource, parentDeathBound};
 }

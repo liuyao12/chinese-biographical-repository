@@ -47,13 +47,21 @@ export function directoryDeath(reading, dates) {
   return editorialYear(reading, dates);
 }
 
-export function editorialYear(reading, dates) {
-  if (!reading?.year || dates.some(row => row.year_label || row.choice)) return null;
+export function editorialYear(reading, dates, events = []) {
+  if (!reading?.year || reading.age || dates.some(row => row.choice)) return null;
+  // Keep the original event. A preference only applies to the exact
+  // single dated reading that the editor compared to independent sources.
+  const other = reading.preferred_over;
+  if (other) {
+    if (events.length !== 1 || events[0].id !== other.event || events[0].event_type !== 'death' ||
+        events[0].choice || events[0].normalized_date_range || dates.length !== 1 ||
+        dates[0].year_label !== '西元' + other.year + '年（中國曆年）' ||
+        !reading.note || !reading.study || !reading.references?.length) return null;
+  } else if (dates.some(row => row.year_label)) return null;
   const {year,era} = reading;
   if (reading.gregorian && chineseYearForDate(reading.gregorian, reading.newYear) !== year) return null;
   return {year_label:'西元' + (year < 0 ? '前' : '') + Math.abs(year) + '年（中國曆年）',
-    source_date:reading.age ? '據' + (era || '卒時') + '虛歲' + reading.age + '推算' : era || '',
-    status:reading.age ? 'editorial_derivation' : 'editorial_provisional'};
+    source_date:era || '', status:'editorial_provisional'};
 }
 
 // A civil date requires an explicit, independently sourced first day of

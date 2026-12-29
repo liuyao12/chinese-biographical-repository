@@ -58,18 +58,12 @@ export function chronologySources(p, own, life, summary, editorial) {
           return {page,revision,line,heading};
         });
         if (reading.study) refs.unshift({url:reading.study[2],label:reading.study[1]});
+        if (reading.preferred_over) refs.push({...reading.source,note:reading.note});
         if (reading.dateSource) refs.push({url:reading.dateSource[1],label:reading.dateSource[0]});
         if (reading.gregorian) refs.push({url:'https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/' +
           reading.gregorian.slice(0,4) + '.pdf',label:'香港天文台曆表'});
         if (refs.length) sources[key] = refs;
         else if (reading.event) attach(key,[reading.source]);
-        continue;
-      }
-      if (date.status === 'editorial_derivation') {
-        const ages = life.ages.filter(a => a.birth_year_derivation);
-        const deaths = new Set(ages.map(a => a.birth_year_derivation.death_event_id));
-        attach(key,[...ages,...(p.life_events || []).filter(e => own.has(e.person_id) && deaths.has(e.id))]
-          .flatMap(r => r.evidence || []));
         continue;
       }
       const places = (p.addresses || []).filter(a => own.has(a.person_id) &&
@@ -110,6 +104,25 @@ export function chronologySources(p, own, life, summary, editorial) {
     }
   }
   attach('ages',life.ages.flatMap(a => a.evidence || []));
+  for (const row of summary.life.ages) {
+    if (!row.death_event_id) continue;
+    const age = life.ages.find(a => a.id === row.age_assertion_id);
+    const death = life.death.find(e => e.id === row.death_event_id);
+    attach(row.age_assertion_id,[...age.evidence,...death.evidence]);
+  }
+  const report = editorial.reported_age;
+  if (report) {
+    const refs = [report,...(report.alternatives || [])].flatMap(r => r.references || []).map(id => {
+      const [page,revision,line,heading] = chronologyWitnesses[id];
+      return {page,revision,line,heading};
+    });
+    if (report.study) refs.push({url:report.study[2],label:report.study[1]});
+    if (report.transcription && !report.transcription.includes('wikipedia.org'))
+      refs.push({url:report.transcription,label:'墓誌錄文'});
+    if (report.event) attach('reported_age',[report.source]);
+    if (refs.length) (sources.reported_age ||= []).push(...refs);
+    if (!sources.reported_age?.length) throw Error('Missing dated age evidence: '+p.id);
+  }
   for (const a of summary.aliases.filter(a=>a.type?.startsWith('former_'))) {
     attach(a.type + ':' + a.value,(p.name_components || []).filter(r => own.has(r.person_id) &&
       recordAliases(r).some(v => v.type === a.type && v.value === a.value)));
