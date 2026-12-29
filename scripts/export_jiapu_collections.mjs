@@ -3,6 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {activeIds} from './export_person_summaries.mjs';
+import {inclusiveBirthYear} from '../assets/person-life.js';
 
 const root = fileURLToPath(new URL('../',import.meta.url));
 const read = async k => JSON.parse(await fs.readFile(path.join(root,'data/jiapu',k+'.json'),'utf8'));
@@ -18,8 +19,17 @@ export async function collections() {
   const {collections} = await read('index'), {bindings}=await read('display');
   const active = new Set(await activeIds(root));
   const snapshots={}, events={}, deaths={}, witnesses={}, targets={}, citedEvents={};
-  const undated={};
+  const undated={},attestations={};
   const profiles=new Map(), dated=new Set(), tables=new Map();
+  const chapters=new Map();
+  async function checkPassage(a) {
+    expect(/^[a-z]+$/.test(a.collection) && /^[a-z0-9-]+$/.test(a.file),a.paragraph_id);
+    const file=path.join(root,'data/corpus',a.collection,a.file+'.json');
+    if(!chapters.has(file)) chapters.set(file,JSON.parse(await fs.readFile(file,'utf8')));
+    const c=chapters.get(file);
+    expect(c.id===a.chapter_id && c.work_id===a.work_id && c.book_id===a.book_id &&
+      c.paragraphs.some(p=>p.id===a.paragraph_id && p.text),a.paragraph_id);
+  }
   async function tableYear({table_id,table_cell_id,year_cell_id}) {
     expect(/^shiji-01[457]$/.test(table_id),table_id);
     if(!tables.has(table_id)) {
@@ -48,16 +58,41 @@ export async function collections() {
       expect(new Set(p.events.map(e=>e.id)).size===p.events.length,id);
       expect(!('age' in p),id);
       if (ref.person_id) expect(ref.identity_passages?.length,id);
+      for(const a of ref.attestations||[]) {
+        expect(a.label && (!('year' in a) || (Number.isInteger(a.year) && a.year!==0)),id);
+        if (a.table_id) expect(a.year===await tableYear(a),id);
+        else if (a.paragraph_id) await checkPassage(a);
+        else expect((a.url ? a.publication && a.url.startsWith('https://') : witness(a)) &&
+          (!a.year || a.source_year),id);
+        if (a.heading) expect(Number.isInteger(a.heading) && a.heading>0 && a.heading<a.line,id);
+        if (a.calendar) expect(a.calendar==='gregorian' && a.year>0 && a.source_year.startsWith('公曆') && !ref.person_id,id);
+        if (ref.person_id && !ref.candidate && a.year) {
+          const rows=attestations[ref.person_id]??=[];
+          if(!rows.some(r=>JSON.stringify(r)===JSON.stringify(a))) rows.push(a);
+        }
+      }
       const summary=ref.person_id && !ref.candidate && JSON.parse(await fs.readFile(
         path.join(root,'data/corpus/summaries',ref.person_id+'.json'),'utf8'));
       for(const [field,kind] of [['bYear','birth'],['dYear','death']]) {
         const keys=ref.facts?.[field];
+        const direct=ref.vital_sources?.[field];
+        if (direct) {
+          const a=ref.attestations?.[direct.index], basis=direct.basis;
+          expect(!ref.person_id && !ref.candidate && !keys && a?.year && !a.calendar && Number.isInteger(direct.index),id);
+          if (basis) {
+            expect(kind==='birth' && a.kind==='death' && a.age_at_death===basis.age &&
+              basis.counting==='inclusive_chinese_civil_year' && basis.death_year===a.year &&
+              ref.vital_sources.dYear?.index===direct.index && basis.year===inclusiveBirthYear(a.year,basis.age) &&
+              basis.year && String(basis.year)===p[field],id);
+          } else expect(a.kind===kind && String(a.year)===p[field],id);
+          continue;
+        }
         if (!(field in p) && !keys) continue;
         expect(summary && summary.id===ref.person_id && p[field] && keys?.length &&
           publishedYear(summary.life[kind])===p[field] && keys.every(key=>{
             const m=/^(birth|death)([0-9]+)$/.exec(key);
             const row=m && m[1]===kind && summary.life[kind][Number(m[2])];
-            return row && ['source_attested','editorial_provisional'].includes(row.status) &&
+            return row && ['source_attested','editorial_provisional','confirmed_from_death_age'].includes(row.status) &&
               row.choice!=='alternative' && publishedYear([row])===p[field] && summary.timeline_sources?.[key]?.length;
           }),id+'/'+field);
       }
@@ -123,16 +158,16 @@ export async function collections() {
     if (match?.ref.person_id===id) targets[id]=match.key;
   }
   expect(!dated.size,[...dated][0]?.id);
-  return {snapshots,events,deaths,witnesses,targets,citedEvents,undated};
+  return {snapshots,events,deaths,witnesses,targets,citedEvents,undated,attestations};
 }
 
 const generated='// Generated from data/jiapu by scripts/export_jiapu_collections.mjs.\n';
 const moduleText=(name,obj)=>'export const '+name+' = {\n'+Object.entries(obj).map(([k,v]) =>
   '  '+JSON.stringify(k)+': '+JSON.stringify(v)+',\n').join('')+'};\n';
 export async function exportCollections(mode,directory) {
-  const {snapshots,events,deaths,witnesses,targets,citedEvents,undated}=await collections();
+  const {snapshots,events,deaths,witnesses,targets,citedEvents,undated,attestations}=await collections();
   const outputs={
-    'jiapu-event-index.js':generated+moduleText('jiapuEventIndex',events)+moduleText('periodWitnesses',witnesses)+moduleText('collectionKeys',targets)+moduleText('citedEvents',citedEvents)+moduleText('undatedEvents',undated),
+    'jiapu-event-index.js':generated+moduleText('jiapuEventIndex',events)+moduleText('periodWitnesses',witnesses)+moduleText('collectionKeys',targets)+moduleText('citedEvents',citedEvents)+moduleText('undatedEvents',undated)+moduleText('datedAttestations',attestations),
     'jiapu-sibling-years.js':generated+moduleText('jiapuParentDeathYears',deaths)
   };
   for(const [file,body] of Object.entries(outputs)) {

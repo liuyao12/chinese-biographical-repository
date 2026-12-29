@@ -61,9 +61,12 @@ async function show() {
   }).filter(Boolean))].join('　');
   const sources=k=>refs(claimSources(profile,summary,ref,k));
   const detail=['bYear','dYear'].map(k=>{
-    const evidence=sources(k);
-    const year=publishedYear(summary?.life[k==='bYear'?'birth':'death']);
-    return year && evidence ? '<p>'+labels[k]+' '+h(yearWithCycle(year))+'　'+evidence+'</p>' : '';
+    const direct=ref.vital_sources?.[k];
+    const evidence=direct ? refs([ref.attestations[direct.index]]) : sources(k);
+    const year=direct ? p[k] : publishedYear(summary?.life[k==='bYear'?'birth':'death']);
+    const basis=k==='bYear' && (direct?.basis || summary?.life.birth[0]?.basis);
+    const method=basis?'（據卒年及卒時虛歲'+h(basis.age)+'歲核定）':'';
+    return year && evidence ? '<p>'+labels[k]+' '+h(yearWithCycle(year))+method+'　'+evidence+'</p>' : '';
   }).join('');
   const kin=[['父',p.bioFatherId||ref.father_from_child_list],['母',p.motherId],['養父',...(p.adoptiveFatherIds||[])],
     ['配偶',...(p.spouses||[])],['子女',...(p.children||[])]].filter(a=>a[1]);
@@ -94,11 +97,21 @@ async function show() {
     return links?'<li>'+h(labels[field]+(target?' '+name(entries.get(target)):''))+'　'+links+'</li>':'';
   }).join('');
   const sub=(title,body)=>body?'<h3>'+title+'</h3>'+body:'';
+  const records=(ref.attestations||[]).map(a=>{
+    const docs=a.table_id?[a,{...a,table_cell_id:a.year_cell_id}]:[a];
+    const date=a.calendar==='gregorian' ? a.source_year.replace('公曆','公曆'+a.year+'年') :
+      [a.year && yearWithCycle(a.year),a.source_year].filter(Boolean).join('　');
+    return '<li>'+h([date,a.label].filter(Boolean).join('　'))+
+      '　'+refs(docs)+'</li>';
+  });
   $('article').innerHTML='<small>'+h(label)+' · 原例第'+h(edition)+'版 · 原例條目 '+h(id)+'</small><h2>'+h(name(p))+'</h2>'+
     (person?'<p>'+link('timeline.html#'+encodeURIComponent(person),'世系圖')+' '+link('person.html#'+encodeURIComponent(person),ref.candidate?'CBR 候選記錄與出處':'CBR 原始記錄與出處')+'</p>':
       p.events?'<small>尚未確認 CBR 身份</small>':'')+
     (person?sub(ref.candidate?'候選人物原文':'人物原文',sources('identity')):'')+
+    (ref.identity_note?'<p>'+h(ref.identity_note)+'</p>':'')+
     detail+age+sub(ref.candidate?'候選記錄的陳述':'逐項出處',claims?'<ul>'+claims+'</ul>':'')+
+    sub('文獻所見',records.length?(ref.witness_name?'<p>原書稱名　'+h(ref.witness_name)+'</p>':'')+
+      '<ul>'+records.join('')+'</ul>':'')+
     sub('記事',p.events?.length||!p.events?'<ul>'+(p.events||[p]).map(event).join('')+'</ul>':'')+
     sub('原例親屬索引 · 未逐項核定',kin.map(([l,...ids])=>'<p>'+l+'　'+ids.map(go).join(' ')+'</p>').join(''))+
     sub('考證',observations.map(r=>'<p>'+h(r.note)+' '+r.references.map((url,i)=>external(url,'出處 '+(i+1))).join(' ')+'</p>').join('')+ (p.sourceNotes?'<p>原例附註（待核）　'+h(p.sourceNotes)+'</p>':''))+

@@ -15,7 +15,12 @@ test('collection citations refer to this person and retain their claim scope',as
     const {references,workspace}=await read('jiapu/'+key);
     for(const [k,r]of Object.entries(references)){
       const p=workspace.people[k];
-      if (p && (!r.person_id || r.candidate)) assert(!p.bYear && !p.dYear,k);
+      if (p && (!r.person_id || r.candidate)) {
+        for (const field of ['bYear','dYear']) {
+          assert.equal(!!p[field],!!r.vital_sources?.[field],k);
+          if(p[field]) assert(!r.candidate && citation(r.attestations[r.vital_sources[field].index],{}));
+        }
+      }
       if(!r.person_id)continue;
       const profile=await read('corpus/profiles/'+r.person_id);
       const summary=await read('corpus/summaries/'+r.person_id);
@@ -24,7 +29,7 @@ test('collection citations refer to this person and retain their claim scope',as
         assert(refs.length && refs.every(row=>citation(row,{})),k+'/'+field);
       }
       assert(!summary.life.birth_derivations && !summary.life.birth.some(d=>d.status==='editorial_derivation'));
-      for(const id of r.identity_passages||[]) assert(profile.occurrences.some(o=>o.paragraph_id===id),id);
+      for(const id of r.identity_passages||[]) assert(claimSources(profile,summary,r,'identity').some(o=>(o.paragraph_id||o.table_cell_id)===id),id);
       for(const [claim,ids]of Object.entries(r.facts||{})){
         const [field,target]=claim.split('/');
         for(const id of ids){
@@ -50,6 +55,21 @@ test('collection citations refer to this person and retain their claim scope',as
   assert.equal((await read('jiapu/zhouFeudal')).references['zho_roy_001-BAAAAAAAAAAA'].person_id,'nek_dsn_nih_AAAAAAAAA');
   assert.equal(jiapuEventIndex['qwt_zhw_3ki_AИΨK'][2].length,7);
   assert.equal(Object.keys(periodWitnesses['qwt_zhw_3ki_AИΨK']).length,7);
+});
+
+test('a direct death report supplies a confirmed birth, while office dates stay separate',async()=>{
+  const han=await read('jiapu/hanSouthern'), id='sng_xun_001-';
+  const p=han.workspace.people[id], r=han.references[id];
+  assert.deepEqual([p.bYear,p.dYear],['1192','1220']);
+  assert.equal(r.vital_sources.bYear.basis.age,29);
+  assert.equal(r.vital_sources.dYear.index,r.vital_sources.bYear.index);
+  const tang=await read('jiapu/tangImperial'), k='tang_full_guanlong_liu_wenjing';
+  const a=tang.references[k].attestations.find(row=>row.year===618);
+  assert(a.heading<a.line && !tang.workspace.people[k].bYear);
+  const cell=tang.references.tang_full_guanlong_pei_fashi;
+  const profile=await read('corpus/profiles/'+cell.person_id);
+  const source=claimSources(profile,profile,cell,'identity')[0];
+  assert.match(citation(source,{})[0],/chancellors.html#.*cell=xintangshu-071a-families-t19-r0033-c06/);
 });
 
 test('a relative can anchor an identity without supplying a date or resolving a name conflict',async()=>{

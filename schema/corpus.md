@@ -104,7 +104,7 @@ XML 是 JSON 的同步可讀表示，使用本庫自訂的小型格式，不冒�
 
 篇章 `annotation.age_assertions` 保存來源所報年齡，逐人 JSON 同名欄位匯出。數值 `value`、原數詞 `source_number` 與 `source_term` 分開保存；`unit: source_age_years`、`counting: unspecified_source_age`、`birth_year: null` 不推定計歲方式或反推出生年。證據連到人物錨點與原句；`normalized_date` 是報齡所屬事件年，日期索引標 `date_role: age_attestation`，不作出生事件。支援「年」後或「歲／歳」前的一至九十九數詞，保留來源實際字形；其他報齡形式需擴充驗證後保存。
 
-報齡只錄原數、原詞及其證據。卒時報齡以 `age_context.life_event_id` 連到同人同段的卒記，生前報齡另記語境。不得把推算生年寫入報齡、人物簡表、史例或搜尋索引。繪圖端可按明確的報齡與紀年臨時計算位置，須標明推算。
+報齡只錄原數、原詞及其證據。卒時報齡以 `age_context.life_event_id` 連到同人同段的卒記，生前報齡另記語境。卒年與卒時報齡確定且無異說，按出生當年一歲、跨年增歲核定生年。人物簡表以 confirmed_from_death_age 標明，附卒年、報齡、計歲法和兩項出處，史例與搜尋索引採此年。不得回寫為原文明載的出生記事。生前報齡僅供繪圖推算。
 
 歲首、生肖歲序及「明年」「翌年」等相對年詞，依見證採用的年月制度判定。通常中國曆年從正月初一至次年正月初一前一日。武后依周正建子時，改舊十一月為正月，舊正月為一月；久視元年恢復舊正朔。跨改曆時須核實所用歲首與連續年序；若來源寫法或計歲是否隨改曆不能確定，保留原詞，暫不推算。見[《舊唐書》卷六・則天皇后紀](https://www.shidianguji.com/zh/book/LS0016/chapter/LS0016_12)及[中央研究院中西曆轉換說明](https://sinocal.sinica.edu.tw/luso_v2.html)。
 

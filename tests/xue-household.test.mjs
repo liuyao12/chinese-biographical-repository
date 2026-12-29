@@ -26,7 +26,7 @@ test('薛瓘兩支與武氏婚配分立，賜姓不改世系', async () => {
   assert.deepEqual(new Set(ids(taiping.family.spouses)),new Set([shao,'vj9_8nt_v30']));
   const yun = await summary(xu + 'A');
   assert.equal(yun.name.ming, '崇允');
-  assert.deepEqual(yun.life.birth,[]);
-  assert.equal(layoutBirth(yun).year,684);
+  assert.equal(yun.life.birth[0].basis.year,684);
+  assert.equal(layoutBirth(yun),null);
   assert.match(yun.life.death[0].year_label,/738/u);
 });

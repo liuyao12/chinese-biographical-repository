@@ -13,7 +13,7 @@ import {escapeHTML as h} from './core.js';
 import {sourcePassageURL} from './corpus-reader.js';
 import {yearLabel} from './historical-tables.js';
 import {traceFamily} from './person-family.js';
-import {summarizeLife, ageLabel, lifeYearLabel as storedYear, civilYearLabelData, sourceDateLabel, studyReferencesHTML} from './person-life.js';
+import {summarizeLife, ageLabel, birthFromDeath, lifeYearLabel as storedYear, civilYearLabelData, sourceDateLabel, studyReferencesHTML} from './person-life.js';
 import {t,ui} from './i18n.js';
 import {loadWorkTitles} from './work-titles.js';
 import {challengedOffice, challengedOfficeBadge, challengedOfficeEvidence, sourceDetailsHTML} from './person-source-details.js';
@@ -436,10 +436,14 @@ export function personCard(p, full = false, sourceRef = 'main', family = null, m
     if (!civil) return null;
     return civil.key.includes('BCE') ? -civil.params.year : civil.params.year;
   };
+  const basis = !born && birthFromDeath(life,chronology,
+    endpoint('death',died ? chronology.death.year : directoryDate && reading.year));
+  const confirmed = basis ? '<dt>生</dt><dd>'+h(yearWithCycle(basis.year))+
+    '（據卒年及卒時虛歲'+basis.age+'歲核定）</dd>' : '';
   const computed = calculatedAge(endpoint('birth',born && chronology.birth.year),
     endpoint('death',died ? chronology.death.year : directoryDate && reading.year));
   const calculated = computed && !ages.length ? '<dt>推算</dt><dd>' + h(agePhrase(computed)) + '</dd>' : '';
-  const lifeHTML = lifeRows ? `<section class="person-life-summary"><dl>${lifeRows}${calculated}</dl></section>` : '';
+  const lifeHTML = lifeRows ? `<section class="person-life-summary"><dl>${confirmed}${lifeRows}${calculated}</dl></section>` : '';
   const orderDecisions = p.relative_birth_order_decisions || [];
   const orderWarning = orderDecisions.length ? `<section class="person-relative-order-decisions"><p>${ui('Sibling age order has conflicting accounts; no order is preferred.')}</p>${full ? orderDecisions.map(d => `<details><summary>${ui('Age-order accounts and sources')}</summary><p>${h(d.rationale)}</p>${d.claims.map(c => `<blockquote>${h(c.witness.quote)}</blockquote><p><a href="${h(c.witness.fixed_url)}" target="_blank" rel="noopener">${ui('Fixed source text')}</a></p>`).join('')}</details>`).join('') : ''}</section>` : '';
   const unresolvedSourceTitles = full && p.unresolved_title_attestations?.length ? `<section class="person-unresolved-source-titles"><h4>${ui('Source titles with unresolved holders')}</h4><p>${ui('Not assigned as this person’s holdings.')}</p>${p.unresolved_title_attestations.map(a => `<details><summary>${h(a.title)} · ${h(a.holder_surface)}</summary><p>${h(a.interpretation_note)}</p>${a.evidence.map(e => `${evidenceQuotes(e)}${evidenceLinks([e])}`).join('')}</details>`).join('')}</section>` : '';

@@ -27,8 +27,8 @@ test('the epitaph age uses the death year and excludes the subsequent burial', a
     const summary = await read(id);
     const {life} = summary;
     assert.equal(life.death[0].source_date, date);
-    assert.deepEqual(life.birth,[]);
-    assert.equal(layoutBirth(summary).year,birth);
+    assert.equal(summary.life.birth[0].basis.year,birth);
+    assert.equal(layoutBirth(summary),null);
   }
 });
 
