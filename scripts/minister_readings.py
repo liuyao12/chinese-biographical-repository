@@ -1,0 +1,107 @@
+"""Export the annotated minister readings, retaining only references to received text."""
+import argparse
+from functools import lru_cache
+from hashlib import sha256
+import json
+import re
+
+from .closed_readings import DIRECTORY, LEDGER, ROOT, read_json, report
+
+
+def require(condition, key):
+    if not condition:
+        raise ValueError(f'Invalid minister reading: {key}')
+
+
+def export(root=ROOT):
+    with open(root / LEDGER, encoding='utf-8') as stream:
+        ledger = json.load(stream)
+    directory = read_json(root / DIRECTORY)
+    works = {w['work_id']: w['title'] for w in directory['works']}
+    people = read_json(root / 'data/corpus/persons.json')
+    tables = read_json(root / 'data/historical-tables/chancellors.json')
+    cells = {(t['id'], c['id']): c['biography']
+             for t in tables['tables'] for f in t['fragments']
+             for r in f['rows'] for c in r['cells'] if 'biography' in c}
+    sources, studies, seen = {}, [], set()
+
+    @lru_cache(None)
+    def chapter(cid):
+        require(re.fullmatch(r'c-[a-z]+-[a-z0-9-]+', cid), cid)
+        _, work, slug = cid.split('-', 2)
+        path = f'corpus/{work}/{slug}.json'
+        d = read_json(root / path)
+        require(d['id'] == cid and d['work_id'] == 'w-' + work
+                and d['record_type'] == 'marked_chapter', cid)
+        text = '\n\n'.join(p['text'] for p in d['paragraphs'])
+        require(sha256(text.encode()).hexdigest() == d['text_sha256']
+                and read_json(root / 'data' / path) == d, path)
+        sources[cid] = dict(work_id=d['work_id'], book_id=d['book_id'],
+                            source_id=d['source_id'], revision_id=d['source']['revision_id'],
+                            path='data/' + path, text_sha256=d['text_sha256'],
+                            title=works[d['work_id']] + ' · ' + d['book_id'].split('-')[-1])
+        return d
+
+    closed = [r for r in ledger['readings'] if 'minister_study' in r]
+    recent = {r['chapter_id']: chapter(r['chapter_id']) for r in closed}
+    report(directory, closed, recent, biography_inventories=ledger['biography_inventories'])
+    excerpts = [r for r in ledger.get('excerpt_readings', []) if 'minister_study' in r]
+    for row in closed + excerpts:
+        cid, uid = row['chapter_id'], row['unit_id']
+        d, study = chapter(cid), row['minister_study']
+        require(uid not in seen and row['kind'] == ('excerpt' if row in excerpts else 'biography')
+                and all(d[k] == row[k] for k in ('source_id', 'work_id', 'book_id'))
+                and row['paragraph_ids'] == [p['id'] for p in d['paragraphs']]
+                and row['human_reviewed'] is False and row['unresolved'] and study['findings'], uid)
+        seen.add(uid)
+        pid, = row['focus_person_ids']
+        person = people[pid]
+        role = study['focus_role']
+        require(person['status'] == 'active' and person['id'] == pid
+                and read_json(root / f'data/corpus/profiles/{pid}.json')['id'] == pid, pid)
+        if role == 'father':
+            require(person['label'].startswith('陳宣帝') and '陳宣帝子也' in d['paragraphs'][0]['text'], uid)
+        else:
+            require(role == 'subject' and person['label'].split('〔')[0].split('（')[0] == study['name'], pid)
+        if 'cell_id' in study:
+            bio = cells[study['table_id'], study['cell_id']]
+            require(bio['name'] == study['name'] and bio['target']['chapter_id'] == cid
+                    and bio['target']['paragraph_id'] == row['paragraph_ids'][0], study['cell_id'])
+        linked = False
+        for finding in study['findings']:
+            fid = finding['id']
+            require(fid not in seen and fid.startswith(cid + '#') and finding['note']
+                    and any(e['chapter_id'] == cid for e in finding['evidence']), fid)
+            seen.add(fid)
+            for e in finding['evidence']:
+                src = chapter(e['chapter_id'])
+                require(src['source_id'] == e['source_id']
+                        and src['source']['revision_id'] == e['revision_id'], fid)
+                p, = [p for p in src['paragraphs'] if p['id'] == e['paragraph_id']]
+                a, b = e['start'], e['end']
+                require(0 <= a < b <= len(p['text'])
+                        and sha256(p['text'][a:b].encode()).hexdigest() == e['sha256'], fid)
+                linked |= any(m['person_id'] == pid and a <= m['start'] < m['end'] <= b
+                              for m in p['mentions'])
+        require(linked or role == 'father', uid)
+        studies.append(dict(unit=uid, chapter=cid, person=pid, label=person['label'],
+                            kind=row['kind'], start=row['paragraph_ids'][0],
+                            unresolved=row['unresolved'], **study))
+    return dict(sources=sources, studies=studies)
+
+
+def render(root=ROOT):
+    data = json.dumps(export(root), ensure_ascii=False, separators=(',', ':'))
+    return '// Generated by python3 -m scripts.minister_readings\nexport default ' + data + ';\n'
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    output = ROOT / 'assets/minister-data.js'
+    expected = render()
+    if args.check:
+        require(output.read_text() == expected, output)
+    else:
+        output.write_text(expected)

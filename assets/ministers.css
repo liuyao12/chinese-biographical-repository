@@ -1,0 +1,64 @@
+:root {
+  --ink:#183f37; --red:#903e29; --rule:#d6dbcd; --paper:#fffefa;
+  --serif:"Songti TC","Noto Serif CJK TC","PMingLiU",serif;
+  font:15px/1.65 system-ui,sans-serif; color:var(--ink); background:#f8f7f0;
+}
+* { box-sizing:border-box; font-weight:400 }
+body,figure,blockquote,h1,h2,h3,p { margin:0 }
+a { color:inherit; text-underline-offset:.26em; text-decoration-color:#94aaa2 }
+a:hover { color:var(--red); text-decoration-color:currentColor }
+header { display:flex; align-items:center; gap:1.3rem; padding:1rem 4vw; border-bottom:1px solid var(--rule) }
+header div { margin-left:auto; display:flex; flex:none }
+.brand { font:1.6rem var(--serif); letter-spacing:.15em; color:var(--red); text-decoration:none; flex:none }
+button { border:1px solid var(--rule); color:inherit; background:var(--paper); padding:.45rem .65rem; cursor:pointer }
+[aria-pressed="true"] { color:white; background:var(--ink) }
+main { width:min(1120px,92vw); margin:3rem auto; display:grid; grid-template-columns:245px minmax(0,1fr); gap:5vw }
+aside { position:sticky; top:1.6rem; align-self:start; max-height:calc(100dvh - 3rem); overflow:auto }
+.eyebrow,footer { color:var(--red); font-size:.9rem }
+h1 { font:2rem/1.35 var(--serif); margin:.4rem 0 1.6rem }
+nav { border-bottom:1px solid var(--rule) }
+nav a { display:flex; align-items:center; justify-content:space-between; padding:.65rem .8rem; font:1.23rem var(--serif); border-top:1px solid var(--rule); text-decoration:none }
+nav small { font: .8rem system-ui,sans-serif }
+nav a[aria-current] { color:var(--paper); background:var(--ink) }
+.review { color:#566760; font-size:.88rem; margin:1rem .5rem }
+.song-select { margin-top:.8rem; padding:.55rem; color:var(--ink); background:var(--paper); border:1px solid var(--rule); font:1.15rem var(--serif); width:100% }
+.song-study summary { cursor:pointer; color:var(--red); padding:.5rem 0 }
+.song-study details { border-top:1px solid var(--rule) }
+.song-study details p { font:1.17rem/1.9 var(--serif); overflow-wrap:anywhere }
+.song-study sup { color:var(--red); padding-right:.65rem }
+.song-study mark { background:none; color:inherit }
+.song-study .links { margin-top:.7rem; border-color:var(--rule); padding-bottom:.7rem }
+.song-study section { padding:1.1rem 0 .7rem }
+.song-study section details { border:0 }
+article:focus { outline:none }
+h2 { font:2.8rem/1.4 var(--serif); margin:.4rem 0 }
+h2 small { font-size:1.2rem; color:#52675a; display:inline-block }
+.links,figcaption { display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; font-size:.9rem }
+.links { padding-bottom:1.4rem; border-bottom:1px solid var(--ink) }
+section,footer { padding-top:1.8rem }
+h3 { font:1.55rem/1.5 var(--serif) }
+p { margin:.45rem 0 1rem; color:#374940; font-size:1.03rem; line-height:1.9 }
+.evidence { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:var(--rule); border-block:1px solid var(--rule) }
+figure { background:var(--paper); padding:1rem 1.25rem; display:flex; flex-direction:column; justify-content:space-between }
+figure:last-child:nth-child(odd) { grid-column:1/-1 }
+blockquote { font:1.23rem/1.9 var(--serif); color:#292e24 }
+figcaption { margin-top:.8rem; font-size:.8rem; gap:.35rem 1rem }
+figcaption a+a { color:#52675a }
+@media (max-width:940px) {
+  main { display:block; margin:1.6rem auto }
+  aside { position:static; max-height:none; overflow:visible }
+  h1 { margin:0 0 1rem; font-size:1.7rem }
+  nav { display:grid; grid-template-columns:repeat(3,1fr) }
+  nav a { padding:.55rem; font-size:1.1rem }
+  .review { margin:.7rem 0 1.6rem; line-height:1.6 }
+}
+@media (max-width:650px) {
+  :root { font-size:14px }
+  header { gap:.75rem }
+  .brand { font-size:1.35rem }
+  nav a { flex-direction:column; gap:.2rem }
+  h2 { font-size:2.1rem }
+  h2 small { font-size:1.05rem }
+  .evidence { grid-template-columns:1fr }
+  figure { padding:.8rem 1rem }
+}
