@@ -2,7 +2,7 @@ import json
 import unittest
 
 from scripts.corpus_overlay import edited_inputs
-from scripts.tang_ministers import INDEX, PUBLIC, ROOT, render, parallel_readings
+from scripts.tang_ministers import INDEX, NOTES, PUBLIC, ROOT, render, parallel_readings
 
 
 class TangMinisterTests(unittest.TestCase):
@@ -20,6 +20,20 @@ class TangMinisterTests(unittest.TestCase):
 
     def test_export(self):
         self.assertEqual(PUBLIC.read_text(), render())
+
+    def test_missing_witness_note(self):
+        rows = json.loads(INDEX.read_text())['rows']
+        parallel_readings(rows)
+        source = NOTES.read_text(encoding='utf-8')
+        for name, witness in [('陸贄', 'J'), ('蕭寘', 'X')]:
+            note = next(r for r in rows if r['name'] == name)['studies'][witness]
+            with self.subTest(name=name), edited_inputs(ROOT):
+                with open(NOTES, 'w', encoding='utf-8') as f:
+                    f.write(source.replace(note, '', 1))
+                with self.assertRaises(ValueError):
+                    parallel_readings(rows)
+            self.assertEqual(NOTES.read_text(encoding='utf-8'), source)
+            parallel_readings(rows)
 
     def test_reject_dangling_citations(self):
         original = INDEX.read_bytes()

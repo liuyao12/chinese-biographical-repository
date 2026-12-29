@@ -10,10 +10,15 @@ test('both histories have an explicit result per entry', () => {
   assert.equal(Object.keys(volumes).length,407);
   assert.equal(new Set(rows.map(r=>r.name)).size,rows.length);
   assert.equal(rows.filter(r=>r.reading).length,5);
+  assert.equal(rows.filter(r=>r.studies).length,351);
+  assert.equal(rows.filter(r=>r.studies?.X).length,345);
+  assert.equal(rows.filter(r=>r.studies?.J).length,337);
   assert.equal(rows.filter(r=>r.compare).length,28);
   assert.equal(rows.filter(r=>r.openings?.X && r.openings?.J).length,109);
   for (const row of rows) for (const w of ['X','J']) {
     const [kind,spans]=row[w];
+    assert.equal(Boolean(row.studies?.[w]),['heading','attached','inline','embedded'].includes(kind));
+    assert.ok(row.studies || row.note);
     assert.ok(labels[kind]);
     assert.equal(kind==='missing',spans.length===0);
     for (const [volume,a,b] of spans) {

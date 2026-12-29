@@ -24,7 +24,15 @@ The [Chinese](https://zh.wikipedia.org/w/index.php?oldid=95975227) and [English]
 
 For 裴居道 compare [the chronological table](https://zh.wikisource.org/w/index.php?oldid=14169118) at lines 835, 859 and 872, [the New History annals](https://zh.wikisource.org/w/index.php?oldid=14168986) at lines 54, 70 and 86, and [the Old History annals](https://zh.wikisource.org/w/index.php?oldid=14168863) at lines 40 and 52. In the first two years of 垂拱 the New History table and annals reverse the order of 內史 and 納言. Retain the three accounts separately.
 
-## Following up individual entries
+## Individual readings
+
+Each of the 662 identified narratives has its own reading. They cover 344 people, with both accounts located for 318, only the New History for 19 and only the Old History for seven. The 20 shorter notices add seven further people. The resulting 682 notes cover 351 of the 382 entries. Four further entries concern later emperors whose principal accounts are in the annals. The other 27 have only scattered evidence in this search. Each of these 31 entries has a separate explanation in the concordance. The exporter checks these distinctions for each witness before writing the reader.
+
+The bibliography contains 57 references linked to 70 people. It distinguishes modern research, historical commentary and other sources. Each record gives the evidence used and marks limits such as access to an abstract. The base texts are fixed digital transcriptions. Reports of variants in other editions and inscriptions remain separate from them.
+
+For example, in the [Lu family table, line 421](https://zh.wikisource.org/w/index.php?oldid=14169173) the cell immediately before 陸贄 reads 灞, while the [Old History, volume 139, line 3](https://zh.wikisource.org/w/index.php?oldid=14168591) names his father 侃. [沈炳震's note on the Lu family](https://www.shidianguji.com/book/SK0724/chapter/1l9yzkm4r6338) draws on the biography itself. It therefore adds a reading of the evidence without supplying another witness to the father's name.
+
+The Old History, volume 139, line 111, records imperial praise for 陸贄's frontier proposal. The [New History, volume 157, lines 86–88](https://zh.wikisource.org/w/index.php?oldid=14169359) says explicitly that the emperor declined to act on it. Following [黃清連, notes 96–100](https://www11.ihp.sinica.edu.tw/storage/w2_file/3264LxHCzRq.pdf#page=30), compare [Old History, volume 16, line 39](https://zh.wikisource.org/w/index.php?oldid=14168639). Troops were still rotating to the frontier in 821. The approval there concerns 李聽's request to use the allowances of 3,000 men to recruit 1,500 locally.
 
 The individual readings in `corpus/tang-parallel-readings.txt` follow the lookup name, New History, Old History order. Empty fields make no claim. The exporter attaches each judgment only to the named row and corresponding witness ranges, including shared family passages. The ranges retain their original indexing categories. The passages for 李元素 and 張錫 under their families are substantial despite the absence of separate headings. The notes and their research references are AI editorial drafts. Only the closed-reading ledger records formal chapter completion against registered paragraphs and identities.
 

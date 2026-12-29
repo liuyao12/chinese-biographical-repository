@@ -72,8 +72,13 @@ def witnesses(volumes, cache, fetch):
 def parallel_readings(rows):
     """Join editorial annotations to existing loci, keeping the two voices separate."""
     by_name = {r['name']:r for r in rows}
+    for row in rows:
+        row.pop('studies', None)
+        row.pop('research', None)
     seen = set()
-    for line in NOTES.read_text(encoding='utf-8').splitlines():
+    with open(NOTES, encoding='utf-8') as f:
+        lines = f.read().splitlines()
+    for line in lines:
         n, x, j = line.split('|')
         require(n in by_name and n not in seen and (x or j), n)
         seen.add(n)
@@ -85,6 +90,10 @@ def parallel_readings(rows):
             kind, spans = row[w]
             require(kind in NARRATIVE | {'embedded'} and spans and note.strip()==note, (n,w))
             row['studies'][w] = note
+    for row in rows:
+        expected = {w for w in 'XJ' if row[w][0] in NARRATIVE | {'embedded'}}
+        require(set(row.get('studies', {})) == expected, ('incomplete reading', row['name']))
+        require(expected or row.get('note', '').strip(), ('unexplained entry', row['name']))
     cited = set()
     for ref in read(ROOT / 'corpus/tang-reading-bibliography.json'):
         require(ref['id'] not in cited and ref['title'] and ref['note'] and ref['names']
