@@ -97,8 +97,13 @@
     <div class="degree-tools" id="degree-tools" hidden>
       <div id="degree-key" role="group" aria-label="科名（可複選）" data-i18n-aria-label="Degrees (match any)">
         <button type="button" id="all-degrees" data-i18n="Deselect all">全不選</button>
-        <label class="degree-legend" data-degree="進士"><input type="checkbox" name="degree" value="進士"><span data-i18n="Jinshi">進士</span><span class="degree-count"></span></label>
-        <label class="degree-legend" id="hanlin-choice" data-degree="翰林" hidden><input type="checkbox" name="degree" value="翰林"><span data-i18n="Hanlin">翰林</span><span class="degree-count"></span></label>
+        <div class="jinshi-group" role="group" aria-label="進士" data-i18n-aria-label="Jinshi">
+          <label class="degree-legend" data-degree="進士"><input type="checkbox" name="degree" value="進士"><span data-i18n="Jinshi">進士</span><span class="degree-count"></span></label>
+          <div class="jinshi-children">
+            <label class="degree-legend" id="hanlin-choice" data-degree="翰林" hidden><input type="checkbox" name="degree" value="翰林"><span data-i18n="Hanlin">翰林</span><span class="degree-count"></span></label>
+            <label class="degree-legend" data-degree="未殿試"><input type="checkbox" name="degree" value="未殿試" aria-describedby="palace-note"><span data-i18n="Missed palace exam">未殿試</span><span class="degree-count"></span></label>
+          </div>
+        </div>
         <label class="degree-legend" data-degree="舉人"><input type="checkbox" name="degree" value="舉人"><span data-i18n="Juren">舉人</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="拔貢"><input type="checkbox" name="degree" value="拔貢"><span data-i18n="Bagong">拔貢</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="優貢"><input type="checkbox" name="degree" value="優貢"><span data-i18n="Yougong">優貢</span><span class="degree-count"></span></label>
@@ -107,7 +112,6 @@
         <label class="degree-legend" data-degree="恩貢"><input type="checkbox" name="degree" value="恩貢"><span data-i18n="Engong">恩貢</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="武進士"><input type="checkbox" name="degree" value="武進士"><span data-i18n="Military Jinshi">武進士</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="武舉人"><input type="checkbox" name="degree" value="武舉人"><span data-i18n="Military Juren">武舉人</span><span class="degree-count"></span></label>
-        <label class="degree-legend" data-degree="會試"><input type="checkbox" name="degree" value="會試"><span data-i18n="Metropolitan exam (palace result pending)">會試（殿試待核）</span><span class="degree-count"></span></label>
         <label class="degree-legend" data-degree="其他" title="合查各卷，尚未查得上述科名的人物。" data-i18n-title="People without any of the listed qualifications across all sources."><input type="checkbox" name="degree" value="其他"><span data-i18n="Others">其他</span><span class="degree-count"></span></label>
       </div>
       <label><span data-i18n="Select a year">選年</span> <select id="degree-year"></select></label>
@@ -120,6 +124,7 @@
       <div id="degree-plot"></div>
     </div>
     <p id="degree-coverage" hidden></p>
+    <p id="palace-note" data-i18n="Jinshi includes provisional results by metropolitan year. Only documented absences count as missed. Later passes count in their palace year.">會試中式而殿試待核者，暫按會試年列進士。未殿試只計有據可查的當科缺考者，補試登第另按殿試年計入進士。</p>
     <p id="hanlin-note" hidden data-i18n="Red within each Jinshi bar shows documented Hanlin by Jinshi year. Direct first-class appointments and all selected Shujishi count, including those later posted elsewhere. Coverage is incomplete.">進士柱內的朱紅部分為已核翰林，按進士科年統計。含一甲直授及入選庶吉士者，散館後外任亦計。名單仍在補錄。</p>
     <p data-i18n="Counts include people whose degree year is unknown. Selecting a year excludes them. Jinshi use the palace exam or degree roll year. Supplementary lists count as Fugong. Metropolitan records with unverified palace outcomes are counted by exam year.">科名按人合計，點選年份只列科年已知者。進士按實際殿試或題名年計。副榜列副貢，會試卷尚未查明殿試結果者按會試年另列。</p>
   </details>

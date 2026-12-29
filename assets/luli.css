@@ -235,7 +235,14 @@ body:not(:has(#banners:target)) header a[href="#biographies"] { display:none }
 [data-degree="恩貢"] { --series:#6d588f }
 [data-degree="武舉人"] { --series:#853926 }
 [data-degree="武進士"] { --series:#aa6520 }
-[data-degree="會試"] { --series:#56666f }
+[data-degree="未殿試"] { --series:#56666f }
+.jinshi-group { display:flex; align-items:center; gap:.2rem }
+.jinshi-children { display:grid; gap:.1rem; font-size:.93em; position:relative; padding-left:.7rem }
+.jinshi-children::before { content:""; position:absolute; inset:25% auto 25% .1rem; width:.45rem;
+  border:1px solid #879e91; border-right:none; border-radius:3px 0 0 3px }
+.jinshi-children .degree-legend { padding-block:.13rem; justify-content:flex-start }
+.jinshi-children .degree-count { min-width:3ch; margin-left:auto }
+#palace-note { font-size:.86rem; line-height:1.5; margin:.4rem 0 }
 #degree-plot i[data-degree] { background:var(--series) }
 #degree-tip { position:fixed; max-width:calc(100vw - 12px); box-sizing:border-box; z-index:20; pointer-events:none; background:#173f36; color:white; border-radius:4px; padding:.35rem .65rem; box-shadow:0 2px 8px #0002; font-size:.85rem }
 .degree-figure { --height:9rem; display:grid; grid-template-columns:2.1rem minmax(0,1fr); gap:.5rem; color:var(--rw-muted); font-size:.76rem }

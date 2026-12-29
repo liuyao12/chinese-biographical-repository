@@ -11,8 +11,8 @@ const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
 const cite = r=>citeBiography(r,ui);
 const sourceLabels=new Map();
-const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong',
-  '副貢':'Fugong','歲貢':'Suigong','恩貢':'Engong','武進士':'Military Jinshi','武舉人':'Military Juren','會試':'Metropolitan exam (palace result pending)'};
+const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','未殿試':'Missed palace exam','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong',
+  '副貢':'Fugong','歲貢':'Suigong','恩貢':'Engong','武進士':'Military Jinshi','武舉人':'Military Juren'};
 const registerLabels={huishi:'Metropolitan registers',xiangshi:'Provincial registers',other:'Other registers',tongguan:'Officials’ registers'};
 const yearNames=new Map();
 let branches;
@@ -538,7 +538,7 @@ async function open() {
   }
   const selectedTypes=()=>[...checks.keys()].filter(name=>checks.get(name).box.checked);
   let degreeYear=/^1[6-9][0-9]{2}$/.test(params.get('degreeYear'))?Number(params.get('degreeYear')):0;
-  const requested=degreeKinds.filter(d=>params.getAll('degree').includes(d)||(d==='拔貢'&&params.getAll('degree').includes('拔優待分')));
+  const requested=degreeKinds.filter(d=>params.getAll('degree').includes(d)||(d==='拔貢'&&params.getAll('degree').includes('拔優待分'))||(d==='進士'&&params.getAll('degree').includes('會試')));
   let selectedDegrees=requested.length?requested:params.get('degree')==='none'?[]:degreeKinds;
   el('degree-year').onchange=event=>{degreeYear=Number(event.target.value);update(event);};
   el('degree-key').onchange=event=>{

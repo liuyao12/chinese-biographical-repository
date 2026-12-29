@@ -732,11 +732,13 @@ function qualification(row,d) {
   return row.book_id==='mj1861'&&d.degree==='拔優待分'
     ?{degree:'拔貢',year:d.year,basis:'辛酉《明經通譜》暫依全書列拔貢。'}:d;
 }
-// An examination is a source event, never an inferred degree. Suppress
-// the pending label when another witness establishes the palace result.
+// Index provisional passes without writing them into the documented degrees.
+// A confirmed absence is session-specific, even if another year has a pass.
 function pendingMetropolitan(rows) {
-  if(rows.some(r=>r.degrees?.some(d=>d.degree==='進士')))return [];
-  return rows.filter(r=>r.book_id&&r.exam_type==='會試'&&r.session_year&&!r.same_as);
+  const verified=rows.some(r=>r.degrees?.some(d=>d.degree==='進士'));
+  const absent=new Set(rows.filter(r=>r.palace_absence).map(r=>r.session_year));
+  return rows.filter(r=>r.book_id&&r.exam_type==='會試'&&r.session_year&&
+    (r.palace_absence||(!verified&&!absent.has(r.session_year)&&!r.same_as)));
 }
 export function degreeCalendar(rows) {
   const calendar=new Map();
@@ -774,9 +776,10 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
     events.get(key).sources.push({row,d});
   }
   for(const row of pendingMetropolitan(rows)){
-    const year=row.session_year,key='會試'+year;
-    if(!events.has(key))events.set(key,{degree:'會試',year,sources:[]});
-    events.get(key).sources.push({row,d:{basis:row.book+' · '+(row.session_label||year)+'會試，殿試結果待核。'}});
+    const year=row.session_year,degree=row.palace_absence?'未殿試':'進士',key=degree+year;
+    if(!events.has(key))events.set(key,{degree,year,sources:[]});
+    events.get(key).sources.push({row,d:{provisional:!row.palace_absence,
+      basis:row.palace_absence||row.book+' · '+(row.session_label||year)+'會試，暫列進士，殿試結果待核。'}});
   }
   // The register can give an appointment without a verified Jinshi year.
   const assignments=rows.filter(r=>r.assignment);
@@ -793,14 +796,14 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
   }
   return [...events.values()].sort((a,b)=>(a.year||Infinity)-(b.year||Infinity)||order.indexOf(a.degree)-order.indexOf(b.degree))
     .map(({degree,year,sources,assignments=[]})=>{
-      const stage=stages[degree]||degree,label=year?cohortLabel(year,stage,calendar):'科年未詳';
+      const stage=degree==='未殿試'?'會試':stages[degree]||degree,label=year?cohortLabel(year,stage,calendar):'科年未詳';
       const title=examDate(label,year);
       const provincial=ranks.filter(x=>x.stage==='鄉試'&&x.year===year&&x.division==='正榜');
       const districts=unique([...provincial.map(x=>x.district),
         ...sources.map(({row:r})=>r.exam_type==='鄉試'&&r.session_year===year?r.exam_district:null)]);
       const area=districts.length===1?districts[0]:'';
       const exam=degree==='舉人'?(year?area+'鄉試舉人':'舉人'):
-        degree==='會試'&&sources.length?'會試（殿試待核）':degree;
+        degree==='未殿試'?'會試（當科未殿試）':sources.some(s=>s.d.provisional)?'進士（殿試待核）':degree;
       let rank='',more=[];
       if(degree==='進士'||degree==='會試'||degree==='武進士'){
         const palace=unique([...ranks.filter(x=>x.stage==='殿試'&&x.year===year).map(x=>x.label),
@@ -824,7 +827,7 @@ export function degreeTimeline(rows,calendar=degreeCalendar(rows)) {
 // Match people via the active source and facets, then consult all their witnesses.
 // A metropolitan session alone never supplies a palace degree date.
 export function degreeHistogram(hits,people=byPerson(hits)) {
-  const years=new Map(), totals={'進士':0,'翰林':0,'舉人':0,'拔貢':0,'優貢':0,'副貢':0,'歲貢':0,'恩貢':0,'武進士':0,'武舉人':0,'會試':0};
+  const years=new Map(), totals={'進士':0,'翰林':0,'未殿試':0,'舉人':0,'拔貢':0,'優貢':0,'副貢':0,'歲貢':0,'恩貢':0,'武進士':0,'武舉人':0};
   const undated=new Map();
   const others=new Set();
   let dated=0;
@@ -845,7 +848,7 @@ export function degreeHistogram(hits,people=byPerson(hits)) {
     if(degrees.get('進士')&&witnesses.some(r=>r.hanlin))degrees.set('翰林',degrees.get('進士'));
     let included=false;
     const counted=new Set();
-    const pending=pendingMetropolitan(witnesses).map(r=>['會試',r.session_year]);
+    const pending=pendingMetropolitan(witnesses).map(r=>[r.palace_absence?'未殿試':'進士',r.session_year]);
     for(const [degree,year] of [...degrees,...Array.from(supplementary,y=>['副貢',y]),...pending]) {
       if(!year)continue;
       if(!years.has(year))years.set(year,Object.fromEntries(Object.keys(totals).map(k=>[k,new Set()])));
