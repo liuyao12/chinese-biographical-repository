@@ -352,17 +352,22 @@ export function drawTree(container,nodes,selected,expanded) {
       count.textContent=n;
       if(children.length) {
         label.type='button';
-        const sub=branch(children);
+        // Most county and banner branches stay closed through many searches.
+        let sub;
         function expand(value) {
-          sub.hidden=!value;
+          if(value&&!sub){
+            sub=branch(children);
+            li.append(sub);
+          }
+          if(sub)sub.hidden=!value;
           label.setAttribute('aria-expanded',String(value));
           if(value) expanded.add(key);
           else expanded.delete(key);
         }
-        expand(expanded.has(key));
-        label.onclick=()=>expand(sub.hidden);
+        label.onclick=()=>expand(!expanded.has(key));
         row.append(box,label,count);
-        li.append(row,sub);
+        li.append(row);
+        expand(expanded.has(key));
       } else {
         label.prepend(box);
         row.append(label,count);
@@ -480,7 +485,9 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const study=schoolFacet(state.school,'肄業'),registrationSchool=schoolFacet(state.schoolRegister,'學籍');
   const candidates=[];
   for(const r of rows){
-    const places=matchPlaces(r,state.scope,terms,people).filter(p=>!state.place||address(p)===state.place);
+    let places=matchPlaces(r,state.scope,terms,people);
+    if(state.place)places=places.filter(p=>address(p)===state.place);
+    if(!places.length)continue;
     const station=garrison(r);
     const atStation=!stations.size||stations.has(station);
     const studies=study.accepts(r),registered=registrationSchool.accepts(r);
@@ -558,6 +565,38 @@ export function searchIndex(rows) {
     const terms=termsFor(query);
     return rows.filter(r=>matchPlaces(r,scope,terms,people).length);
   };
+}
+
+// A single timer covers the query and both year bounds. Some IMEs send a
+// final input after compositionend, others only send compositionend.
+export function bindSearchInputs(inputs,apply) {
+  let timer,composing=false;
+  function cancel(){
+    clearTimeout(timer);
+    timer=undefined;
+  }
+  function flush(){
+    if(timer===undefined||composing)return;
+    cancel();
+    apply();
+  }
+  function schedule(event){
+    cancel();
+    if(!composing&&!event.isComposing)timer=setTimeout(flush,220);
+  }
+  for(const input of inputs){
+    input.addEventListener('compositionstart',()=>{composing=true;cancel();});
+    input.addEventListener('compositionend',event=>{composing=false;schedule(event);});
+    input.addEventListener('input',schedule);
+    input.addEventListener('keydown',event=>{
+      // The multi-field form has no default submit button. Leave Enter to
+      // the IME while it is accepting a candidate, including in Safari.
+      if(event.key!=='Enter'||composing||event.isComposing||event.keyCode===229)return;
+      event.preventDefault();
+      input.form.requestSubmit();
+    });
+  }
+  return {cancel,flush,get pending(){return composing||timer!==undefined;}};
 }
 let current, pending, previousText;
 const listeners=new Set();

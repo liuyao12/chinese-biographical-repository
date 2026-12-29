@@ -1,5 +1,5 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
-import {degreeCalendar,degreeTimeline,degreeGroups,examDate,gongshengKinds,gongshengStack} from './luli.js';
+import {bindSearchInputs,degreeCalendar,degreeTimeline,degreeGroups,examDate,gongshengKinds,gongshengStack} from './luli.js';
 import {ui,bindText,t} from './i18n.js';
 import {schoolMatches,sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
@@ -9,6 +9,8 @@ const form = document.querySelector('form');
 const q=el('q'), volume=el('volume'), book=el('book');
 const bounds=[el('bornFrom'),el('bornTo')];
 const params = new URLSearchParams(location.search);
+const searchInputs=[q,...bounds];
+for(const input of searchInputs)input.value=params.get(input.id)||'';
 const cite = r=>citeBiography(r,ui);
 const sourceLabels=new Map();
 const degreeLabels={'進士':'Jinshi','翰林':'Hanlin','未殿試':'Missed palace exam','舉人':'Juren','拔貢':'Bagong','優貢':'Yougong',
@@ -424,6 +426,18 @@ function showCoverage(rows,groups) {
 }
 
 async function open() {
+  let loaded=false;
+  const search=bindSearchInputs(searchInputs,()=>{
+    if(loaded&&commitSearch()){
+      render();
+      scrollToFilters();
+    }
+  });
+  form.addEventListener('submit',event=>{
+    event.preventDefault();
+    search.flush();
+    el('toggle-filters').setAttribute('aria-expanded','false');
+  });
   let {rows}=await loadLuli();
   branches=zhouBranches(rows);
   let people=byPerson(rows),clans=clanLookup(rows);
@@ -463,7 +477,7 @@ async function open() {
   }
   book.value=params.get('book')||'';
   volumes();
-  for (const input of [volume,q,...bounds]) input.value=params.get(input.id)||'';
+  volume.value=params.get(volume.id)||'';
   const scope=el('scope');
   scope.value=params.get('scope')||'';
   const controls=[el('surname')];
@@ -551,6 +565,23 @@ async function open() {
   }
   state.place=(params.get('place')||'').replace(/^直隸順天府?/,'順天府');
   const summary=el('address-counts'), clearPlace=el('remove-place');
+  let addresses=[];
+  function drawAddresses(){
+    const table=summary.querySelector('tbody');
+    if(!summary.open){table.replaceChildren();return;}
+    table.innerHTML=addresses.map(({name,people,categories},i)=>
+      '<tr><td><button type="button" data-place="'+i+'">'+h(name)+'</button></td><td>'+people+'</td><td>'+
+      categories.map(([ji,n])=>h(ji)+' '+n).join('、')+'</td></tr>').join('');
+  }
+  summary.addEventListener('toggle',drawAddresses);
+  summary.onclick=event=>{
+    const index=event.target.dataset.place;
+    if(index===undefined) return;
+    state.place=addresses[index].name;
+    summary.open=false;
+    update(event);
+    clearPlace.focus();
+  };
   const checks=new Map();
   function registrationChoices(selected) {
     checks.clear();
@@ -624,8 +655,12 @@ async function open() {
   function render() {
     el('hanlin-choice').hidden=!allDegrees.totals.翰林;
     const matched=inSource(rows,book.value,volume.value);
-    const facets={...state,zhouBranches:branches,bornFrom:bounds[0].value,bornTo:bounds[1].value,year:picker.selected(),ji:selectedTypes(),scope:scope.value};
-    let result=filterRows(matched,facets,q.value,people);
+    // Resizes and background index refreshes must use the last submitted
+    // values, even when an IME is displaying an unfinished query.
+    const applied=new URLSearchParams(location.search);
+    const query=applied.get('q')||'';
+    const facets={...state,zhouBranches:branches,bornFrom:applied.get('bornFrom'),bornTo:applied.get('bornTo'),year:picker.selected(),ji:selectedTypes(),scope:scope.value};
+    let result=filterRows(matched,facets,query,people);
     const chart=degreeHistogram(result.hits,people);
     drawDegrees(chart,result.hits,degreeYear,selectedDegrees);
     // All includes undated biographies. Clearing the boxes keeps the other
@@ -634,9 +669,9 @@ async function open() {
     if(!selectedDegrees.length) result.hits=[];
     else if(wholePeople) {
       const ids=degreePeople(allDegrees,degreeYear,selectedDegrees);
-      result=filterRows(matched.filter(r=>ids.has(r.person_id)),facets,q.value,people);
+      result=filterRows(matched.filter(r=>ids.has(r.person_id)),facets,query,people);
     }
-    const {hits,options,addresses,tree,years,reigns}=result;
+    const {hits,options,tree,years,reigns}=result;
     for (const input of controls) {
       input.length=1;
       for(const [name,n] of options[input.id]) input.add(new Option((input.id==='surname'?clans.label(name):name)+' · '+n,name));
@@ -681,18 +716,9 @@ async function open() {
     for(const [name,{total}] of checks) total.textContent=counts.get(name)||0;
     clearPlace.hidden=!state.place;
     clearPlace.innerHTML=ui('Clear address')+' · '+h(state.place)+' ×';
+    addresses=result.addresses;
     summary.querySelector('summary').innerHTML=ui('Address counts · {count} places',{count:addresses.length});
-    summary.querySelector('tbody').innerHTML=addresses.map(({name,people,categories},i)=>
-      '<tr><td><button type="button" data-place="'+i+'">'+h(name)+'</button></td><td>'+people+'</td><td>'+
-      categories.map(([ji,n])=>h(ji)+' '+n).join('、')+'</td></tr>').join('');
-    summary.onclick=event=>{
-      const index=event.target.dataset.place;
-      if(index===undefined) return;
-      state.place=addresses[index].name;
-      summary.open=false;
-      update(event);
-      clearPlace.focus();
-    };
+    drawAddresses();
     groups=degreeGroups(hits,people,wholePeople);
     el('count').innerHTML=groups.length ? ui('People · {people}',{people:groups.length}) : ui('No matching biographies.');
     el('biography-count').innerHTML=groups.length ? ' · '+ui('Biographies · {count}',{count:countBiographies(wholePeople?groups.flatMap(([,list])=>list):hits)}) : '';
@@ -701,6 +727,7 @@ async function open() {
     showPage(idx<0?0:Math.floor(idx/pageSize));
   }
   function update(event) {
+    search.cancel();
     const atResults=toolbar.contains(event?.target||null)&&el('results').getBoundingClientRect().top<toolbar.offsetHeight;
     if(!event || event.target===book) volumes();
     const key=event?.target.dataset.geo;
@@ -747,11 +774,12 @@ async function open() {
     for(const key of picker.selected()) url.searchParams.append('year',key);
     for(const key of state.geo) url.searchParams.append('geo',key);
     for(const name of selectedTypes()) url.searchParams.append('ji',name);
-    for (const input of [q,...controls,book,volume,scope,...bounds]) {
+    for (const input of [...controls,book,volume,scope]) {
       if(input.value) url.searchParams.set(input.id,input.value);
       else url.searchParams.delete(input.id);
     }
-    history.replaceState(null,'',url);
+    if(!event||!search.pending)writeSearch(url);
+    if(url.href!==location.href)history.replaceState(null,'',url);
     render();
     if(atResults)el('results').scrollIntoView({block:'start'});
   }
@@ -780,12 +808,29 @@ async function open() {
     toggle.setAttribute('aria-expanded',String(toggle.getAttribute('aria-expanded')!=='true'));
     centerSelection(el('banner-filter'));
   });
+  function scrollToFilters(){
+    if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
+  }
+  function writeSearch(url){
+    for(const input of searchInputs){
+      if(input.value)url.searchParams.set(input.id,input.value);
+      else url.searchParams.delete(input.id);
+    }
+  }
+  function commitSearch(){
+    const url=new URL(location.href);
+    if(searchInputs.every(input=>input.value===(url.searchParams.get(input.id)||'')))return false;
+    url.hash='';
+    writeSearch(url);
+    history.replaceState(null,'',url);
+    return true;
+  }
   form.addEventListener('input',event=>{
     if(event.target===findSchool){narrowSchools();return;}
+    if(searchInputs.includes(event.target))return;
     update(event);
-    if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
+    scrollToFilters();
   });
-  form.addEventListener('submit',event=>{event.preventDefault();toggle.setAttribute('aria-expanded','false');});
   form.addEventListener('reset',event=>{
     event.preventDefault();
     for(const input of [q,...controls,book,volume,scope,...bounds]) input.value='';
@@ -795,8 +840,11 @@ async function open() {
     selectedDegrees=degreeKinds;
     update();
     el('geo').scrollTop=el('banner-filter').scrollTop=0;
-    if(toggle.offsetWidth===0 && el('biographies').getBoundingClientRect().top<0) el('biographies').scrollIntoView();
+    scrollToFilters();
   });
+  // Preserve text entered while the index was downloading.
+  loaded=true;
+  if(!search.pending)commitSearch();
   render();
   centerSelection(el('banner-filter'));
   narrowChart.addEventListener('change',render);
