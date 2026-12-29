@@ -33,6 +33,14 @@ test('reviewed names and native places agree across their printed witnesses',()=
     assert.deepEqual([lu.label,lu.sheng,lu.fu,lu.zhou],['〔德州〕呂崇修','山東','濟南府','德州']);
   }
   assert.doesNotMatch(JSON.stringify(row('jz-093-087')),/濟寧|廩膳生/);
+  const cai=row('dg1822-001-031');
+  for(const id of ['jz-093-089','dg1822nlc-001-033']){
+    const copy=row(id);
+    assert.equal(copy.person_id,cai.person_id);
+    assert.equal(copy.same_as,cai.id);
+    assert.deepEqual([copy.label,copy.sheng,copy.fu,copy.xian],['〔海康〕蔡寵','廣東','雷州府','海康縣']);
+  }
+  assert.deepEqual([cai.birth_year,cai.rank_text,cai.exam_ranks.find(r=>r.stage==='會試').position],[1775,'行一',52]);
 });
 test('1889 register distinguishes shared pages, a fragment and later palace examinations',()=>{
   const rows=inSource(corpus,'gx1889h');
