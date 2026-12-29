@@ -7,6 +7,35 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('only a documented absence excludes a presumed pass at a metropolitan session',()=>{
+  const pending={book_id:'jc',person_id:'x',exam_type:'會試',session_year:1844};
+  const absent={...pending,palace_absence:'甲辰會試乙巳補殿試'};
+  const palace={person_id:'x',degrees:[{degree:'進士',year:1845}]};
+  assert.equal(degreeHistogram([pending]).totals.進士,1);
+  assert.equal(degreeHistogram([pending]).totals.未殿試,0);
+  assert.equal(degreeTimeline([pending])[0].exam,'進士（殿試待核）');
+  assert.equal(degreeHistogram([pending,palace]).totals.未殿試,0);
+  assert.equal(degreeHistogram([absent,pending]).totals.進士,0);
+  const chart=degreeHistogram([absent,absent,palace]);
+  assert.equal(chart.years.get(1844).進士.size,0);
+  assert.equal(chart.years.get(1844).未殿試.size,1);
+  assert.equal(chart.years.get(1845).進士.size,1);
+  assert.equal(degreePeople(chart,0,['進士','未殿試']).size,1);
+  const people=byPerson(corpus);
+  assert.equal(degreeHistogram(inSource(corpus,'jc'),people).others.size,0);
+  const person=id=>people.get(corpus.find(r=>r.id===id).person_id);
+  assert.deepEqual(degreeTimeline(person('jc-013-259')).slice(-2).map(d=>[d.year,d.degree]),[[1844,'未殿試'],[1845,'進士']]);
+  for(const id of ['jc-083-095','jc-084-001'])assert.equal(degreeTimeline(person(id)).at(-1).year,1898);
+  for(const [id,n,a,b] of [['jc-053-241','高祚昌',1882,1883],['jc-081-083','王照',1891,1894]]){
+    const rows=person(id);
+    assert.ok(rows.every(r=>r.name===n));
+    assert.equal(groupReprints(rows).length,1);
+    assert.deepEqual(degreeTimeline(rows).map(d=>d.year),[a,b]);
+  }
+  const military=degreeTimeline(person('jc-092-001')).at(-1);
+  assert.equal(military.degree,'武進士');
+  assert.equal(military.rank,'殿試一甲第1名');
+});
 test('corrected Jicheng headings retain both editions and distinct examinations',()=>{
   const lookup=searchIndex(corpus);
   for(const name of '嚴辰 胥瑞瑢 唐啟蔭 潘自彊 劉溎年 王榮琯 蔣啟勛 李瓘輝 曹秉濬 黃紹薪 文澂 李銘霍 夏子鐊 張建勲 黃中瓚 歐陽烜 施錫衞 慕榮榦 張文璿 歐陽銜 羅德綍 胡喬年 沈鎔經 何粹然 陸廷黻 張礽杰 石成峯 屈傳珩 春溥 李士瓚 孫浤澤 俞冠羣 孫贊清 傅譽蓀 嚴家讓 江澍畇 何式璜 沈恩棨 夏銜'.split(' ')){
@@ -110,7 +139,7 @@ test('register assignments quote only sourced wording, after the three exam stag
   assert.ok(filterRows(corpus,{},'欽點主事籤分戶部').hits.some(r=>r.name==='毛繡虎'));
   assert.equal(corpus.find(r=>r.id==='xf1856-003-083').assignment.wording,'欽點翰林院修撰');
   assert.equal(corpus.find(r=>r.id==='xf1856-004-062').assignment.wording,'欽授翰林院編修');
-  assert.equal(degreeHistogram([{...liu,degrees:[]}]).totals.進士,0);
+  assert.equal(degreeHistogram([{...liu,degrees:[]}]).totals.進士,1);
 });
 test('the two editions agree on the distinct surnames of 朱福基 and 宋培之',()=>{
   const rows=corpus.filter(r=>['llp-10158','llp-11284'].includes(r.person_id));
@@ -162,16 +191,14 @@ test('the 1850 audience and the 1861 register retain distinct sessions and indiv
   assert.ok(bg.every(r=>r.session_year===1850&&r.exam_type==='朝考'));
   assert.equal(degreeHistogram(bg).years.get(1849).拔貢.size,186);
   assert.equal(byPerson(mj).size,878);
-  assert.ok(mj.every(r=>r.session_year===1861));
-  assert.equal(degreeHistogram(mj).years.get(1861).拔貢.size,24);
+  assert.ok(mj.every(r=>r.session_year===1861&&r.exam_type==='拔貢'));
+  assert.equal(degreeHistogram(mj).years.get(1861).拔貢.size,878);
   const cohort=degreeHistogram(mj,byPerson(corpus)).years.get(1861);
-  assert.equal(cohort.拔貢.size,29);
-  assert.equal(cohort.拔優待分.size,849);
+  assert.equal(cohort.拔貢.size,878);
   const yu=searchIndex(mj)('于觀霖');
   assert.deepEqual(yu.map(r=>r.name),['于瑞霖']);
   assert.deepEqual(degreeTimeline(yu).map(d=>[d.degree,d.year]),[['拔貢',1861],['舉人',1864],['進士',1877]]);
   assert.equal(cohort.優貢.size,0);
-  assert.ok([...cohort.拔貢].every(id=>!cohort.拔優待分.has(id)));
   for(const name of ['嚴其琛','姜利仁','李鐵林','榮慶'])
     assert.ok(cohort.拔貢.has(mj.find(r=>r.name===name).person_id));
   assert.equal(mj.find(r=>r.name==='榮慶').person_id,corpus.find(r=>r.id==='jc-381-199').person_id);
@@ -199,8 +226,8 @@ test('the histogram counts each person once per degree across witnesses and skip
   const pending={...r,person_id:'three'};
   const chart=degreeHistogram([r,b,pending],byPerson([r,a,a,b,pending]));
   assert.deepEqual([...chart.years.keys()],[1810,1817]);
-  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','翰林','舉人','拔貢','優貢','副貢','歲貢','恩貢','武舉人','拔優待分']);
-  assert.deepEqual(chart.totals,{進士:1,翰林:0,舉人:2,拔貢:0,優貢:0,副貢:0,歲貢:0,恩貢:0,武舉人:0,拔優待分:0});
+  assert.deepEqual(Object.keys(chart.years.get(1817)),['進士','翰林','未殿試','舉人','拔貢','優貢','副貢','歲貢','恩貢','武進士','武舉人']);
+  assert.deepEqual(chart.totals,{進士:1,翰林:0,舉人:2,拔貢:0,優貢:0,副貢:0,歲貢:0,恩貢:0,武進士:0,武舉人:0,未殿試:0});
   assert.equal(chart.dated,2);
   assert.equal(degreeHistogram([a,{...r,degrees:[{degree:'進士',year:1814}]}]).totals.進士,0);
   const people=byPerson(corpus);
@@ -315,7 +342,7 @@ test('register groups preserve separate book and person counts',()=>{
   const row={person_id:'A',degrees:[{degree:'拔貢',year:1789},{degree:'優貢',year:1788}]};
   const chart=degreeHistogram([row,row]);
   assert.equal(chart.dated,1);
-  assert.deepEqual(chart.totals,{進士:0,翰林:0,舉人:0,拔貢:1,優貢:1,副貢:0,歲貢:0,恩貢:0,武舉人:0,拔優待分:0});
+  assert.deepEqual(chart.totals,{進士:0,翰林:0,舉人:0,拔貢:1,優貢:1,副貢:0,歲貢:0,恩貢:0,武進士:0,武舉人:0,未殿試:0});
 });
 test('the 1856 register separates the exam session from later and disputed degrees',()=>{
   const source=inSource(corpus,'xf1856');
@@ -375,10 +402,10 @@ test('places and degree evidence are attached to the correct witnesses',()=>{
   for(const r of corpus) for(const d of r.degrees||[]){
     assert.deepEqual(Object.keys(d).sort(),d.palace?['basis','degree','palace','year']:['basis','degree','year']);
     if(d.palace){
-      assert.equal(d.degree,'進士');
+      assert.ok(['進士','武進士'].includes(d.degree));
       assert.match(d.palace,/^殿試[一二三]甲第[1-9]\d*名$/u);
     }
-    assert.ok(['舉人','進士','拔貢','優貢','歲貢','副貢','恩貢','武舉人','拔優待分'].includes(d.degree)&&
+    assert.ok(['舉人','進士','拔貢','優貢','歲貢','副貢','恩貢','武進士','武舉人'].includes(d.degree)&&
       (d.year===null||Number.isInteger(d.year))&&d.basis);
     if(d.year===null||d.degree==='副貢')continue;
     const key=r.person_id+d.degree;
@@ -576,6 +603,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('degrees');
   allowed.add('hanlin');
   allowed.add('assignment');
+  allowed.add('palace_absence');
   allowed.add('schools');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
@@ -631,7 +659,10 @@ test('each biography has its own source locator and text-only public fields',()=
     }else if(prev && r.printed_first<=prev.printed_last){
       const base=prev.id.split('-').slice(0,3).join('-');
       assert.equal(r.id,base+'-'+(Number(prev.id.split('-')[3]||1)+1));
-      assert.notEqual(r.person_id,prev.person_id);
+      if(['jc-053-241','jc-081-083'].includes(base)){
+        assert.equal(r.person_id,prev.person_id);
+        assert.equal(r.same_as,prev.id);
+      }else assert.notEqual(r.person_id,prev.person_id);
       assert.deepEqual(citation(r),citation(prev));
     }
     last.set(locator,r);
@@ -1674,7 +1705,12 @@ test('reprints point directly to a public source for the same person and exam',(
     assert.ok(original&&!original.same_as);
     assert.equal(original.person_id,r.person_id);
     for(const key of ['session_year','exam_type']){
-      if(r[key]&&original[key])assert.equal(original[key],r[key]);
+      if(['jc-053-241-2','jc-081-083-2'].includes(r.id)){
+        assert.equal(original.id,r.id.slice(0,-2));
+        assert.equal(original.exam_type,'會試');
+        assert.equal(r.exam_type,'鄉試');
+        assert.ok(r.session_year<original.session_year);
+      }else if(r[key]&&original[key])assert.equal(original[key],r[key]);
     }
   }
   assert.equal(ids.get('jz-093-147').same_as,'dg1822-001-061');
