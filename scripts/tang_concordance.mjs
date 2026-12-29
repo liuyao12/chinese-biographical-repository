@@ -26,7 +26,7 @@ const titles={X:'新唐書',J:'舊唐書',Z:'資治通鑑'};
 const locate=([key,a,b=a])=>titles[key[0]]+volumes[key].title+' '+a+(b===a?'':'–'+b);
 line(['查考名','異名與參照形','來源分組','世系表格ID','表文及旁證行號',
   ...['新唐書','舊唐書'].flatMap(w=>['範圍','卷與行號','固定版本','續卷','CBR段落ID'].map(c=>w+c)),
-  '辨析','通讀札記ID','表文及旁證固定版本','查考線索']);
+  '辨析','通讀札記ID','表文及旁證固定版本','查考線索','新唐書逐傳辨析（AI 初稿）','舊唐書逐傳辨析（AI 初稿）','研究參照']);
 for (const row of rows) {
   const evidence=[...(row.prose?[row.prose]:[]),...(row.imperial||[]),...row.calendar,...(row.related||[])];
   const output=[row.name,row.forms.join('、'),scopes[row.scope],
@@ -84,7 +84,11 @@ for (const row of rows) {
     }
   }
   line([...output,row.note||'',row.reading||'',evidence.map(([k])=>fixed(volumes[k])).join(' '),
-    (row.leads||[]).map(([lang,id])=>'https://'+lang+'.wikipedia.org/w/index.php?oldid='+id).join(' ')]);
+    (row.leads||[]).map(([lang,id])=>'https://'+lang+'.wikipedia.org/w/index.php?oldid='+id).join(' '),
+    row.studies?.X||'',row.studies?.J||'',(row.research||[]).map(id=>{
+      const ref=data.bibliography[id];
+      return [ref.title,ref.url,ref.note].join(' ');
+    }).join(' ｜ ')]);
 }
 await mkdir(dir,{recursive:true});
 await writeFile(join(dir,'CBR-Tang-openings.csv'),'\ufeff'+openings.join('\r\n')+'\r\n');

@@ -14,6 +14,8 @@ from .quotation_refs import Quotations
 
 INDEX = ROOT / 'corpus/tang-minister-ranges.json'
 PUBLIC = ROOT / 'assets/tang-minister-data.js'
+NOTES = ROOT / 'corpus/tang-parallel-readings.txt'
+NARRATIVE = {'heading','attached','inline'}
 KINDS = {'heading', 'attached', 'inline', 'embedded', 'lead', 'annals', 'missing'}
 COMPOUND = set('長孫 宇文 令狐 豆盧 皇甫 夏侯 獨孤 第五 上官 歐陽'.split())
 WORKS = {'X':('w-xintangshu','新唐書'), 'J':('w-jiutangshu','舊唐書'),
@@ -67,9 +69,37 @@ def witnesses(volumes, cache, fetch):
     return lines
 
 
+def parallel_readings(rows):
+    """Join editorial annotations to existing loci, keeping the two voices separate."""
+    by_name = {r['name']:r for r in rows}
+    seen = set()
+    for line in NOTES.read_text(encoding='utf-8').splitlines():
+        n, x, j = line.split('|')
+        require(n in by_name and n not in seen and (x or j), n)
+        seen.add(n)
+        row = by_name[n]
+        row['studies'] = {}
+        for w,note in zip('XJ',(x,j)):
+            if not note:
+                continue
+            kind, spans = row[w]
+            require(kind in NARRATIVE | {'embedded'} and spans and note.strip()==note, (n,w))
+            row['studies'][w] = note
+    cited = set()
+    for ref in read(ROOT / 'corpus/tang-reading-bibliography.json'):
+        require(ref['id'] not in cited and ref['title'] and ref['note'] and ref['names']
+                and ref['url'].startswith('https://') and set(ref['names']) <= seen, ref['id'])
+        cited.add(ref['id'])
+        for n in ref['names']:
+            by_name[n].setdefault('research', []).append(ref['id'])
+
+
 def render(cache=None, fetch=False):
     data = read(INDEX)
     rows, volumes = data['rows'], data['volumes']
+    parallel_readings(rows)
+    data['bibliography'] = {r['id']:{k:r[k] for k in ('title','url','note')}
+                            for r in read(ROOT / 'corpus/tang-reading-bibliography.json')}
     books = {code + str(b['number']) + (b['part'] or ''): b for w in read(ROOT / DIRECTORY)['works']
              for code, (work, _) in WORKS.items() if w['work_id']==work
              for b in w['books'] if (code=='X' and (b['number']<=10 or 61<=b['number']<=63

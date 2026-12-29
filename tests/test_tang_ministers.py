@@ -2,10 +2,22 @@ import json
 import unittest
 
 from scripts.corpus_overlay import edited_inputs
-from scripts.tang_ministers import INDEX, PUBLIC, ROOT, render
+from scripts.tang_ministers import INDEX, PUBLIC, ROOT, render, parallel_readings
 
 
 class TangMinisterTests(unittest.TestCase):
+    def test_separate_accounts(self):
+        rows = json.loads(INDEX.read_text())['rows']
+        parallel_readings(rows)
+        by_name = {r['name']:r for r in rows}
+        self.assertIn('道茂', by_name['孫茂道']['studies']['X'])
+        self.assertIn('茂道', by_name['孫茂道']['studies']['J'])
+        self.assertNotIn('J', by_name['陸希聲']['studies'])
+        self.assertNotEqual(by_name['蘇檢']['studies'], by_name['韋貽範']['studies'])
+        by_name['孫茂道']['X'] = ['missing', []]
+        with self.assertRaises(ValueError):
+            parallel_readings(rows)
+
     def test_export(self):
         self.assertEqual(PUBLIC.read_text(), render())
 

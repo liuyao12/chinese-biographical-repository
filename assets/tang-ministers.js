@@ -13,6 +13,8 @@ const filters = {
   'All entries':()=>true,
   ...Object.fromEntries(Object.entries(scopes).map(([scope,key])=>[key,row=>row.scope===scope])),
   'Both biographies':row=>['X','J'].every(w=>['heading','attached','inline'].includes(row[w][0])),
+  'Individual studies':row=>!!row.studies,
+  'Awaiting study':row=>['X','J'].some(w=>['heading','attached','inline','embedded'].includes(row[w][0]) && !row.studies?.[w] && !(w==='X' && row.reading)),
   'Differing origin phrases':row=>row.compare,
   'Opening comparisons':row=>row.openings?.X && row.openings?.J,
   'Embedded or attached':row=>['X','J'].some(w=>['attached','inline','embedded'].includes(row[w][0])),
@@ -30,8 +32,11 @@ const name = () => {
   try {return decodeURIComponent(location.hash.slice(1)) || rows[0].name;} catch {return '';}
 };
 function list() {
-  const matches = rows.filter(row=>filters[filter.value](row) &&
-    [row.name,...row.forms].some(v=>v.includes(input.value.trim())));
+  const query = input.value.trim();
+  const candidates = rows.filter(filters[filter.value]);
+  const exact = query && candidates.filter(row=>[row.name,...row.forms].includes(query));
+  const matches = exact.length ? exact : candidates.filter(row=>
+    [row.name,...row.forms,...Object.values(row.studies||{})].some(v=>v.includes(query)));
   bindText($('output'),'{count} of {total}',{count:matches.length,total:rows.length});
   nav.innerHTML = matches.map(r=>'<a lang="zh-Hant" href="#'+encodeURIComponent(r.name)+'"'+
     (r.name===name()?' aria-current="page"':'')+'>'+h(r.name)+'<small>'+
@@ -76,6 +81,7 @@ function column(r,w) {
   const opening=r.openings?.[w];
   return '<section><h3 lang="zh-Hant">'+book[w]+'<small>'+ui(labels[kind])+'</small></h3>'+
     (opening?'<div lang="zh-Hant" class="opening" data-record="'+h(JSON.stringify(opening))+'"></div>':'')+
+    (r.studies?.[w]?'<div class="study"><small>'+ui('Editorial reading · AI draft')+'</small><p lang="zh-Hant">'+h(r.studies[w])+'</p></div>':'')+
     (kind==='lead'?'<p class="review">'+ui('A related passage only. No separate account located.')+'</p>':'')+
     (kind==='missing'?'<p>'+ui('No secure match in the checked transcription. The name may occur in another form.')+'</p>':'')+
     spans.map(span=>figure(span,r.passages?.[w])).join('')+'</section>';
@@ -96,6 +102,10 @@ function show() {
     (r.cells||[]).map(([,id])=>'<a href="chancellors.html#cell='+encodeURIComponent(id)+'">'+ui('Source cell')+' ↗</a>').join('')+
     (r.reading?'<a href="ministers.html#'+encodeURIComponent(r.reading)+'">'+ui('Reading notes')+' ↗</a>':'')+'</div>'+
     '<div class="sources">'+(r.note?'<p lang="zh-Hant">'+h(r.note)+'</p>':'')+
+    (r.research||[]).map(id=>{
+      const ref=data.bibliography[id];
+      return '<p lang="zh-Hant"><a target="_blank" rel="noopener noreferrer" href="'+h(ref.url)+'">'+h(ref.title)+' ↗</a>　'+h(ref.note)+'</p>';
+    }).join('')+
     '<details><summary>'+ui('Table and related passages ({count})',{count:unique.length})+'</summary>'+
     unique.map(ref=>figure(ref)).join('')+
     (r.leads||[]).map(([lang,revision])=>'<a href="https://'+lang+

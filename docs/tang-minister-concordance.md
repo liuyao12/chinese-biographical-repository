@@ -7,11 +7,11 @@ The search included every division of the biographical volumes of both histories
 | Classification | New History | Old History |
 | --- | ---: | ---: |
 | Named heading | 233 | 248 |
-| Attached biography | 79 | 62 |
+| Attached biography | 79 | 61 |
 | Unheaded narrative | 25 | 16 |
 | Short notice in another account | 8 | 12 |
 | Imperial annals for later emperors | 4 | 4 |
-| Other evidence only | 33 | 35 |
+| Other evidence only | 33 | 36 |
 | No secure passage found | 0 | 5 |
 
 The first three categories coincide for 318 subjects. The five outstanding Old History searches are 陸希聲、韋弘敏、沈君諒、李景諶、武什方. The [Comprehensive Mirror 203](https://zh.wikisource.org/w/index.php?oldid=14175190), [205](https://zh.wikisource.org/w/index.php?oldid=14175194) and [260](https://zh.wikisource.org/w/index.php?oldid=14175316) supply independent comparisons for all five. In particular, the prince in Old History 107 is an unsafe match for the minister 王璿. Absence from this search does not establish textual loss. There is positive evidence for a different case. The [New History, volume 101, line 72](https://zh.wikisource.org/w/index.php?oldid=14169236) explicitly reports the loss of 蕭寘’s biography. The [Old History, volume 179, line 12](https://zh.wikisource.org/w/index.php?oldid=14168682) supplies a genealogical notice in his son's account.
@@ -26,6 +26,12 @@ For 裴居道 compare [the chronological table](https://zh.wikisource.org/w/inde
 
 ## Following up individual entries
 
+The individual readings in `corpus/tang-parallel-readings.txt` follow the lookup name, New History, Old History order. Empty fields make no claim. The exporter attaches each judgment only to the named row and corresponding witness ranges, including shared family passages. The ranges retain their original indexing categories. The passages for 李元素 and 張錫 under their families are substantial despite the absence of separate headings. The notes and their research references are AI editorial drafts. Only the closed-reading ledger records formal chapter completion against registered paragraphs and identities.
+
+The earlier index misassigned an account of 唐扶 to 魏扶. Compare [Old History 190下, lines 112–126](https://zh.wikisource.org/w/index.php?oldid=14168728) under 唐次 and [New History 89, lines 84–90](https://zh.wikisource.org/w/index.php?oldid=14169212) with the [Tang family table, line 1036](https://zh.wikisource.org/w/index.php?oldid=14169177). The name 雲翔, the Fujian appointment and the prison remissions belong to 唐扶. The [Old History annals, lines 69 and 112](https://zh.wikisource.org/w/index.php?oldid=14168722) supply independent evidence for the chancellor. His corresponding [New History annals, lines 517 and 531](https://zh.wikisource.org/w/index.php?oldid=14168995) put his death before the Old History's recorded dismissal.
+
+For 格輔元, [Luo Zhenyu's colophon, scan pages 103–106](https://upload.wikimedia.org/wikipedia/commons/c/cc/SSID-13369514_%E4%B8%99%E5%AF%85%E7%A8%BF.pdf#page=103) distinguishes the two brothers and supports assigning the county post to the uncle. Luo's reconstruction of the next generation is tentative. The pages inspected reproduce Luo's discussion, not a rubbing of the inscription. For the distinction between leaving court with a ministerial title and receiving such a title while already in regional command, see [Chai Junhao, journal abstracts](https://tslc.cbpt.cnki.net/portal/journal/portal/client/paper/68bed3452d5035486140a98790b04991). The applications to individual careers are editorial.
+
 The [Chinese entry for 王璿](https://zh.wikipedia.org/w/index.php?oldid=87372442) pointed to a grant to the son of 王德儉. The [Old History 82, line 26](https://zh.wikisource.org/w/index.php?oldid=14168915) writes the son’s name 璇. The 王 family table gives 璿 after 德儉. The comparison is provisional and concerns that father and son. It excludes the prince in volume 107.
 
 For [崔詧](https://zh.wikipedia.org/w/index.php?oldid=96114535), the decisive context is the inquiry into 裴炎. Compare [Old History 87, line 12](https://zh.wikisource.org/w/index.php?oldid=14168925) with New History 117, line 19. The two accounts name the same investigating officials and give the informant's name as 察 and 詧 respectively. The Comprehensive Mirror 203, lines 178 and 190, links the informant with the appointment alongside 沈君諒. These are incidental references.
@@ -34,7 +40,7 @@ The [Wei Shifang entry](https://en.wikipedia.org/w/index.php?oldid=1389771659) c
 
 ## Opening formulas
 
-The selection captures 326 explicit courtesy names following 字 in the first prose line and 184 adjacent origin phrases ending in 人 or 人也. The display keeps qualifiers about ancestors, prior residence and unknown origin. It does not assign birthplaces. Of the 109 paired courtesy-name openings, [New History 96, line 14](https://zh.wikisource.org/w/index.php?oldid=14169226) gives 房玄齡 with the courtesy name 喬, while [Old History 66, line 15](https://zh.wikisource.org/w/index.php?oldid=14168877) gives 房喬 with the courtesy name 玄齡. Both place the family in 齊州臨淄 and name his father 彥謙.
+The selection captures 325 explicit courtesy names following 字 in the first prose line and 184 adjacent origin phrases ending in 人 or 人也. The display keeps qualifiers about ancestors, prior residence and unknown origin. It does not assign birthplaces. Of the 109 paired courtesy-name openings, [New History 96, line 14](https://zh.wikisource.org/w/index.php?oldid=14169226) gives 房玄齡 with the courtesy name 喬, while [Old History 66, line 15](https://zh.wikisource.org/w/index.php?oldid=14168877) gives 房喬 with the courtesy name 玄齡. Both place the family in 齊州臨淄 and name his father 彥謙.
 
 The filter for 28 different origin phrases compares the wording before 人, ignoring only the transcription's character-protection markup. Differences in specificity, ancestral reference or spelling need separate interpretation. Missing openings reflect the narrow selection rule. For example, the 小字 of 李元吉 is excluded. The opening CSV identifies each selected term by original revision, line and half-open character range, with its own digest.
 

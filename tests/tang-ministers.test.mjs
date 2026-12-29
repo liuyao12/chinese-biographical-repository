@@ -24,6 +24,9 @@ test('both histories have an explicit result per entry', () => {
 
 test('family accounts, shared passages, homonyms and variant forms', () => {
   const get = name => rows.find(r=>r.name===name);
+  assert.equal(get('魏扶').J[0],'lead');
+  assert.equal(get('魏扶').openings,undefined);
+  assert.ok(get('魏扶').related.some(([v,line])=>v==='X74下' && line===1036));
   assert.deepEqual(get('高璩').X[1],[['X177',161,161]]);
   assert.equal(get('李元素').X[1][0][0],'X106');
   assert.equal(get('李元素').J[1][0][0],'J81');

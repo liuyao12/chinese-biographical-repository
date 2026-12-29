@@ -13,6 +13,9 @@ summary { cursor:pointer; color:var(--red); padding:.4rem 0 }
 h2 { font-size:2.25rem }
 h2 small { margin-left:.6rem; font-size:1rem }
 .review { margin:.2rem 0 .6rem }
+.study { border-inline-start:3px solid var(--red); padding:.2rem .85rem; margin:.8rem 0 1.1rem; background:#f7f2e7; font-weight:400 }
+.study small { color:var(--red); font-weight:400 }
+.study p { margin:.2rem 0 .5rem; line-height:1.75; font-weight:400 }
 .sources { background:#f0efe5; padding:.7rem 1rem; margin-bottom:1rem }
 .sources p { font-size:.98rem; margin:.25rem 0 }
 .columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem }
