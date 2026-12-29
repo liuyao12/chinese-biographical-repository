@@ -9,6 +9,13 @@ import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,regis
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
 test('reviewed names and native places agree across their printed witnesses',()=>{
   const row=id=>corpus.find(r=>r.id===id);
+  for(const id of ['jc-118-001','jz-030-561']){
+    assert.deepEqual([row(id).name,row(id).person_id],['談長康','llp-11636']);
+    assert.ok(!row(id).pending_review);
+  }
+  assert.equal(row('hxb1789-001-042-4').label,'〔宛平〕李烜');
+  assert.notEqual(row('hxb1789-001-042-4').person_id,row('hxb1789-001-040-4').person_id);
+  assert.equal(row('tgjn-003-051').label,'〔宛平〕葉祖咸');
   for(const id of ['jc-174-001','jz-040-453','jn1885-001-097']){
     const r=row(id);
     assert.equal(r.name,'詹鼐');
