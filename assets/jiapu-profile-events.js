@@ -1,7 +1,7 @@
 import {escapeHTML as h} from './core.js';
 import {sourcePassageURL} from './corpus-reader.js';
 import {nativeTableURL} from './native-table-links.js';
-import {collectionKeys} from './jiapu-event-index.js';
+import {collectionKeys,undatedEvents} from './jiapu-event-index.js';
 import {compactYears} from './year-display.js';
 import {t,ui} from './i18n.js';
 import {getEventColors,normalizeEventColorName} from './jiapu/layout/event-colors.js';
@@ -87,6 +87,9 @@ export function profileRows(p,profile) {
        note:date || compactYears(ownDate?.source_date),local:!!(date || place || (!same && !sample && value))});
   }
 
+  for (const row of undatedEvents[profile.id] || []) {
+    add(null,row.label,{evidence:row.evidence});
+  }
   const covered = new Set(), linked = new Set();
   for (const row of profile.name_changes || []) {
     for (const [field,value] of Object.entries(row.before)) covered.add(field + ':' + value);
@@ -126,12 +129,12 @@ export function profileRows(p,profile) {
       : [row.kind || other[row.type],row.title].filter(Boolean).join(' ');
     const wedding = row.type === 'marriage';
     const evidence = [row];
-    const study = wedding && row.reconstruction;
+    const study = wedding && row.study;
     if (study) evidence.push({url:study.url,label:study.author + '〈' + study.title + '〉' + study.publication});
     if (wedding && row.alternative)
       evidence.push({...row.alternative,note:'異文「' + row.alternative.source_term + '」'});
-    add(row.year,label,{order:row.type === 'burial' ? 7 : 3,evidence,note:row.date,estimatedDate:!!study,
-      when:wedding && !row.year ? row.date : dateDetail(study?.date_expression || row.date)});
+    add(row.year,label,{order:row.type === 'burial' ? 7 : 3,evidence,note:row.date,estimatedDate:false,
+      when:wedding && !row.year ? row.date : dateDetail(row.date)});
   }
   for (const row of profile.posthumous_events || []) {
     add(row.year,(honour[row.mode] || '') + row.title,{order:6,evidence:[row],honour:true,
@@ -198,6 +201,7 @@ function eventItem(row, estimatedYear) {
   const when = row.when || prefix ? '<span class="jp-event-date">' + prefix + h(row.when || '') + '</span>' : '';
   const status = (row.sample && !row.evidence?.length ? '<small class="jp-pending">待考</small>' :
       row.evidence?.some(e=>e.scope==='disputed') ? '<small class="jp-pending">異說</small>' :
+      row.evidence?.length && row.evidence.every(e=>e.scope==='start') ? '<small class="jp-pending">僅始期</small>' :
       row.evidence?.some(e=>e.scope==='event_only') ? '<small class="jp-pending">繫年待考</small>' : '');
   const sources = evidenceLinks(row);
   if (row.band && row.start && !row.honour) {

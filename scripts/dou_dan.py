@@ -64,7 +64,7 @@ def validate_household(chapter, records, binding):
     age, = chapter['annotation']['age_assertions']
     assert age['person_id'] == dan and age['value'] == 68 and age['source_term'] == '春秋六十八'
     assert age['age_context']['life_event_id'] == death['id']
-    assert age['birth_year_derivation']['year'] == 581
+    assert 'birth_year_derivation' not in age
     for row in family + [addr, death, age]:
         e, = row['evidence']
         assert e['quote'] == p['text'] and e['paragraph_id'] == p['id']

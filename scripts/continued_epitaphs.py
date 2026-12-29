@@ -219,7 +219,7 @@ def _clan_reading(c, records, binding):
     for age in ages:
         event, = [e for e in events if e['person_id'] == age['person_id']]
         assert age['age_context']['life_event_id'] == event['id']
-        assert age['birth_year_derivation']['year'] == event['normalized_date']['year'] - age['value'] + 1
+        assert 'birth_year_derivation' not in age
     return (
         digest, witness.get('document_sha256'), c['source']['url'],
         sorted(positions.values()),
@@ -315,7 +315,7 @@ def validate_tang_wives(c, records, binding):
         age, = ages
         assert age['person_id'] == ids[1] and age['source_term'] == '春秋五十有四'
         assert age['value'] == 54 and age['age_context']['life_event_id'] == event['id']
-        assert age['birth_year_derivation']['year'] == 648
+        assert 'birth_year_derivation' not in age
 
 
 # 韓濤 pp. 89–90. Positions refer to the transcription, independent of CBR numbering.
@@ -469,8 +469,8 @@ def validate_household(c, rs, b):
     assert age['source_term'] in reading['clause'] and age['source_term'].endswith(number)
     assert age['age_context'] == {'kind': 'at_death', 'life_event_id': event['id']}
     assert age['birth_year'] is None
-    assert age['birth_year_derivation']['year'] == year - years + 1
-    assert age['birth_year_derivation']['death_event_id'] == event['id']
+    assert 'birth_year_derivation' not in age
+    assert age['age_context']['life_event_id'] == event['id']
     evidence(age)
     for name in types.get('person_name_component_set', {}).get('records', []):
         assert name['paragraph_id'] == p['id'] and name['quote'] == p['text']
@@ -605,6 +605,6 @@ def validate_xiaochuren(c, records, binding):
     assert death['event_type'] == 'death' and death['source_term'] == '沒'
     assert death['date_expression'] == '顯德三年二月八日'
     assert death['normalized_date']['year'] == 956 and age['value'] == 54
-    assert age['birth_year_derivation']['year'] == 903
+    assert 'birth_year_derivation' not in age
     assert {(r['person_id'], r['source_term']) for r in
             types['person_address_assertion_set']['assertions']} == {(ids[1], '蘭陵'), (ids[5], '瑯瑘')}

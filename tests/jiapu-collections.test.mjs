@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import {claimSources,citation} from '../assets/jiapu-collection-sources.js';
 import {collections,exportCollections} from '../scripts/export_jiapu_collections.mjs';
 import {jiapuEventIndex,periodWitnesses} from '../assets/jiapu-event-index.js';
 
@@ -13,9 +14,16 @@ test('collection citations refer to this person and retain their claim scope',as
   for(const key of Object.keys(snapshots)){
     const {references,workspace}=await read('jiapu/'+key);
     for(const [k,r]of Object.entries(references)){
+      const p=workspace.people[k];
+      if (p && (!r.person_id || r.candidate)) assert(!p.bYear && !p.dYear,k);
       if(!r.person_id)continue;
       const profile=await read('corpus/profiles/'+r.person_id);
       const summary=await read('corpus/summaries/'+r.person_id);
+      for(const field of ['identity',...Object.keys(r.facts||{})]){
+        const refs=claimSources(profile,summary,r,field);
+        assert(refs.length && refs.every(row=>citation(row,{})),k+'/'+field);
+      }
+      assert(!summary.life.birth_derivations && !summary.life.birth.some(d=>d.status==='editorial_derivation'));
       for(const id of r.identity_passages||[]) assert(profile.occurrences.some(o=>o.paragraph_id===id),id);
       for(const [claim,ids]of Object.entries(r.facts||{})){
         const [field,target]=claim.split('/');

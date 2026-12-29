@@ -13,7 +13,6 @@ import {indexDemographicReadings, summarizeDemographics} from '../assets/person-
 import {sortSiblingEntries} from '../assets/jiapu/layout/sibling-order.js';
 import {publishedYear} from '../assets/jiapu/layout/cbr-tree.js';
 import {countyPlace} from '../assets/jiapu-places.js';
-import {jiapuSiblingYears} from '../assets/jiapu-sibling-years.js';
 const CODE_ROOT = fileURLToPath(new URL('..', import.meta.url));
 
 const safe=id=>typeof id==='string'&&id.length>0&&id!=='.'&&id!=='..'&&!/[\\/\u0000-\u001f]/.test(id);
@@ -152,10 +151,7 @@ return cache.get(id);
        return {year_label:lifeYearLabel(event), choice:!d ? undefined : d.status === 'unresolved'
          ? 'unresolved' : d.preferred_event_id === event.id ? 'preferred' : 'alternative'};
      });
-     const years = new Set(life.ages.map(age => age.birth_year_derivation?.year).filter(Number.isInteger));
-     const [year] = years;
-     const bYear = dates.length ? publishedYear(dates) : years.size === 1 ? (year < 1 ? year-1 : year)
-       : !years.size ? jiapuSiblingYears[id]?.[0] : undefined;
+     const bYear = publishedYear(dates);
      people[id] = {gender, bYear, rank:order?.ordinal,
        rankScope:order?.scope};
    }
@@ -255,6 +251,7 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   }
   const posthumous = honours(p,own);
   const dates = chronologyReading(p);
+  const editorial = {};
   const naming = recordedNaming(p,displayTitle,dates);
   if (naming?.fief && naming.fief !== displayTitle) {
     posthumous.push({...naming, id:'fief-'+p.id, mode:'posthumous_enfeoffment', title:naming.fief});
@@ -284,25 +281,23 @@ return {year_label:lifeYearLabel(e),date_expression:sourceDateLabel(e),...(d?{ch
   out.life=out.life_summary;
 delete out.life_summary;
 if(p.death_bounds?.length && !out.life.death?.length)out.life.death_bounds=p.death_bounds;
-  const birthDerivations = life.ages.filter(age => age.birth_year_derivation);
-  if (birthDerivations.length) {
-    out.life.birth_derivations = birthDerivations.map(age => ({
-      ...pick(age.birth_year_derivation, ['kind','status','calendar','year_numbering','year','death_event_id']),
-      age_assertion_id: age.id,
-    }));
-    const years = new Set(out.life.birth_derivations.map(row => row.year));
-    if (!out.life.birth.length && years.size === 1) {
-      const [year] = years;
-      const civilYear = {
-        year, year_numbering:'astronomical', calendar:'chinese_civil', precision:'year',
-        era:year < 1 ? 'BCE' : 'CE', era_year:year < 1 ? 1 - year : year,
-      };
-      out.life.birth.push({
-        year_label:lifeYearLabel({chinese_civil_year:civilYear}),
-        date_expression:'按卒年及虛歲報齡推算',
-        status:'editorial_derivation',
-      });
-    }
+  // Preserve dated reports as evidence. Only the tree may turn an age into a layout year.
+  if (dates?.reported_age) {
+    const {age,at,era,alternatives,note} = dates.reported_age;
+    out.life.reported_age = {age,at,era,note,
+      alternatives:alternatives?.map(a => pick(a,['age','at','era']))};
+    editorial.reported_age = {...dates.reported_age,event:dates.event,source:dates.source};
+  }
+  const deathAges = life.ages.filter(a => a.age_context?.kind === 'at_death' &&
+    a.status === 'source_attested' && a.reporting_status !== 'qualified_report' &&
+    Number.isInteger(a.value) && a.value > 0 && !a.approximation && !a.bounds);
+  for (const age of deathAges) {
+    const death = life.death.find(e => e.id === age.age_context.life_event_id);
+    const civil = death?.chinese_civil_year || death?.normalized_date;
+    if (civil?.calendar !== 'chinese_civil' || civil.precision !== 'year' ||
+        civil.year_numbering !== 'astronomical' || !Number.isInteger(civil.year)) continue;
+    const row = out.life.ages[life.ages.indexOf(age)];
+    Object.assign(row,{value:age.value,age_assertion_id:age.id,death_event_id:death.id});
   }
 for(const rows of [out.life.birth,out.life.death,out.life.ages])for(const row of rows){row.source_date=row.date_expression;
 delete row.date_expression;
@@ -344,7 +339,6 @@ delete out.identity_distinctions_present;
   }
   out.life.birth = compactDates(out.life.birth);
   out.life.death = compactDates(out.life.death);
-  const editorial = {};
   const reading = directoryReading(p);
   if (reading) {
     seenDirectoryReadings.add(reading.id);
@@ -553,8 +547,7 @@ async function personSearchIndex(root, summaries) {
     const names = [...new Set([summary.label, personalName,
       name.title, title, ...(profile.names || []), ...summary.aliases.map(alias => alias.value)]
       .filter(value => typeof value === 'string' && value.trim().length > 1 && value !== label))];
-    const estimated = summary.life.birth.some(row => row.status === 'editorial_derivation');
-    const birth = (estimated ? '約' : '') + dateLabel(summary.life.birth);
+    const birth = dateLabel(summary.life.birth);
     const death = dateLabel(summary.life.death);
     const detail = [summary.jiguan[0], birth && death ? `${birth}～${death}` : birth ? `${birth}生` : death ? `${death}卒` : '']
       .filter(Boolean).join(' · ');

@@ -29,11 +29,11 @@ const choiceLabels = {preferred:'Provisional preferred date', alternative:'Sourc
 export function personSummaryCard(p, mention = null) {
   const rows = [];
   for (const [label, events] of [['Birth', p.life?.birth], ['Death', p.life?.death]]) {
-    const dates = (events || []).filter(event => event.year_label || event.source_date);
+    const dates = (events || []).filter(event => event.status!=='editorial_derivation' && (event.year_label || event.source_date));
     if (dates.length) rows.push(`<dt>${ui(label)}</dt><dd>${dates.map(event =>
       `<div>${[compactYears(event.year_label), compactAge(event.source_date)].filter(Boolean).map(h).join(' · ')}${choiceLabels[event.choice] ? ` <small>${ui(choiceLabels[event.choice])}</small>` : ''}</div>`).join('')}</dd>`);
   }
-  if (p.life?.ages?.length) rows.push(`<dt>${ui('Age')}</dt><dd>${p.life.ages.map(age => `<div>${h(compactAge(age.label))}${age.approximate ? ` <small>（${ui('Source age approximation')}）</small>` : ''}${[age.source_date, compactYears(age.year_label)].filter(Boolean).length ? ` <small>· ${[age.source_date, compactYears(age.year_label)].filter(Boolean).map(h).join(' · ')}</small>` : ''}</div>`).join('')}</dd>`);
+  if (p.life?.ages?.length) rows.push(`<dt>${ui('Age')}</dt><dd>${p.life.ages.map(age => `<div>${h(compactAge(age.label.replace(/，按虛歲推算生於[^）]*/u,'')))}${age.approximate ? ` <small>（${ui('Source age approximation')}）</small>` : ''}${[age.source_date, compactYears(age.year_label)].filter(Boolean).length ? ` <small>· ${[age.source_date, compactYears(age.year_label)].filter(Boolean).map(h).join(' · ')}</small>` : ''}</div>`).join('')}</dd>`);
   const entryHTML = entry => `<a href="${h(personURL(entry.id))}">${h(titleFirstLabel(entry.label))}</a>${entry.role === 'assembly_inferred' || entry.route_qualification?.includes('assembly_inferred') ? ` <small>${ui('Provisional paternal connection')}</small>` : ''}${entry.role === 'legal_or_dynastic' ? ` <small>${ui('Legal or dynastic relationship')}</small>` : ''}${entry.marriage_status === 'source_attested_divorce' ? ` <small>${ui('Divorced (source-attested)')}</small>` : ''}${entry.cycle || entry.ancestry_cycle ? ` <small>${ui('Ancestry cycle; tracing stopped')}</small>` : ''}${entry.unavailable || entry.ancestry_unavailable ? ` <small>${ui('Person unavailable')}</small>` : ''}`;
   const clans = [['Clan (hala)',p.name?.hala], ['Lineage branch (mukun)',p.name?.mukun]]
     .filter(([, value]) => value).map(([label, value]) => '<p class="person-clan-field">' + ui(label) + ' ' + h(value) + '</p>').join('');
