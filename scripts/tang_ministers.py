@@ -16,6 +16,8 @@ INDEX = ROOT / 'corpus/tang-minister-ranges.json'
 PUBLIC = ROOT / 'assets/tang-minister-data.js'
 KINDS = {'heading', 'attached', 'inline', 'embedded', 'lead', 'annals', 'missing'}
 COMPOUND = set('長孫 宇文 令狐 豆盧 皇甫 夏侯 獨孤 第五 上官 歐陽'.split())
+WORKS = {'X':('w-xintangshu','新唐書'), 'J':('w-jiutangshu','舊唐書'),
+         'Z':('w-zizhitongjian','資治通鑑')}
 
 
 def given(name):
@@ -58,7 +60,7 @@ def witnesses(volumes, cache, fetch):
     lines = {}
     for k, v in volumes.items():
         title, revision, raw = read(cache / (k+'.json'))
-        require(revision == v['revision'] and title.startswith('新唐書' if k[0]=='X' else '舊唐書')
+        require(revision == v['revision'] and title.startswith(WORKS[k[0]][1])
                 and title.split('卷')[-1].lstrip('0') == k[1:]
                 and sha256(raw.encode()).hexdigest() == v['sha256'], k)
         lines[k] = raw.splitlines()
@@ -69,10 +71,10 @@ def render(cache=None, fetch=False):
     data = read(INDEX)
     rows, volumes = data['rows'], data['volumes']
     books = {code + str(b['number']) + (b['part'] or ''): b for w in read(ROOT / DIRECTORY)['works']
-             for code, work in [('X','w-xintangshu'), ('J','w-jiutangshu')] if w['work_id']==work
+             for code, (work, _) in WORKS.items() if w['work_id']==work
              for b in w['books'] if (code=='X' and (b['number']<=10 or 61<=b['number']<=63
                                                     or b['number']>=70))
-             or (code=='J' and (b['number']<=20 or b['number']>=51))}
+             or code=='J' or (code=='Z' and b['number'] in {185,203,204,205,208,225,260})}
     require(books.keys()==volumes.keys(), 'book coverage')
     for k, v in volumes.items():
         require(v['book_id']==books[k]['book_id'] and v['title']==books[k]['title']
@@ -96,6 +98,8 @@ def render(cache=None, fetch=False):
         n = row['name']
         require(n and n not in names and row['calendar'], n)
         names.add(n)
+        for lang,revision in row.get('leads',[]):
+            require(lang in ('zh','en') and type(revision) is int and revision>0, n)
         forms = [given(form) for form in [n]+row['forms']]
         for k, i in row['calendar'] + row.get('related',[]) + row.get('imperial',[]) + (
                 [row['prose']] if 'prose' in row else []):
@@ -112,6 +116,20 @@ def render(cache=None, fetch=False):
         for w in 'XJ':
             kind, spans = row[w]
             require(kind in KINDS and bool(spans)==(kind!='missing'), n)
+            opening = row.get('openings',{}).get(w)
+            if opening:
+                key, i = opening['volume'], opening['line']
+                require(any(k==key and a<=i<=b for k,a,b in spans), (n,key,i))
+                for field in ('style','origin'):
+                    if field not in opening:
+                        continue
+                    start,end,digest = opening[field]
+                    require(0<=start<end and re.fullmatch('[a-f0-9]{64}',digest), n)
+                    if lines:
+                        source = lines[key][i-1]
+                        require(sha256(source[start:end].encode()).hexdigest()==digest, (n,key,i,field))
+                        require(source[start-1]=='字' if field=='style'
+                                else source[start:end].endswith(('人','人也')), (n,key,i,field))
             if lines and spans:
                 text = ''.join(''.join(lines[k][a-1:b]) for k,a,b in spans)
                 text = re.sub(r'-\{([^{}]*)\}-', r'\1', text)

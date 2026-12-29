@@ -7,9 +7,11 @@ const {rows,volumes} = data;
 
 test('both histories have an explicit result per entry', () => {
   assert.equal(rows.length,382);
-  assert.equal(Object.keys(volumes).length,370);
+  assert.equal(Object.keys(volumes).length,407);
   assert.equal(new Set(rows.map(r=>r.name)).size,rows.length);
   assert.equal(rows.filter(r=>r.reading).length,5);
+  assert.equal(rows.filter(r=>r.compare).length,28);
+  assert.equal(rows.filter(r=>r.openings?.X && r.openings?.J).length,109);
   for (const row of rows) for (const w of ['X','J']) {
     const [kind,spans]=row[w];
     assert.ok(labels[kind]);
@@ -27,7 +29,10 @@ test('family accounts, shared passages, homonyms and variant forms', () => {
   assert.equal(get('李元素').J[1][0][0],'J81');
   assert.equal(get('韋溫').J[1][0][0],'J183');
   assert.equal(get('蕭寘').X[0],'embedded');
-  assert.equal(get('王璿').J[0],'missing');
+  assert.deepEqual(get('王璿').J,['lead',[['J82',26,26]]]);
+  assert.deepEqual(get('崔詧').J,['lead',[['J87',12,12]]]);
+  assert.equal(get('沈君諒').J[0],'missing');
+  assert.ok(get('武什方').related.some(([k,i])=>k==='Z205' && i===128));
   assert.equal(get('李福').scope,'context');
   assert.equal(get('崔慎由').J[1].length,2);
   assert.deepEqual(get('韋貽範').X,get('蘇檢').X);

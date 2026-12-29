@@ -1,18 +1,20 @@
 import {escapeHTML as h} from './core.js';
 import {ui, t, bindText} from './i18n.js';
 import {sourcePassageURL} from './corpus-reader.js';
-import {fixed, load, range, labels} from './tang-witness.js';
+import {fixed, load, range, labels, plain} from './tang-witness.js';
 import data from './tang-minister-data.js';
 
 const {rows,volumes} = data;
 const $ = selector => document.querySelector(selector);
 const input = $('input'), filter = $('select'), nav = $('nav'), article = $('#profile');
-const book = {X:'新唐書',J:'舊唐書'};
+const book = {X:'新唐書',J:'舊唐書',Z:'資治通鑑'};
 const scopes = {summary:'Family summaries',cell:'Additional table cells',supplement:'Other lists',context:'Cases to distinguish'};
 const filters = {
   'All entries':()=>true,
   ...Object.fromEntries(Object.entries(scopes).map(([scope,key])=>[key,row=>row.scope===scope])),
   'Both biographies':row=>['X','J'].every(w=>['heading','attached','inline'].includes(row[w][0])),
+  'Differing origin phrases':row=>row.compare,
+  'Opening comparisons':row=>row.openings?.X && row.openings?.J,
   'Embedded or attached':row=>['X','J'].some(w=>['attached','inline','embedded'].includes(row[w][0])),
   'Other evidence only in at least one history':row=>['X','J'].some(w=>['lead','missing'].includes(row[w][0])),
   'No secure passage':row=>['X','J'].some(w=>row[w][0]==='missing'),
@@ -57,12 +59,23 @@ function materialize(root) {
     const {key,first,last}=box.dataset;
     load(volumes[key]).then(lines=>{
       box.innerHTML=range(lines,Number(first),Number(last),selected.has('raw'));
+      const opening = box.closest('section')?.querySelector('.opening');
+      if (opening && !opening.dataset.ready) {
+        const record=JSON.parse(opening.dataset.record);
+        if (record.volume!==key || record.line<Number(first) || record.line>Number(last)) return;
+        const line=Array.from(lines[record.line-1]);
+        const term=([a,b])=>plain(line.slice(a,b).join(''));
+        opening.textContent='字'+term(record.style)+(record.origin?'　·　'+term(record.origin):'');
+        opening.dataset.ready='true';
+      }
     }).catch(()=>{box.innerHTML=ui('Source unavailable or changed. Use the fixed revision above.');});
   }
 }
 function column(r,w) {
   const [kind,spans]=r[w];
+  const opening=r.openings?.[w];
   return '<section><h3 lang="zh-Hant">'+book[w]+'<small>'+ui(labels[kind])+'</small></h3>'+
+    (opening?'<div lang="zh-Hant" class="opening" data-record="'+h(JSON.stringify(opening))+'"></div>':'')+
     (kind==='lead'?'<p class="review">'+ui('A related passage only. No separate account located.')+'</p>':'')+
     (kind==='missing'?'<p>'+ui('No secure match in the checked transcription. The name may occur in another form.')+'</p>':'')+
     spans.map(span=>figure(span,r.passages?.[w])).join('')+'</section>';
@@ -84,7 +97,10 @@ function show() {
     (r.reading?'<a href="ministers.html#'+encodeURIComponent(r.reading)+'">'+ui('Reading notes')+' ↗</a>':'')+'</div>'+
     '<div class="sources">'+(r.note?'<p lang="zh-Hant">'+h(r.note)+'</p>':'')+
     '<details><summary>'+ui('Table and related passages ({count})',{count:unique.length})+'</summary>'+
-    unique.map(ref=>figure(ref)).join('')+'</details></div>'+
+    unique.map(ref=>figure(ref)).join('')+
+    (r.leads||[]).map(([lang,revision])=>'<a href="https://'+lang+
+      '.wikipedia.org/w/index.php?oldid='+revision+'">'+ui('Research lead')+' · Wikipedia ('+lang+') ↗</a> ').join('')+
+    '</details></div>'+
     tools()+'<p class="review">'+ui('Working ranges. Highlights are word matches. Only linked reading notes record completed readings.')+'</p>'+
     '<div class="columns">'+column(r,'X')+column(r,'J')+'</div>';
   const evidencePanel = article.querySelector('details');

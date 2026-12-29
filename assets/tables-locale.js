@@ -1,4 +1,7 @@
 export default {
+  "Differing origin phrases": "兩傳籍稱有別",
+  "Opening comparisons": "兩傳字號對讀",
+  "Research lead": "查考線索",
   "Tang chancellors in both histories": "兩唐書宰相對讀",
   "Reading notes": "通讀札記",
   "Genealogy first": "依世系表次序",

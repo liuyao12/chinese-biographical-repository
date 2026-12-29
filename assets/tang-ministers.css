@@ -19,6 +19,7 @@ h2 small { margin-left:.6rem; font-size:1rem }
 section { padding-top:.7rem; min-width:0 }
 section h3 { display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; flex-wrap:wrap }
 section small { font: .9rem system-ui,sans-serif; color:var(--red) }
+.opening:not(:empty) { font:1.17rem/1.75 var(--serif); padding-top:.5rem }
 figure { margin-top:.6rem; border-top:1px solid var(--rule); padding:.8rem 1rem; overflow-wrap:anywhere }
 figcaption { margin:0 0 .5rem; font-size:.85rem }
 .lines { max-height:68dvh; overflow:auto; padding-right:.4rem; scrollbar-gutter:stable }
