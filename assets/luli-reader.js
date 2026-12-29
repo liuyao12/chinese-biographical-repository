@@ -308,7 +308,8 @@ function relativeList(rows) {
   const entry=k=>{
     const name=k.id?'<a href="?q='+encodeURIComponent(k.id)+'">'+h(k.name)+'</a>':h(k.name);
     const dates=k.degrees.map(d=>h(String(d.year))+' '+h(d.degree)).join('、');
-    return '<div class="kin-entry">'+h(k.relation)+' '+name+'<small>'+dates+'</small></div>';
+    const place=k.short_place?'〔'+h(k.short_place)+'〕':'';
+    return '<div class="kin-entry">'+h(k.relation)+' '+place+name+'<small>'+dates+'</small></div>';
   };
   return '<div lang="zh-Hant" class="kin-list"><span class="mobile-label">'+ui('Relatives')+'</span>'+
     kin.slice(0,3).map(entry).join('')+(kin.length>3?'<details><summary><span class="more">'+

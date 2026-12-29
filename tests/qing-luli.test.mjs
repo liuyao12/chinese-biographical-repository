@@ -83,7 +83,8 @@ test('Harvard metropolitan register and dated family evidence stay separate from
   assert.ok(withKin.some(r=>r.relations.length>3));
   assert.equal(withKin.length,new Set(withKin.map(r=>r.person_id)).size);
   for(const row of withKin)for(const k of row.relations){
-    assert.ok(Object.keys(k).every(key=>['name','relation','degrees','id'].includes(key)));
+    assert.ok(Object.keys(k).every(key=>['name','relation','degrees','id','short_place'].includes(key)));
+    if(k.short_place)assert.doesNotMatch(k.short_place,/旗|佐領|管領|□|待核/);
     assert.ok(k.name&&k.relation&&k.degrees.length&&!/[□？?]|待核/.test(k.name+k.relation));
     if(k.id)assert.ok(people.has(k.id)&&k.id!==row.person_id);
     for(const d of k.degrees){
@@ -731,6 +732,14 @@ test('Lu and Qian kin preserve multiple roles, repeated exam years and witness-s
   assert.deepEqual(qian[0].relation.split('、').sort(),['妻錢氏之父','胞姑之夫'].sort());
   assert.deepEqual(qian[0].degrees,[{year:1846,degree:'舉人'}]);
   const family=relatives('錢鼎銘');
+  const placeOf=(family,name)=>family.find(k=>k.name===name)?.short_place;
+  assert.equal(placeOf(family,'錢桓'),'太倉');
+  assert.equal(placeOf(family,'陸增福'),'鎮洋');
+  assert.equal(placeOf(family,'陸增祥'),'太倉');
+  assert.equal(placeOf(family,'錢世銘'),'鎮洋');
+  assert.equal(placeOf(family,'錢寶琛'),'太倉');
+  assert.equal(placeOf(relatives('何文瀾'),'何其菼'),'蕭山');
+  assert.equal(placeOf(relatives('陸光熙'),'陸鍾岱'),'宛平');
   assert.deepEqual(family.filter(k=>k.relation==='妻陸氏之胞兄').map(k=>k.name).sort(),['陸增福','陸增祥'].sort());
   assert.deepEqual(family.find(k=>k.name==='錢一清').degrees.map(d=>d.year),[1714,1717]);
   assert.deepEqual(relatives('陸光熙').map(k=>k.name),['陸鍾岱']);
