@@ -309,7 +309,7 @@ function relativeList(rows) {
     const name=k.id?'<a href="?q='+encodeURIComponent(k.id)+'">'+h(k.name)+'</a>':h(k.name);
     const dates=k.degrees.map(d=>h(String(d.year))+' '+h(d.degree)).join('、');
     const place=k.short_place?'〔'+h(k.short_place)+'〕':'';
-    return '<div class="kin-entry">'+h(k.relation)+' '+place+name+'<small>'+dates+'</small></div>';
+    return '<div class="kin-entry">'+h(k.relation)+' '+place+name+(k.posthumous?'（諡'+h(k.posthumous)+'）':'')+'<small>'+dates+'</small></div>';
   };
   return '<div lang="zh-Hant" class="kin-list"><span class="mobile-label">'+ui('Relatives')+'</span>'+
     kin.slice(0,3).map(entry).join('')+(kin.length>3?'<details><summary><span class="more">'+
@@ -334,7 +334,8 @@ function article(id,hits,rows) {
     const rank=data.rank?'<span class="sibling-order">'+h(data.rank)+'</span>':'';
     const title=heading?'<h2>'+h(data.title||id)+rank+'</h2>':
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
-    const names=data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>').join('、');
+    const names=[...data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>'),
+      heading&&r.posthumous&&'<span>諡'+properNameHTML(r.posthumous)+'</span>'].filter(Boolean).join('、');
     const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
     const birth=[data.year?'['+data.year+']':'',data.birth||data.age].filter(Boolean).join(' ');
     return '<div lang="zh-Hant">'+title+names+later+

@@ -80,6 +80,10 @@ function rowKeys(row) {
 // Courtesy names, sobriquets and other readings stay with their witness.
 function identityNames(r) {
   const out=[r.name];
+  if(r.posthumous){
+    out.push('諡'+r.posthumous,'謚'+r.posthumous,'谥'+r.posthumous,r.posthumous+'公');
+    if(r.surname)out.push(r.surname+r.posthumous+'公');
+  }
   const formsToIndex=[...r.names];
   for(const {later_name} of r.external||[]) if(later_name) {
     const given=name=>r.surname&&name.startsWith(r.surname)?name.slice(r.surname.length):name;

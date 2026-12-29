@@ -83,7 +83,7 @@ test('Harvard metropolitan register and dated family evidence stay separate from
   assert.ok(withKin.some(r=>r.relations.length>3));
   assert.equal(withKin.length,new Set(withKin.map(r=>r.person_id)).size);
   for(const row of withKin)for(const k of row.relations){
-    assert.ok(Object.keys(k).every(key=>['name','relation','degrees','id','short_place'].includes(key)));
+    assert.ok(Object.keys(k).every(key=>['name','relation','degrees','id','short_place','posthumous'].includes(key)));
     if(k.short_place)assert.doesNotMatch(k.short_place,/旗|佐領|管領|□|待核/);
     assert.ok(k.name&&k.relation&&k.degrees.length&&!/[□？?]|待核/.test(k.name+k.relation));
     if(k.id)assert.ok(people.has(k.id)&&k.id!==row.person_id);
@@ -745,6 +745,19 @@ test('Lu and Qian kin preserve multiple roles, repeated exam years and witness-s
   assert.deepEqual(relatives('陸光熙').map(k=>k.name),['陸鍾岱']);
   assert.deepEqual(relatives('陸輔清').find(k=>k.name==='陸汝黼').degrees,[{year:1844,degree:'舉人'}]);
 });
+test('posthumous names stay distinct from courtesy names and match the person across witnesses',()=>{
+  const peng=corpus.find(r=>r.id==='dg1835h-001-187');
+  assert.equal(peng.posthumous,'文敬');
+  assert.ok(!peng.names.some(n=>n.form==='文敬'));
+  const search=searchIndex(corpus);
+  for(const q of ['文敬','諡文敬','彭文敬公'])assert.ok(search(q).includes(peng),q);
+  const kin=corpus.find(r=>r.person_id==='llp-16161'&&r.relations).relations;
+  assert.equal(kin.find(k=>k.name==='彭蘊章').posthumous,'文敬');
+  assert.equal(kin.find(k=>k.name==='錢鼎銘').posthumous,'敏肅');
+  for(const r of corpus)for(const v of [r,...r.relations||[]])
+    if(v.posthumous)assert.match(v.posthumous,/^\p{Script=Han}{1,2}$/u);
+});
+
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
   const allowed=new Set('id person_id book_volumes volume_reviewed short_place exam_district age_text clan_forms book book_id cbr_id external volume locator_kind printed_first printed_last name names label surname session exam_type session_kind session_label session_year regnal_year rank_text exam_ranks birth_text birth_year birth_basis sheng fu zhou ting xian xian_printed ji banner hala group_basis supplied pending_review group_sheng region_basis command places'.split(' '));
@@ -760,6 +773,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('schools');
   allowed.add('founders');
   allowed.add('relations');
+  allowed.add('posthumous');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
     const {page,column,year}=r.kenian;
