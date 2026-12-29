@@ -356,9 +356,16 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.equal(r.assignment.locator,'頁'+exam.page+'（履歷末）');
       continue;
     }
+    if(r.book_id==='dg1835c'){
+      assert.equal(r.assignment.locator,'本人欄');
+      assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
+      continue;
+    }
     assert.ok(['xf1856','cd1802','jq1819','dg1822','dg1835h'].includes(r.book_id));
     assert.equal(r.assignment.locator,r.book_id==='dg1835h'?'末頁':r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
+  assert.equal(corpus.find(r=>r.id==='dg1835c-002-004').assignment.wording,'翰林院庶吉士授編修');
+  assert.equal(corpus.find(r=>r.id==='dg1835h-003-129').assignment.wording,'欽點翰林院庶吉士');
   const li=corpus.find(r=>r.id==='jc-025-107');
   const luo=corpus.find(r=>r.id==='jc-030-235');
   assert.equal(luo.assignment.wording,'欽點內閣中書');
