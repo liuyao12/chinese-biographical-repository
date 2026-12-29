@@ -41,7 +41,7 @@ def chapter(cid):
     return path, json.loads(subprocess.check_output(['git', 'show', 'HEAD:' + path], cwd=ROOT))
 
 
-def witnesses(volumes, cache, fetch):
+def witnesses(volumes, cache, fetch, works=WORKS):
     """Check the private research cache or rebuild it by immutable revision."""
     if fetch:
         cache.mkdir(exist_ok=True, parents=True)
@@ -62,7 +62,7 @@ def witnesses(volumes, cache, fetch):
     lines = {}
     for k, v in volumes.items():
         title, revision, raw = read(cache / (k+'.json'))
-        require(revision == v['revision'] and title.startswith(WORKS[k[0]][1])
+        require(revision == v['revision'] and title.startswith(works[k[0]][1])
                 and title.split('卷')[-1].lstrip('0') == k[1:]
                 and sha256(raw.encode()).hexdigest() == v['sha256'], k)
         lines[k] = raw.splitlines()

@@ -21,6 +21,15 @@ nav a { display:flex; align-items:center; justify-content:space-between; padding
 nav small { font: .8rem system-ui,sans-serif }
 nav a[aria-current] { color:var(--paper); background:var(--ink) }
 .review { color:#566760; font-size:.88rem; margin:1rem .5rem }
+.song-select { margin-top:.8rem; padding:.55rem; color:var(--ink); background:var(--paper); border:1px solid var(--rule); font:1.15rem var(--serif); width:100% }
+.song-study summary { cursor:pointer; color:var(--red); padding:.5rem 0 }
+.song-study details { border-top:1px solid var(--rule) }
+.song-study details p { font:1.17rem/1.9 var(--serif); overflow-wrap:anywhere }
+.song-study sup { color:var(--red); padding-right:.65rem }
+.song-study mark { background:none; color:inherit }
+.song-study .links { margin-top:.7rem; border-color:var(--rule); padding-bottom:.7rem }
+.song-study section { padding:1.1rem 0 .7rem }
+.song-study section details { border:0 }
 article:focus { outline:none }
 h2 { font:2.8rem/1.4 var(--serif); margin:.4rem 0 }
 h2 small { font-size:1.2rem; color:#52675a; display:inline-block }
