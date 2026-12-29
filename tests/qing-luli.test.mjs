@@ -68,6 +68,18 @@ test('reviewed names and native places agree across their printed witnesses',()=
   assert.equal(minxian.name,daxing.name);
   assert.equal(minxian.xian,'閩縣');
   assert.notEqual(minxian.person_id,daxing.person_id);
+  const changli=row('dg1822-001-054');
+  for(const id of ['jz-093-135','dg1822nlc-001-056']){
+    const copy=row(id);
+    assert.equal(copy.person_id,changli.person_id);
+    assert.equal(copy.same_as,changli.id);
+    assert.deepEqual([copy.label,copy.sheng,copy.fu,copy.xian],['〔昌黎〕王煦','直隸','永平府','昌黎縣']);
+  }
+  const danyang=row('jc-410-191');
+  assert.equal(danyang.name,changli.name);
+  assert.notEqual(danyang.person_id,changli.person_id);
+  assert.equal(row('jz-060-145').person_id,danyang.person_id);
+  for(const r of [danyang,row('jz-060-145')])assert.equal(r.xian,'丹陽縣');
 });
 test('1889 register distinguishes shared pages, a fragment and later palace examinations',()=>{
   const rows=inSource(corpus,'gx1889h');
