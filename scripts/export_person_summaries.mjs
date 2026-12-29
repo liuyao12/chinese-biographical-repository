@@ -357,7 +357,12 @@ delete out.identity_distinctions_present;
   if (dates) {
     seenChronology.add(dates.id);
     for (const key of ['death', 'birth']) {
-      const row = editorialYear(dates[key], out.life[key]);
+      const row = editorialYear(dates[key], out.life[key], life[key]);
+      if (dates[key]?.preferred_over) {
+        if (!row || dates.event !== dates[key].preferred_over.event)
+          throw Error('Stale chronology preference: ' + dates.id);
+        row.alternative = {...out.life[key][0],event:dates.event,note:dates[key].note};
+      }
       if (row) {
         out.life[key] = [row];
         editorial[key] = {...dates[key],event:dates.event,source:dates.source};

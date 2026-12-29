@@ -21,6 +21,21 @@ test('inclusive birth years require a death age and skip civil year zero',async(
     assert.equal(birthFromDeath(life,{reported_age:{age,at:death_year,...report}},death_year),null);
 });
 
+test('the dated Xue epitaph and annal retain the variant biography', async () => {
+  const id='okp_1tg_9jv_AAAA', s=await data('summaries',id);
+  const p=await data('profiles',id), reading=chronologyReading(p);
+  const {alternative}=s.life.death[0];
+  assert.match(alternative.year_label,/683/);
+  assert.equal(s.life.birth[0].basis.year,623);
+  assert.equal(publishedYear(s.life.death),'684');
+  assert(s.timeline_sources.death0.some(r=>r.paragraph_id===reading.paragraph && r.note));
+  const event=p.life_events.find(e=>e.id===reading.event);
+  assert(editorialYear(reading.death,[alternative],[event]));
+  assert(!editorialYear(reading.death,[alternative],[{...event,id:'other'}]));
+  assert(!editorialYear(reading.death,[alternative],[event,event]));
+  assert(!editorialYear(reading.death,[{...alternative,choice:'unresolved'}],[event]));
+});
+
 async function data(group, id) {
   return JSON.parse(await fs.readFile(new URL('../data/corpus/' + group + '/' + id + '.json',import.meta.url),'utf8'));
 }
