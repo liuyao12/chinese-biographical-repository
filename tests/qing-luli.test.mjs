@@ -7,6 +7,20 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('reviewed names and native places agree across their printed witnesses',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  for(const id of ['jc-174-001','jz-040-453','jn1885-001-097']){
+    const r=row(id);
+    assert.equal(r.name,'詹鼐');
+    assert.equal(r.person_id,row('jc-174-001').person_id);
+    assert.deepEqual([r.sheng,r.fu,r.zhou,r.ji],['江蘇','揚州府','高郵州','衛籍']);
+    assert.doesNotMatch(JSON.stringify(r),/詹鼎|詹爾|丹陽/);
+  }
+  for(const id of ['jc-329-029','jz-001-015'])assert.deepEqual([row(id).name,row(id).ji],['劉唐劭','民籍']);
+  const sun=row('jz-093-097');
+  assert.deepEqual([sun.sheng,sun.fu,sun.xian],['山東','登州府','萊陽縣']);
+  assert.equal(sun.xian,row('dg1822-001-035').xian);
+});
 test('1889 register distinguishes shared pages, a fragment and later palace examinations',()=>{
   const rows=inSource(corpus,'gx1889h');
   assert.equal(byPerson(rows).size,258);
