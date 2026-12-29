@@ -714,12 +714,27 @@ test('founders are searchable by role and printed heading on the cited witness o
     assert.equal(groupReprints(found).length,3);
     assert.equal(found.length,5);
   }
-  for(const q of ['始祖 陸怡','始遷祖陸贄','始祖 陸怡 始遷祖 陸贄','始祖汪虛中'])
+  const chengzong=find('始祖 陸怡');
+  assert.deepEqual(chengzong.map(r=>r.id).sort(),['gx1890h-001-206','jc-067-429','jz-016-509']);
+  assert.equal(new Set(chengzong.map(r=>r.person_id)).size,1);
+  for(const q of ['始遷祖陸贄','始祖 陸怡 始遷祖 陸贄','始祖汪虛中'])
     assert.equal(find(q).length,0,q);
   assert.ok(find('始遷祖汪虛中').some(r=>r.id==='jc-419-363'));
   const lu=corpus.find(r=>r.id==='jc-091-061');
   const other={...lu,id:'other',founders:undefined};
   assert.deepEqual(filterRows([lu,other],{},'始遷祖 陸怡').hits,[lu]);
+});
+test('Lu and Qian kin preserve multiple roles, repeated exam years and witness-specific review',()=>{
+  const relatives=name=>corpus.find(r=>r.name===name&&r.relations).relations;
+  const qian=relatives('陸繼輝').filter(k=>k.name==='錢鼎銘');
+  assert.equal(qian.length,1);
+  assert.deepEqual(qian[0].relation.split('、').sort(),['妻錢氏之父','胞姑之夫'].sort());
+  assert.deepEqual(qian[0].degrees,[{year:1846,degree:'舉人'}]);
+  const family=relatives('錢鼎銘');
+  assert.deepEqual(family.filter(k=>k.relation==='妻陸氏之胞兄').map(k=>k.name).sort(),['陸增福','陸增祥'].sort());
+  assert.deepEqual(family.find(k=>k.name==='錢一清').degrees.map(d=>d.year),[1714,1717]);
+  assert.deepEqual(relatives('陸光熙').map(k=>k.name),['陸鍾岱']);
+  assert.deepEqual(relatives('陸輔清').find(k=>k.name==='陸汝黼').degrees,[{year:1844,degree:'舉人'}]);
 });
 test('each biography has its own source locator and text-only public fields',()=>{
   const rows=corpus,find=searchIndex(rows);
