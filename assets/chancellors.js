@@ -238,7 +238,8 @@ function biographies() {
   $('#detail-title').textContent = t('New Tang History biographies');
   const links = Array.from(grid.cells.values()).filter(c=>c.biography);
   links.sort((a,b)=>a.biography.target.book_id.localeCompare(b.biography.target.book_id));
-  $('#detail').innerHTML = `<p>${ui('Biography links open at the cited paragraph. Excerpts cover only the selected text.')}</p>`;
+  $('#detail').innerHTML = `<a href="ministers.html" style="font-weight:400">${ui('Compare biographies')} · ${ui('Chancellors and senior officials')} →</a>
+    <p>${ui('Biography links open at the cited paragraph. Excerpts cover only the selected text.')}</p>`;
   for (const cell of links) {
     const {biography:bio} = cell;
     const item = document.createElement('p');
