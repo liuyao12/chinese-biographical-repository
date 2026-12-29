@@ -51,3 +51,14 @@ test('collection citations refer to this person and retain their claim scope',as
   assert.equal(jiapuEventIndex['qwt_zhw_3ki_AИΨK'][2].length,7);
   assert.equal(Object.keys(periodWitnesses['qwt_zhw_3ki_AИΨK']).length,7);
 });
+
+test('a relative can anchor an identity without supplying a date or resolving a name conflict',async()=>{
+  const {references,workspace:{people}}=await read('jiapu/tangImperial');
+  const xian=Object.values(people).find(p=>references[p.id].person_id==='qwt_zhw_3ki_AИΨJN');
+  const ref=references[xian.id];
+  assert(ref.identity_passages.includes('c-jiutangshu-095-northern:l7'));
+  assert(ref.facts['bioFatherId/'+ref.father_from_child_list]?.length);
+  assert(!xian.bYear);
+  const ambiguous=Object.values(people).find(p=>p.surname==='独孤' && p.firstname==='谌');
+  assert(!references[ambiguous.id].person_id);
+});
