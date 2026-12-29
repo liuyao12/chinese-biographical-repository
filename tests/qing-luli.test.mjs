@@ -218,7 +218,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.equal(r.assignment.locator,'頁'+exam.page+'（履歷末）');
       continue;
     }
-    assert.ok(['xf1856','cd1802','dg1822','dg1835h'].includes(r.book_id));
+    assert.ok(['xf1856','cd1802','jq1819','dg1822','dg1835h'].includes(r.book_id));
     assert.equal(r.assignment.locator,['xf1856','dg1835h'].includes(r.book_id)?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
   const li=corpus.find(r=>r.id==='jc-025-107');
@@ -780,6 +780,17 @@ test('the Peng marriage joins the 1835 classmates and keeps the two cousins dist
   assert.equal(get('dw1835-001-089').name,'楊世麒');
   assert.equal(get('dw1835-001-063').person_id,get('jc-013-169').person_id);
   assert.equal(get('dw1835-001-063').preferred_name,'張逢辛');
+  const shen=get('jq1819-001-059');
+  assert.equal(shen.preferred_name,'沈彥方');
+  assert.equal(get('jc-006-079').name,'沈福清');
+  assert.equal(shen.person_id,get('jc-006-079').person_id);
+  assert.equal(shen.assignment.wording,'欽點主事籤分刑部');
+  assert.equal(shen.birth_year,1779);
+  assert.ok(shen.names.some(n=>n.kind==='一號'&&n.form==='恬齋'));
+  assert.equal(get('jc-038-067').relations.find(k=>k.name==='錢鼎銘').relation,'胞妹夫之胞伯叔');
+  assert.equal(get('jc-008-295').exam_ranks.find(k=>k.stage==='殿試').division,'三甲');
+  assert.equal(get('jc-008-295').relations.find(k=>k.relation==='父').id,get('hxb1789-001-057-3').person_id);
+  assert.equal(get('jc-094-113').relations.find(k=>k.relation==='父').name,'陸錫熊');
 });
 test('reviewed identities retain both registers and separate examination years',()=>{
   const ids=['jq1816-001-060-5','dg1822-002-064'];
