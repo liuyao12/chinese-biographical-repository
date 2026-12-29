@@ -218,8 +218,8 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.equal(r.assignment.locator,'頁'+exam.page+'（履歷末）');
       continue;
     }
-    assert.ok(['xf1856','cd1802','dg1822'].includes(r.book_id));
-    assert.equal(r.assignment.locator,r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
+    assert.ok(['xf1856','cd1802','dg1822','dg1835h'].includes(r.book_id));
+    assert.equal(r.assignment.locator,['xf1856','dg1835h'].includes(r.book_id)?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
   const li=corpus.find(r=>r.id==='jc-025-107');
   const luo=corpus.find(r=>r.id==='jc-030-235');
@@ -745,6 +745,31 @@ test('Lu and Qian kin preserve multiple roles, repeated exam years and witness-s
   assert.deepEqual(relatives('陸光熙').map(k=>k.name),['陸鍾岱']);
   assert.deepEqual(relatives('陸輔清').find(k=>k.name==='陸汝黼').degrees,[{year:1844,degree:'舉人'}]);
 });
+test('later names lead the person heading while individual exam names stay searchable',()=>{
+  const records=corpus.filter(r=>r.person_id==='llp-00477');
+  const early=records.find(r=>r.id==='dc1844-003-038');
+  const {info,variants}=comparePerson(records,registration);
+  assert.equal(info.title,'〔錢塘〕許彭壽');
+  assert.equal(variants.get(early.id).title,'〔錢塘〕許壽身');
+  assert.equal(comparePerson([early],registration).info.examName,'許壽身');
+  const search=searchIndex(records);
+  for(const name of ['許壽身','許彭壽'])assert.ok(records.every(r=>search(name).includes(r)));
+  const xiu=corpus.find(r=>r.id==='jc-004-271');
+  assert.equal(comparePerson([xiu],registration).info.title,'〔他塔喇〕秀堃');
+  assert.equal(xiu.name,'秀寧');
+  const wang=corpus.filter(r=>r.person_id==='llp-11338');
+  assert.equal(comparePerson(wang,registration).info.title,'〔天津〕王汝湄');
+  assert.ok(wang.some(r=>r.name==='王鼎源'&&r.session_year===1835));
+  assert.ok(wang.some(r=>r.name==='王汝湄'&&r.session_year===1843&&r.names.some(n=>n.kind==='原名'&&n.form==='鼎源')));
+});
+test('reviewed identities retain both registers and separate examination years',()=>{
+  const ids=['jq1816-001-060-5','dg1822-002-064'];
+  for(const id of ids)assert.equal(corpus.find(r=>r.id===id).person_id,'llp-00258');
+  const p=corpus.find(r=>r.id==='dg1835h-001-187');
+  assert.equal(p.xian,'長洲縣');
+  assert.deepEqual(p.relations.find(k=>k.name==='彭紹升').degrees.map(d=>[d.year,d.degree]),
+    [[1756,'舉人'],[1757,'貢士'],[1761,'進士']]);
+});
 test('posthumous names stay distinct from courtesy names and match the person across witnesses',()=>{
   const peng=corpus.find(r=>r.id==='dg1835h-001-187');
   assert.equal(peng.posthumous,'文敬');
@@ -774,6 +799,7 @@ test('each biography has its own source locator and text-only public fields',()=
   allowed.add('founders');
   allowed.add('relations');
   allowed.add('posthumous');
+  allowed.add('preferred_name');
   for(const r of corpus.filter(r=>r.kenian)){
     assert.equal(r.book_id,'jc');
     const {page,column,year}=r.kenian;

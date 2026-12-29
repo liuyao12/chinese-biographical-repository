@@ -336,7 +336,8 @@ function article(id,hits,rows) {
       (data.title?'<span class="witness-name">'+h(data.title)+'</span>':'')+rank+(data.title||rank?'<br>':'');
     const names=[...data.names.map(n=>'<span>'+h(n.kind)+properNameHTML(n.form)+'</span>'),
       heading&&r.posthumous&&'<span>諡'+properNameHTML(r.posthumous)+'</span>'].filter(Boolean).join('、');
-    const later=comparisons.filter(c=>c.later_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
+    const later=data.examName?'<small>卷題'+properNameHTML(data.examName)+'</small>':
+      comparisons.filter(c=>c.later_name&&!row.preferred_name).map(c=>'<small>'+ui('Later name')+' '+properNameHTML(c.later_name)+' · '+h(c.source)+'</small>').join('');
     const birth=[data.year?'['+data.year+']':'',data.birth||data.age].filter(Boolean).join(' ');
     return '<div lang="zh-Hant">'+title+names+later+
       (birth?'<small class="person-birth">'+h(birth)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+

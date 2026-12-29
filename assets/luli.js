@@ -79,7 +79,7 @@ function rowKeys(row) {
 // Explicit name changes and headwords follow a reviewed person ID.
 // Courtesy names, sobriquets and other readings stay with their witness.
 function identityNames(r) {
-  const out=[r.name];
+  const out=[r.name,r.preferred_name];
   if(r.posthumous){
     out.push('諡'+r.posthumous,'謚'+r.posthumous,'谥'+r.posthumous,r.posthumous+'公');
     if(r.surname)out.push(r.surname+r.posthumous+'公');
@@ -713,8 +713,12 @@ export function comparePerson(rows,location) {
   const day=values(r=>r.birth_year).length<=1&&values(r=>r.birth_basis).length<=1&&
     rows.every(r=>!date(r)||date(r)===date(dob)||(/^[^月日]+年$/u.test(r.birth_text)&&date(dob).startsWith(date(r))));
   const time=day&&values(hour).length<=1;
+  const preferred=first.preferred_name&&same(r=>r.preferred_name)?first.preferred_name:'';
+  const prefix=preferred&&same(r=>r.label?.match(/^〔[^〕]+〕/u)?.[0])?
+    first.label?.match(/^〔[^〕]+〕/u)?.[0]||'':'';
   const info={
-    title:sharedTitle?placeRow.label:sameName?first.name:values(r=>r.name).join('／'),
+    title:preferred?prefix+preferred:sharedTitle?placeRow.label:sameName?first.name:values(r=>r.name).join('／'),
+    examName:preferred&&sameName&&preferred!==first.name?first.name:'',
     names:common,
     place:place?address(placeRow)+(ji&&types[0]||''):'',
     rank:ranks.length===1?ranks[0]:'',
