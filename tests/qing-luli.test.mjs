@@ -367,7 +367,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    if(['dg1835h','dg1844h','xf1859c','tz1865h'].includes(r.book_id)){
+    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1871h'].includes(r.book_id)){
       assert.equal(r.assignment.locator,'末頁');
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
@@ -377,6 +377,7 @@ test('register assignments quote only sourced wording, after the three exam stag
   }
   assert.equal(corpus.find(r=>r.id==='xf1859c-003-079').assignment.wording,'欽點翰林院庶吉士');
   assert.equal(corpus.find(r=>r.id==='tz1865h-002-083').assignment.wording,'欽點即用知縣籤分湖北');
+  assert.equal(corpus.find(r=>r.id==='tz1871h-003-415').assignment.wording,'欽點主事');
   assert.equal(corpus.find(r=>r.id==='dg1835c-002-004').assignment.wording,'翰林院庶吉士授編修');
   const zhang=corpus.find(r=>r.id==='bq1881-001-142');
   assert.equal(zhang.assignment.wording,'欽點翰林院庶吉士');
@@ -1039,7 +1040,11 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.deepEqual(Object.keys(r.kenian).sort(),['column','page','year']);
     assert.ok(Number.isInteger(page)&&page>=23&&page<=384);
     assert.ok(Number.isInteger(column)&&column>=1&&column<=24);
-    const directoryYear = {'jc-417-327':1865,'jc-102-193':1852,'jc-102-215':1852}[r.id];
+    const directoryYear = {'jc-417-327':1865,'jc-102-193':1852,'jc-102-215':1852,'jc-354-173-2':1867}[r.id];
+    if (r.id==='jc-354-173-2') {
+      assert.equal(r.session_year,1870);
+      assert.equal(r.exam_ranks.find(x=>x.page===221).year,1870);
+    }
     assert.equal(year,directoryYear??r.session_year??null);
     if (['jc-102-193','jc-102-215'].includes(r.id)) assert.equal(r.session_year,1855);
   }
