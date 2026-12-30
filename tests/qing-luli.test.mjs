@@ -450,7 +450,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1868h','tz1871h','gx1876h','gx1880n','gx1886u','gx1889h'].includes(r.book_id)){
+    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1868h','tz1871h','gx1876h','gx1877u','gx1880n','gx1886u','gx1889h'].includes(r.book_id)){
       assert.equal(r.assignment.locator,'末頁');
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
@@ -2884,6 +2884,42 @@ test('family generations, dated cousin links and register name forms remain dist
   assert.equal(item('dc1844-004-016-6').label,'〔崞縣〕梁中牧');
   assert.equal(item('dc1844-004-017').name,'韓湻學');
   assert.deepEqual(item('dc1844-004-017').names,[{kind:'榜名',form:'純學'}]);
+});
+
+test('the Zhang brothers share a register but have different palace years and assignments',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const elder=item('gx1877u-004-389'), younger=item('gx1877u-004-389-2');
+  const father=item('dc1844-003-065-3');
+  assert.notEqual(elder.person_id,younger.person_id);
+  assert.equal(elder.assignment.wording,'欽點翰林院庶吉士');
+  assert.equal(younger.assignment,undefined);
+  assert.equal(elder.degrees.find(d=>d.degree==='進士').year,1877);
+  assert.equal(younger.exam_ranks.find(r=>r.stage==='會試').position,86);
+  assert.equal(younger.exam_ranks.find(r=>r.stage==='會試').year,1877);
+  assert.equal(younger.degrees.find(d=>d.degree==='進士').year,1880);
+  assert.equal(younger.degrees.find(d=>d.degree==='進士').palace,'殿試二甲第67名');
+  assert.deepEqual(father.relations.find(r=>r.id===younger.person_id).degrees,[{year:1877,degree:'貢士'}]);
+  for(const son of [elder,younger])assert.ok(son.relations.some(r=>r.relation==='父'&&r.id===father.person_id));
+  assert.equal(younger.relations.find(r=>r.relation==='聘蔣氏之父').posthumous,'文恪');
+  assert.ok(!elder.relations.some(r=>r.name==='蔣志章'));
+});
+
+test('cross-book kin and original cyclical dates survive review of the Li and Jia records',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const li=item('jc-131-071'), jiang=item('jz-091-443');
+  assert.equal(li.birth_text,'乙亥年十二月初五日辰時生');
+  assert.equal(li.birth_year,1755);
+  assert.equal(li.relations.find(r=>r.relation==='胞弟').id,item('hxb1789-001-058').person_id);
+  assert.equal(item('jc-015-001').relations.find(r=>r.id===jiang.person_id).relation,'妻蔣氏之曾祖');
+  assert.equal(item('jc-019-001').relations.find(r=>r.id===jiang.person_id).relation,'曾伯叔祖');
+  const witnesses=['dw1835-001-277-4','dg1844h-004-035'].map(item);
+  assert.equal(witnesses[0].person_id,witnesses[1].person_id);
+  assert.equal(witnesses.flatMap(w=>w.relations||[]).filter(r=>r.id===item('jq1819-001-066').person_id).length,1);
+  assert.equal(item('dc1844-004-020-3').name,'黃鏞');
+  assert.equal(item('dc1844-004-021-6').name,'孫琫');
+  assert.equal(item('dc1844-004-021').label,'〔鳳臺〕崔沆');
+  assert.equal(item('dc1844-004-021').fu,'澤州府');
+  assert.equal(item('dc1844-004-021-5').label,'〔平遙〕成永和');
 });
 
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
