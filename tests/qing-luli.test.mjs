@@ -3024,6 +3024,25 @@ test('migration headings and supplementary family leaves preserve the original w
   assert.equal(row('jc-393-227').ji,'民籍');
 });
 
+test('The 1844 Sichuan register recovers Suining, cites the correct Zhao and distinguishes county from posting',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const lei=row('dc1844-004-046-4');
+  assert.equal(lei.label,'〔遂寧〕雷鑑淵');
+  assert.equal(lei.exam_ranks[0].position,49);
+  assert.deepEqual(lei.degrees.map(d=>[d.degree,d.year]),[['拔貢',null],['舉人',1844]]);
+  const zhao=row('dc1844-004-048');
+  assert.equal(zhao.name,'趙樹棻');
+  for(const id of ['jc-022-251','jc-128-179','jc-354-173-2']){
+    assert.ok(row(id).relations.some(k=>k.id===zhao.person_id && k.name===zhao.name));
+  }
+  assert.equal(row('dc1844-004-047-6').xian,'永寧縣');
+  assert.ok(!row('dc1844-004-048-2').places?.some(p=>p.district==='文昌縣'));
+  assert.ok(!row('dc1844-004-050-2').places?.some(p=>p.district==='輝縣'));
+  const early=row('dw1835-001-046-4'),later=row('jc-014-209');
+  assert.equal(early.person_id,later.person_id);
+  assert.deepEqual([early.name,later.name,early.birth_year,later.birth_year],['何其盛','何桂芬',1803,1808]);
+  assert.deepEqual(later.relations.find(k=>k.name==='鄧爾恆').degrees.map(d=>d.year),[1832,1833]);
+});
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
   for(const [name,county,start,last,copy,col,rank] of [
     ['秦堅','金匱',275,281,239,4,107],
