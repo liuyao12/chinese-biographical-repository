@@ -7,6 +7,7 @@ import {loadWorkTitles, bindWorkTitles} from './work-titles.js';
 import {createLanguageReadingTransition, restoreReadingState} from './corpus-reading-state.js';
 import {referentInterpretations} from './referent-interpretations.js';
 import {escapeHTML as h} from './core.js';
+import {headingParts} from './dynastic-headings.js';
 import {t, ui} from './i18n.js';
 import {chapterURL, chapterParagraph, filteredChapters, shijiReadingEntry} from './corpus-reader.js';
 import {safeSourceURL} from './historical-tables.js';
@@ -22,18 +23,24 @@ const commentaryState=new Map();let commentaryController;
 let tableReader, removeTextPersonCards, workTitles={}, removeWorkTitles;
 const labels = {marked_text: 'Annotated text', excerpt: 'Partial chapter', table: 'Continuous table', pending: 'Not yet imported'};
 const ext = (url, label) => safeSourceURL(url) ? `<a href="${h(safeSourceURL(url))}" rel="noopener" target="_blank">${ui(label)} ↗</a>` : '';
+function headingLabel(entry, cite=false) {
+  const parts=headingParts('史記',{number:entry.number,citation_title:entry.title});
+  if(!parts) return cite?'<cite class="rw-title">'+h(entry.title)+'</cite>':h(entry.title);
+  return '<span class="rw-marked rw-dynastic-names">'+parts.map(p=>
+    p.proper?'<span class="rw-proper">'+h(p.text)+'</span>':h(p.text)).join('')+'</span>';
+}
 function list() {
   const entries = filteredChapters(index, category, $('chapter-search').value);
   $('shiji-categories').innerHTML = [{id: 'all', label: t('All chapters')}, ...index.categories].map(c => `<a href="#category=${c.id}" aria-current="${category === c.id}">${h(c.label)}</a>`).join('');
   $('chapter-count').textContent = t('{count} chapters', {count: entries.length});
   $('chapter-list').innerHTML = index.categories.map(c => {
     const group = entries.filter(e => e.category === c.id);
-    return group.length ? `<section class="chapter-group"><h2>${h(c.label)} <small>${group.length}</small></h2>${group.map(e => `<a class="chapter-entry" href="${h(chapterURL(e.number, category))}" aria-current="${selected?.number === e.number ? 'page' : 'false'}"><span class="chapter-number">${String(e.number).padStart(3, '0')}</span><span>${h(e.title)}</span><small>${h(t(labels[e.available]))}</small></a>`).join('')}</section>` : '';
+    return group.length ? `<section class="chapter-group"><h2>${h(c.label)} <small>${group.length}</small></h2>${group.map(e => `<a class="chapter-entry" href="${h(chapterURL(e.number, category))}" aria-current="${selected?.number === e.number ? 'page' : 'false'}"><span class="chapter-number">${String(e.number).padStart(3, '0')}</span><span>${headingLabel(e)}</span><small>${h(t(labels[e.available]))}</small></a>`).join('')}</section>` : '';
   }).join('') || `<p>${ui('No matching chapters.')}</p>`;
 }
 function navigation(entry) {
   const prev = index.chapters.find(c => c.number === entry.number - 1), next = index.chapters.find(c => c.number === entry.number + 1);
-  return `<nav class="chapter-pagination"><a href="shiji.html#category=${entry.category}">${ui('Back to category')}</a>${prev ? `<a href="${h(chapterURL(prev.number, category))}">← ${h(prev.title)}</a>` : ''}${next ? `<a href="${h(chapterURL(next.number, category))}">${h(next.title)} →</a>` : ''}</nav>`;
+  return `<nav class="chapter-pagination"><a href="shiji.html#category=${entry.category}">${ui('Back to category')}</a>${prev ? `<a href="${h(chapterURL(prev.number, category))}">← ${headingLabel(prev)}</a>` : ''}${next ? `<a href="${h(chapterURL(next.number, category))}">${headingLabel(next)} →</a>` : ''}</nav>`;
 }
 async function render(keepReadingState = false) {
   const current = ++ticket, params = new URLSearchParams(location.hash.slice(1));
@@ -74,8 +81,8 @@ async function render(keepReadingState = false) {
   const inExcerpt = excerpts.find(row => row.chapter_id === entry.chapter_id);
   const choices = excerpts.some(row => row.chapter_id === volume.chapter_id) ? excerpts : [volume, ...excerpts];
   const links = choices.length > 1 ? '<nav class="chapter-pagination">' + choices.map(row =>
-    `<a href="${h(chapterURL(number,category,'',row === volume ? '' : row.chapter_id))}" aria-current="${row.chapter_id === entry.chapter_id}">${h(row.title)}</a>`).join(' ') + '</nav>' : '';
-  const heading = navigation(entry) + `<p class="eyebrow"><cite class="rw-title">史記</cite> · ${h(entry.category_label)} · ${entry.number}</p><h1><cite class="rw-title">${h(volume.title)}</cite></h1>`
+    `<a href="${h(chapterURL(number,category,'',row === volume ? '' : row.chapter_id))}" aria-current="${row.chapter_id === entry.chapter_id}">${headingLabel(row)}</a>`).join(' ') + '</nav>' : '';
+  const heading = navigation(entry) + `<p class="eyebrow"><cite class="rw-title">史記</cite> · ${h(entry.category_label)} · ${entry.number}</p><h1>${headingLabel(volume,true)}</h1>`
     + links + (inExcerpt ? `<h2>${h(inExcerpt.title)}</h2><p data-original>${h(inExcerpt.scope_note)}</p>` : '');
   if (entry.available !== 'marked_text') {
     $('corpus-content').innerHTML = heading + (entry.available === 'table' ? `<div id="chapter-table-reader">${historicalTableMarkup}</div>` : `<p>${ui('This chapter has not been imported. The source text is available externally.')}</p><p>${ext('https://zh.wikisource.org/wiki/史記/卷' + String(entry.number).padStart(3, '0'), 'Read source text')}</p>`);

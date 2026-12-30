@@ -1,3 +1,4 @@
+import {citationHeading,volumeHeading} from './dynastic-headings.js';
 // Keep citation strings intact for textContent, the catalogue filter and source
 // offsets. Only the printed delimiters are suppressed, never the title text.
 const excluded='script,style,textarea,select,code,pre,svg,[contenteditable],.rw-marked';
@@ -24,15 +25,35 @@ function piece(tag,style,text) {
   return part;
 }
 
+function names(parts) {
+  const group=piece('span','rw-marked rw-dynastic-names','');
+  for(const {proper,text} of parts) group.append(proper?piece('span','rw-proper',text):text);
+  return group;
+}
+
+function markVolume(label) {
+  const link=label.closest('a.volume-entry');
+  if(!link || label.childElementCount) return;
+  const id=new URLSearchParams(link.hash.slice(1)).get('book');
+  const parts=volumeHeading(id,label.textContent);
+  if(parts) label.replaceWith(names(parts));
+}
+
 function citation(text) {
   const group=piece('span','rw-marked','');
+  const [work,chapter,...rest]=text.slice(1,-1).split('・');
+  const parts=chapter && !rest.length && citationHeading(work,chapter);
+  let inChapter=false;
   // The work and chapter in sourceCaption use the interpunct as a boundary.
   for(const token of text.split(/([《》〈〉・])/u)) {
     if(!token) continue;
     if(/^[《》〈〉・]$/u.test(token)) {
+      if(token==='・') inChapter=true;
       const delimiter=piece('span','rw-delimiter',token);
       delimiter.hidden=true;
       group.append(delimiter);
+    } else if(parts && inChapter) {
+      group.append(names(parts));
     } else {
       group.append(piece('cite','rw-title',token));
     }
@@ -58,11 +79,14 @@ function decorate(node) {
 function mark(root) {
   if(!root.isConnected) return;
   if(root.nodeType===Node.TEXT_NODE) {
+    if(root.parentElement?.matches('.volume-entry cite.rw-title')) markVolume(root.parentElement);
     const place=root.parentElement?.closest(places);
     if(place) markPlace(place);
     return decorate(root);
   }
   if(root.nodeType!==Node.ELEMENT_NODE || root.closest(excluded)) return;
+  if(root.matches('.volume-entry cite.rw-title')) markVolume(root);
+  for(const label of root.querySelectorAll('.volume-entry cite.rw-title')) markVolume(label);
   if(root.matches(places)) markPlace(root);
   for(const label of root.querySelectorAll(places)) markPlace(label);
   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);

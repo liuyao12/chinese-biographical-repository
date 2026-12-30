@@ -5,6 +5,7 @@ import {setReadingDirectory,showChapterStart} from './reading-directory.js';
 import {commentaryControls,bindCommentaryControls} from './commentary-layers.js';
 import {crossChapterReferences} from './cross-chapter-references.js';
 import {chapterDirectoryMap,sourceCitation,sourceChapterTitle} from './source-caption.js';
+import {indexHeadings} from './dynastic-headings.js';
 import {loadVolumeDirectory,volumeModel,volumeNavigation,volumeLanding} from './volume-directory.js';
 import {loadWorkTitles, bindWorkTitles} from './work-titles.js';
 import {chapterReadingLayout,revealSourceTarget} from './reading-layout.js';
@@ -121,6 +122,7 @@ const fail=error=>{$('corpus-content').innerHTML=`<p role="alert">${h(error.mess
   try {
     [manifest,workTitles,volumeDirectory]=await Promise.all([json('data/corpus/works.json'),loadWorkTitles(),loadVolumeDirectory()]);
     chapterDirectory=chapterDirectoryMap(volumeDirectory);
+    indexHeadings(volumeDirectory.works);
     $('chapter-search').oninput=list;
     window.addEventListener('hashchange',()=>render().catch(fail));
     window.addEventListener('renwen:beforelanguagechange',()=>languageReading.before());
