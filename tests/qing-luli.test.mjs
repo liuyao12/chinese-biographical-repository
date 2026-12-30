@@ -1239,6 +1239,8 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.equal(r.birth_year,1874);
     } else if (r.birth_text?.startsWith('咸豐六年')) {
       assert.equal(r.birth_year,1856);
+    } else if (r.birth_text?.startsWith('嘉慶二十三年')) {
+      assert.equal(r.birth_year,1818);
     } else if (r.birth_year) {
       const cycle='甲乙丙丁戊己庚辛壬癸'[(r.birth_year-4)%10]+'子丑寅卯辰巳午未申酉戌亥'[(r.birth_year-4)%12];
       assert.ok(r.birth_text.includes(cycle));
@@ -2981,6 +2983,45 @@ test('the 1844 registers preserve name changes and link relatives across books',
   const gong=item('dg1844h-004-115');
   assert.ok(gong.relations.some(x=>x.id===item('dg1844h-004-067').person_id && x.relation==='胞兄'));
   assert.deepEqual(gong.relations.find(x=>x.name==='龔守正').degrees.map(d=>d.year),[1800,1802]);
+});
+
+test('Tongzhou witnesses agree on the ranks but retain separate birth readings',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const a=row('dg1835h-003-111'),b=row('dg1835c-002-049');
+  assert.equal(a.person_id,b.person_id);
+  assert.deepEqual([a.birth_year,b.birth_year],[1805,1803]);
+  for(const r of [a,b])assert.deepEqual(r.exam_ranks.slice(0,3).map(x=>x.position),[39,113,70]);
+  const relative=a.relations.find(x=>x.name==='劉均');
+  assert.deepEqual([relative.id,relative.relation,relative.degrees[0].year],[row('jz-092-171').person_id,'曾伯叔祖',1738]);
+  assert.equal(row('jz-092-171').ji,'民籍');
+});
+
+test('the 1844 registers separate supplementary passes and later palace results',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const guo=row('dg1844h-004-087');
+  assert.deepEqual([guo.birth_text,guo.birth_year],['嘉慶二十三年七月二十六日吉時生',1818]);
+  assert.ok(guo.exam_ranks.some(x=>x.stage==='會試'&&x.year===1844&&x.position===165));
+  assert.deepEqual(degreeTimeline([guo]).filter(x=>x.degree==='進士').map(x=>x.year),[1845]);
+  const hui=row('dc1844-004-033-4');
+  assert.deepEqual(hui.degrees.map(x=>x.degree),['副貢']);
+  assert.deepEqual([hui.exam_ranks[0].division,hui.exam_ranks[0].position],['副榜',11]);
+  assert.equal(row('dc1844-004-039-6').name,'雷雨田');
+  assert.equal(row('dc1844-004-043-5').name,'岳秉烜');
+  assert.deepEqual(row('dc1844-004-043-5').degrees.map(x=>x.year),[1844,1853]);
+});
+
+test('migration headings and supplementary family leaves preserve the original witness',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const father=row('jc-255-299'),son=row('jc-280-255');
+  assert.ok(son.relations.some(k=>k.relation==='父'&&k.id===father.person_id&&k.degrees[0].year===1867));
+  for(const r of [father,son]){
+    assert.ok(r.founders.some(k=>k.heading==='遷越始祖'&&k.name==='王性'));
+    assert.ok(r.founders.some(k=>k.heading==='遷杭始祖'&&k.name==='王家鎮'));
+  }
+  assert.equal(row('jz-081-433').same_as,'jc-252-019');
+  assert.ok(row('jc-252-019').relations.some(k=>k.id===row('dc1844-003-023-3').person_id&&k.relation==='父'));
+  assert.ok(row('jc-013-441').relations.some(k=>k.name==='盛世佐'&&k.degrees[0].year===1748));
+  assert.equal(row('jc-393-227').ji,'民籍');
 });
 
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
