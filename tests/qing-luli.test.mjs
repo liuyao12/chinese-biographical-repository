@@ -7,6 +7,47 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('Jicheng openings preserve the two Qin counties and distinguish the Chen relatives',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const qin=row('jc-020-089'), uncle=row('jc-133-053'), pang=row('jc-146-093');
+  for (const [r,kind,form] of [[qin,'原名','麗昌'],[qin,'一號','庚甫'],
+      [uncle,'字','丙南'],[uncle,'一字','笠漁'],[pang,'字','縝庵']]){
+    assert.ok(r.names.some(n=>n.kind===kind && n.form===form));
+    assert.deepEqual(searchIndex([r],{includeKin:false})(form),[r]);
+  }
+  assert.deepEqual([qin.xian,uncle.xian,qin.birth_year],['金匱縣','無錫縣',1817]);
+  assert.ok(qin.relations.some(k=>k.relation==='堂叔' && k.id===uncle.person_id));
+  assert.ok(pang.relations.some(k=>k.name==='陳榮紹' && k.degrees.some(d=>d.degree==='進士' && d.year===1853)));
+  assert.ok(!pang.relations.some(k=>k.name==='陳榮詔' && k.degrees.some(d=>d.year===1853)));
+  const zuo=['jc-318-027','jc-405-395','gx1880n-003-483'].map(row);
+  assert.equal(new Set(zuo.map(r=>r.person_id)).size,1);
+  assert.deepEqual(zuo.map(r=>r.birth_year),[1847,1847,1853]);
+});
+test('genealogy readings preserve the dated qualification even with a title containing 疑',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  for (const [id,name,relation,degree,year] of [
+    ['jc-015-107','王延鎬','父','副榜',1816],
+    ['jc-003-035','謝鼎鎮','叔祖','舉人',1657],
+    ['jc-369-257','湯輅','父','歲貢',1800],
+    ['jc-416-231','湯輅','父','歲貢',1800],
+    ['jc-417-327','湯輅','祖','歲貢',1800]
+  ]) assert.ok(row(id).relations.some(k=>k.name===name && k.relation===relation &&
+    k.degrees.some(d=>d.year===year && d.degree===degree)),id);
+  assert.ok(row('jc-003-073').degrees.some(d=>d.year===1714 && d.degree==='副貢'));
+});
+test('both Zhang brothers can be found by each maternal uncle on their shared page',()=>{
+  const pair=['jc-071-343','jc-071-343-2'].map(id=>corpus.find(r=>r.id===id));
+  assert.notEqual(pair[0].person_id,pair[1].person_id);
+  const lookup=searchIndex(pair);
+  for (const name of ['王其恆','王其慎']){
+    assert.deepEqual(new Set(lookup(name)),new Set(pair));
+    for(const r of pair){
+      const kin=r.relations.filter(k=>k.name===name && k.relation==='母王氏之胞兄');
+      assert.equal(kin.length,1);
+      assert.deepEqual(kin[0].degrees.map(d=>d.year),name==='王其慎'?[1851,1859]:[1851]);
+    }
+  }
+});
 test('the 1822 cousin is a genuine mention, not an alias of the 1835 subject',()=>{
   const subject=corpus.filter(r=>r.person_id==='llp-11314');
   assert.ok(subject.some(r=>r.name==='呂佶孫'&&r.relations?.some(k=>k.relation==='堂兄弟'&&
