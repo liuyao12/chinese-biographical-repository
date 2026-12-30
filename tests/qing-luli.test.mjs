@@ -269,6 +269,9 @@ test('only a documented absence excludes a presumed pass at a metropolitan sessi
   assert.equal(degreeHistogram(inSource(corpus,'jc'),people).others.size,0);
   const person=id=>people.get(corpus.find(r=>r.id===id).person_id);
   assert.deepEqual(degreeTimeline(person('jc-013-259')).slice(-2).map(d=>[d.year,d.degree]),[[1844,'未殿試'],[1845,'進士']]);
+  const shan=person('cd1802-001-048');
+  assert.ok(shan.some(r=>r.palace_absence?.includes('未殿試卒')));
+  assert.deepEqual(degreeTimeline(shan).filter(d=>d.year===1802).map(d=>d.degree),['未殿試']);
   for(const id of ['jc-083-095','jc-084-001'])assert.equal(degreeTimeline(person(id)).at(-1).year,1898);
   for(const [id,n,a,b] of [['jc-053-241','高祚昌',1882,1883],['jc-081-083','王照',1891,1894]]){
     const rows=person(id);
