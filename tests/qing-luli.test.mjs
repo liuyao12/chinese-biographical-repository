@@ -34,6 +34,8 @@ test('genealogy readings preserve the dated qualification even with a title cont
   ]) assert.ok(row(id).relations.some(k=>k.name===name && k.relation===relation &&
     k.degrees.some(d=>d.year===year && d.degree===degree)),id);
   assert.ok(row('jc-003-073').degrees.some(d=>d.year===1714 && d.degree==='副貢'));
+  const xie=row('jc-003-035').relations.find(k=>k.name==='謝之炅');
+  assert.deepEqual([xie.relation,xie.short_place,xie.degrees[0].year],['兄','永寧',1711]);
 });
 test('both Zhang brothers can be found by each maternal uncle on their shared page',()=>{
   const pair=['jc-071-343','jc-071-343-2'].map(id=>corpus.find(r=>r.id===id));
