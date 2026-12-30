@@ -356,10 +356,11 @@ test('register assignments quote only sourced wording, after the three exam stag
   assert.equal(row('gx1876h-001-018').assignment.wording,'欽點戶部即補郎中');
   assert.equal(row('gx1880n-001-060').assignment.wording,'欽點即用知縣籤分貴州');
   assert.equal(row('gx1889h-003-467').assignment.wording,'欽點翰林院庶吉士');
+  assert.deepEqual(row('jz-097-323').assignment,{wording:'欽點翰林院庶吉士',locator:'頁336（履歷末）'});
   for(const r of corpus.filter(r=>r.assignment)){
     assert.deepEqual(Object.keys(r.assignment).sort(),['locator','wording']);
     assert.match(r.assignment.wording,/^[\p{Script=Han}]+$/u);
-    if(r.book_id==='jc'){
+    if(r.book_id==='jc'||r.book_id==='jz'){
       const exam=r.exam_ranks.find(x=>x.stage==='朝考')??r.exam_ranks.find(x=>x.stage==='殿試')
         ??r.exam_ranks.find(x=>x.stage==='會試'&&/^殿試[一二三]甲/.test(x.note));
       assert.ok(exam.page>=r.printed_first&&exam.page<=r.printed_last);
