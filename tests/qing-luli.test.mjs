@@ -1638,9 +1638,11 @@ test('direct zhou and counties are siblings across spelling variants, filters an
 });
 test('Shuntian displays without Zhili but remains in its tree and search keys',()=>{
   const {hits,addresses}=filterRows(rows,{geo:['直隸/順天府']});
-  assert.equal(byPerson(hits).size,19);
-  assert.ok(hits.every(r=>registration(r).startsWith('順天府')));
-  assert.ok(addresses.every(a=>a.name.startsWith('順天府')));
+  assert.equal(byPerson(hits).size,21);
+  const residents=hits.filter(r=>!registration(r));
+  assert.deepEqual(residents.map(r=>r.id),['jc-006-327','jc-006-327-2']);
+  assert.equal(byPerson(hits.filter(r=>registration(r).startsWith('順天府'))).size,19);
+  assert.deepEqual(addresses.filter(a=>!a.name.startsWith('順天府')).map(a=>[a.name,a.people]),[['宣武門內背陰衚衕',2]]);
   assert.equal(addresses.find(a=>a.name==='順天府大興縣').people,6);
   assert.equal(find('直隸順天府大興縣').length,6);
   assert.equal(registration(find('劉文蔚')[0],true),'順天大興縣');
@@ -1792,7 +1794,10 @@ test('compatible openings share a profile but keep the separate source records',
   assert.deepEqual([...yu.variants.values()].map(v=>v.year).sort(),[1821,1825]);
 });
 test('a common profile never overwrites divergent readings',()=>{
-  const compare=name=>comparePerson(find(name),r=>registration({...r,ji:null}));
+  const owners=searchIndex(rows,{includeKin:false});
+  const compare=name=>comparePerson(owners(name),r=>registration({...r,ji:null}));
+  assert.equal(byPerson(find('吉達善')).size,2);
+  assert.equal(byPerson(owners('吉達善')).size,1);
   const gu=compare('顧元愷');
   assert.deepEqual(gu.info.names,[{kind:'號',form:'杏樓'},{kind:'又號',form:'賓四'}]);
   assert.equal(gu.info.place,'江蘇蘇州府長洲縣民籍');
@@ -2920,6 +2925,28 @@ test('cross-book kin and original cyclical dates survive review of the Li and Ji
   assert.equal(item('dc1844-004-021').label,'〔鳳臺〕崔沆');
   assert.equal(item('dc1844-004-021').fu,'澤州府');
   assert.equal(item('dc1844-004-021-5').label,'〔平遙〕成永和');
+});
+
+test('the Shen brothers retain separate exam ranks and witness-specific birth dates',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const late=item('jc-064-197'), early=item('jc-259-001'), elder=item('jc-259-001-2');
+  assert.equal(late.person_id,early.person_id);
+  assert.notEqual(elder.person_id,early.person_id);
+  assert.deepEqual([late,early,elder].map(r=>r.birth_year),[1851,1847,1844]);
+  assert.deepEqual([late,early,elder].map(r=>r.exam_ranks.find(x=>x.stage==='鄉試').position),[52,52,108]);
+  for(const [relation,id] of [['父','jc-234-399'],['胞兄','jc-259-001-2'],['母李氏之胞弟','dg1844h-004-127'],['妻孫氏之胞兄','jc-354-153']]){
+    assert.ok(late.relations.some(x=>x.relation===relation&&x.id===item(id).person_id));
+  }
+  assert.ok(!elder.relations.some(x=>x.id===item('jc-354-153').person_id));
+});
+
+test('Keming has one identity across two witnesses and the 1844 register keeps its corrections',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  assert.equal(item('dg1844h-004-041').person_id,item('jc-013-147').person_id);
+  assert.equal(item('dc1844-004-029-3').ji,'軍籍');
+  assert.equal(item('dc1844-004-031-3').zhou,'狄道州');
+  assert.equal(item('dc1844-004-030-5').name,'陳源湻');
+  assert.equal(item('dc1844-004-032-5').name,'侯樹銜');
 });
 
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
