@@ -358,17 +358,41 @@ test('a degree match restores all witnesses and keeps palace and metropolitan ye
   assert.equal(shen.assignments[0].assignment.wording,'欽點即用知縣');
   assert.equal(degreeTimeline(people.get('llp-10893'),calendar).at(-1).year,1892);
 });
+test('kin and cross-register identities preserve source names and dated qualifications',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  assert.equal(row('dc1844-003-070-5').person_id,row('jc-015-409').person_id);
+  assert.equal(row('dc1844-003-070-5').name,'鄒子律');
+  assert.equal(row('jc-015-409').name,'鄒溥霖');
+  assert.equal(row('gx1880n-003-483').person_id,row('jc-318-027').person_id);
+  assert.equal(row('gx1880n-003-483').assignment.wording,'欽點翰林院庶吉士');
+  const brother=row('jc-135-361').relations.find(k=>k.name==='潘遵祁');
+  assert.equal(brother.relation,'胞兄');
+  assert.equal(brother.id,row('jc-099-045').person_id);
+  assert.deepEqual(row('dc1844-002-016-5').relations.find(k=>k.name==='張淳').degrees,[{year:1771,degree:'武舉人'}]);
+  for(const [id,term,name,degree,year] of [
+    ['dc1844-003-066-3','父','蔣夢樓','舉人',1840],
+    ['dc1844-003-068-6','子','姚暹','進士',1863],
+    ['dc1844-003-069-2','曾祖','張應圻','舉人',1747],
+    ['dc1844-003-069-2','父','張祈亮','舉人',1801],
+  ]){
+    const record=row(id);
+    const relative=record.relations.find(k=>k.name===name && k.relation===term);
+    assert.deepEqual(relative.degrees,[{year,degree}]);
+    assert.deepEqual(searchIndex([record])(name),[record]);
+  }
+});
 test('register assignments quote only sourced wording, after the three exam stages',()=>{
   const row=id=>corpus.find(r=>r.id===id);
   assert.equal(row('gx1876h-001-018').assignment.wording,'欽點戶部即補郎中');
   assert.equal(row('gx1880n-001-060').assignment.wording,'欽點即用知縣籤分貴州');
   assert.equal(row('gx1889h-003-467').assignment.wording,'欽點翰林院庶吉士');
   assert.deepEqual(row('jz-097-323').assignment,{wording:'欽點翰林院庶吉士',locator:'頁336（履歷末）'});
+  assert.deepEqual(row('jc-007-127').assignment,{wording:'欽點刑部主事',locator:'頁136（履歷末）'});
   for(const r of corpus.filter(r=>r.assignment)){
     assert.deepEqual(Object.keys(r.assignment).sort(),['locator','wording']);
     assert.match(r.assignment.wording,/^[\p{Script=Han}]+$/u);
     if(r.book_id==='jc'||r.book_id==='jz'){
-      const exam=r.exam_ranks.find(x=>x.stage==='朝考')??r.exam_ranks.find(x=>x.stage==='殿試')
+      const exam=r.exam_ranks.find(x=>x.stage==='朝考'&&!x.supplement)??r.exam_ranks.find(x=>x.stage==='殿試'&&!x.supplement)
         ??r.exam_ranks.find(x=>x.stage==='會試'&&/^殿試[一二三]甲/.test(x.note));
       assert.ok(exam.page>=r.printed_first&&exam.page<=r.printed_last);
       assert.equal(r.assignment.locator,'頁'+exam.page+'（履歷末）');
@@ -379,7 +403,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1868h','tz1871h','gx1876h','gx1880n','gx1889h'].includes(r.book_id)){
+    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1868h','tz1871h','gx1876h','gx1880n','gx1886u','gx1889h'].includes(r.book_id)){
       assert.equal(r.assignment.locator,'末頁');
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
