@@ -436,7 +436,11 @@ test('register assignments quote only sourced wording, after the three exam stag
     assert.match(r.assignment.wording,/^[\p{Script=Han}]+$/u);
     if(r.book_id==='jc'||r.book_id==='jz'){
       const exam=r.exam_ranks.find(x=>x.stage==='朝考'&&!x.supplement)??r.exam_ranks.find(x=>x.stage==='殿試'&&!x.supplement)
-        ??r.exam_ranks.find(x=>x.stage==='會試'&&/^殿試[一二三]甲/.test(x.note));
+        ??r.exam_ranks.find(x=>x.stage==='會試'&&/^殿試[一二三]甲/.test(x.note))
+        ??r.exam_ranks.find(x=>x.stage==='會試'&&!x.supplement&&x.witness_volume===r.volume&&x.year
+          &&/^欽[點授]/.test(r.assignment.wording)
+          &&r.exam_ranks.some(y=>y.stage==='殿試'&&y.supplement&&y.year===x.year));
+      assert.ok(exam,r.id);
       assert.ok(exam.page>=r.printed_first&&exam.page<=r.printed_last);
       assert.equal(r.assignment.locator,'頁'+exam.page+'（履歷末）');
       continue;
@@ -2832,6 +2836,30 @@ test('shared family text can accompany a distinct provincial witness',()=>{
   assert.equal(item('jq1819-002-077').assignment.wording,'欽點庶吉士散館改吏部主事');
   assert.equal(item('hxb1789-003-029-2').name,'劉毓爌');
   assert.equal(item('dc1844-004-007-4').xian,'壽張縣');
+});
+
+test('the Huating marriage links carry both roles for the same degree holder',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const ni=item('jc-138-119'),wang=item('jc-131-275'),father=item('jc-369-169');
+  const links=ni.relations.filter(r=>r.id===wang.person_id);
+  assert.equal(links.length,1);
+  assert.deepEqual(new Set(links[0].relation.split('、')),new Set(['妻王氏之父','母王氏之胞弟']));
+  assert.ok(wang.relations.some(r=>r.id===father.person_id&&r.relation==='父'));
+  assert.ok(ni.relations.some(r=>r.id===father.person_id&&r.relation==='母王氏之父'));
+  assert.ok(item('jc-014-377').relations.some(r=>r.id===ni.person_id&&r.relation==='三女所字之父'));
+  assert.ok(ni.founders.some(f=>f.heading==='遷松始祖'&&f.name==='倪昇'));
+  assert.deepEqual(wang.exam_ranks.map(r=>r.stage),['鄉試']);
+});
+
+test('appointment and palace rank retain separate sources when the last leaf omits the palace result',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const lei=item('jc-014-377');
+  assert.deepEqual(lei.assignment,{wording:'欽點知縣即用籤掣湖南',locator:'頁384（履歷末）'});
+  assert.equal(lei.exam_ranks.find(r=>r.stage==='殿試').supplement,'增校清朝進士題名碑錄');
+  assert.equal(item('jc-013-417').assignment.wording,'欽授翰林院編修');
+  assert.equal(item('jz-091-441').label,'〔華亭〕鈕思恪');
+  assert.equal(item('dc1844-004-009-5').name,'王大輅');
+  assert.deepEqual(item('dc1844-004-009-5').degrees.map(d=>d.year),[1844,1850]);
 });
 
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
