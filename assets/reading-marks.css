@@ -2,7 +2,7 @@
 .rw-marked .rw-delimiter { display:none !important }
 body :is(.rw-title, .cbr-work-mention, .sk-unit cite, .sk-history-body cite,
           #reader [data-type="work"], #reader [data-entity^="work-"],
-          #corpus-work-title, .work-switch a, .chapter-number + span,
+          #corpus-work-title, .work-switch a, .chapter-number + span:not(:has(.rw-dynastic-names)),
           #cards article h2, #view h2, .chapter-intro h1[data-work-title],
           a.sk-notice, .sk-page h1, #work h1:has(+ .work-subtitle), .table-directory a,
           .inscription-inventory section h2, .inscription-inventory li[id] > strong,
@@ -66,5 +66,6 @@ body button.geo-pick { padding-inline:0; margin-inline:0 }
 body #reader a[data-person-link]:has([data-entity]) { background:none }
 body #reader [data-type="place"] a { text-decoration:none }
 body :is(.rw-marked,.rw-title,.rw-proper) { white-space:inherit }
+body :is(.rw-dynastic-names, .chapter-entry, #corpus-content h1) { font-weight:400 }
 body :is(a,button):has(.rw-marked):hover { text-decoration:none }
 body #home-sources-epitaphs li a:hover { text-decoration-style:wavy }

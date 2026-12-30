@@ -55,6 +55,12 @@ def check_tasks(page, base, mobile, screenshots):
                 && s.backgroundSize.includes('100% -');
         });
     }""")
+    query.fill('陳勝項籍')
+    result = page.locator('#rw-chapters a').first
+    expect(result.locator('cite')).to_have_text(['漢書'])
+    expect(result.locator('.rw-proper')).to_have_text(['陳勝', '項籍'])
+    expect(result.locator('.rw-dynastic-names')).to_have_text('陳勝項籍傳')
+    expect(result.locator('.rw-proper').first).to_have_class(re.compile('rw-gap-after'))
     query.fill('謝濟世')
     expect(page.locator('#luli-books a').first).to_be_visible()
     expect(page.locator('#home-source-total')).to_contain_text('人')

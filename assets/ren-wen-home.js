@@ -3,6 +3,7 @@ import {ui} from './i18n.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {searchPeople} from './corpus-discovery.js';
 import {loadVolumeDirectory} from './volume-directory.js';
+import {indexHeadings} from './dynastic-headings.js';
 import {chapterMatches, peopleIndex, personSources} from './ren-wen-links.js';
 
 const el = id => document.getElementById(id);
@@ -19,7 +20,10 @@ function chapterSearch(report) {
     const output = el('rw-chapters');
     output.replaceChildren();
     if (!term) return;
-    directory ||= loadVolumeDirectory().then(({works}) => works.filter(work => !epitaphs.has(work.work_id)));
+    directory ||= loadVolumeDirectory().then(({works}) => {
+      indexHeadings(works);
+      return works.filter(work => !epitaphs.has(work.work_id));
+    });
     const matches = chapterMatches(await directory,term);
     if (input.value.trim() !== term) return;
     report(matches.length);

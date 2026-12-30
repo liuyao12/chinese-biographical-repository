@@ -1,3 +1,4 @@
+import {indexHeadings} from './dynastic-headings.js';
 /** Display metadata only. Never derive a chapter title by trimming a source/selection title. */
 const text = value => typeof value === 'string' ? value.trim() : '';
 export function sourceCaption(workTitle, chapterTitle = '') {
@@ -19,7 +20,13 @@ export function chapterDirectoryMap(index) {
  return result;
 }
 export async function loadChapterDirectory(fetcher=globalThis.fetch){
- try{const response=await fetcher('data/corpus/chapter-directory.json');return response.ok?chapterDirectoryMap(await response.json()):Object.create(null);}catch{return Object.create(null);}
+ try{
+   const response=await fetcher('data/corpus/chapter-directory.json');
+   if(!response.ok)return Object.create(null);
+   const index=await response.json(), directory=chapterDirectoryMap(index);
+   indexHeadings(index.works);
+   return directory;
+ }catch{return Object.create(null);}
 }
 const directoryWork=(record,directory)=>record?.work_id && Object.hasOwn(directory || {},record.work_id)?directory[record.work_id]:null;
 const directoryBook=(record,directory)=>{const work=directoryWork(record,directory);return work?.books && Object.hasOwn(work.books,record.book_id)?work.books[record.book_id]:null;};
