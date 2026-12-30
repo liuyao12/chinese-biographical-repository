@@ -2862,6 +2862,30 @@ test('appointment and palace rank retain separate sources when the last leaf omi
   assert.deepEqual(item('dc1844-004-009-5').degrees.map(d=>d.year),[1844,1850]);
 });
 
+test('Guo family links preserve the interval between metropolitan and palace examinations',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const guo=item('jc-010-027');
+  assert.equal(guo.person_id,item('dw1835-001-203-4').person_id);
+  assert.deepEqual(guo.exam_ranks.map(r=>[r.stage,r.year]),[['鄉試',1835],['會試',1836],['覆試',1836],['殿試',1838]]);
+  assert.deepEqual(guo.degrees.map(d=>[d.degree,d.year]),[['舉人',1835],['進士',1838]]);
+  assert.ok(guo.relations.some(r=>r.name==='郭應台'&&r.id==='llp-161393'&&r.relation==='伯叔曾祖'));
+  assert.deepEqual(guo.relations.filter(r=>r.name==='郭利賓').map(r=>r.degrees.map(d=>d.year)),[[1825,1832]]);
+});
+
+test('family generations, dated cousin links and register name forms remain distinct',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const tang=item('jc-015-139');
+  assert.equal(tang.relations.find(r=>r.name==='唐龍').relation,'二十三世祖');
+  assert.equal(tang.relations.find(r=>r.name==='唐汝舟').relation,'二十四世祖');
+  const wang=item('jc-015-325');
+  assert.ok(wang.relations.some(r=>r.name==='周立瀛'&&r.id===item('dg1844h-004-007').person_id&&r.relation==='表姪'));
+  assert.ok(!wang.degrees?.some(d=>d.degree==='進士'));
+  assert.equal(item('dc1844-004-016-6').zhou,'代州');
+  assert.equal(item('dc1844-004-016-6').label,'〔崞縣〕梁中牧');
+  assert.equal(item('dc1844-004-017').name,'韓湻學');
+  assert.deepEqual(item('dc1844-004-017').names,[{kind:'榜名',form:'純學'}]);
+});
+
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
   for(const [name,county,start,last,copy,col,rank] of [
     ['秦堅','金匱',275,281,239,4,107],
