@@ -352,6 +352,10 @@ test('a degree match restores all witnesses and keeps palace and metropolitan ye
   assert.equal(degreeTimeline(people.get('llp-10893'),calendar).at(-1).year,1892);
 });
 test('register assignments quote only sourced wording, after the three exam stages',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  assert.equal(row('gx1876h-001-018').assignment.wording,'欽點戶部即補郎中');
+  assert.equal(row('gx1880n-001-060').assignment.wording,'欽點即用知縣籤分貴州');
+  assert.equal(row('gx1889h-003-467').assignment.wording,'欽點翰林院庶吉士');
   for(const r of corpus.filter(r=>r.assignment)){
     assert.deepEqual(Object.keys(r.assignment).sort(),['locator','wording']);
     assert.match(r.assignment.wording,/^[\p{Script=Han}]+$/u);
@@ -367,7 +371,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1871h'].includes(r.book_id)){
+    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1871h','gx1876h','gx1880n','gx1889h'].includes(r.book_id)){
       assert.equal(r.assignment.locator,'末頁');
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
