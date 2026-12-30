@@ -713,7 +713,15 @@ test('places and degree evidence are attached to the correct witnesses',()=>{
     assert.ok(!r.zhou?.endsWith('州州'));
     const j=seen.get(r.person_id+'進士'),x=seen.get(r.person_id+'舉人');
     if(j&&x)assert.ok(j>=x,r.name);
-    if(j&&r.exam_type==='會試'&&r.session_year)assert.ok(j>=r.session_year,r.name);
+    if(r.id==='dg1835c-002-072'){
+      // The later register records a deferred court examination after the palace rank.
+      assert.equal(r.person_id,index.get('jc-008-273').person_id);
+      assert.equal(r.session_year,1835);
+      assert.match(r.assignment.wording,/乙未科補應朝考/);
+      assert.equal(j,1832);
+      assert.deepEqual(r.exam_ranks.filter(x=>['會試','殿試'].includes(x.stage))
+        .map(x=>[x.stage,x.year,x.position]),[['會試',1832,61],['殿試',1832,90]]);
+    }else if(j&&r.exam_type==='會試'&&r.session_year)assert.ok(j>=r.session_year,r.name);
   }
 });
 test('Huibian indexes surviving openings and keeps each printed witness separate',()=>{
@@ -1044,7 +1052,13 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.deepEqual(Object.keys(r.kenian).sort(),['column','page','year']);
     assert.ok(Number.isInteger(page)&&page>=23&&page<=384);
     assert.ok(Number.isInteger(column)&&column>=1&&column<=24);
-    const directoryYear = {'jc-417-327':1865,'jc-102-193':1852,'jc-102-215':1852,'jc-354-173-2':1867}[r.id];
+    const directoryYear = {'jc-417-327':1865,'jc-102-193':1852,'jc-102-215':1852,'jc-354-173-2':1867,'jc-376-063':1864}[r.id];
+    if (r.id==='jc-376-063') {
+      assert.equal(r.session_year,1865);
+      assert.equal(r.session_kind,'補行甲子科');
+      assert.equal(r.exam_ranks.find(x=>x.stage==='優貢').year,1865);
+    }
+    if (r.id==='jc-390-133') assert.equal(r.exam_district,'安徽');
     if (r.id==='jc-354-173-2') {
       assert.equal(r.session_year,1870);
       assert.equal(r.exam_ranks.find(x=>x.page===221).year,1870);
