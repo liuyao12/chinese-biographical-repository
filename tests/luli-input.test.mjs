@@ -1,6 +1,33 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {bindSearchInputs,searchIndex} from '../assets/luli.js';
+import {bindSearchInputs,byPerson,degreeGroups,filterRows,relativesFor,relativePlaceParts,searchIndex} from '../assets/luli.js';
+
+test('kin locality marks keep jurisdiction words separate',()=>{
+  for(const [place,expected] of [['吳縣',['吳']],['德州',['德']],['四川雷波廳',['四川','雷波']],
+    ['貴州貴陽府貴筑縣',['貴州','貴陽','貴筑']],['江蘇常州府江陰縣',['江蘇','常州','江陰']]]){
+    const parts=relativePlaceParts(place);
+    assert.equal(parts.map(p=>p.text).join(''),place);
+    assert.deepEqual(parts.map(p=>p.stem),expected);
+  }
+});
+
+test('mentions are searchable across witnesses without assigning a relative’s attributes to the owner',()=>{
+  const kin=['吳甲','吳乙','吳丙','周學濬'].map(name=>({name,relation:'堂兄'}));
+  Object.assign(kin[3],{id:'p2',short_place:'烏程',posthumous:'文貞',degrees:[{degree:'舉人',year:1840}]});
+  const first={id:'a',person_id:'p1',name:'吳丁',names:[],xian:'吳縣',relations:kin};
+  const second={...first,id:'b',relations:undefined};
+  const owner={id:'c',person_id:'p2',name:'周學濬',names:[],xian:'烏程縣'};
+  const rows=[first,second,owner],people=byPerson(rows),search=searchIndex(rows);
+  assert.deepEqual(search('周学浚'),rows);
+  assert.deepEqual(search('諡文貞'),[first,second]);
+  for(const q of ['p2','烏程'])assert.deepEqual(search(q),[owner]);
+  for(const q of ['1840舉人','始祖周學濬','周學湷','吳丙周學濬'])assert.deepEqual(search(q),[]);
+  assert.deepEqual(filterRows([second],{},'周學濬 吳縣',people).hits,[second]);
+  const hits=filterRows(rows,{},'周學浚',people).hits;
+  assert.deepEqual(degreeGroups(hits,people,false,'周學浚').map(([id])=>id),['p2','p1']);
+  assert.deepEqual(relativesFor(people.get('p1'),'周学浚 吳縣'),{kin:[kin[3],...kin.slice(0,3)],matched:1});
+  assert.equal(relativesFor([first],'').kin[0].name,'吳甲');
+});
 
 test('濬 and 浚 match in names and aliases while the witnesses keep separate identities',()=>{
   const rows=['濬','浚'].map((ch,i)=>({

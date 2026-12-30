@@ -1,5 +1,5 @@
 import {escapeHTML as h,properNameHTML} from './core.js';
-import {bindSearchInputs,degreeCalendar,degreeTimeline,degreeGroups,examDate,gongshengKinds,gongshengStack} from './luli.js';
+import {bindSearchInputs,degreeCalendar,degreeTimeline,degreeGroups,examDate,gongshengKinds,gongshengStack,relativesFor,relativePlaceParts} from './luli.js';
 import {ui,bindText,t} from './i18n.js';
 import {schoolMatches,sourceGroups,volumeCoverage,volumeRanges,bannerURL,registrationParts,placeStem,openingPage,viewerURL,degreeHistogram,degreePeople,reignBands,groupReprints,biographyCounter} from './luli.js';
 import {loadLuli,watchLuli,registration,filterRows,citeBiography,bookLabel,byPerson,inSource,clanLookup,drawTree,selectPath,geoPath,canonicalGeoKey,zhouBranches,comparePerson,yearPicker} from './luli.js';
@@ -298,25 +298,30 @@ function founderLines(sources){
   }
   if(!lines.size)return '';
   return '<details class="founders"><summary>'+
-    [...lines.values()].map(f=>h(f.kind)+' '+h(f.name)).join('、')+'</summary>'+
-    [...lines.values()].map(f=>'<div>'+h(f.heading)+' '+h(f.name)+
+    [...lines.values()].map(f=>h(f.kind)+' '+properNameHTML(f.name)).join('、')+'</summary>'+
+    [...lines.values()].map(f=>'<div>'+h(f.heading)+' '+properNameHTML(f.name)+
       '<small>'+f.refs.join('<br>')+'</small></div>').join('')+'</details>';
 }
-function relativeList(rows) {
-  const kin=rows.find(row=>row.relations?.length)?.relations;
-  if(!kin)return '<div></div>';
-  const entry=k=>{
-    const name=k.id?'<a href="?q='+encodeURIComponent(k.id)+'">'+h(k.name)+'</a>':h(k.name);
+function relativeList(rows,query) {
+  const {kin,matched}=relativesFor(rows,query);
+  if(!kin.length)return '<div></div>';
+  const entry=(k,i)=>{
+    const marked=properNameHTML(k.name);
+    const name=k.id?'<a href="?q='+encodeURIComponent(k.id)+'">'+marked+'</a>':marked;
     const dates=k.degrees.map(d=>h(String(d.year))+' '+h(d.degree)).join('、');
-    const place=k.short_place?'〔'+h(k.short_place)+'〕':'';
-    return '<div class="kin-entry">'+h(k.relation)+' '+place+name+(k.posthumous?'（諡'+h(k.posthumous)+'）':'')+'<small>'+dates+'</small></div>';
+    const place=k.short_place?'〔'+relativePlaceParts(k.short_place).map(({text,stem})=>{
+      const at=text.indexOf(stem);
+      return h(text.slice(0,at))+properNameHTML(stem)+h(text.slice(at+stem.length));
+    }).join('')+'〕':'';
+    const who=name+(k.posthumous?'（諡'+properNameHTML(k.posthumous)+'）':'');
+    return '<div class="kin-entry">'+h(k.relation)+' '+place+(i<matched?'<mark>'+who+'</mark>':who)+'<small>'+dates+'</small></div>';
   };
   return '<div lang="zh-Hant" class="kin-list"><span class="mobile-label">'+ui('Relatives')+'</span>'+
     kin.slice(0,3).map(entry).join('')+(kin.length>3?'<details><summary><span class="more">'+
     ui('More ({count})',{count:kin.length-3})+'</span><span class="less">'+ui('Fewer relatives')+
-    '</span></summary>'+kin.slice(3).map(entry).join('')+'</details>':'')+'</div>';
+    '</span></summary>'+kin.slice(3).map((k,i)=>entry(k,i+3)).join('')+'</details>':'')+'</div>';
 }
-function article(id,hits,rows) {
+function article(id,hits,rows,query) {
   const all=groupReprints(rows,hits);
   const timeline=career(rows);
   const visible=all.filter(row=>row.matched);
@@ -343,7 +348,7 @@ function article(id,hits,rows) {
       (birth?'<small class="person-birth">'+h(birth)+'</small>':'')+(data.basis?'<small>'+h(data.basis)+'</small>':'')+
       ((combined||!multi||!heading)?schoolLines(row)+founderLines(row.sources):'')+(pending?'<small>'+ui('Reading under review')+'</small>':'')+(heading?person:'')+'</div>'+
       '<div lang="zh-Hant">'+placeButtons(row,data.place)+notes+'</div>'+
-      (heading?relativeList(rows):'<div></div>');
+      (heading?relativeList(rows,query):'<div></div>');
   }
   const parts=visible.map(row=>witnessParts(row,multi,timeline,combined));
   if(combined){
@@ -620,12 +625,12 @@ async function open() {
   const yearsPanel=el('years');
   let picker=yearPicker(yearsPanel,rows,params.getAll('year'));
   const pageSize=100;
-  let groups=[],page=0;
+  let groups=[],page=0,query='';
   function showPage(index){
     const pages=Math.ceil(groups.length/pageSize);
     page=Math.max(0,Math.min(index,pages-1));
     el('results').innerHTML=groups.slice(page*pageSize,(page+1)*pageSize)
-      .map(([id,group])=>article(id,group,people.get(id))).join('');
+      .map(([id,group])=>article(id,group,people.get(id),query)).join('');
     const pager=el('pager');
     pager.hidden=pages<2;
     pager.replaceChildren();
@@ -677,7 +682,7 @@ async function open() {
     // Resizes and background index refreshes must use the last submitted
     // values, even when an IME is displaying an unfinished query.
     const applied=new URLSearchParams(location.search);
-    const query=applied.get('q')||'';
+    query=applied.get('q')||'';
     const facets={...state,zhouBranches:branches,bornFrom:applied.get('bornFrom'),bornTo:applied.get('bornTo'),year:picker.selected(),ji:selectedTypes(),scope:scope.value};
     let result=filterRows(matched,facets,query,people);
     const chart=degreeHistogram(result.hits,people);
@@ -738,7 +743,7 @@ async function open() {
     addresses=result.addresses;
     summary.querySelector('summary').innerHTML=ui('Address counts · {count} places',{count:addresses.length});
     drawAddresses();
-    groups=degreeGroups(hits,people,wholePeople);
+    groups=degreeGroups(hits,people,wholePeople,query);
     el('count').innerHTML=groups.length ? ui('People · {people}',{people:groups.length}) : ui('No matching biographies.');
     el('biography-count').innerHTML=groups.length ? ' · '+ui('Biographies · {count}',{count:countBiographies(wholePeople?groups.flatMap(([,list])=>list):hits)}) : '';
     const target=location.hash.slice(1);

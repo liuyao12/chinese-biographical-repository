@@ -78,6 +78,8 @@ h1 { font-size:clamp(1.65rem,2.6vw,2.2rem); line-height:1.4 }
 #count,#biography-count { color:var(--rw-ochre); font-size:1.15rem; font-weight:400; font-variant-numeric:tabular-nums; white-space:nowrap }
 .head,.witness,.profile { display:grid; grid-template-columns:1.25fr 1.06fr 1.17fr 6.35rem 1fr; align-items:baseline; gap:.8rem; padding:.9rem .65rem }
 .kin-list { min-width:0; overflow-wrap:anywhere; font-size:.94rem; line-height:1.5 }
+.kin-entry mark { color:inherit; background:rgba(211,166,66,.23) }
+.kin-entry a:hover { text-decoration:none }
 .kin-entry + .kin-entry,.kin-list details { margin-top:.44rem }
 .kin-entry small,.person-birth { font-weight:400; font-variant-numeric:tabular-nums }
 .kin-list summary { color:var(--rw-ochre); cursor:pointer; font-weight:400 }

@@ -6,8 +6,9 @@
      Bump these asset versions together when their interface changes. -->
 <script type="importmap">
 {"imports":{
-  "./assets/luli.js":"./assets/luli.js?v=20261229-register-proofs",
-  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261229-relatives"
+  "./assets/luli.js":"./assets/luli.js?v=20261230-kin-search",
+  "./assets/search-variants.js":"./assets/search-variants.js?v=20261230-kin-search",
+  "./assets/discovery-locale.js":"./assets/discovery-locale.js?v=20261230-kin-search"
 }}
 </script>
 <link rel="stylesheet" href="assets/reading-marks.css">
@@ -15,7 +16,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>清代硃卷及齒錄履歷 · 人文</title>
 <link rel="stylesheet" href="assets/ren-wen.css">
-<link rel="stylesheet" href="assets/luli.css?v=20261229-relatives">
+<link rel="stylesheet" href="assets/luli.css?v=20261230-kin-search">
 </head>
 <body class="library-home">
 <header>
@@ -31,7 +32,7 @@
     <button type="button" id="toggle-filters" aria-controls="filters" aria-expanded="false" data-i18n="Search and filter">搜尋與篩選</button>
     <form role="search" id="filters">
       <div class="filter-title"><h2 data-i18n="Search and filter">搜尋與篩選</h2><button type="reset" data-i18n="Clear filters">清除條件</button></div>
-    <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字號、籍貫、旗籍、始祖或始遷祖" data-i18n-aria-label="Search names, aliases, native places, banners or founding ancestors" placeholder="姓名、字號、籍貫、旗籍、始祖或始遷祖" data-i18n-placeholder="Name, place, banner or founder">
+    <input type="search" id="q" name="q" autocomplete="off" aria-label="搜尋姓名、字號、親屬姓名、籍貫、旗籍、始祖或始遷祖" data-i18n-aria-label="Search names, aliases, relatives, native places, banners or founding ancestors" placeholder="姓名、字號、親屬、籍貫、旗籍、始祖或始遷祖" data-i18n-placeholder="Name, relative, place, banner or founder">
     <select id="scope" aria-label="籍貫範圍" data-i18n-aria-label="Search by place role">
       <option value="" data-i18n="Candidate registration">本人籍貫</option>
       <option value="all" data-i18n="Include ancestors">全部（含先世）</option>
@@ -222,7 +223,7 @@
   retry.onclick=()=>location.reload();
   const slow=setTimeout(()=>{retry.hidden=false;},12000);
   // Handle module download and import errors as well as index failures.
-  import('./assets/luli-reader.js?v=20261229-register-proofs').then(reader=>reader.ready).then(()=>{
+  import('./assets/luli-reader.js?v=20261230-kin-search').then(reader=>reader.ready).then(()=>{
     document.getElementById('matching-label').hidden=false;
     retry.hidden=true;
   }).catch(error=>{

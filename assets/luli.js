@@ -11,6 +11,7 @@ variants.set('庻','庶');
 variants.set('榘','矩');
 variants.set('衞','衛');
 variants.set('贽','贄');
+variants.set('边','邊');
 export const schoolMatches=(name,query)=>fold(name).includes(fold(query.trim()));
 const fold = s => Array.from(foldVariants(s.normalize('NFC')), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -104,8 +105,27 @@ function identityNames(r) {
   }
   return out;
 }
+// The public export stores the owner's family once, on one of the witnesses.
+// Index only the displayed personal names. A relative's place, degree and ID
+// must never turn into the owner's own search keys or filter values.
+const kinCache=new WeakMap();
+function relativeKeys(k) {
+  if(!kinCache.has(k))kinCache.set(k,keys([k.name,k.posthumous&&'諡'+k.posthumous]));
+  return kinCache.get(k);
+}
+export function relativesFor(rows,query='') {
+  const kin=rows.find(row=>row.relations?.length)?.relations||[];
+  const terms=termsFor(query);
+  if(!terms.length||!kin.length)return {kin,matched:0};
+  const first=[],rest=[];
+  for(const k of kin){
+    const names=relativeKeys(k);
+    (terms.some(t=>names.includes(t))?first:rest).push(k);
+  }
+  return {kin:first.concat(rest),matched:first.length};
+}
 const identityCache=new WeakMap();
-function matchPlaces(r,scope,terms,people) {
+function matchPlaces(r,scope,terms,people,includeKin=true) {
   // Restrict a role query to the corresponding assertion in this witness.
   // A migration heading such as 遷居始祖 must not match a bare 始祖.
   const roles=terms.filter(t=>t==='始祖'||t==='始遷祖');
@@ -126,14 +146,16 @@ function matchPlaces(r,scope,terms,people) {
       const year=evidence.degrees.find(d=>d.degree==='進士').year;
       labels.push('翰林','Hanlin',evidence.hanlin.route,year+'翰林','翰林'+year);
     }
-    identityCache.set(group,keys(labels));
+    const kin=group.find(row=>row.relations?.length)?.relations||[];
+    identityCache.set(group,{owner:keys(labels),kin:kin.map(relativeKeys).join('|')});
   }
-  const names=identityCache.get(group)||'';
+  const names=identityCache.get(group);
   // A stage on its own selects the source rubric. More specific terms can match earlier results.
   if(terms.length===1 && ['鄉試','會試'].includes(terms[0]) && r.exam_type!==terms[0])return [];
   return locations(r,scope).filter(p=>terms.every((t,i)=>
     /^(始祖|始遷祖)/u.test(t)?matchesFounder(t,i):
-    common.includes(t)||names.includes(t)||places.get(p).includes(t)||matchesFounder(t,i)));
+    common.includes(t)||names.owner.includes(t)||places.get(p).includes(t)||matchesFounder(t,i)||
+    (includeKin&&!roles.length&&names.kin.includes(t))));
 }
 const termsFor=query=>fold(query.trim()).replace(/(始遷祖|始祖)[:：]\s*/gu,'$1').split(/\s+/u).filter(Boolean).map(t=>
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
@@ -219,6 +241,19 @@ export function placeStem(text,key) {
   if(!/.[府州縣县廳]$/u.test(text) || /^[貴贵]州$/u.test(text) ||
      (level.slice(0,-1)===text && /[府州縣县廳]$/u.test(level))) return text;
   return text.slice(0,-1);
+}
+
+// Relatives usually have only a short locality. Some witnesses supply the
+// whole province and prefecture. Keep administrative endings outside the mark.
+export function relativePlaceParts(text) {
+  const parts=[];
+  const province=text.slice(0,2);
+  if(text.length>2&&Object.hasOwn(romanized,province)){
+    parts.push({text:province,stem:province});
+    text=text.slice(2);
+  }
+  for(const part of text.split(/(?<=府)(?=.)/u))parts.push({text:part,stem:placeStem(part,part)});
+  return parts;
 }
 
 // Walk the existing geographic tree while preserving the visible spelling.
@@ -565,11 +600,11 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
     tree:geographyTree(geoMatches,state.geo||[],state.zhouBranches)};
 }
 
-export function searchIndex(rows) {
+export function searchIndex(rows,{includeKin=true}={}) {
   const people=byPerson(rows);
   return (query,scope='')=>{
     const terms=termsFor(query);
-    return rows.filter(r=>matchPlaces(r,scope,terms,people).length);
+    return rows.filter(r=>matchPlaces(r,scope,terms,people,includeKin).length);
   };
 }
 
@@ -790,10 +825,21 @@ export function reignBands(first,last) {
 }
 
 // Match the people using the active facets, then show all of their witnesses.
-export function degreeGroups(hits,people,active) {
+export function degreeGroups(hits,people,active,query='') {
   const groups=byPerson(hits);
   if(active)for(const id of groups.keys())groups.set(id,people.get(id));
-  return [...groups];
+  const terms=termsFor(query);
+  if(!terms.length)return [...groups];
+  // Present the named subject before biographies that mention them, keeping
+  // the catalogue order within each set and keeping namesakes separate.
+  const direct=[],other=[];
+  for(const group of groups){
+    const rows=people.get(group[0]);
+    const owner=identityCache.get(rows)?.owner??keys(rows.flatMap(identityNames));
+    const named=terms.some(t=>owner.includes(t));
+    (named?direct:other).push(group);
+  }
+  return direct.concat(other);
 }
 
 const stages={舉人:'鄉試',進士:'會試',拔貢:'拔貢',優貢:'優貢',副貢:'鄉試',武舉人:'武鄉試',武進士:'武會試'};
@@ -1029,7 +1075,7 @@ export function bannerMembers(rows,query='') {
     const c=r.command;
     return c?.banner_name && c.office && c.officer && r.banner?.includes(c.banner_name)
       && r.banner.includes(c.officer+c.office+'下');
-  }))(query);
+  }),{includeKin:false})(query);
   for(const row of matches) {
     if(!groups.has(row.banner)) groups.set(row.banner,[]);
     groups.get(row.banner).push(row);

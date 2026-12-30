@@ -7,6 +7,13 @@ import {degreeHistogram,degreePeople,reignBands,sourceGroups,bookLabel,zhouBranc
 import {searchIndex,filterRows,selectPath,geoPath,comparePerson,yearCounts,registration,citation,byPerson,inSource,clanLookup} from '../assets/luli.js';
 
 const corpus=JSON.parse(readFileSync(new URL('../data/qing-luli.json',import.meta.url)));
+test('the 1822 cousin is a genuine mention, not an alias of the 1835 subject',()=>{
+  const subject=corpus.filter(r=>r.person_id==='llp-11314');
+  assert.ok(subject.some(r=>r.name==='呂佶孫'&&r.relations?.some(k=>k.relation==='堂兄弟'&&
+    k.name==='呂佑孫'&&k.degrees.some(d=>d.year===1822))));
+  assert.deepEqual(searchIndex(subject)('呂佑孫'),subject);
+  assert.deepEqual(searchIndex(subject,{includeKin:false})('呂佑孫'),[]);
+});
 test('degree mentions preserve kin names, different registration counties and cross-witness links',()=>{
   const row=id=>corpus.find(r=>r.id===id);
   const lu=row('jc-058-033');
@@ -287,7 +294,7 @@ test('only a documented absence excludes a presumed pass at a metropolitan sessi
   assert.equal(military.rank,'殿試一甲第1名');
 });
 test('corrected Jicheng headings retain both editions and distinct examinations',()=>{
-  const lookup=searchIndex(corpus.filter(r=>!titleOnly.has(r.book_id)));
+  const lookup=searchIndex(corpus.filter(r=>!titleOnly.has(r.book_id)),{includeKin:false});
   for(const name of '嚴辰 胥瑞瑢 唐啟蔭 潘自彊 劉溎年 王榮琯 蔣啟勛 李瓘輝 曹秉濬 黃紹薪 文澂 李銘霍 夏子鐊 張建勲 黃中瓚 歐陽烜 施錫衞 慕榮榦 張文璿 歐陽銜 羅德綍 胡喬年 沈鎔經 何粹然 陸廷黻 張礽杰 石成峯 屈傳珩 春溥 李士瓚 孫浤澤 俞冠羣 孫贊清 傅譽蓀 嚴家讓 江澍畇 何式璜 沈恩棨 夏銜'.split(' ')){
     const hits=lookup(name==='春溥'?'春溥 盛京':name);
     assert.equal(new Set(hits.map(r=>r.person_id)).size,1,name);
@@ -1581,7 +1588,7 @@ test('exam type comes from the book or volume rubric, independently of dates',()
   assert.equal(find('朱逢辛 道光丙戌會試').length,0);
 });
 test('former names retrieve every linked source without joining namesakes',()=>{
-  const lookup=searchIndex(corpus);
+  const lookup=searchIndex(corpus,{includeKin:false});
   for(const query of ['湯祖壽','原名祖壽','原名汤祖寿']) {
     assert.deepEqual(lookup(query).map(r=>r.id),['jc-121-365','jc-358-293','jz-024-527']);
     const result=filterRows(inSource(corpus,'jc',121),{},query,byPerson(corpus));
@@ -2540,7 +2547,7 @@ test('keep correction history private and permit accepted character variants',()
     ['llp-12513','宜興','蔣萼','蔣尊',['jc-160-307','jz-038-441']],
   ]){
     const records=corpus.filter(r=>r.person_id===id);
-    const find=searchIndex(records);
+    const find=searchIndex(records,{includeKin:false});
     const expected=[...ids,...records.filter(r=>titleOnly.has(r.book_id)&&!ids.includes(r.id)).map(r=>r.id)];
     assert.deepEqual(records.map(r=>r.id),expected,name);
     assert.deepEqual(find(name).map(r=>r.id),expected,name);
