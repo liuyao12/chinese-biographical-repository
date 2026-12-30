@@ -371,7 +371,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1871h','gx1876h','gx1880n','gx1889h'].includes(r.book_id)){
+    if(['dg1835h','dg1844h','xf1859c','tz1865h','tz1868h','tz1871h','gx1876h','gx1880n','gx1889h'].includes(r.book_id)){
       assert.equal(r.assignment.locator,'末頁');
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
@@ -381,6 +381,12 @@ test('register assignments quote only sourced wording, after the three exam stag
   }
   assert.equal(corpus.find(r=>r.id==='xf1859c-003-079').assignment.wording,'欽點翰林院庶吉士');
   assert.equal(corpus.find(r=>r.id==='tz1865h-002-083').assignment.wording,'欽點即用知縣籤分湖北');
+  const ling=row('tz1868h-004-341');
+  assert.equal(ling.person_id,row('jc-249-117').person_id);
+  assert.equal(ling.assignment.wording,'欽點主事吏部文選司兼驗封司行走');
+  assert.deepEqual(ling.exam_ranks.map(r=>[r.stage,r.position]),[['會試',97],['殿試',80],['朝考',75]]);
+  assert.equal(row('jc-031-097').exam_ranks.find(r=>r.stage==='鄉試').position,104);
+  assert.equal(row('jc-015-079').person_id,row('jc-235-153').person_id);
   assert.equal(corpus.find(r=>r.id==='tz1871h-003-415').assignment.wording,'欽點主事');
   assert.equal(corpus.find(r=>r.id==='dg1835c-002-004').assignment.wording,'翰林院庶吉士授編修');
   const zhang=corpus.find(r=>r.id==='bq1881-001-142');
