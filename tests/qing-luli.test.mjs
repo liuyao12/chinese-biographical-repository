@@ -338,7 +338,7 @@ test('a degree match restores all witnesses and keeps palace and metropolitan ye
   assert.equal(events[1].exam,'浙江鄉試舉人');
   assert.equal(events[1].title,'嘉慶六年(1801)辛酉科');
   assert.equal(events[2].title,'嘉慶七年(1802)壬戌科');
-  assert.deepEqual(events[2].more,['會試第117名','殿試二甲第62名']);
+  assert.deepEqual(events[2].more,['會試第117名','殿試二甲第62名','朝考第51名']);
   const shen=degreeTimeline(people.get(corpus.find(r=>r.name==='沈我皆').person_id),calendar).at(-1);
   assert.equal(shen.year,1826);
   assert.deepEqual(shen.more,['1822年會試第94名','殿試二甲第67名']);
