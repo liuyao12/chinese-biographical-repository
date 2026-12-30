@@ -451,7 +451,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    assert.ok(['xf1856','cd1802','jq1819','dg1822'].includes(r.book_id));
+    assert.ok(['xf1856','cd1802','jq1819','dg1822','dw1835'].includes(r.book_id));
     assert.equal(r.assignment.locator,r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
   assert.equal(corpus.find(r=>r.id==='xf1859c-003-079').assignment.wording,'欽點翰林院庶吉士');
@@ -2804,6 +2804,34 @@ test('a corroborated father links across registers and namesakes keep distinct d
   assert.equal(item('jz-029-105').same_as,son.id);
   assert.ok(son.relations.some(r=>r.id===father.person_id&&r.relation==='父'));
   assert.deepEqual(item('jc-013-195').relations.filter(r=>r.name==='方玉達'&&r.degrees.some(d=>d.year===1821)).map(r=>r.relation),['嫡堂伯叔祖']);
+});
+
+test('multiple kin paths and repeated secondary listings stay with one person',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const w=item('jc-013-305');
+  assert.deepEqual(w.relations.find(r=>r.name==='王追皋').degrees.map(d=>[d.degree,d.year]),
+    [['副榜',1591],['副榜',1603],['副榜',1606]]);
+  assert.equal(w.relations.find(r=>r.name==='王廷瞻').posthumous,'端簡');
+  const yan=item('jc-014-067').relations.filter(r=>r.name==='陳燕');
+  assert.equal(yan.length,1);
+  assert.deepEqual(new Set(yan[0].relation.split('、')),new Set(['繼曾祖母陳氏之胞姪','母陳氏之父']));
+  const father=item('dc1844-004-005-5'),son=item('jc-035-345');
+  assert.ok(father.relations.some(r=>r.id===son.person_id&&r.relation==='子'));
+  assert.ok(son.relations.some(r=>r.id===father.person_id&&r.relation==='父'));
+});
+
+test('shared family text can accompany a distinct provincial witness',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  assert.equal(item('tz1868h-001-056').same_as,'jc-029-377');
+  const provincial=item('jc-107-209');
+  assert.equal(provincial.person_id,item('jc-029-377').person_id);
+  assert.ok(!provincial.same_as);
+  assert.equal(provincial.ji,'民籍');
+  assert.deepEqual(item('dw1835-001-108').assignment,{wording:'翰林院庶吉士',locator:'影像108（本人欄）'});
+  assert.deepEqual(item('jq1819-002-077').degrees.map(d=>d.year),[1810,1819]);
+  assert.equal(item('jq1819-002-077').assignment.wording,'欽點庶吉士散館改吏部主事');
+  assert.equal(item('hxb1789-003-029-2').name,'劉毓爌');
+  assert.equal(item('dc1844-004-007-4').xian,'壽張縣');
 });
 
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
