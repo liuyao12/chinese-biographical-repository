@@ -367,9 +367,16 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    assert.ok(['xf1856','cd1802','jq1819','dg1822','dg1835h','dg1844h'].includes(r.book_id));
-    assert.equal(r.assignment.locator,['dg1835h','dg1844h'].includes(r.book_id)?'末頁':r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
+    if(['dg1835h','dg1844h','xf1859c','tz1865h'].includes(r.book_id)){
+      assert.equal(r.assignment.locator,'末頁');
+      assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
+      continue;
+    }
+    assert.ok(['xf1856','cd1802','jq1819','dg1822'].includes(r.book_id));
+    assert.equal(r.assignment.locator,r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
+  assert.equal(corpus.find(r=>r.id==='xf1859c-003-079').assignment.wording,'欽點翰林院庶吉士');
+  assert.equal(corpus.find(r=>r.id==='tz1865h-002-083').assignment.wording,'欽點即用知縣籤分湖北');
   assert.equal(corpus.find(r=>r.id==='dg1835c-002-004').assignment.wording,'翰林院庶吉士授編修');
   const zhang=corpus.find(r=>r.id==='bq1881-001-142');
   assert.equal(zhang.assignment.wording,'欽點翰林院庶吉士');
