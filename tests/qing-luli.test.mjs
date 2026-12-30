@@ -2781,6 +2781,31 @@ test('kin links keep natal brothers and relatives by marriage separate from name
   assert.ok(!item('jc-015-249').relations.some(r=>r.id===older.person_id));
 });
 
+test('separate palace years and variant births survive the register cross-check',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  for(const [id,session,palace] of [['jc-013-259',1844,1845],['jc-014-067',1845,1847]]){
+    const r=item(id);
+    assert.equal(r.session_year,session);
+    assert.equal(r.exam_ranks.find(x=>x.stage==='會試').year,session);
+    assert.equal(r.exam_ranks.find(x=>x.stage==='殿試').year,palace);
+    assert.equal(r.degrees.find(x=>x.degree==='進士').year,palace);
+  }
+  assert.deepEqual(['jc-013-259','dg1844h-004-225'].map(i=>item(i).birth_year),[1824,1827]);
+  assert.equal(item('dc1844-003-089').person_id,item('tz1871h-001-166').person_id);
+  assert.ok(item('dc1844-003-089').degrees.some(d=>d.year===1871&&d.degree==='進士'));
+  assert.equal(item('dg1835h-002-037').person_id,item('dg1835c-001-049').person_id);
+  assert.deepEqual(item('dg1835h-002-037').schools[0].names,['福州府學']);
+});
+
+test('a corroborated father links across registers and namesakes keep distinct degrees',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const son=item('jc-110-289'),father=item('dc1844-003-086-2');
+  assert.equal(son.name,'杜酉峯');
+  assert.equal(item('jz-029-105').same_as,son.id);
+  assert.ok(son.relations.some(r=>r.id===father.person_id&&r.relation==='父'));
+  assert.deepEqual(item('jc-013-195').relations.filter(r=>r.name==='方玉達'&&r.degrees.some(d=>d.year===1821)).map(r=>r.relation),['嫡堂伯叔祖']);
+});
+
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
   for(const [name,county,start,last,copy,col,rank] of [
     ['秦堅','金匱',275,281,239,4,107],
