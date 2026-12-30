@@ -1,6 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {bindSearchInputs} from '../assets/luli.js';
+import {bindSearchInputs,searchIndex} from '../assets/luli.js';
+
+test('濬 and 浚 match in names and aliases while the witnesses keep separate identities',()=>{
+  const rows=['濬','浚'].map((ch,i)=>({
+    id:'entry'+i,person_id:'person'+i,surname:'趙',name:'趙'+ch,
+    names:[{kind:'字',form:'德'+ch}],founders:[{kind:'始祖',heading:'始祖',name:'趙元'+ch}]
+  }));
+  const search=searchIndex(rows);
+  for(const ch of ['濬','浚']){
+    for(const prefix of ['趙','字德','始祖趙元']){
+      assert.deepEqual(search(prefix+ch).map(r=>r.name),['趙濬','趙浚']);
+    }
+  }
+  assert.deepEqual(search('趙湷'),[]);
+});
 
 function setup(t){
   t.mock.timers.enable({apis:['setTimeout']});
