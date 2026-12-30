@@ -175,7 +175,7 @@ test('1844 metropolitan register has its own locators and links to prior provinc
   const z=rows.find(r=>r.name==='趙元模');
   assert.ok(z && !('volume' in z));
   assert.equal(rows.find(r=>r.name==='蔡廷蘭').ting,'澎湖廳');
-  assert.match(corpus.find(r=>r.id==='jc-066-071').palace_absence,/八旗奉直宦浙同鄉錄.*268/);
+  assert.match(corpus.find(r=>r.id==='jc-066-071').palace_absence,/八旗奉直宦浙同鄉錄.*壽椿本人欄/);
 });
 test('Harvard 1835 and the Zhejiang directory keep shared openings, multiple places and service dates distinct',()=>{
   const exam=inSource(corpus,'dg1835h'), officials=inSource(corpus,'bq1881');
@@ -270,6 +270,8 @@ test('only a documented absence excludes a presumed pass at a metropolitan sessi
   const person=id=>people.get(corpus.find(r=>r.id===id).person_id);
   assert.deepEqual(degreeTimeline(person('jc-013-259')).slice(-2).map(d=>[d.year,d.degree]),[[1844,'未殿試'],[1845,'進士']]);
   assert.deepEqual(degreeTimeline(person('jc-066-071')).slice(-2).map(d=>[d.year,d.degree]),[[1889,'未殿試'],[1892,'進士']]);
+  assert.deepEqual(degreeTimeline(person('jc-088-139')).slice(-2).map(d=>[d.year,d.degree]),[[1898,'未殿試'],[1903,'進士']]);
+  assert.equal(corpus.find(r=>r.id==='jz-022-187').name,'吳黼藻');
   const shan=person('cd1802-001-048');
   assert.ok(shan.some(r=>r.palace_absence?.includes('未殿試卒')));
   assert.deepEqual(degreeTimeline(shan).filter(d=>d.year===1802).map(d=>d.degree),['未殿試']);
