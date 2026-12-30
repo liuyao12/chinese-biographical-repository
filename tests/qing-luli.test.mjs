@@ -2760,6 +2760,27 @@ test('1835 provincial family forms separate the supplementary rolls and keep lat
   assert.equal(rows.find(r=>r.name==='祥恩').command.officer,'慶麟');
 });
 
+test('the three Wu Renjie witnesses share an identity, with the ancestral county kept distinct',()=>{
+  const witnesses=corpus.filter(r=>r.person_id==='llp-10176');
+  assert.deepEqual(witnesses.map(r=>r.id).sort(),['jc-027-171','jz-005-119','tz1865h-003-313']);
+  assert.ok(witnesses.every(r=>r.label==='〔震澤〕吳仁傑' && r.ji==='民籍'));
+  const original=witnesses.find(r=>!r.same_as);
+  assert.equal(original.id,'jc-027-171');
+  assert.ok(witnesses.every(r=>r===original||r.same_as===original.id));
+  assert.ok(original.relations.some(r=>r.name==='吳山' && r.posthumous==='忠襄' && r.short_place==='吳江'));
+  assert.ok(original.relations.some(r=>r.name==='龐鍾璐' && r.relation==='繼聘龐氏之胞兄'));
+});
+
+test('kin links keep natal brothers and relatives by marriage separate from namesakes',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const older=item('xf1856-001-025'),younger=item('xf1859c-004-099'),zhang=item('dc1844-003-085-3');
+  assert.ok(older.relations.some(r=>r.id===younger.person_id&&r.relation==='胞弟'));
+  assert.ok(younger.relations.some(r=>r.id===older.person_id&&r.relation==='本生胞兄'));
+  assert.equal(zhang.name,'張永瑢');
+  assert.ok(younger.relations.some(r=>r.id===zhang.person_id&&r.relation==='繼妻張氏之胞兄'&&r.degrees.some(d=>d.year===1844&&d.degree==='舉人')));
+  assert.ok(!item('jc-015-249').relations.some(r=>r.id===older.person_id));
+});
+
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
   for(const [name,county,start,last,copy,col,rank] of [
     ['秦堅','金匱',275,281,239,4,107],
