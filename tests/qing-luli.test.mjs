@@ -1233,6 +1233,10 @@ test('each biography has its own source locator and text-only public fields',()=
       assert.equal(r.birth_basis,'按科年及虛歲推算');
     } else if (r.birth_text?.startsWith('同治二年')) {
       assert.equal(r.birth_year,1863);
+    } else if (r.birth_text?.startsWith('同治三年')) {
+      assert.equal(r.birth_year,1864);
+    } else if (r.birth_text?.startsWith('同治十三年')) {
+      assert.equal(r.birth_year,1874);
     } else if (r.birth_text?.startsWith('咸豐六年')) {
       assert.equal(r.birth_year,1856);
     } else if (r.birth_year) {
@@ -2947,6 +2951,36 @@ test('Keming has one identity across two witnesses and the 1844 register keeps i
   assert.equal(item('dc1844-004-031-3').zhou,'狄道州');
   assert.equal(item('dc1844-004-030-5').name,'陳源湻');
   assert.equal(item('dc1844-004-032-5').name,'侯樹銜');
+});
+
+test('Shen Wei passed the metropolitan exam four years before the palace exam',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  const metropolitan=item('jc-068-367');
+  for(const id of ['jc-068-367','jc-279-361','jz-017-031']){
+    const row=item(id);
+    assert.equal(row.person_id,metropolitan.person_id);
+    assert.equal(row.label,'〔秀水〕沈衛');
+    assert.ok(!row.degrees.some(d=>d.degree==='進士' && d.year===1890));
+  }
+  assert.equal(metropolitan.exam_ranks.find(x=>x.stage==='會試').year,1890);
+  const degree=metropolitan.degrees.find(x=>x.degree==='進士');
+  assert.deepEqual([degree.year,degree.palace],[1894,'殿試二甲第2名']);
+  const uncle=item('jc-090-133').relations.find(x=>x.id===metropolitan.person_id);
+  assert.equal(uncle.relation,'胞叔');
+  assert.deepEqual(uncle.degrees.map(d=>[d.degree,d.year]),[['舉人',1889],['貢士',1890],['進士',1894]]);
+  assert.equal(item('gx1889h-002-037').person_id,item('jc-064-197').person_id);
+});
+
+test('the 1844 registers preserve name changes and link relatives across books',()=>{
+  const item=id=>corpus.find(r=>r.id===id);
+  assert.equal(item('dc1844-004-033-6').name,'李堉');
+  assert.equal(item('dc1844-004-036-6').name,'鄧林選');
+  const yun=item('dc1844-004-038-6');
+  assert.deepEqual([yun.name,yun.preferred_name],['雲汝霈','雲蔚桐']);
+  assert.ok(item('jc-014-001').relations.some(x=>x.id===item('dc1844-004-036').person_id && x.relation==='妻李氏之胞弟'));
+  const gong=item('dg1844h-004-115');
+  assert.ok(gong.relations.some(x=>x.id===item('dg1844h-004-067').person_id && x.relation==='胞兄'));
+  assert.deepEqual(gong.relations.find(x=>x.name==='龔守正').degrees.map(d=>d.year),[1800,1802]);
 });
 
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
