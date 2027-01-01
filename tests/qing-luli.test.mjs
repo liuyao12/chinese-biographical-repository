@@ -3043,6 +3043,24 @@ test('The 1844 Sichuan register recovers Suining, cites the correct Zhao and dis
   assert.deepEqual([early.name,later.name,early.birth_year,later.birth_year],['何其盛','何桂芬',1803,1808]);
   assert.deepEqual(later.relations.find(k=>k.name==='鄧爾恆').degrees.map(d=>d.year),[1832,1833]);
 });
+test('The 1844 rolls distinguish later palace examinations and preserve family evidence across counties',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const wang=row('dg1844h-004-137');
+  assert.equal(wang.exam_ranks.find(r=>r.stage==='會試').year,1844);
+  assert.deepEqual(wang.degrees.filter(d=>d.degree==='進士').map(d=>d.year),[1845]);
+  assert.equal(row('dc1844-004-051-5').label,'〔宜賓〕余祥鍾');
+  assert.ok(row('dc1844-004-051-5').relations.some(k=>k.id==='llp-13740' && k.short_place==='開化'));
+  for(const id of ['dc1844-004-054','dc1844-004-055-6'])assert.equal(row(id).xian,'新寧縣');
+  assert.equal(row('dc1844-004-057-3').label,'〔番禺〕劉錫鵬');
+  assert.equal(row('dc1844-004-060-4').label,'〔電白〕崔成霖');
+  assert.equal(row('dc1844-004-060-4').exam_ranks[0].position,1);
+  for(const id of ['jc-014-001','jc-014-001-2','jc-014-279']){
+    assert.ok(row(id).relations.some(k=>k.name==='趙達三' && k.degrees.some(d=>d.year===1813)));
+  }
+  const cao=row('jc-014-269');
+  assert.ok(cao.relations.some(k=>k.name==='曹師稷' && k.relation==='九世本生祖'));
+  assert.ok(cao.relations.some(k=>k.name==='曹應秋' && k.relation==='九世祖'));
+});
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
   for(const [name,county,start,last,copy,col,rank] of [
     ['秦堅','金匱',275,281,239,4,107],
