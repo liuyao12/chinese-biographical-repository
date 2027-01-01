@@ -48,6 +48,34 @@ test('filtered trees follow only accepted ancestry, including mothers and adopti
   assert.match(collectionPanel(c,'p6',String),/待核/);
 });
 
+test('register starts position independent branches without persisting generated titles', () => {
+  const rows = people.map(p => ({...p}));
+  Object.assign(rows[0], {generation:1,title:'始祖'});
+  Object.assign(rows[6], {generation:19});
+  rows[3].alias = '子雲';
+  const c = collectionTree(rows,edges,exams,sources);
+  const db = projectCollection(c,{full:true});
+  const base = {rootId:db.activeRootId,additionalRootIds:db.additionalRootIds,showSpouses:true,showMaternal:true};
+  for (const showTimeline of [false,true]) {
+    const config = {...base,showTimeline,showGenerations:true};
+    const layout = calculateLayout(db,config);
+    const node = id => layout.nodes.find(n => n.id === id);
+    assert.equal(node('p0').title,'始祖');
+    assert(!node('p0').isGeneration);
+    assert.equal(node('p3').addendum,'子雲 順17進士');
+    assert.equal(node('p6').title,'十九世');
+    assert.equal(node('p7').title,'二十世');
+    assert(node('p7').isGeneration);
+    assert(!node('p8').title);
+    assert(!db.people.p7.title);
+    assert(!db.people.p6.bioFatherId);
+    if (!showTimeline) assert.equal(node('p6').x,18 * node('p1').x);
+    const off = calculateLayout(db,{...config,showGenerations:false});
+    assert(!off.nodes.some(n=>n.isGeneration));
+    assert.equal(off.nodes.find(n=>n.id==='p0').title,'始祖');
+  }
+});
+
 test('invalid ancestry, broken citations and contradictory parents are rejected', () => {
   for (const bad of [rel(3,0),rel(3,2),rel(4,1),rel(0,99)]) {
     assert.throws(() => collectionTree(people,edges.concat(bad),exams,sources));

@@ -79,6 +79,8 @@ function layoutFor(db, state) {
   const layout = calculateLayout(db, {
     ...view, rootId:db.activeRootId, focusPersonId:state.focusId, ...expansion,
     additionalRootIds:db.additionalRootIds,
+    generationPeople:state.collection?.people,
+    showGenerations:!!state.showGenerations,
   });
   if (state.collection) {
     for (const node of layout.nodes) for (const mark of node.personalEventMarks || []) {
@@ -149,7 +151,7 @@ function labelHTML(node, inferredHometown) {
   const caption = node.relationshipCaption ? '<span class="jiapu-caption">' +
     h(node.relationshipCaptionPrefix || '') + h(node.relationshipCaptionName || '') +
     h(node.relationshipCaptionSuffix || '') + '</span>' : '';
-  const primary = (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
+  const primary = (node.title ? '<span class="jiapu-title' + (node.isGeneration ? ' jiapu-generation' : '') + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
     (node.hometownPrefix ? '<span class="jiapu-hometown' + (inferredHometown ? ' jp-inferred' : '') + '">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +
     '<span class="jiapu-name">' + h(name) + '</span>' +
     (node.rank ? '<span class="jiapu-rank"> (' + h(node.rank) + ')</span>' : '');
@@ -224,8 +226,7 @@ function edgesHTML(lines) {
 
 function chartHTML(state) {
   const {maxR, maxH, rulerTicks, nodes, lines} = state.layout;
-  // Each independent register has its own numbering. A root of a fragment
-  // can be a nineteenth-generation person, so only show its recorded title.
+  // The same column can represent different registers.
   const byBranch = state.collection && !view.showTimeline;
   const bands = byBranch ? rulerTicks.filter(tick => !tick.tone).map(tick =>
     '<i class="collection-stripe" style="left:' + px(tick.x) + ';width:' + px(rulerTicks[1].x-rulerTicks[0].x) + '"></i>').join('') : '';
@@ -366,7 +367,7 @@ function updateDetails(state, node) {
     detailSelection = {id,state,jumpLabel};
     evidence.open = false;
     evidence.hidden = true;
-    detailHeader.innerHTML = collectionPanel(state.collection,id,h);
+    detailHeader.innerHTML = collectionPanel(state.collection,id,h,node.isGeneration ? node.title : '');
     if (jumpLabel) detailHeader.querySelector('.jp-links').insertAdjacentHTML('beforeend',
       '<button type="button" data-panel="counterpart">' + ui(jumpLabel) + '</button>');
     details.scrollTop = 0;
@@ -747,6 +748,22 @@ async function openCollection(id) {
     if (manifest.defaultView) collectionBar.append(familyFilters(state));
     const tools = document.createElement('div');
     tools.className = 'collection-tools';
+    const label = document.createElement('label');
+    const generations = document.createElement('input');
+    generations.type = 'checkbox';
+    generations.dataset.generations = '';
+    const preference = 'jiapu:' + slug + ':generations';
+    state.showGenerations = true;
+    try { state.showGenerations = localStorage.getItem(preference) !== 'off'; } catch {}
+    generations.checked = state.showGenerations;
+    generations.onchange = () => {
+      state.showGenerations = generations.checked;
+      try { localStorage.setItem(preference, generations.checked ? 'on' : 'off'); } catch {}
+      detailSelection = undefined;
+      refresh(state);
+    };
+    label.append(generations,'世次');
+    tools.append(label);
     const reset = document.createElement('button');
     reset.type = 'button';
     reset.textContent = '還原';
@@ -774,7 +791,7 @@ async function openCollection(id) {
     }
     tools.append(reset);
     collectionBar.append(tools);
-    collectionBar.hidden = !manifest.defaultView;
+    collectionBar.hidden = false;
     refresh(state);
   } catch (error) {
     if (session !== state) return;

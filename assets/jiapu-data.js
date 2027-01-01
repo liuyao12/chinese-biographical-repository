@@ -82,9 +82,12 @@ export function collectionTree(records, relationships, events, sources) {
     cited(p);
     check(personId.test(p.id) && !profiles.has(p.id) && typeof p.name === 'string' && p.name);
     check([p.birth,p.death,p.birthCirca].every(n => n == null || Number.isInteger(n)));
-    profiles.set(p.id,{...p,links:[],exams:[]});
+    check(p.generation == null || Number.isSafeInteger(p.generation) && p.generation > 0);
+    // Earlier releases repeated the generation in the title field.
+    const title = p.generation && /^[〇零一二三四五六七八九十百千廿卅卌0-9]+世$/u.test(p.title) ? '' : p.title || '';
+    profiles.set(p.id,{...p,title,links:[],exams:[]});
     people[p.id] = {id:p.id, workspaceId:'jiapu', gender:p.gender, isLiving:false,
-      firstname:p.name, surname:'', title:p.title || '', addendum:p.alias || '',
+      firstname:p.name, surname:'', title, register:p.group, generation:p.generation, addendum:p.alias || '',
       bYear:String(p.birth ?? ''), dYear:String(p.death ?? ''),
       children:[], spouses:[], adoptiveFatherIds:[], events:[]};
   }
@@ -177,7 +180,7 @@ const kin = {
 const qualification = status => status === 'accepted' ? '' :
   '<small>' + (status === 'alternative' ? '異說' : status === 'proposed' ? '推測' : '待核') + '</small>';
 
-export function collectionPanel(collection, id, h) {
+export function collectionPanel(collection, id, h, generation = '') {
   const {profiles,refs,manifest,sha,offlineHead} = collection;
   const p = profiles.get(id);
   const link = key => familyLink(manifest.id,key);
@@ -192,7 +195,7 @@ export function collectionPanel(collection, id, h) {
   const dates = [p.birth || (p.birthCirca ? '約' + p.birthCirca : ''),p.death];
   const years = dates.some(Boolean) ? dates.map(y => h(y || '？')).join('–') : '生卒未詳';
   const heading = '<div class="collection-meta">' + bio + '</div><h2>' +
-    (p.title ? '<small>' + h(p.title) + '</small> ' : '') + h(p.name) + '</h2>' + years + cite(p);
+    (p.title ? h(p.title) + ' ' : generation ? '<small>' + h(generation) + '</small> ' : '') + h(p.name) + '</h2>' + years + cite(p);
   const exams = p.exams.map(e => {
     const when = Number.isInteger(e.year) && e.status === 'accepted'
       ? '<button type="button" data-at-year="' + e.year + '">' + e.year + '</button>'

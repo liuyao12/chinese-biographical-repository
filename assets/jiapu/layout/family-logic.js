@@ -526,10 +526,9 @@ function degreeLabel(events) {
 function getPersonAddendum(p) {
   if (!p) return '';
   const note = String(p.addendum || '').trim();
-  // Respect manually qualified labels, and keep the degree readable before
-  // any long note is truncated. Hiding an event line does not erase a degree.
+  // A manually qualified degree takes precedence over event formatting.
   if (/[進进]士|[舉举]人/.test(note)) return note;
-  return [degreeLabel(p.events),note].filter(Boolean).join(' ');
+  return [note, degreeLabel(p.events)].filter(Boolean).join(' ');
 }
 
 function isHanCharacter(char) {
@@ -570,7 +569,11 @@ function getTreeDisplayParts(p, showHometown, visibleFatherHometown, options = {
   const prefixClan = getPrefixClanName(p);
   const rank = normalizeRankText(p && p.rank);
   const rawAddendum = getPersonAddendum(p);
-  const addendum = truncateTreeAddendum(rawAddendum);
+  const degree = degreeLabel(p && p.events);
+  // Keep the complete degree after a long courtesy name or sobriquet.
+  const addendum = degree && rawAddendum.endsWith(degree)
+    ? [truncateTreeAddendum(rawAddendum.slice(0, -degree.length)), degree].filter(Boolean).join(' ')
+    : truncateTreeAddendum(rawAddendum);
   const title = normalizeDynastyTitle(typeof options.displayTitle === 'string'
     ? options.displayTitle : p && p.title);
   const nameText = prefixClan ? String(p.firstname || '').trim() || '氏' : rawName;
@@ -1420,6 +1423,63 @@ function prepareLayout(db) {
   return { db, ...runEstimation(db) };
 }
 
+// Only branch heads need a recorded starting generation. Keep unplaced
+// fragments unnumbered when a register supplies its own starting points.
+function registerGenerations(people, defaultRoot) {
+  const parents = new Map(), numbers = new Map(), visiting = new Set();
+  let anchored = false;
+  for (const p of Object.values(people)) {
+    if (p.generation) anchored = true;
+    for (const id of p.children || []) {
+      if (!parents.has(id)) parents.set(id, new Set());
+      parents.get(id).add(p.id);
+    }
+  }
+  function resolve(id) {
+    if (numbers.has(id)) return numbers.get(id);
+    const p = people[id];
+    if (!p || visiting.has(id)) return null;
+    visiting.add(id);
+    let n = Number.isSafeInteger(p.generation) && p.generation > 0 ? p.generation : null;
+    if (!anchored && id === defaultRoot) n = 1;
+    else if (!n) {
+      const upstream = new Set(parents.get(id));
+      if (p.bioFatherId) upstream.add(p.bioFatherId);
+      for (const father of p.adoptiveFatherIds || []) upstream.add(father);
+      if (p.register && p.motherId && p.register === people[p.motherId]?.register) upstream.add(p.motherId);
+      const known = new Set();
+      for (const parent of upstream) {
+        if (p.register && p.register !== people[parent]?.register) continue;
+        const value = resolve(parent);
+        if (value) known.add(value);
+      }
+      if (known.size === 1) n = [...known][0] + 1;
+    }
+    visiting.delete(id);
+    numbers.set(id, n);
+    return n;
+  }
+  Object.keys(people).forEach(resolve);
+  return numbers;
+}
+
+function generationText(n) {
+  const digits = '零一二三四五六七八九';
+  if (!n) return '';
+  if (n >= 10000) return String(n) + '世';
+  const units = ['', '十', '百', '千'];
+  let text = '', zero = false;
+  for (let i = 3; i >= 0; i--) {
+    const d = Math.floor(n / Math.pow(10, i)) % 10;
+    if (!d) { zero = !!text; continue; }
+    if (zero) text += digits[0];
+    if (!(i === 1 && !text && d === 1)) text += digits[d];
+    text += units[i];
+    zero = false;
+  }
+  return text + '世';
+}
+
 function calculateLayout(db, config) {
   const { rootId, showTimeline, showSpouses, showMaternal, collapsedNodes } = config;
   const focusSpouseId = String(config.focusSpouseId || '').trim();
@@ -1452,10 +1512,15 @@ function calculateLayout(db, config) {
 
   const { spousesByPerson, followsPartner } = config.preparedData?.db === db ? config.preparedData : prepareLayout(db);
   const resolveDynastyTitle = createDynastyTitleResolver(db.people);
-  const getLayoutDisplayParts = (person, showHometown, fatherHometown, options = {}) =>
-    getTreeDisplayParts(person, showHometown, fatherHometown, {
+  const numbers = registerGenerations(config.generationPeople || db.people, db.activeRootId || rootId);
+  const getLayoutDisplayParts = (person, showHometown, fatherHometown, options = {}) => {
+    const parts = getTreeDisplayParts(person, showHometown, fatherHometown, {
       ...options, displayTitle: resolveDynastyTitle(person, undefined, options.titleParentId || '')
     });
+    if (!config.showGenerations || parts.title || !numbers.get(person.id)) return parts;
+    const title = generationText(numbers.get(person.id));
+    return { ...parts, title, isGeneration: true, name: title + ' ' + parts.name, fullName: title + ' ' + parts.fullName };
+  };
   const personalEventColors = EventColors.createEventColorResolver(true);
   const rowH = showTimeline ? TIMELINE_ROW_H : STANDARD_ROW_H;
   const rowStep = showTimeline ? TIMELINE_ROW_STEP : STANDARD_ROW_STEP;
@@ -1845,13 +1910,14 @@ function calculateLayout(db, config) {
   const getCompactNodeWidth = (parts) => {
     // Title, hometown, name and rank belong inside the standard box.
     const nameText = parts.hideNameText ? '' : (parts.nameText || parts.rawNameText || '');
-    const titleGap = parts.title && nameText && !parts.hometownPrefix ? 14 : 0;
+    const titleGap = parts.title && nameText && !parts.hometownPrefix ? (parts.isGeneration ? 8 : 14) : 0;
     const label = `${parts.title || ''}${parts.hometownPrefix || ''}${parts.nameSeparator || ''}${nameText}`;
     const rankText = parts.rank ? ` (${parts.rank})` : '';
     // Match the renderer's opening-bracket inset. Keep only a narrow margin
     // after the final name or rank glyph, independent of notes and dates.
     const labelLeft = label.startsWith('〔') ? 56 : 64;
-    return labelLeft + estimateTimelineTextWidth(label, 28, 14) + titleGap
+    const adjustment = parts.isGeneration ? estimateTimelineTextWidth(parts.title, 10, 5) : 0;
+    return labelLeft + estimateTimelineTextWidth(label, 28, 14) - adjustment + titleGap
       + estimateTimelineTextWidth(rankText, 18, 9) + 8;
   };
   const estimateTimelineTextWidth = (text, cjkWidth, asciiWidth) => (
@@ -1873,14 +1939,17 @@ function calculateLayout(db, config) {
   const getTimelineLabelOccupancyWidth = (displayParts, person, adoptionSuffix = '') => {
     const parts = displayParts || {};
     const nameText = parts.hideNameText ? '' : (parts.nameText || getDisplayName(person));
-    const titles = [parts.title || '', ...(showTimeline ? (person.events || []).map(getEventTitle) : [])];
+    const titles = [parts.isGeneration ? '' : parts.title || '', ...(showTimeline ? (person.events || []).map(getEventTitle) : [])];
     const widestTitle = titles.reduce((widest, title) => estimateTimelineTextWidth(title, 28, 14) > estimateTimelineTextWidth(widest, 28, 14) ? title : widest, '');
     const titleText = widestTitle ? `${widestTitle}${parts.hometownPrefix || !nameText ? '' : ' '}` : '';
-    const labelText = `${titleText}${parts.hometownPrefix || ''}${parts.nameSeparator || ''}${nameText}`;
+    const prefixWidth = parts.isGeneration ? estimateTimelineTextWidth(parts.title, 18, 9)
+      + (parts.hometownPrefix || !nameText ? 0 : 8) : 0;
+    const labelText = `${parts.hometownPrefix || ''}${parts.nameSeparator || ''}${nameText}`;
     const rankText = parts.rank ? ` (${parts.rank})` : '';
     const extraText = parts.addendum ? ` ${parts.addendum}` : '';
     const lifeText = getLifeText(person);
     return 54
+      + Math.max(prefixWidth, estimateTimelineTextWidth(titleText, 28, 14))
       + estimateTimelineTextWidth(labelText, 28, 14)
       + estimateTimelineTextWidth(rankText, 18, 9)
       + getTimelineAdoptionBadgeWidth(adoptionSuffix)
@@ -2574,8 +2643,9 @@ function calculateLayout(db, config) {
       kids.forEach(cid => findMaxRight(cid, depth + 1, visitedFmr));
     }
   };
-  findMaxRight(rootId, 0, new Set());
-  layoutRootIds.slice(1).forEach(id => findMaxRight(id, 0, new Set()));
+  const firstGeneration = Math.min(...layoutRootIds.map(id => numbers.get(id) || Infinity));
+  const rootDepth = id => !showTimeline && numbers.get(id) ? numbers.get(id) - firstGeneration : 0;
+  layoutRootIds.forEach(id => findMaxRight(id, rootDepth(id), new Set()));
 
   const visitedTraverse = new Set();
   const expandedHouseholdPersonIds = new Set();
@@ -2652,6 +2722,7 @@ function calculateLayout(db, config) {
       rawNameText: displayParts.rawNameText,
       hideNameText: displayParts.hideNameText,
       title: displayParts.title,
+      isGeneration: !!displayParts.isGeneration,
       titleParentId: displayParentId,
       adoptionSuffix,
       hometownPrefix: displayParts.hometownPrefix,
@@ -2722,6 +2793,7 @@ function calculateLayout(db, config) {
         rawNameText: spouseParts.rawNameText,
         hideNameText: spouseParts.hideNameText,
         title: spouseParts.title,
+        isGeneration: !!spouseParts.isGeneration,
         titleParentId: id,
         hometownPrefix: spouseParts.hometownPrefix,
         nameSeparator: spouseParts.nameSeparator,
@@ -2914,6 +2986,7 @@ function calculateLayout(db, config) {
       rawNameText: displayParts.rawNameText,
       hideNameText: displayParts.hideNameText,
       title: displayParts.title,
+      isGeneration: !!displayParts.isGeneration,
       titleParentId: displayParentId,
       adoptionSuffix,
       hometownPrefix: displayParts.hometownPrefix,
@@ -2994,6 +3067,7 @@ function calculateLayout(db, config) {
             rawNameText: spouseParts.rawNameText,
             hideNameText: spouseParts.hideNameText,
             title: spouseParts.title,
+            isGeneration: !!spouseParts.isGeneration,
             titleParentId: id,
             hometownPrefix: spouseParts.hometownPrefix,
             nameSeparator: spouseParts.nameSeparator,
@@ -3357,10 +3431,10 @@ function calculateLayout(db, config) {
     });
   };
 
-  traverse(rootId, 0, 0);
+  traverse(rootId, rootDepth(rootId), 0);
   layoutRootIds.slice(1).forEach(id => {
     const nextRow = Math.ceil(Math.max(0, ...nodes.map(node => node.y / rowStep))) + 2;
-    traverse(id, 0, nextRow);
+    traverse(id, rootDepth(id), nextRow);
   });
   flushCousinMarriageMergeLines();
   collectSpouseAdoptionTransportLinks();

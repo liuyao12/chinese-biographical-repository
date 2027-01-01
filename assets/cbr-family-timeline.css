@@ -27,6 +27,8 @@ main.timeline-shell { margin: 0; padding: 0; max-width: none; }
 .collection-bar { justify-content:space-between; gap:10px; padding:9px 16px; background:#f8faf9; font-size:13px; border-bottom:1px solid var(--rule); }
 .collection-filters { flex-wrap:wrap; gap:6px 14px; }
 .collection-tools { display:flex; gap:9px; }
+.collection-tools label { display:flex; align-items:center; gap:5px; cursor:pointer; }
+.collection-tools input { margin:0; accent-color:#28614f; }
 .collection-filters label, .collection-tools { gap:5px; white-space:nowrap; cursor:pointer; }
 .collection-filters label:has(:disabled) { opacity:.54; }
 .collection-filters input { margin:0; accent-color:#28614f; }
@@ -239,6 +241,9 @@ span.jiapu-icon { pointer-events: none; }
 }
 .jiapu-label .jiapu-primary + span { margin-left: 0; }
 .jiapu-title.has-gap { margin-right: calc(14 * var(--jiapu-unit)); }
+.jiapu-generation { font-size: calc(18 * var(--jiapu-unit)); font-weight: 400; }
+.jiapu-generation.has-gap { margin-right: calc(8 * var(--jiapu-unit)); }
+.jiapu-label:not(.jiapu-label-halo) .jiapu-generation { opacity: .72; }
 .jiapu-label:not(.jiapu-label-halo) .jiapu-hometown.jp-inferred { color: #707070; }
 .jiapu-name, .jiapu-rank { font-family: "SimSun", serif; }
 .jiapu-rank, .jiapu-addendum { font-size: calc(18 * var(--jiapu-unit)); opacity: .72; }
