@@ -1316,6 +1316,13 @@ test('regional assignments and surname facets preserve source spellings',()=>{
   assert.equal(filterRows(batch,{surname:'福'}).hits.length,0);
   assert.equal(filterRows(batch,{sheng:'浙江',fu:'金華府',district:'東陽縣'}).hits.length,4);
 });
+test('A residence is searchable without creating a second unknown registration',()=>{
+  const mao=corpus.find(r=>r.id==='jc-003-199');
+  assert.deepEqual(searchIndex([mao])('城內太平橋'),[mao]);
+  assert.deepEqual(filterRows([mao],{ji:'民籍'}).hits,[mao]);
+  assert.deepEqual(filterRows([mao],{ji:'未載'}).hits,[]);
+  assert.deepEqual(searchIndex([mao])('未載'),[]);
+});
 test('scope separates personal places and family origins without double counting',()=>{
   const filter=(state,term='')=>filterRows(rows.filter(r=>r.book_id==='jc' && [3,419].includes(r.volume)),state,term);
   assert.deepEqual(Object.fromEntries(filter({}).options.ji.filter(([,count])=>count)),{民籍:29,旗籍:2,未載:1});
@@ -3082,6 +3089,33 @@ test('Shunde brothers keep separate identities and the son attests the later nam
   }
   assert.equal(row('dc1844-004-064-2').xian,'高要縣');
   assert.deepEqual(row('dg1844h-004-159').degrees.map(d=>[d.degree,d.year]),[['舉人',1843],['進士',1845]]);
+});
+test('The three Shanyang brothers share family evidence while their own degrees stay distinct',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const brothers=['jc-015-009','xf1859c-002-161','jc-385-063'].map(row);
+  assert.equal(new Set(brothers.map(r=>r.person_id)).size,3);
+  for(const r of brothers){
+    const father=r.relations.find(k=>k.relation==='父' && k.name==='丁晏');
+    assert.deepEqual(father.degrees.map(d=>d.year),[1819,1821]);
+  }
+  for(const r of brothers.slice(0,2)){
+    assert.ok(brothers[2].relations.some(k=>k.id===r.person_id && k.relation==='胞兄'));
+  }
+  assert.deepEqual(brothers[1].degrees.map(d=>d.year),[1849,1851,1859]);
+  assert.equal(brothers[1].assignment.wording,'欽點主政籤分刑部');
+  assert.equal(row('jc-014-429').exam_ranks.find(x=>x.stage==='鄉試').year,1843);
+  assert.ok(row('jc-082-291').relations.some(k=>k.id===row('jc-014-429').person_id && k.relation==='胞伯'));
+  assert.ok(row('jc-400-085').relations.some(k=>k.id===row('jc-003-199').person_id && k.relation==='高伯祖'));
+});
+test('The Guangxi alternate and later palace graduate share an identity and retain both provincial results',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const early=row('dc1844-004-069'),later=row('tz1868h-001-320');
+  assert.equal(early.person_id,later.person_id);
+  assert.equal(early.label,'〔靈川〕蘇汝恒');
+  assert.deepEqual(later.exam_ranks.filter(x=>x.stage==='鄉試').map(x=>[x.year,x.position]),[[1844,2],[1861,65]]);
+  assert.deepEqual(later.degrees.map(x=>[x.degree,x.year]),[['副貢',1844],['舉人',1861],['進士',1868]]);
+  assert.equal(later.assignment.wording,'欽點主事籤分戶部');
+  assert.equal(row('dc1844-004-070').name,'趙光璧');
 });
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
   for(const [name,county,start,last,copy,col,rank] of [

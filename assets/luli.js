@@ -37,7 +37,13 @@ export function clanLookup(rows) {
   }
   return {canonical:value=>aliases.get(value)||value,label:value=>labels.get(value)||value};
 }
-export const registerType = r=>r.banner ? '旗籍' : r.ji || (r.short_place||r.book_id==='jz'?'待錄':'未載');
+export const registerType = r=>{
+  if(r.banner) return '旗籍';
+  if(r.ji) return r.ji;
+  // A street address adds a search location without asserting a second registration.
+  if(r.role==='住'||r.role==='世居'||r.role==='寓居') return '';
+  return r.short_place||r.book_id==='jz'?'待錄':'未載';
+};
 function locations(r,scope) {
   const others=r.places||[];
   if (!scope) return [r,...others.filter(p=>!['先世','祖籍','原籍','寓居'].includes(p.role))];
@@ -161,7 +167,7 @@ const termsFor=query=>fold(query.trim()).replace(/(始遷祖|始祖)[:：]\s*/gu
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
 
 const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':p.fu||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
-  surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [registerType(p)]};
+  surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [registerType(p)].filter(Boolean)};
 const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['sheng','fu','surname','ji'],
   surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
 // Keep the jurisdiction spelling of this witness and count registration types separately.
