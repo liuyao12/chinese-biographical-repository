@@ -76,6 +76,28 @@ test('register starts position independent branches without persisting generated
   }
 });
 
+test('named ancestors across missing generations remain distinct from parents and register ordinals', () => {
+  const rows = people.map(p => ({...p}));
+  rows[0].generation = 1;
+  const claim = {...rel(1,6,'ancestor','reported'),generationGap:5,sourceTerm:'五世孫'};
+  const build = e => ({...collectionTree(rows,[...edges,e],exams,sources),manifest,sha:'a'.repeat(40)});
+  for (const status of ['reported','accepted']) {
+    const c = build({...claim,status});
+    const db = projectCollection(c,{full:false,people:new Set(['p7']),degrees:new Set()});
+    assert.deepEqual(Object.keys(db.people),['p6','p7']);
+    assert(!db.people.p6.bioFatherId);
+    const chart = calculateLayout(db,{rootId:'p6',generationPeople:c.people,showGenerations:true});
+    const n = chart.nodes.find(n=>n.id==='p6');
+    assert.equal(n.title,status==='accepted'?'七世':'');
+    assert.equal(n.addendum,status==='accepted'?'某1五世孫':'某1五世孫（待核）');
+    assert.match(collectionPanel(c,'p6',String),/某1<\/a>之五世孫.*相隔 5 代.*原文「五世孫」/);
+    assert.match(collectionPanel(c,'p1',String),/五世孫 .*某6/);
+    assert(!c.people.p6.title);
+  }
+  assert.throws(()=>build({...claim,generationGap:1}));
+  assert.throws(()=>build({...claim,from:'p3',to:'p0',status:'accepted'}));
+});
+
 test('invalid ancestry, broken citations and contradictory parents are rejected', () => {
   for (const bad of [rel(3,0),rel(3,2),rel(4,1),rel(0,99)]) {
     assert.throws(() => collectionTree(people,edges.concat(bad),exams,sources));

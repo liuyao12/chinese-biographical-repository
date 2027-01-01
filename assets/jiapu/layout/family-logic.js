@@ -1451,9 +1451,15 @@ function registerGenerations(people, defaultRoot) {
       for (const parent of upstream) {
         if (p.register && p.register !== people[parent]?.register) continue;
         const value = resolve(parent);
-        if (value) known.add(value);
+        if (value) known.add(value + 1);
       }
-      if (known.size === 1) n = [...known][0] + 1;
+      for (const claim of p.ancestorClaims || []) {
+        if (claim.status !== 'accepted' || !Number.isSafeInteger(claim.generationGap) || claim.generationGap < 2) continue;
+        if (p.register !== people[claim.ancestorId]?.register) continue;
+        const value = resolve(claim.ancestorId);
+        if (value) known.add(value + claim.generationGap);
+      }
+      if (known.size === 1) n = [...known][0];
     }
     visiting.delete(id);
     numbers.set(id, n);
@@ -1478,6 +1484,21 @@ function generationText(n) {
     zero = false;
   }
   return text + '世';
+}
+
+// Count parent-child steps. Never interpret a register ordinal as a distance.
+function descentTerm(gap, gender) {
+  const term = ({2:'孫',3:'曾孫',4:'玄孫'})[gap] || generationText(gap) + '孫';
+  return term + (gender === 'female' ? '女' : '');
+}
+
+function descentNote(person, people) {
+  return (person.ancestorClaims || []).map(claim => {
+    const ancestor = people[claim.ancestorId];
+    if (!ancestor || !Number.isSafeInteger(claim.generationGap) || claim.generationGap < 2) return '';
+    const qualifier = claim.status === 'accepted' ? '' : claim.status === 'proposed' ? '（推測）' : '（待核）';
+    return getFormalName(ancestor) + descentTerm(claim.generationGap, person.gender) + qualifier;
+  }).filter(Boolean).join(' · ');
 }
 
 function calculateLayout(db, config) {
@@ -1517,6 +1538,12 @@ function calculateLayout(db, config) {
     const parts = getTreeDisplayParts(person, showHometown, fatherHometown, {
       ...options, displayTitle: resolveDynastyTitle(person, undefined, options.titleParentId || '')
     });
+    const note = descentNote(person, config.generationPeople || db.people);
+    if (note) {
+      parts.addendum = [parts.addendum, note].filter(Boolean).join(' · ');
+      parts.rawAddendum = [parts.rawAddendum, note].filter(Boolean).join(' · ');
+      parts.fullName += ' ' + note;
+    }
     if (!config.showGenerations || parts.title || !numbers.get(person.id)) return parts;
     const title = generationText(numbers.get(person.id));
     return { ...parts, title, isGeneration: true, name: title + ' ' + parts.name, fullName: title + ' ' + parts.fullName };
@@ -3769,4 +3796,4 @@ function calculateLayout(db, config) {
   };
 }
 
-export { calculateLayout, prepareLayout, formatHometown, getHometownDisplay, getTreeDisplayName, getTreeDisplayParts, getTitleAtYear, getTitleTransitions };
+export { descentTerm, calculateLayout, prepareLayout, formatHometown, getHometownDisplay, getTreeDisplayName, getTreeDisplayParts, getTitleAtYear, getTitleTransitions };

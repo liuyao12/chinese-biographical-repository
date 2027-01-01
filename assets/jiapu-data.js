@@ -1,3 +1,5 @@
+import {descentTerm} from './jiapu/layout/family-logic.js';
+
 // The URL supplies collection and person IDs only. Resolve the public repository
 // once so that a new commit cannot change a relationship midway through a load.
 const repo = 'liuyao12/jiapu-data';
@@ -91,12 +93,20 @@ export function collectionTree(records, relationships, events, sources) {
       bYear:String(p.birth ?? ''), dYear:String(p.death ?? ''),
       children:[], spouses:[], adoptiveFatherIds:[], events:[]};
   }
-  for (const edge of relationships) {
+  for (const record of relationships) {
+    const legacyGap = record.type === 'greatGrandparent' ? 3 : record.type === 'greatGreatGrandparent' ? 4 : 0;
+    const edge = legacyGap ? {...record,type:'ancestor',generationGap:legacyGap} : record;
     cited(edge);
     const a = people[edge.from], b = people[edge.to];
     check(a && b && a !== b);
     profiles.get(a.id).links.push(edge);
     profiles.get(b.id).links.push(edge);
+    if (edge.type === 'ancestor') {
+      check(Number.isSafeInteger(edge.generationGap) && edge.generationGap >= 2);
+      check(['accepted','reported','proposed'].includes(edge.status));
+      (b.ancestorClaims ||= []).push({ancestorId:a.id,generationGap:edge.generationGap,status:edge.status});
+      continue;
+    }
     if (edge.status !== 'accepted') continue;
     if (edge.type === 'spouse') {
       a.spouses.push(b.id);
@@ -126,6 +136,7 @@ export function collectionTree(records, relationships, events, sources) {
     visiting.add(id);
     const p = people[id];
     for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) visit(parent);
+    for (const claim of p.ancestorClaims || []) if (claim.status === 'accepted') visit(claim.ancestorId);
     visiting.delete(id);
     done.add(id);
   }
@@ -174,7 +185,6 @@ export function projectCollection(collection, filters, pinned, hiddenEvents = ne
 const kin = {
   parent:['子女','生親'], adoptiveParent:['嗣子女','嗣親'], spouse:['配偶','配偶'],
   paternalCousin:['堂親','堂親'], paternalUncle:['姪輩','伯叔'],
-  greatGrandparent:['曾孫輩','曾祖輩'], greatGreatGrandparent:['玄孫輩','高祖輩'],
   kinsman:['親族','親族'], lineageClaim:['支系說','支系說']
 };
 const qualification = status => status === 'accepted' ? '' :
@@ -205,7 +215,15 @@ export function collectionPanel(collection, id, h, generation = '') {
   const links = p.links.map(edge => {
     const outgoing = edge.from === id;
     const other = profiles.get(outgoing ? edge.to : edge.from);
+    if (edge.type === 'ancestor') {
+      const relation = descentTerm(edge.generationGap,profiles.get(edge.to).gender);
+      const name = '<a href="' + link(other.id) + '">' + h(other.name) + '</a>';
+      const statement = outgoing ? relation + ' ' + name : name + '之' + relation;
+      return '<li>' + statement + qualification(edge.status) + cite(edge) +
+        '<br><small>相隔 ' + edge.generationGap + ' 代' + (edge.sourceTerm ? ' · 原文「' + h(edge.sourceTerm) + '」' : '') + '</small></li>';
+    }
     let term = kin[edge.type]?.[outgoing ? 0 : 1] || edge.type;
+    if (edge.type === 'lineageClaim' && edge.sourceTerm) term += '「' + edge.sourceTerm + '」';
     if (edge.type === 'parent') term = outgoing ? (other.gender === 'female' ? '女' : '子') :
       (other.gender === 'female' ? '母' : '父');
     return '<li>' + h(term) + ' <a href="' + link(other.id) + '">' + h(other.name) + '</a>' +
