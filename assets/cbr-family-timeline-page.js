@@ -16,6 +16,7 @@ import {panelName} from './jiapu-profile-panel.js';
 import {lifetimeTitle, nextYear, nodeAt, personAt, rulerX, rulerYear, validYear} from './jiapu-as-of.js';
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
+import {collectionPanel, examColors, familyLink, getCatalogue, initialFilters, loadCollection, projectCollection} from './jiapu-data.js';
 
 const byId = id => document.getElementById(id);
 const viewport = byId('timeline-scroll');
@@ -77,7 +78,13 @@ function layoutFor(db, state) {
   const expansion = branchExpansion(db, view.showMaternal, state.overrides);
   const layout = calculateLayout(db, {
     ...view, rootId:db.activeRootId, focusPersonId:state.focusId, ...expansion,
+    additionalRootIds:db.additionalRootIds,
   });
+  if (state.collection) {
+    for (const node of layout.nodes) for (const mark of node.personalEventMarks || []) {
+      if (examColors.has(mark.name)) mark.fillColor = mark.edgeColor = examColors.get(mark.name);
+    }
+  }
   // Undated families can begin before Jiāpu's first ruler tick. Negative
   // positions cannot be scrolled into view on the web. Move the chart as a unit.
   const offset = -Math.min(0, ...layout.nodes.map(node => node.x));
@@ -91,7 +98,7 @@ function layoutFor(db, state) {
 // Measure in Jiāpu layout units. The earliest ancestor can be many screens
 // away, so use the requested person's position for both loading and scrolling.
 function focusFrame(nodes, focusId, rootId) {
-  const focus = nodes.find(node => node.id === focusId && !node.isSpouse);
+  const focus = nodes.find(node => node.id === focusId && !node.isSpouse) || nodes.find(node => node.id === focusId);
   if (!focus) return null;
   const root = nodes.find(node => node.id === rootId);
   const width = viewport.clientWidth / unit;
@@ -123,6 +130,8 @@ function fits(state, db, candidate, owner) {
 }
 
 function branchAction(state, node) {
+  if (state.collection) return ['plus','minus'].includes(node.iconType)
+    ? {key:'toggle', label:node.iconType === 'plus' ? 'Expand relatives' : 'Collapse relatives'} : null;
   const source = state.db.people[node.id].cbrPersonId;
   const {collapsedNodes, duplicateExpandedKeys} = state.layout.expansion;
   const closed = node.usesInstanceCollapse ? !duplicateExpandedKeys.includes(occurrenceKey(node))
@@ -172,7 +181,8 @@ function backgroundHTML(node, box) {
 }
 
 function nodeHTML(state, node) {
-  const {cbrPersonId:source, inferredHometown} = state.db.people[node.id];
+  const {cbrPersonId, inferredHometown} = state.db.people[node.id];
+  const source = state.collection ? node.id : cbrPersonId;
   const name = personLabel(state.db.people[node.id]) || timelineName(profiles.get(source));
   const action = branchAction(state, node);
   const box = nodeBox(node, action?.key === 'load', view.showTimeline);
@@ -214,11 +224,16 @@ function edgesHTML(lines) {
 
 function chartHTML(state) {
   const {maxR, maxH, rulerTicks, nodes, lines} = state.layout;
-  const ticks = rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
+  // Each independent register has its own numbering. A root of a fragment
+  // can be a nineteenth-generation person, so only show its recorded title.
+  const byBranch = state.collection && !view.showTimeline;
+  const bands = byBranch ? rulerTicks.filter(tick => !tick.tone).map(tick =>
+    '<i class="collection-stripe" style="left:' + px(tick.x) + ';width:' + px(rulerTicks[1].x-rulerTicks[0].x) + '"></i>').join('') : '';
+  const ticks = byBranch ? '<span class="collection-ruler">世次依各支原譜</span>' : rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
     '" style="left:' + px(tick.x + jiapuNode.leftPad + jiapuNode.yearWidth / 2) + '" title="' +
     h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + (view.showTimeline ? Math.abs(tick.label) : h(tick.label)) + '</span>').join('');
   return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH) +
-    ';--jiapu-unit:' + unit + 'px">' + edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('') +
+    ';--jiapu-unit:' + unit + 'px">' + bands + edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('') +
     '<div id="asof-line" hidden></div><div class="timeline-axis" title="' +
     h(t('Select or drag a year on the ruler')) + '" style="height:' + px(jiapuNode.rulerHeight) + '">' +
     ticks + '<span id="asof-handle" hidden></span></div></div>';
@@ -340,13 +355,23 @@ function syncBandButtons() {
 }
 
 function updateDetails(state, node) {
-  const id = state.db.people[node.id].cbrPersonId;
+  const id = state.collection ? node.id : state.db.people[node.id].cbrPersonId;
   if (editing()) return;
   const other = counterpart(state.layout.nodes,node);
   const jumpLabel = node.adoptionSuffix === '出嗣' ? 'Go to adoptive family' :
     node.adoptionSuffix === '入嗣' ? 'Go to birth family' :
     other ? (other.isSpouse ? 'Go to married household' : 'Go to natal household') : '';
   if (detailSelection?.id === id && detailSelection.state === state && detailSelection.jumpLabel === jumpLabel) return syncBandButtons();
+  if (state.collection) {
+    detailSelection = {id,state,jumpLabel};
+    evidence.open = false;
+    evidence.hidden = true;
+    detailHeader.innerHTML = collectionPanel(state.collection,id,h);
+    if (jumpLabel) detailHeader.querySelector('.jp-links').insertAdjacentHTML('beforeend',
+      '<button type="button" data-panel="counterpart">' + ui(jumpLabel) + '</button>');
+    details.scrollTop = 0;
+    return;
+  }
   const profile = profiles.get(id);
   detailSelection = {id, state, stage:'summary', jumpLabel};
   detailBody.replaceChildren();
@@ -404,7 +429,7 @@ function appendEvent() {
 }
 
 evidence.addEventListener('toggle', () => {
-  if (evidence.open && detailSelection) void loadDetails(detailSelection);
+  if (evidence.open && detailSelection && !session?.collection) void loadDetails(detailSelection);
 });
 detailHeader.addEventListener('input', event => event.target.classList.add('changed'));
 detailHeader.addEventListener('click', event => {
@@ -461,21 +486,23 @@ detailHeader.addEventListener('submit', event => {
   finishEditing();
 });
 
-function eventMenu(people) {
-  const names = new Set(['皇帝','太子','宰相','皇后']);
+function eventMenu(people, collection) {
+  const names = new Set(collection ? [] : ['皇帝','太子','宰相','皇后']);
   for (const p of Object.values(people)) for (const event of p.events) {
-    const kind = eventGroup(event);
+    const kind = collection ? event.name : eventGroup(event);
     if (kind) names.add(kind);
   }
   const menu = byId('tree-events');
   const html = [...names].map(name =>
     '<label><input type="checkbox" data-kind="' + h(name) + '"' + (hiddenEvents.has(name) ? '' : ' checked') +
-    '><i style="background:' + eventColor({name}) + '"></i>' + h(name) + '</label>').join('');
+    '><i style="background:' + (examColors.get(name) || eventColor({name})) + '"></i>' + h(name) + '</label>').join('');
+  menu.parentElement.hidden = !names.size;
   if (menu.innerHTML !== html) menu.innerHTML = html;
 }
 
 function focusNode(state) {
-  return state.layout.nodes.find(node => node.id === state.focusId && !node.isSpouse);
+  return state.layout.nodes.find(node => node.id === state.focusId && !node.isSpouse)
+    || state.layout.nodes.find(node => node.id === state.focusId);
 }
 
 function center(state) {
@@ -487,9 +514,26 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   if (session !== state) return;
   const previous = state.layout?.nodes.find(node => node.renderKey === anchorKey);
   const {scrollLeft, scrollTop} = viewport;
-  state.db = project(state.tree.project());
-  eventMenu(state.db.people);
+  state.db = state.collection ? projectCollection(state.collection,state.filters,state.pinned,hiddenEvents) : project(state.tree.project());
+  eventMenu(state.db.people,state.collection);
+  if (state.collection && !state.db.activeRootId) {
+    state.layout = detailSelection = undefined;
+    detailHeader.replaceChildren();
+    updateDirectory(state);
+    viewport.replaceChildren();
+    statusText('{count} people shown',{count:0});
+    const empty = document.createElement('p');
+    empty.className = 'collection-empty';
+    empty.textContent = '請選擇科名、人物或全譜。';
+    viewport.append(empty);
+    return;
+  }
+  if (state.collection && !state.db.people[state.focusId]) state.focusId = state.db.activeRootId;
   state.layout = layoutFor(state.db, state);
+  if (state.collection && state.pinned && !focusNode(state) && !state.db.additionalRootIds.includes(state.focusId)) {
+    state.db.additionalRootIds.push(state.focusId);
+    state.layout = layoutFor(state.db, state);
+  }
   const {nodes} = state.layout;
   if (!nodes.length) return;
   const selected = nodes.find(node => node.renderKey === state.selectedKey) || focusNode(state) || nodes[0];
@@ -498,9 +542,10 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   const activeKey = active?.dataset.key;
   const container = details.contains(active) ? details : viewport;
   viewport.innerHTML = chartHTML(state);
+  updateDirectory(state,selected.id);
   updateDetails(state, selected);
   delete subject.dataset.i18n;
-  subject.textContent = personLabel(state.db.people[state.focusId]) || timelineName(profiles.get(state.id));
+  subject.textContent = state.collection?.manifest.title || personLabel(state.db.people[state.focusId]) || timelineName(profiles.get(state.id));
   paintYear(state);
   details.hidden = false;
   const current = nodes.find(node => node.renderKey === anchorKey);
@@ -516,9 +561,236 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
     [...container.querySelectorAll('button[data-key]')].find(button =>
       button.dataset.key === activeKey && button.dataset.action === active.dataset.action)?.focus({preventScroll:true});
   }
-  if (state.tree.failed.size) statusText('Some relatives could not be loaded. Try expanding again.');
+  if (state.tree?.failed.size) statusText('Some relatives could not be loaded. Try expanding again.');
   else statusText('{count} people shown', {count:new Set(nodes.map(node => node.id)).size});
   document.title = subject.textContent + ' · ' + t('Family timeline');
+}
+
+const familyMenu = subject.closest('details');
+const collectionNav = familyMenu.querySelector('nav');
+const directory = document.createElement('aside');
+directory.className = 'tree-directory';
+directory.id = 'tree-directory';
+directory.setAttribute('aria-label','譜中人物');
+directory.innerHTML = '<div class="directory-head">人物 <span id="directory-count"></span>' +
+  '<button type="button" aria-label="收起人物搜尋">×</button></div>' +
+  '<input id="tree-filter" type="search" placeholder="搜尋姓名、別名、年份" aria-label="搜尋譜中人物">' +
+  '<div id="people-list"></div><a class="directory-more" href="cbr.html">搜尋全部 CBR 人物 ↗</a>';
+workspace.prepend(directory);
+const search = byId('tree-filter');
+const list = byId('people-list');
+const searchOpen = document.createElement('button');
+searchOpen.type = 'button';
+searchOpen.className = 'directory-open';
+searchOpen.textContent = '搜尋';
+searchOpen.setAttribute('aria-controls',directory.id);
+workspace.querySelector('.tree-bar').prepend(searchOpen);
+function showDirectory(open) {
+  directory.classList.toggle('shown',open);
+  searchOpen.setAttribute('aria-expanded',String(open));
+  if (open) {
+    details.classList.remove('shown');
+    search.focus();
+  }
+}
+searchOpen.onclick = () => showDirectory(true);
+directory.querySelector('button').onclick = () => { showDirectory(false); searchOpen.focus(); };
+let entries = [], directoryOwner, selectedProfile;
+function searchResults() {
+  const terms = search.value.trim().toLowerCase().split(/\s+/);
+  const results = entries.filter(p => terms.every(term => p.key.includes(term)));
+  byId('directory-count').textContent = (search.value.trim() ? results.length + ' / ' : '') + entries.length;
+  list.innerHTML = results.map(p => '<a href="' + h(p.href) + '" data-profile="' + h(p.id) + '"' +
+    (selectedProfile === p.id ? ' aria-current="true"' : '') + '><span>' + h(p.name) + '</span>' +
+    '<small>' + h(p.info) + '</small></a>').join('') || '<p>查無人物</p>';
+  list.scrollTop = 0;
+  directory.querySelector('.directory-more').href = 'cbr.html?q=' + encodeURIComponent(search.value.trim());
+}
+function updateDirectory(state, selected) {
+  const family = state.collection;
+  if (directoryOwner !== (family || state)) search.value = '';
+  directoryOwner = family || state;
+  selectedProfile = selected;
+  const visible = new Set(state.layout?.nodes.map(n => n.id));
+  const rows = family ? family.profiles.values() : Object.values(state.db.people);
+  entries = Array.from(rows,p => {
+    const name = family ? p.name : personLabel(p);
+    const years = family ? [p.birth || (p.birthCirca && '約' + p.birthCirca),p.death] : [p.bYear,p.dYear];
+    const dates = years.some(Boolean) ? years.map(y=>y || '？').join('–') : '';
+    const alias = family ? p.alias : p.addendum;
+    const exams = family ? p.exams.filter(e => e.status === 'accepted').map(e => e.type).join(' ') : '';
+    const group = family ? family.manifest.groups[p.group] : '';
+    const info = [alias,dates || group,exams].filter(Boolean).join(' · ');
+    const href = family ? familyLink(family.manifest.id,p.id) : timelineURL(p.cbrPersonId);
+    return {name,info,href,id:p.id,shown:visible.has(p.id),key:[name,p.title,info,group].join(' ').toLowerCase()};
+  });
+  entries.sort((a,b) => Number(b.shown) - Number(a.shown));
+  search.placeholder = family ? '搜尋全譜姓名、別名、科名' : '搜尋本圖姓名、別名、年份';
+  const top = list.scrollTop;
+  searchResults();
+  list.scrollTop = top;
+  markProfile(selected);
+}
+function markProfile(id) {
+  selectedProfile = id;
+  list.querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const row = id && list.querySelector('[data-profile="' + CSS.escape(id) + '"]');
+  if (row) {
+    row.setAttribute('aria-current','true');
+    if (document.activeElement !== search) row.scrollIntoView({block:'nearest'});
+  }
+}
+search.addEventListener('input',searchResults);
+search.addEventListener('keydown',event => {
+  if (event.key === 'Enter') list.querySelector('a')?.click();
+});
+list.addEventListener('click',event => {
+  const a = event.target.closest('a');
+  if (!a || event.metaKey || event.ctrlKey || event.shiftKey || !session) return;
+  showDirectory(false);
+  if (location.hash === a.hash) {
+    event.preventDefault();
+    void navigate();
+  }
+});
+document.addEventListener('pointerdown',event => {
+  if (!directory.contains(event.target) && event.target !== searchOpen) showDirectory(false);
+});
+const collectionBar = document.createElement('div');
+collectionBar.className = 'collection-bar';
+collectionBar.hidden = true;
+viewport.before(collectionBar);
+const pendingCollections = new Map();
+const filterChoices = new Map();
+let cbrMaternal, familyMaternal = true;
+
+familyMenu.addEventListener('toggle', async () => {
+  if (!familyMenu.open || collectionNav.querySelector('[data-family]')) return;
+  try {
+    const {collections} = await getCatalogue();
+    if (collectionNav.querySelector('[data-family]')) return;
+    for (const item of collections) {
+      const a = document.createElement('a');
+      a.href = familyLink(item.id);
+      a.dataset.family = item.id;
+      a.textContent = '家譜 · ' + item.title;
+      collectionNav.append(a);
+    }
+  } catch { /* A repository outage must not block the CBR menu. */ }
+});
+
+function familyFilters(state) {
+  const {manifest,profiles} = state.collection;
+  const bar = document.createElement('div');
+  bar.className = 'collection-filters';
+  bar.setAttribute('role','group');
+  bar.setAttribute('aria-label','篩選世系');
+  const choices = state.filters;
+  function add(kind, values, label) {
+    const container = document.createElement('label');
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.checked = kind === 'full' ? choices.full : values.every(value => choices[kind].has(value));
+    input.dataset.filter = values.join(',');
+    input.disabled = choices.full && kind !== 'full';
+    input.addEventListener('change', () => {
+      if (kind === 'full') {
+        choices.full = input.checked;
+        for (const child of bar.querySelectorAll('input')) if (child !== input) child.disabled = choices.full;
+      } else for (const value of values) {
+        if (input.checked) choices[kind].add(value);
+        else choices[kind].delete(value);
+      }
+      state.pinned = undefined;
+      state.overrides.clear();
+      if (location.hash !== familyLink(manifest.id)) history.replaceState(null,'',familyLink(manifest.id));
+      const anchor = state.selectedKey;
+      refresh(state,anchor);
+      if (state.layout && state.selectedKey !== anchor) center(state);
+    });
+    container.append(input,label);
+    bar.append(container);
+  }
+  for (const degree of manifest.defaultView.degrees) {
+    const count = [...profiles.values()].filter(p => p.exams.some(e => e.type === degree && e.status === 'accepted')).length;
+    add('degrees',[degree],degree + ' ' + count);
+  }
+  for (const p of manifest.defaultView.people) add('people',p.ids ?? [p.id],p.label);
+  add('full',['all'],'全譜');
+  return bar;
+}
+
+async function openCollection(id) {
+  const state = {id,opening:true,overrides:new Map()};
+  session = state;
+  statusText('Loading the family timeline…');
+  viewport.setAttribute('aria-busy','true');
+  try {
+    const match = /^jiapu\/([a-z][a-z0-9-]*)(?:\/(p[0-9]+))?$/.exec(id);
+    if (!match) throw new Error('Invalid family link');
+    const [,slug,person] = match;
+    if (!pendingCollections.has(slug)) {
+      pendingCollections.set(slug,loadCollection(slug).catch(error => {
+        pendingCollections.delete(slug);
+        throw error;
+      }));
+    }
+    const collection = await pendingCollections.get(slug);
+    if (session !== state) return;
+    if (person && !collection.profiles.has(person)) throw new Error('Unknown profile');
+    state.collection = collection;
+    if (!filterChoices.has(slug)) filterChoices.set(slug,initialFilters(collection));
+    state.filters = filterChoices.get(slug);
+    state.pinned = state.focusId = person;
+    const {manifest} = collection;
+    collectionBar.replaceChildren();
+    if (manifest.defaultView) collectionBar.append(familyFilters(state));
+    const tools = document.createElement('div');
+    tools.className = 'collection-tools';
+    const reset = document.createElement('button');
+    reset.type = 'button';
+    reset.textContent = '還原';
+    reset.onclick = () => {
+      filterChoices.delete(slug);
+      search.value = '';
+      history.replaceState(null,'',familyLink(slug));
+      void navigate();
+    };
+    if (manifest.defaultView) {
+      const clear = document.createElement('button');
+      clear.type = 'button';
+      clear.textContent = '清除';
+      clear.onclick = () => {
+        state.filters.full = false;
+        state.filters.people.clear();
+        state.filters.degrees.clear();
+        state.pinned = state.selectedKey = undefined;
+        state.overrides.clear();
+        history.replaceState(null,'',familyLink(slug));
+        collectionBar.firstElementChild.replaceWith(familyFilters(state));
+        refresh(state);
+      };
+      tools.append(clear);
+    }
+    tools.append(reset);
+    collectionBar.append(tools);
+    collectionBar.hidden = !manifest.defaultView;
+    refresh(state);
+  } catch (error) {
+    if (session !== state) return;
+    session = undefined;
+    bindText(subject,'Family timeline');
+    collectionBar.hidden = true;
+    const retry = document.createElement('button');
+    retry.type = 'button';
+    retry.textContent = '重新載入';
+    retry.onclick = () => void navigate();
+    viewport.replaceChildren('無法載入家譜，請核對連結或稍後再試。',retry);
+    statusText('Family timeline');
+  } finally {
+    state.opening = false;
+    if (!session || session === state) viewport.removeAttribute('aria-busy');
+  }
 }
 
 async function navigate() {
@@ -527,6 +799,12 @@ async function navigate() {
     return;
   }
   detailHeader.replaceChildren();
+  list.replaceChildren();
+  entries = [];
+  byId('directory-count').textContent = '';
+  collectionBar.hidden = true;
+  workspace.classList.remove('collection-view');
+  evidence.open = false;
   evidence.hidden = true;
   details.classList.remove('shown');
   viewport.replaceChildren();
@@ -535,6 +813,18 @@ async function navigate() {
   detailSelection = undefined;
   let id = '';
   try { id = decodeURIComponent(location.hash.slice(1)) || 'yqp_nlb_p1p_A'; } catch { /* Invalid link. */ }
+  if (id.startsWith('jiapu/')) {
+    workspace.classList.add('collection-view');
+    if (cbrMaternal === undefined) cbrMaternal = view.showMaternal;
+    else familyMaternal = view.showMaternal;
+    workspace.querySelector('[data-view="showMaternal"]').checked = view.showMaternal = familyMaternal;
+    return openCollection(id);
+  }
+  if (cbrMaternal !== undefined) {
+    familyMaternal = view.showMaternal;
+    workspace.querySelector('[data-view="showMaternal"]').checked = view.showMaternal = cbrMaternal;
+    cbrMaternal = undefined;
+  }
   if (!id) {
     session = undefined;
     bindText(subject, 'Family timeline');
@@ -581,6 +871,7 @@ workspace.addEventListener('click', async event => {
     if (editing()) { detailHeader.replaceChildren(); detailSelection = undefined; }
     if (event.target.closest('.jiapu-adoption') && jumpToOther(state,node)) return;
     state.selectedKey = node.renderKey;
+    markProfile(node.id);
     for (const control of viewport.querySelectorAll('.timeline-person')) {
       control.setAttribute('aria-pressed', String(control.dataset.key === node.renderKey));
     }
@@ -639,6 +930,7 @@ document.addEventListener('click', event => {
 });
 document.addEventListener('keydown', event => {
   if (event.key !== 'Escape') return;
+  if (directory.classList.contains('shown')) return showDirectory(false);
   const menu = menus.find(el => el.open);
   if (menu) menu.open = false;
   else if (session?.asOf && !editing()) setYear(null);
@@ -692,7 +984,7 @@ function paintYear(state, restore = false) {
     line.style.left = handle.style.left = px(rulerX(state.layout,year));
     handle.textContent = year < 0 ? '前' + -year : year;
   }
-  if (!active && !restore && !state.datedHeading) return;
+  if (state.collection || (!active && !restore && !state.datedHeading)) return;
   state.datedHeading = active;
   const cache = new Map();
   function at(id) {
@@ -805,7 +1097,7 @@ window.addEventListener('resize', () => {
   unit = next;
   if (session?.layout) refresh(session, undefined, true);
 });
-window.addEventListener('renwen:languagechange', () => { if (session) refresh(session); });
+window.addEventListener('renwen:languagechange', () => { if (session?.layout) refresh(session); });
 document.body.classList.toggle('jiapu-android', /Android/i.test(navigator.userAgent));
 applyTranslations();
 void navigate();

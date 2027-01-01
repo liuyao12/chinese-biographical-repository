@@ -1,0 +1,77 @@
+import assert from 'node:assert/strict';
+import {test} from 'node:test';
+import {collectionTree, initialFilters, projectCollection, loadCollection, collectionPanel} from '../assets/jiapu-data.js';
+import {calculateLayout} from '../assets/jiapu/layout/family-logic.js';
+
+// Synthetic independent lines, a birth and succession pair, and a disputed link.
+const sources = [{id:'ref',title:'測試',url:'javascript:alert(1)'}];
+const people = Array.from({length:9},(_,i) => ({
+  id:'p'+i, name:'某'+i, gender:i === 2 ? 'female' : 'male', group:'a', sources:['ref']
+}));
+const rel = (a,b,type='parent',status='accepted') => ({from:'p'+a,to:'p'+b,type,status,sources:['ref']});
+const edges = [rel(0,1),rel(1,2,'spouse'),rel(2,3),rel(1,3),rel(4,3,'adoptiveParent'),
+  rel(0,5),rel(6,7),rel(0,6,'parent','reported')];
+const exams = [{person:'p3',type:'進士',year:1660,status:'accepted',sources:['ref']},
+  {person:'p5',type:'進士',year:1680,status:'alternative',sources:['ref']}];
+const manifest = {id:'test',title:'測試',schemaVersion:1,version:'1',groups:{a:'甲'},
+  defaultView:{degrees:['進士'],people:[{label:'合選',ids:['p7','p8']}]},
+  counts:{people:9,events:2,relationships:edges.length,sources:1}};
+const collection = () => ({...collectionTree(people,edges,exams,sources),manifest,sha:'a'.repeat(40)});
+
+test('filtered trees follow only accepted ancestry, including mothers and adoption', () => {
+  const c = collection(), filters = initialFilters(c);
+  const db = projectCollection(c, filters);
+  assert.deepEqual(Object.keys(db.people),['p0','p1','p2','p3','p4','p6','p7','p8']);
+  assert.deepEqual(db.people.p0.children,['p1']);
+  assert.deepEqual(db.people.p3.adoptiveFatherIds,['p4']);
+  assert.equal(db.people.p3.motherId,'p2');
+  assert.equal(db.people.p3.bioFatherId,'p1');
+  assert.equal(db.people.p6.bioFatherId,undefined);
+  assert.deepEqual(db.additionalRootIds,['p4','p6','p8']);
+  for (const showTimeline of [false,true]) {
+    const layout = calculateLayout(db,{rootId:db.activeRootId, additionalRootIds:db.additionalRootIds,
+      showMaternal:true,showSpouses:true,showTimeline});
+    assert.deepEqual(new Set(layout.nodes.map(n => n.id)),new Set(Object.keys(db.people)));
+  }
+  assert(!c.people.p3._estBYear);
+  filters.people.clear();
+  assert.equal(Object.keys(projectCollection(c,filters).people).length,5);
+  filters.degrees.clear();
+  assert.equal(projectCollection(c,filters).activeRootId,undefined);
+  assert.deepEqual(Object.keys(projectCollection(c,filters,'p5').people),['p0','p5']);
+  filters.full = true;
+  assert.equal(Object.keys(projectCollection(c,filters).people).length,9);
+  assert.equal(c.people.p5.events.length,0);
+  assert.doesNotMatch(collectionPanel(c,'p6',String),/javascript:/);
+  assert.match(collectionPanel(c,'p6',String),/待核/);
+});
+
+test('invalid ancestry, broken citations and contradictory parents are rejected', () => {
+  for (const bad of [rel(3,0),rel(3,2),rel(4,1),rel(0,99)]) {
+    assert.throws(() => collectionTree(people,edges.concat(bad),exams,sources));
+  }
+  assert.throws(() => collectionTree(people,edges,exams,[]));
+});
+
+test('catalogue, manifest, evidence and relationships use one public revision',async t => {
+  const sha = 'b'.repeat(40);
+  const files = {'catalog.json':{schemaVersion:1,collections:[{id:'test',title:'測試',manifest:'test/manifest.json'}]},
+    'test/manifest.json':manifest,'test/people.json':people,'test/relationships.json':edges,
+    'test/sources.json':sources,'test/events.json':exams};
+  const original = globalThis.fetch;
+  t.after(() => {globalThis.fetch = original;});
+  const seen = [];
+  globalThis.fetch = async url => {
+    if (url === 'https://api.github.com/repos/liuyao12/jiapu-data/commits/main') return Response.json({sha});
+    const prefix = 'https://raw.githubusercontent.com/liuyao12/jiapu-data/'+sha+'/';
+    assert(url.startsWith(prefix));
+    seen.push(url.slice(prefix.length));
+    return Response.json(files[seen.at(-1)]);
+  };
+  assert.equal((await loadCollection('test')).profiles.size,9);
+  assert.deepEqual(seen.sort(),Object.keys(files).sort());
+  await assert.rejects(loadCollection('../other'));
+  await assert.rejects(loadCollection('unlisted'));
+  files['test/people.json'] = [];
+  await assert.rejects(loadCollection('test'));
+});
