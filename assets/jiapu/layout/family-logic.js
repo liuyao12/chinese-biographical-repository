@@ -3726,16 +3726,25 @@ function calculateLayout(db, config) {
     const meta = {isDashed:true,isDescentGap:true,ancestorId:upper.id,descendantId:lower.id,
       generationGap:claim.generationGap,claimStatus:claim.status};
     const ax = upper.x + Math.min(90,Math.max(4,upper.w / 2));
-    const bx = lower.x + Math.min(70,Math.max(4,lower.w / 2));
+    // End the horizontal stroke at the middle of the left box edge, with
+    // room for the relationship above its final dashes.
+    const bx = lower.x + (showTimeline ? TIMELINE_YEAR_EDGE_INSET : 0);
+    const by = lower.y + rowH / 2;
     const below = lower.y >= upper.y;
     const ay = upper.y + (below ? rowH : 0);
-    const by = lower.y + (below ? 0 : rowH);
-    const y = Math.abs(upper.y-lower.y) >= rowStep * 2 ? by + (below ? -1 : 1) * rowStep / 2
-      : Math.max(upper.y,lower.y) + rowH + rowStep / 2;
-    for (const [x,end] of [[ax,ay],[bx,by]]) {
-      lines.push({...meta,type:'stem',x,y:Math.min(y,end),h:Math.abs(end-y)});
+    const lead = Array.from(label).length * 18 + 26;
+    let elbow = ax;
+    if (bx - ax < lead || Math.abs(lower.y - upper.y) < rowStep) {
+      // Backtrack through the inter-row gap for overlapping lifespans.
+      elbow = bx - lead;
+      const turnY = ay + (below ? 1 : -1) * rowStep / 2;
+      lines.push({...meta,type:'stem',x:ax,y:Math.min(ay,turnY),h:Math.abs(ay-turnY)});
+      lines.push({...meta,type:'branch',x:Math.min(elbow,ax),y:turnY,w:Math.abs(ax-elbow)});
+      lines.push({...meta,type:'stem',x:elbow,y:Math.min(turnY,by),h:Math.abs(by-turnY)});
+    } else {
+      lines.push({...meta,type:'stem',x:ax,y:Math.min(ay,by),h:Math.abs(ay-by)});
     }
-    lines.push({...meta,type:'branch',x:Math.min(ax,bx),y,w:Math.max(2,Math.abs(bx-ax)),gapLabel:label});
+    lines.push({...meta,type:'branch',x:elbow,y:by,w:bx-elbow,gapLabel:label});
     maxD = Math.max(maxD,Math.ceil(Math.max(upper.x,lower.x)/INDENT_W)+1);
   }
   if (gaps.length) maxRow = Math.max(...nodes.map(n=>n.y / rowStep));

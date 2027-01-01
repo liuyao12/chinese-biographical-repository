@@ -90,7 +90,9 @@ test('named ancestors across missing generations remain distinct from parents an
     const n = chart.nodes.find(n=>n.id==='p6');
     assert.equal(n.title,status==='accepted'?'七世':'');
     const gaps = chart.lines.filter(l=>l.isDescentGap);
-    assert.equal(gaps.length,3);
+    const end = gaps.find(l=>l.gapLabel);
+    assert.equal(end.x+end.w,n.x);
+    assert.equal(end.y,n.y+n.h/2);
     assert(gaps.every(l=>l.isDashed && l.ancestorId==='p1' && l.descendantId==='p6'));
     assert.deepEqual(gaps.filter(l=>l.gapLabel).map(l=>l.gapLabel),['五世孫']);
     assert(!n.addendum);
