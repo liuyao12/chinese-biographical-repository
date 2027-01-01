@@ -147,7 +147,7 @@ function branchAction(state, node) {
 function labelHTML(node, inferredHometown) {
   const name = node.hideNameText ? '' : (node.nameText || node.rawNameText || '');
   const caption = node.relationshipCaption ? '<span class="jiapu-caption">' +
-    h(node.relationshipCaptionPrefix || '') + '<u>' + h(node.relationshipCaptionName || '') + '</u>' +
+    h(node.relationshipCaptionPrefix || '') + h(node.relationshipCaptionName || '') +
     h(node.relationshipCaptionSuffix || '') + '</span>' : '';
   const primary = (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
     (node.hometownPrefix ? '<span class="jiapu-hometown' + (inferredHometown ? ' jp-inferred' : '') + '">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +

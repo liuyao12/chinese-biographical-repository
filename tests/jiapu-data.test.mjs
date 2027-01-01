@@ -32,6 +32,8 @@ test('filtered trees follow only accepted ancestry, including mothers and adopti
     const layout = calculateLayout(db,{rootId:db.activeRootId, additionalRootIds:db.additionalRootIds,
       showMaternal:true,showSpouses:true,showTimeline});
     assert.deepEqual(new Set(layout.nodes.map(n => n.id)),new Set(Object.keys(db.people)));
+    assert(layout.nodes.filter(n => n.id === 'p3').every(n => n.addendum === '順17進士'));
+    assert.equal(layout.nodes.find(n => n.id === 'p7').addendum,'');
   }
   assert(!c.people.p3._estBYear);
   filters.people.clear();

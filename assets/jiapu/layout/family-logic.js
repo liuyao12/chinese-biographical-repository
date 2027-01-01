@@ -501,9 +501,35 @@ function normalizeRankText(rank) {
   return text;
 }
 
+// Use the first character of a Ming or Qing reign for an exact exam year.
+const EXAM_REIGNS = [
+  [1368,'洪'],[1399,'建'],[1403,'永'],[1425,'洪'],[1426,'宣'],[1436,'正'],
+  [1450,'景'],[1457,'天'],[1465,'成'],[1488,'弘'],[1506,'正'],[1522,'嘉'],
+  [1567,'隆'],[1573,'萬'],[1620,'泰'],[1621,'天'],[1628,'崇'],[1644,'順'],
+  [1662,'康'],[1723,'雍'],[1736,'乾'],[1796,'嘉'],[1821,'道'],[1851,'咸'],
+  [1862,'同'],[1875,'光'],[1909,'宣']
+];
+
+function degreeLabel(events) {
+  const exams = (events || []).filter(e => e && (!e.status || e.status === 'accepted'));
+  const exam = exams.find(e => /^(進士|进士)$/.test(e.name)) || exams.find(e => /^(舉人|举人)$/.test(e.name));
+  if (!exam) return '';
+  const year = Number(exam.year);
+  if (!Number.isInteger(year) || !year || year >= 1912) return exam.name;
+  for (let i = EXAM_REIGNS.length - 1; i >= 0; i--) {
+    const [start, prefix] = EXAM_REIGNS[i];
+    if (year >= start) return prefix + (year - start + 1) + exam.name;
+  }
+  return year + exam.name;
+}
+
 function getPersonAddendum(p) {
   if (!p) return '';
-  return String(p.addendum || '').trim();
+  const note = String(p.addendum || '').trim();
+  // Respect manually qualified labels, and keep the degree readable before
+  // any long note is truncated. Hiding an event line does not erase a degree.
+  if (/[進进]士|[舉举]人/.test(note)) return note;
+  return [degreeLabel(p.events),note].filter(Boolean).join(' ');
 }
 
 function isHanCharacter(char) {
