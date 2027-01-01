@@ -214,7 +214,18 @@ function nodeHTML(state, node) {
 }
 
 function edgesHTML(lines) {
-  return connectorPaint(lines, unit).map(line => {
+  // Keep a labelled span intact when it crosses a solid line.
+  const gaps = lines.filter(line=>line.isDescentGap).map(line => {
+    const horizontal = line.type === 'branch';
+    const x = px(line.x + jiapuNode.leftPad);
+    const y = px(line.y + jiapuNode.topGap + jiapuNode.rulerHeight);
+    const length = horizontal ? 'width:' + px(line.w) : 'height:' + px(line.h);
+    const tag = line.gapLabel ? '<span>' + h(line.gapLabel) + '</span>' : '';
+    return '<i class="jiapu-gap ' + (horizontal ? 'across' : 'down') + '" data-descendant="' +
+      h(line.descendantId) + '" data-ancestor="' + h(line.ancestorId) + '" style="left:' + x + ';top:' + y + ';' +
+      length + '">' + tag + '</i>';
+  }).join('');
+  return gaps + connectorPaint(lines.filter(line=>!line.isDescentGap), unit).map(line => {
     const horizontal = line.type === 'branch';
     const left = px(line.drawX + jiapuNode.leftPad);
     const top = px(line.drawY + jiapuNode.topGap + jiapuNode.rulerHeight);

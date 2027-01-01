@@ -84,12 +84,16 @@ test('named ancestors across missing generations remain distinct from parents an
   for (const status of ['reported','accepted']) {
     const c = build({...claim,status});
     const db = projectCollection(c,{full:false,people:new Set(['p7']),degrees:new Set()});
-    assert.deepEqual(Object.keys(db.people),['p6','p7']);
+    assert.deepEqual(Object.keys(db.people),['p0','p1','p6','p7']);
     assert(!db.people.p6.bioFatherId);
-    const chart = calculateLayout(db,{rootId:'p6',generationPeople:c.people,showGenerations:true});
+    const chart = calculateLayout(db,{rootId:db.activeRootId,additionalRootIds:db.additionalRootIds,generationPeople:c.people,showGenerations:true});
     const n = chart.nodes.find(n=>n.id==='p6');
     assert.equal(n.title,status==='accepted'?'七世':'');
-    assert.equal(n.addendum,status==='accepted'?'某1五世孫':'某1五世孫（待核）');
+    const gaps = chart.lines.filter(l=>l.isDescentGap);
+    assert.equal(gaps.length,3);
+    assert(gaps.every(l=>l.isDashed && l.ancestorId==='p1' && l.descendantId==='p6'));
+    assert.deepEqual(gaps.filter(l=>l.gapLabel).map(l=>l.gapLabel),['五世孫']);
+    assert(!n.addendum);
     assert.match(collectionPanel(c,'p6',String),/某1<\/a>之五世孫.*相隔 5 代.*原文「五世孫」/);
     assert.match(collectionPanel(c,'p1',String),/五世孫 .*某6/);
     assert(!c.people.p6.title);

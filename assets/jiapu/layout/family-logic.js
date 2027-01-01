@@ -1492,15 +1492,6 @@ function descentTerm(gap, gender) {
   return term + (gender === 'female' ? '女' : '');
 }
 
-function descentNote(person, people) {
-  return (person.ancestorClaims || []).map(claim => {
-    const ancestor = people[claim.ancestorId];
-    if (!ancestor || !Number.isSafeInteger(claim.generationGap) || claim.generationGap < 2) return '';
-    const qualifier = claim.status === 'accepted' ? '' : claim.status === 'proposed' ? '（推測）' : '（待核）';
-    return getFormalName(ancestor) + descentTerm(claim.generationGap, person.gender) + qualifier;
-  }).filter(Boolean).join(' · ');
-}
-
 function calculateLayout(db, config) {
   const { rootId, showTimeline, showSpouses, showMaternal, collapsedNodes } = config;
   const focusSpouseId = String(config.focusSpouseId || '').trim();
@@ -1538,12 +1529,6 @@ function calculateLayout(db, config) {
     const parts = getTreeDisplayParts(person, showHometown, fatherHometown, {
       ...options, displayTitle: resolveDynastyTitle(person, undefined, options.titleParentId || '')
     });
-    const note = descentNote(person, config.generationPeople || db.people);
-    if (note) {
-      parts.addendum = [parts.addendum, note].filter(Boolean).join(' · ');
-      parts.rawAddendum = [parts.rawAddendum, note].filter(Boolean).join(' · ');
-      parts.fullName += ' ' + note;
-    }
     if (!config.showGenerations || parts.title || !numbers.get(person.id)) return parts;
     const title = generationText(numbers.get(person.id));
     return { ...parts, title, isGeneration: true, name: title + ' ' + parts.name, fullName: title + ' ' + parts.fullName };
@@ -3694,6 +3679,66 @@ function calculateLayout(db, config) {
     });
   };
   addTimelineAdoptionCrossLinks();
+
+  // These claims do not participate in traversal or parent/child expansion.
+  // Put a detached endpoint beside its counterpart, leaving a clear lane for
+  // the label. Shift existing junctions with their rows, preserving all dates.
+  const gaps = [];
+  const gapParticipants = new Set();
+  const detached = node => {
+    const p = db.people[node.id];
+    return !node.isSpouse && !gapParticipants.has(node.id) && !p.bioFatherId && !p.motherId
+      && !p.adoptiveFatherIds?.length && !p.children?.length && !p.spouses?.length
+      && occurrencesById.get(node.id).length === 1;
+  };
+  const makeSpace = (at, distance) => {
+    for (const line of lines) {
+      if (line.y >= at) line.y += distance;
+      else if (line.type !== 'branch' && line.y + line.h >= at) line.h += distance;
+    }
+    for (const n of nodes) if (n.y + rowH / 2 >= at) n.y += distance;
+  };
+  const seenClaims = new Set();
+  for (const lower of nodes) {
+    const person = db.people[lower.id];
+    for (const claim of person.ancestorClaims || []) {
+      const upper = occurrencesById.get(claim.ancestorId)?.[0];
+      const key = claim.ancestorId + '>' + lower.id + ':' + claim.generationGap;
+      if (!upper || upper.id === lower.id || seenClaims.has(key)) continue;
+      seenClaims.add(key);
+      const gap = claim.generationGap;
+      const spacing = rowStep * 2;
+      if (detached(lower)) {
+        makeSpace(upper.y + rowH, spacing);
+        lower.y = upper.y + spacing;
+        if (!showTimeline && !numbers.get(lower.id)) lower.x = upper.x + gap * INDENT_W;
+      } else if (detached(upper)) {
+        makeSpace(lower.y, spacing);
+        upper.y = lower.y - spacing;
+        if (!showTimeline && !numbers.get(upper.id)) upper.x = Math.max(0, lower.x - gap * INDENT_W);
+      }
+      gapParticipants.add(upper.id);
+      gapParticipants.add(lower.id);
+      gaps.push({upper,lower,claim,label:descentTerm(gap,person.gender)});
+    }
+  }
+  for (const {upper,lower,claim,label} of gaps) {
+    const meta = {isDashed:true,isDescentGap:true,ancestorId:upper.id,descendantId:lower.id,
+      generationGap:claim.generationGap,claimStatus:claim.status};
+    const ax = upper.x + Math.min(90,Math.max(4,upper.w / 2));
+    const bx = lower.x + Math.min(70,Math.max(4,lower.w / 2));
+    const below = lower.y >= upper.y;
+    const ay = upper.y + (below ? rowH : 0);
+    const by = lower.y + (below ? 0 : rowH);
+    const y = Math.abs(upper.y-lower.y) >= rowStep * 2 ? by + (below ? -1 : 1) * rowStep / 2
+      : Math.max(upper.y,lower.y) + rowH + rowStep / 2;
+    for (const [x,end] of [[ax,ay],[bx,by]]) {
+      lines.push({...meta,type:'stem',x,y:Math.min(y,end),h:Math.abs(end-y)});
+    }
+    lines.push({...meta,type:'branch',x:Math.min(ax,bx),y,w:Math.max(2,Math.abs(bx-ax)),gapLabel:label});
+    maxD = Math.max(maxD,Math.ceil(Math.max(upper.x,lower.x)/INDENT_W)+1);
+  }
+  if (gaps.length) maxRow = Math.max(...nodes.map(n=>n.y / rowStep));
 
   if (!showTimeline && nodes.length > 0) {
     // Keep overflowing annotations reachable when scrolling and exporting.

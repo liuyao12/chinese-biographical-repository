@@ -159,6 +159,8 @@ export function projectCollection(collection, filters, pinned, hiddenEvents = ne
   }
   for (const id of keep) {
     const p = collection.people[id];
+    // Show the named reference without making it a structural parent.
+    for (const claim of p.ancestorClaims || []) keep.add(claim.ancestorId);
     for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) if (parent) keep.add(parent);
   }
   const people = Object.create(null);
