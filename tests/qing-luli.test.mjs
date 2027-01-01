@@ -426,6 +426,10 @@ test('kin and cross-register identities preserve source names and dated qualific
 });
 test('register assignments quote only sourced wording, after the three exam stages',()=>{
   const row=id=>corpus.find(r=>r.id===id);
+  const yuan=row('kx1682-001-070-2');
+  assert.equal(yuan.name,'袁拱');
+  assert.deepEqual(yuan.assignment,{wording:'欽授翰林院庶吉士',locator:'影像70（本人欄）'});
+  assert.equal(yuan.exam_ranks.find(r=>r.stage==='殿試').label,'殿試三甲第39名');
   assert.equal(row('gx1876h-001-018').assignment.wording,'欽點戶部即補郎中');
   assert.equal(row('gx1880n-001-060').assignment.wording,'欽點即用知縣籤分貴州');
   assert.equal(row('gx1889h-003-467').assignment.wording,'欽點翰林院庶吉士');
@@ -455,7 +459,7 @@ test('register assignments quote only sourced wording, after the three exam stag
       assert.ok(!('printed_first' in r || 'printed_last' in r || 'volume' in r));
       continue;
     }
-    assert.ok(['xf1856','cd1802','jq1819','dg1822','dw1835'].includes(r.book_id));
+    assert.ok(['kx1682','xf1856','cd1802','jq1819','dg1822','dw1835'].includes(r.book_id),r.id);
     assert.equal(r.assignment.locator,r.book_id==='xf1856'?'影像'+r.printed_last+'（末頁）':'影像'+r.printed_first+'（本人欄）');
   }
   assert.equal(corpus.find(r=>r.id==='xf1859c-003-079').assignment.wording,'欽點翰林院庶吉士');
