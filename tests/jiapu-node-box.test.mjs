@@ -8,6 +8,22 @@ const child = suffix => id + suffix;
 const person = options => ({workspaceId:'native-reference',surname:'李',firstname:'甲',gender:'male',children:[],spouses:[],...options});
 const config = {rootId:id,showTimeline:true,showSpouses:true,showMaternal:false,collapsedNodes:[],timelineCycleYears:12};
 
+test('generation boxes end after the name or rank, regardless of annotations and dates', () => {
+  const box = options => {
+    const db = {activeRootId:id,people:{[id]:person(options)}};
+    const [node] = calculateLayout(db,{...config,showTimeline:false}).nodes;
+    return nodeBox(node, false, false);
+  };
+  const plain = box({});
+  assert.equal(plain.labelLeft,64);
+  assert.equal(plain.width,64 + 56 + 8);
+  const extra = {addendum:'字子明', bYear:'1600', dYear:'1640'};
+  assert.equal(box(extra).width,plain.width);
+  assert.equal(box({...extra,rank:'二'}).width,plain.width + 45);
+  assert.equal(box({title:'南支祖',...extra}).width,plain.width + 84 + 14);
+  assert.equal(box({isLiving:true}).endEdge,true);
+});
+
 test('uses the Jiāpu birth-order priority, exact-age lifespan and faded open end', () => {
   const db = {activeRootId:id,people:{
     [id]:person({bYear:'560',dYear:'640',children:[child('A'),child('B'),child('C')],childOrder:[child('A'),child('B'),child('C')]}),

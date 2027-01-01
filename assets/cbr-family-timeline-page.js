@@ -140,10 +140,11 @@ function labelHTML(node, inferredHometown) {
   const caption = node.relationshipCaption ? '<span class="jiapu-caption">' +
     h(node.relationshipCaptionPrefix || '') + '<u>' + h(node.relationshipCaptionName || '') + '</u>' +
     h(node.relationshipCaptionSuffix || '') + '</span>' : '';
-  return (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
+  const primary = (node.title ? '<span class="jiapu-title' + (name && !node.hometownPrefix ? ' has-gap' : '') + '">' + h(node.title) + '</span>' : '') +
     (node.hometownPrefix ? '<span class="jiapu-hometown' + (inferredHometown ? ' jp-inferred' : '') + '">' + h(node.hometownPrefix + (node.nameSeparator || '')) + '</span>' : '') +
     '<span class="jiapu-name">' + h(name) + '</span>' +
-    (node.rank ? '<span class="jiapu-rank"> (' + h(node.rank) + ')</span>' : '') +
+    (node.rank ? '<span class="jiapu-rank"> (' + h(node.rank) + ')</span>' : '');
+  return (view.showTimeline ? primary : '<span class="jiapu-primary">' + primary + '</span>') +
     (node.adoptionSuffix ? '<span class="jiapu-adoption">' + h(node.adoptionSuffix) + '</span>' : '') +
     caption +
     (node.addendum ? '<span class="jiapu-addendum' + (node.rawAddendum !== node.addendum ? ' muted' : '') + '">' + h(node.addendum) + '</span>' : '') +
@@ -174,7 +175,7 @@ function nodeHTML(state, node) {
   const {cbrPersonId:source, inferredHometown} = state.db.people[node.id];
   const name = personLabel(state.db.people[node.id]) || timelineName(profiles.get(source));
   const action = branchAction(state, node);
-  const box = nodeBox(node, action?.key === 'load');
+  const box = nodeBox(node, action?.key === 'load', view.showTimeline);
   const iconSrc = iconFile[box.type];
   const icon = action?.busy ? '<i class="jiapu-spinner"></i>' : box.dot ?
     '<i class="jiapu-icon-dot" style="width:' + px(box.dot) + ';height:' + px(box.dot) + '"></i>' :
@@ -191,7 +192,7 @@ function nodeHTML(state, node) {
     (node.hideNameText ? '' : node.nameText || node.rawNameText || '') : name;
   const accessibleName = [labelName,node.adoptionSuffix,node.relationshipCaption].filter(Boolean).join(' · ');
   return '<div class="timeline-node timeline-' + node.gender + (node.isSpouse ? ' timeline-spouse-node' : '') +
-    '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + 2) +
+    '" data-node="' + h(source) + '" style="left:' + px(node.x + jiapuNode.leftPad + (view.showTimeline ? 2 : 0)) +
     ';top:' + px(node.y + jiapuNode.topGap + jiapuNode.rulerHeight) +
     ';--node-width:' + px(box.width) + ';--label-left:' + px(box.labelLeft) + ';height:' + px(node.h) + '">' +
     '<button type="button" class="timeline-person" data-action="select" data-key="' + h(node.renderKey) +

@@ -1822,8 +1822,11 @@ function calculateLayout(db, config) {
     const titleGap = parts.title && nameText && !parts.hometownPrefix ? 14 : 0;
     const label = `${parts.title || ''}${parts.hometownPrefix || ''}${parts.nameSeparator || ''}${nameText}`;
     const rankText = parts.rank ? ` (${parts.rank})` : '';
-    return 64 + estimateTimelineTextWidth(label, 28, 14) + titleGap
-      + estimateTimelineTextWidth(rankText, 18, 9) + 14;
+    // Match the renderer's opening-bracket inset. Keep only a narrow margin
+    // after the final name or rank glyph, independent of notes and dates.
+    const labelLeft = label.startsWith('〔') ? 56 : 64;
+    return labelLeft + estimateTimelineTextWidth(label, 28, 14) + titleGap
+      + estimateTimelineTextWidth(rankText, 18, 9) + 8;
   };
   const estimateTimelineTextWidth = (text, cjkWidth, asciiWidth) => (
     Array.from(String(text || '')).reduce((sum, char) => (

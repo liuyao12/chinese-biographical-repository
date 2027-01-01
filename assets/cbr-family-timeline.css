@@ -196,6 +196,14 @@ span.jiapu-icon { pointer-events: none; }
   white-space: nowrap;
   font: normal calc(28 * var(--jiapu-unit))/1.2 var(--jiapu-song);
 }
+/* The first note or date starts six rpx past the generation box, as in Jiāpu. */
+.jiapu-primary {
+  display: flex;
+  align-items: baseline;
+  flex: none;
+  min-width: calc(var(--node-width) - var(--label-left) + 6 * var(--jiapu-unit));
+}
+.jiapu-label .jiapu-primary + span { margin-left: 0; }
 .jiapu-title.has-gap { margin-right: calc(14 * var(--jiapu-unit)); }
 .jiapu-label:not(.jiapu-label-halo) .jiapu-hometown.jp-inferred { color: #707070; }
 .jiapu-name, .jiapu-rank { font-family: "SimSun", serif; }
