@@ -1137,7 +1137,11 @@ test('each biography has its own source locator and text-only public fields',()=
     assert.deepEqual(Object.keys(r.kenian).sort(),['column','page','year']);
     assert.ok(Number.isInteger(page)&&page>=23&&page<=384);
     assert.ok(Number.isInteger(column)&&column>=1&&column<=24);
-    const directoryYear = {'jc-417-327':1865,'jc-102-193':1852,'jc-102-215':1852,'jc-354-173-2':1867,'jc-376-063':1864,'jc-383-307':1861}[r.id];
+    const directoryYear = {'jc-099-109':1843,'jc-417-327':1865,'jc-102-193':1852,'jc-102-215':1852,'jc-354-173-2':1867,'jc-376-063':1864,'jc-383-307':1861}[r.id];
+    if (r.id==='jc-099-109') {
+      assert.equal(r.session_year,1844);
+      assert.equal(r.person_id,corpus.find(x=>x.id==='dc1844-002-044-5').person_id);
+    }
     if (r.id==='jc-383-307') {
       assert.equal(r.session_year,1865);
       assert.equal(r.session_kind,'補行咸豐辛酉科');
