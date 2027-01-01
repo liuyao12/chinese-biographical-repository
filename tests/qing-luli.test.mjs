@@ -3061,6 +3061,28 @@ test('The 1844 rolls distinguish later palace examinations and preserve family e
   assert.ok(cao.relations.some(k=>k.name==='曹師稷' && k.relation==='九世本生祖'));
   assert.ok(cao.relations.some(k=>k.name==='曹應秋' && k.relation==='九世祖'));
 });
+test('Juye relatives link to one owner with two different examinations',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const tribute=row('yz1735-001-027'), provincial=row('jz-091-523');
+  assert.equal(tribute.person_id,provincial.person_id);
+  assert.deepEqual([tribute.session_year,provincial.exam_ranks[0].year,provincial.exam_ranks[0].position],[1735,1738,117]);
+  const kin=row('jc-014-429').relations.find(k=>k.id===tribute.person_id);
+  assert.deepEqual([kin.relation,kin.name],['曾伯叔祖','姚鉅鼎']);
+  assert.deepEqual(kin.degrees.map(d=>[d.degree,d.year]),[['拔貢',1735],['舉人',1738]]);
+  assert.ok(provincial.relations.some(k=>k.name==='姚舜年' && k.relation==='從叔祖'));
+  assert.ok(row('jc-014-411').relations.some(k=>k.relation==='本生父' && k.id===row('jq1819-002-095').person_id));
+});
+test('Shunde brothers keep separate identities and the son attests the later name',()=>{
+  const row=id=>corpus.find(r=>r.id===id);
+  const father=row('dc1844-004-063'), uncle=row('dc1844-004-061-6'), son=row('gd1873-001-037');
+  assert.deepEqual([father.name,father.preferred_name,uncle.name],['區士杰','區作衡','區作霖']);
+  assert.notEqual(father.person_id,uncle.person_id);
+  for (const [relation,person] of [['父',father],['胞伯',uncle]]) {
+    assert.ok(son.relations.some(k=>k.relation===relation && k.id===person.person_id));
+  }
+  assert.equal(row('dc1844-004-064-2').xian,'高要縣');
+  assert.deepEqual(row('dg1844h-004-159').degrees.map(d=>[d.degree,d.year]),[['舉人',1843],['進士',1845]]);
+});
 test('volume 178 uses the physical openings, despite the transposed printed directory',()=>{
   for(const [name,county,start,last,copy,col,rank] of [
     ['秦堅','金匱',275,281,239,4,107],
