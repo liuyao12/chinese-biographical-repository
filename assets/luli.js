@@ -11,6 +11,8 @@ variants.set('庻','庶');
 variants.set('榘','矩');
 variants.set('衞','衛');
 variants.set('贽','贄');
+variants.set('边','邊');
+variants.set('鹏','鵬');
 export const schoolMatches=(name,query)=>fold(name).includes(fold(query.trim()));
 const fold = s => Array.from(foldVariants(s.normalize('NFC')), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -36,7 +38,13 @@ export function clanLookup(rows) {
   }
   return {canonical:value=>aliases.get(value)||value,label:value=>labels.get(value)||value};
 }
-export const registerType = r=>r.banner ? '旗籍' : r.ji || (r.short_place||r.book_id==='jz'?'待錄':'未載');
+export const registerType = r=>{
+  if(r.banner) return '旗籍';
+  if(r.ji) return r.ji;
+  // A street address adds a search location without asserting a second registration.
+  if(r.role==='住'||r.role==='世居'||r.role==='寓居') return '';
+  return r.short_place||r.book_id==='jz'?'待錄':'未載';
+};
 function locations(r,scope) {
   const others=r.places||[];
   if (!scope) return [r,...others.filter(p=>!['先世','祖籍','原籍','寓居'].includes(p.role))];
@@ -44,9 +52,12 @@ function locations(r,scope) {
   if (scope==='祖籍') return others.filter(p=>['祖籍','原籍'].includes(p.role));
   return others.filter(p=>p.role===scope);
 }
+// Keep the printed prefecture on the witness. Only the filter shares a key.
+const prefectureKey=name=>name==='真定府'||name==='眞定府'?'正定府':name;
 function placeKeys(p) {
   const area=region(p), local=p.district||district(p);
-  return [p.banner,p.place||registration(p),registration(p,true),p.wording,p.role,registerType(p),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
+  const alternate=prefectureKey(p.fu)==='正定府' && registration({...p,fu:p.fu==='正定府'?'真定府':'正定府'});
+  return [p.banner,p.place||registration(p),alternate,registration(p,true),p.wording,p.role,registerType(p),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
     romanized[p.sheng],romanized[area],area && [area,p.fu,p.zhou,p.ting,p.xian||p.district,p.ji].join(''),
     area && local && area+local,p.sheng && local && p.sheng+local,area && local && [area,p.fu==='順天'?'順天府':p.fu,local,p.ji].join('')];
 }
@@ -76,15 +87,35 @@ function rowKeys(row) {
   }
   return cache.get(row);
 }
+// A biography leads with the reviewed later name. Keep the register's
+// wording on its source row, including any other changes of name.
+function biographyNames(r) {
+  const later=r.preferred_name;
+  if(!later||later===r.name)return r.names;
+  const names=r.names.filter(n=>!(['改名','更名'].includes(n.kind)&&
+    (n.form===later||(r.surname||'')+n.form===later)));
+  const attested=names.length!==r.names.length||r.external?.some(c=>c.later_name===later);
+  if(!attested||names.some(n=>['原名','本名','榜名'].includes(n.kind)))return names;
+  const form=r.surname&&r.name.startsWith(r.surname)?r.name.slice(r.surname.length):r.name;
+  return [{kind:'原名',form},...names];
+}
 // Explicit name changes and headwords follow a reviewed person ID.
 // Courtesy names, sobriquets and other readings stay with their witness.
 function identityNames(r) {
-  const out=[r.name];
+  const out=[r.name,r.preferred_name];
+  if(r.posthumous){
+    out.push('諡'+r.posthumous,'謚'+r.posthumous,'谥'+r.posthumous,r.posthumous+'公');
+    if(r.surname)out.push(r.surname+r.posthumous+'公');
+  }
   const formsToIndex=[...r.names];
+  if(r.preferred_name&&!r.external?.some(c=>c.later_name===r.preferred_name)){
+    const original=biographyNames(r).find(n=>n.kind==='原名');
+    if(original&&!r.names.includes(original))formsToIndex.push(original);
+  }
   for(const {later_name} of r.external||[]) if(later_name) {
     const given=name=>r.surname&&name.startsWith(r.surname)?name.slice(r.surname.length):name;
-    // An explicit original name may precede both the heading and the later name.
-    const kind=r.names.some(n=>n.kind==='原名')?'更名':'原名';
+    // Only a distinct original name makes the printed heading an intermediate name.
+    const kind=r.names.some(n=>n.kind==='原名'&&n.form!==given(r.name)&&n.form!==r.name)?'更名':'原名';
     formsToIndex.push({kind,form:given(r.name)},{kind:'更名',form:given(later_name)});
   }
   for(const {kind,form} of formsToIndex) {
@@ -100,8 +131,27 @@ function identityNames(r) {
   }
   return out;
 }
+// The public export stores the owner's family once, on one of the witnesses.
+// Index only the displayed personal names. A relative's place, degree and ID
+// must never turn into the owner's own search keys or filter values.
+const kinCache=new WeakMap();
+function relativeKeys(k) {
+  if(!kinCache.has(k))kinCache.set(k,keys([k.name,k.posthumous&&'諡'+k.posthumous]));
+  return kinCache.get(k);
+}
+export function relativesFor(rows,query='') {
+  const kin=rows.find(row=>row.relations?.length)?.relations||[];
+  const terms=termsFor(query);
+  if(!terms.length||!kin.length)return {kin,matched:0};
+  const first=[],rest=[];
+  for(const k of kin){
+    const names=relativeKeys(k);
+    (terms.some(t=>names.includes(t))?first:rest).push(k);
+  }
+  return {kin:first.concat(rest),matched:first.length};
+}
 const identityCache=new WeakMap();
-function matchPlaces(r,scope,terms,people) {
+function matchPlaces(r,scope,terms,people,includeKin=true) {
   // Restrict a role query to the corresponding assertion in this witness.
   // A migration heading such as 遷居始祖 must not match a bare 始祖.
   const roles=terms.filter(t=>t==='始祖'||t==='始遷祖');
@@ -122,20 +172,22 @@ function matchPlaces(r,scope,terms,people) {
       const year=evidence.degrees.find(d=>d.degree==='進士').year;
       labels.push('翰林','Hanlin',evidence.hanlin.route,year+'翰林','翰林'+year);
     }
-    identityCache.set(group,keys(labels));
+    const kin=group.find(row=>row.relations?.length)?.relations||[];
+    identityCache.set(group,{owner:keys(labels),kin:kin.map(relativeKeys).join('|')});
   }
-  const names=identityCache.get(group)||'';
+  const names=identityCache.get(group);
   // A stage on its own selects the source rubric. More specific terms can match earlier results.
   if(terms.length===1 && ['鄉試','會試'].includes(terms[0]) && r.exam_type!==terms[0])return [];
   return locations(r,scope).filter(p=>terms.every((t,i)=>
     /^(始祖|始遷祖)/u.test(t)?matchesFounder(t,i):
-    common.includes(t)||names.includes(t)||places.get(p).includes(t)||matchesFounder(t,i)));
+    common.includes(t)||names.owner.includes(t)||places.get(p).includes(t)||matchesFounder(t,i)||
+    (includeKin&&!roles.length&&names.kin.includes(t))));
 }
 const termsFor=query=>fold(query.trim()).replace(/(始遷祖|始祖)[:：]\s*/gu,'$1').split(/\s+/u).filter(Boolean).map(t=>
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
 
-const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':p.fu||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
-  surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [registerType(p)]};
+const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':prefectureKey(p.fu)||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
+  surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [registerType(p)].filter(Boolean)};
 const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['sheng','fu','surname','ji'],
   surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
 // Keep the jurisdiction spelling of this witness and count registration types separately.
@@ -143,7 +195,7 @@ const address=p=>p.place||registration({...p,ji:null});
 // 直隸太倉州 and 太倉直隸州 share a filter with 太倉州. The province
 // 直隸, the printed spelling, and any intervening prefecture are retained.
 function jurisdiction(name,i) {
-  return i && name.endsWith('州') ? name.replace(/^直隸(?=.+州$)/u,'').replace(/直隸州$/u,'州') : name;
+  return i && name.endsWith('州') ? name.replace(/^直隸(?=.+州$)/u,'').replace(/直隸州$/u,'州') : prefectureKey(name);
 }
 export function canonicalGeoKey(key) {
   // Older bookmarks could end in the current officer's name or the
@@ -181,13 +233,15 @@ function bannerPath(p) {
 // These are the station names attested in the banner field, including
 // short forms like 杭州正藍旗蒙古. Do not borrow an adjacent county,
 // an officer's location (在京), or an ancestral address.
-const stationPrefix=/^(廣州|杭州|江寧|荊州|京口|成都|福州|青州|密雲|綏遠城|盛京|錦州|河南|四川|太原|西安)(?=[縣府]?駐防|內務府|[正鑲]|漢軍|滿洲|蒙古|滿營|$)/u;
+const stationPrefix=/^(廣州|杭州|江寧|荊州|京口|成都|福州|青州|密雲|綏遠城|盛京|錦州|河南|四川|太原|西安)(?=[縣府]?駐防|係在京|內務府|[正鑲]|漢軍|滿洲|蒙古|滿營|$)/u;
 export function garrison(p) {
   const s=p.banner;
   if(!s)return '';
-  const trailing=s.match(/(?:佐領|管領)下(滄州|盛京金州)駐防$/u);
+  const trailing=s.match(/(?:佐領下|管領下|旗(?:滿洲|蒙古|漢軍)?)(滄州|盛京金州|京口|荊州|河南|廣州|西安)駐防$/u);
   if(trailing)return trailing[1];
   if(s.startsWith('廣東駐防'))return '廣東';
+  const afterFlag=s.match(/旗(?:滿洲|蒙古|漢軍)?駐防(.+)$/u)?.[1]?.match(stationPrefix)?.[1];
+  if(afterFlag)return afterFlag;
   const text=s.replace(/^.*下駐防|^駐防|^湖北(?=荊州府?駐防)|^陝西(?=西安府?[正鑲])/u,'')
     .replace(/^廣州府(?=漢軍|滿洲|蒙古|[正鑲])/u,'廣州')
     .replace(/^西安府(?=[正鑲])/u,'西安');
@@ -215,6 +269,19 @@ export function placeStem(text,key) {
   return text.slice(0,-1);
 }
 
+// Relatives usually have only a short locality. Some witnesses supply the
+// whole province and prefecture. Keep administrative endings outside the mark.
+export function relativePlaceParts(text) {
+  const parts=[];
+  const province=text.slice(0,2);
+  if(text.length>2&&Object.hasOwn(romanized,province)){
+    parts.push({text:province,stem:province});
+    text=text.slice(2);
+  }
+  for(const part of text.split(/(?<=府)(?=.)/u))parts.push({text:part,stem:placeStem(part,part)});
+  return parts;
+}
+
 // Walk the existing geographic tree while preserving the visible spelling.
 // A supplied middle level can be absent from the text but must remain in the key.
 export function registrationParts(p,text,branches) {
@@ -227,6 +294,7 @@ export function registrationParts(p,text,branches) {
   let rest=text;
   for(const [i,level] of path.entries()) {
     const forms=[level];
+    if(level==='正定府') forms.push('真定府','眞定府');
     if(i===0) {
       if(p.sheng) forms.push(p.sheng);
       if(p.role && level==='奉天') forms.push('盛京');
@@ -317,7 +385,7 @@ export function geographyTree(matches,selected,branches) {
       for(const key of legacy)if(old===key||old.startsWith(key+'/'))insert(key.split('/'),id);
     }
   }
-  for(const key of selected) insert(key.split('/'));
+  for(const key of selected) insert(canonicalGeoKey(key).split('/'));
   function sorted(level,parent='') {
     const order=parent==='旗籍'?divisions:/^旗籍\/[^/]+$/.test(parent)?colors:[];
     const rank=name=>order.includes(name)?order.indexOf(name):order.length;
@@ -352,17 +420,22 @@ export function drawTree(container,nodes,selected,expanded) {
       count.textContent=n;
       if(children.length) {
         label.type='button';
-        const sub=branch(children);
+        // Most county and banner branches stay closed through many searches.
+        let sub;
         function expand(value) {
-          sub.hidden=!value;
+          if(value&&!sub){
+            sub=branch(children);
+            li.append(sub);
+          }
+          if(sub)sub.hidden=!value;
           label.setAttribute('aria-expanded',String(value));
           if(value) expanded.add(key);
           else expanded.delete(key);
         }
-        expand(expanded.has(key));
-        label.onclick=()=>expand(sub.hidden);
+        label.onclick=()=>expand(!expanded.has(key));
         row.append(box,label,count);
-        li.append(row,sub);
+        li.append(row);
+        expand(expanded.has(key));
       } else {
         label.prepend(box);
         row.append(label,count);
@@ -466,6 +539,7 @@ function schoolFacet(choice,kind){
 export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const terms=termsFor(query);
   if(state.geo?.length)state={...state,geo:state.geo.map(canonicalGeoKey)};
+  if(state.fu)state={...state,fu:prefectureKey(state.fu)};
   if(state.surname) state={...state,surname:clanLookup(rows).canonical(state.surname)};
   const types=[state.ji].flat().filter(Boolean);
   const choices=[state.year].flat().filter(Boolean).map(String);
@@ -480,7 +554,9 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const study=schoolFacet(state.school,'肄業'),registrationSchool=schoolFacet(state.schoolRegister,'學籍');
   const candidates=[];
   for(const r of rows){
-    const places=matchPlaces(r,state.scope,terms,people).filter(p=>!state.place||address(p)===state.place);
+    let places=matchPlaces(r,state.scope,terms,people);
+    if(state.place)places=places.filter(p=>address(p)===state.place);
+    if(!places.length)continue;
     const station=garrison(r);
     const atStation=!stations.size||stations.has(station);
     const studies=study.accepts(r),registered=registrationSchool.accepts(r);
@@ -552,12 +628,44 @@ export function filterRows(rows,state,query='',people=byPerson(rows)) {
     tree:geographyTree(geoMatches,state.geo||[],state.zhouBranches)};
 }
 
-export function searchIndex(rows) {
+export function searchIndex(rows,{includeKin=true}={}) {
   const people=byPerson(rows);
   return (query,scope='')=>{
     const terms=termsFor(query);
-    return rows.filter(r=>matchPlaces(r,scope,terms,people).length);
+    return rows.filter(r=>matchPlaces(r,scope,terms,people,includeKin).length);
   };
+}
+
+// A single timer covers the query and both year bounds. Some IMEs send a
+// final input after compositionend, others only send compositionend.
+export function bindSearchInputs(inputs,apply) {
+  let timer,composing=false;
+  function cancel(){
+    clearTimeout(timer);
+    timer=undefined;
+  }
+  function flush(){
+    if(timer===undefined||composing)return;
+    cancel();
+    apply();
+  }
+  function schedule(event){
+    cancel();
+    if(!composing&&!event.isComposing)timer=setTimeout(flush,220);
+  }
+  for(const input of inputs){
+    input.addEventListener('compositionstart',()=>{composing=true;cancel();});
+    input.addEventListener('compositionend',event=>{composing=false;schedule(event);});
+    input.addEventListener('input',schedule);
+    input.addEventListener('keydown',event=>{
+      // The multi-field form has no default submit button. Leave Enter to
+      // the IME while it is accepting a candidate, including in Safari.
+      if(event.key!=='Enter'||composing||event.isComposing||event.keyCode===229)return;
+      event.preventDefault();
+      input.form.requestSubmit();
+    });
+  }
+  return {cancel,flush,get pending(){return composing||timer!==undefined;}};
 }
 let current, pending, previousText;
 const listeners=new Set();
@@ -598,13 +706,17 @@ export function watchLuli(listener) {
   window.setInterval(check,60000);
 }
 export function citation(r) {
+  if(r.volume==null)return {book:r.book};
   return {book:r.book,volume:r.volume,first:r.printed_first,last:r.printed_last};
 }
 const viewerBase="https://liuyao12.github.io/qing-luli/";
 // Only add registers whose owner panels have been published on the facsimile site.
+const unpaginatedRegisters=new Set('dg1835c xf1859c tz1865h tz1868h tz1871h gx1876h gx1877u gx1883h gx1886u gx1895h dg1835h dg1844h gx1889h gx1890h bq1881 gx1880n'.split(' '));
+const proofArchive='https://raw.githubusercontent.com/liuyao12/qing-luli/register-proofs/';
 const registerOpenings=new Set((
   'bg1850 cd1802 dc1844 dg1822 dg1822nlc dw1835 gd1849 gd1873 gd1894 gd1897 gd1898 gd1903 '+
   'gdw1861 gz1849 hjx1820 hxb1789 jn1783 jn1879 jn1885 jq1802 jq1816 jq1819 kx1682 mj1861 '+
+
   'sd1651 shx1651 sx1862 sx1875 tgjn xf1856 yn1889 yz1735'
 ).split(' '));
 export function openingPage(r,small=false) {
@@ -612,10 +724,11 @@ export function openingPage(r,small=false) {
   if(!key || key[1]!==r.book_id) return '';
   // The collections share a leaf across parts. Registers may have different
   // columns or facing pages for each part of a scan.
-  const register=registerOpenings.has(r.book_id);
+  const downloaded=unpaginatedRegisters.has(r.book_id);
+  const register=downloaded||registerOpenings.has(r.book_id);
   if(!register&&r.book_id!=='jc'&&r.book_id!=='jz')return '';
   const leaf=key.slice(1,4).join('/');
-  return viewerBase+(register?'owner/'+leaf+(key[4]||''):leaf)+(small?'-s':'')+'.webp';
+  return (downloaded?proofArchive:viewerBase)+(register?'owner/'+leaf+(key[4]||''):leaf)+(small?'-s':'')+'.webp';
 }
 export function viewerURL(r) {
   const url=new URL(viewerBase);
@@ -623,6 +736,7 @@ export function viewerURL(r) {
   return url.href;
 }
 export function citeBiography(r,ui) {
+  if(r.locator_kind==='scan' && r.volume==null)return '';
   const info=citation(r);
   if(r.locator_kind!=='scan') {
     if(r.supplement_pages?.length) info.last=[info.last,...r.supplement_pages].join('、');
@@ -637,7 +751,7 @@ export function citeBiography(r,ui) {
     }
     const label=({right:'Right page',left:'Left page',upper:'Upper half',lower:'Lower half',full:''})[r.scan_part];
     if(label!==undefined) {
-      const span=info.first===info.last?info.first:info.first+'–'+info.last;
+      const span=[info.first===info.last?info.first:info.first+'–'+info.last,...(r.supplement_pages||[])].join('、');
       return ui('Vol. {volume}, image {first}',{...info,first:span})+(label?' · '+ui(label):'');
     }
   }
@@ -651,9 +765,10 @@ export function comparePerson(rows,location) {
   const same=f=>rows.every(r=>f(r)===f(first));
   const values=f=>[...new Set(rows.map(f).filter(Boolean))];
   const ranks=values(r=>r.rank_text),ages=values(r=>r.age_text),types=values(r=>r.ji);
-  const allNames=rows.flatMap(r=>r.names);
+  const nameLists=rows.map(biographyNames);
+  const allNames=nameLists.flat();
   const common=allNames.filter((n,i)=>allNames.findIndex(m=>m.kind===n.kind&&m.form===n.form)===i &&
-    rows.every(r=>!r.names.some(m=>m.kind===n.kind)||r.names.some(m=>m.kind===n.kind&&m.form===n.form)));
+    nameLists.every(names=>!names.some(m=>m.kind===n.kind)||names.some(m=>m.kind===n.kind&&m.form===n.form)));
   const sameName=same(r=>r.name), sameLabel=same(r=>r.label);
   const address=r=>location({...r,ji:null});
   const places=rows.filter(r=>address(r)).map(row=>({row,path:geoPath(row)}));
@@ -670,8 +785,12 @@ export function comparePerson(rows,location) {
   const day=values(r=>r.birth_year).length<=1&&values(r=>r.birth_basis).length<=1&&
     rows.every(r=>!date(r)||date(r)===date(dob)||(/^[^月日]+年$/u.test(r.birth_text)&&date(dob).startsWith(date(r))));
   const time=day&&values(hour).length<=1;
+  const preferred=first.preferred_name&&same(r=>r.preferred_name)?first.preferred_name:'';
+  const prefix=preferred&&same(r=>r.label?.match(/^〔[^〕]+〕/u)?.[0])?
+    first.label?.match(/^〔[^〕]+〕/u)?.[0]||'':'';
   const info={
-    title:sharedTitle?placeRow.label:sameName?first.name:values(r=>r.name).join('／'),
+    title:preferred?prefix+preferred:sharedTitle?placeRow.label:sameName?first.name:values(r=>r.name).join('／'),
+    examName:preferred&&sameName&&preferred!==first.name?first.name:'',
     names:common,
     place:place?address(placeRow)+(ji&&types[0]||''):'',
     rank:ranks.length===1?ranks[0]:'',
@@ -679,9 +798,9 @@ export function comparePerson(rows,location) {
     birth:time?dob.birth_text:day?dob.birth_text?.replace(/.時生?$/u,''):'',
     age:ages.length===1?ages[0]:''
   };
-  const variants=new Map(rows.map(r=>[r.id,{
+  const variants=new Map(rows.map((r,i)=>[r.id,{
     title:sharedTitle?'':r.label,
-    names:r.names.filter(n=>!common.some(m=>m.kind===n.kind&&m.form===n.form)),
+    names:nameLists[i].filter(n=>!common.some(m=>m.kind===n.kind&&m.form===n.form)),
     place:place?(ji?'':r.ji||''):address(r)+(r.ji||''),
     rank:ranks.length<=1?'':r.rank_text,
     year:day?null:r.birth_year,basis:day?null:r.birth_basis,
@@ -704,6 +823,8 @@ export function volumeCoverage(rows) {
   }
   return [...books].map(([id,{title,total,volumes}])=>{
     const list=[...volumes.values()].sort((a,b)=>a.number-b.number);
+    if(list.length===1&&list[0].number==null)
+      return {id,title,total,reviewed:[],selected:[],people:list[0].people.size,titleOnly:true,complete:false};
     const reviewed=list.filter(v=>v.reviewed),selected=list.filter(v=>!v.reviewed);
     const people=new Set(reviewed.flatMap(v=>[...v.people])).size;
     const complete=reviewed.length===total && !selected.length &&
@@ -733,10 +854,21 @@ export function reignBands(first,last) {
 }
 
 // Match the people using the active facets, then show all of their witnesses.
-export function degreeGroups(hits,people,active) {
+export function degreeGroups(hits,people,active,query='') {
   const groups=byPerson(hits);
   if(active)for(const id of groups.keys())groups.set(id,people.get(id));
-  return [...groups];
+  const terms=termsFor(query);
+  if(!terms.length)return [...groups];
+  // Present the named subject before biographies that mention them, keeping
+  // the catalogue order within each set and keeping namesakes separate.
+  const direct=[],other=[];
+  for(const group of groups){
+    const rows=people.get(group[0]);
+    const owner=identityCache.get(rows)?.owner??keys(rows.flatMap(identityNames));
+    const named=terms.some(t=>owner.includes(t));
+    (named?direct:other).push(group);
+  }
+  return direct.concat(other);
 }
 
 const stages={舉人:'鄉試',進士:'會試',拔貢:'拔貢',優貢:'優貢',副貢:'鄉試',武舉人:'武鄉試',武進士:'武會試'};
@@ -972,7 +1104,7 @@ export function bannerMembers(rows,query='') {
     const c=r.command;
     return c?.banner_name && c.office && c.officer && r.banner?.includes(c.banner_name)
       && r.banner.includes(c.officer+c.office+'下');
-  }))(query);
+  }),{includeKin:false})(query);
   for(const row of matches) {
     if(!groups.has(row.banner)) groups.set(row.banner,[]);
     groups.get(row.banner).push(row);
@@ -989,19 +1121,20 @@ export function bannerURL(command,view=command.has_comparison?'units':'members')
   return '?'+new URLSearchParams({officer:[command.banner_name,command.office,command.officer].join(' '),
     view})+'#banners';
 }
-const registerGroup=r=>r.locator_kind!=='scan'?'':r.book.includes('同官')?'tongguan':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
+const registerGroup=r=>r.locator_kind!=='scan'?'':(r.book_id==='bq1881'||r.book.includes('同官'))?'tongguan':r.exam_type==='會試'?'huishi':r.exam_type==='鄉試'?'xiangshi':'other';
 // A register's heading describes the cohort. Some people in the 1802
 // re-edition have individual sessions in 1799 or 1801.
 function registerYear(r) {
   if(r.locator_kind!=='scan'||r.book.includes('同官'))return;
+  if(r.book_id==='bq1881')return 1881; // 光緒辛巳正月開雕
   if(r.book_id==='yz1735')return 1734;
   return ['cd1802','jq1802'].includes(r.book_id)?1802:r.session_year;
 }
 export function bookLabel(r) {
   // 江南江寧同官錄 I, images 2 and 7. 曾國藩 and 李元華 overlap in
   // 同治六年七月至七年七月 (江蘇省通志稿·職官志 21). No exam year.
-  const date=r.book_id==='yz1735'?'1734–1735':r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
-  return (date?date+' ':'')+'《'+r.book+'》';
+  const date=r.book_id==='bq1881'?'1881（序）':r.book_id==='yz1735'?'1734–1735':r.book_id==='tgjn'?'1867–1868（據任職推定）':registerYear(r);
+  return (date?date+' ':'')+'《'+r.book+'》'+(r.book_id==='dg1835h'?'（哈佛大學藏本）':'');
 }
 export function sourceGroups(rows) {
   const groups=new Map(['','huishi','xiangshi','other','tongguan'].map(id=>[id,{id,books:[],people:new Set()}]));
