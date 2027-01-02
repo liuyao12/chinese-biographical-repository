@@ -108,6 +108,8 @@ test('reviewed names and native places agree across their printed witnesses',()=
   const qu=row('dc1844-002-040-6');
   assert.deepEqual([qu.label,qu.surname],['〔宛平〕瞿世榮','瞿']);
   assert.equal(row('jq1816-001-051-3').label,'〔宛平〕章誥');
+  assert.equal(row('jz-094-485').label,'〔天津〕華學涑');
+  assert.equal(row('jz-098-129').label,'〔天津〕華俊篪');
   for(const id of ['jc-174-001','jz-040-453','jn1885-001-097']){
     const r=row(id);
     assert.equal(r.name,'詹鼐');
