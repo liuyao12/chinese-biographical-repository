@@ -136,6 +136,34 @@ test('reviewed names and native places agree across their printed witnesses',()=
   assert.equal(groupReprints(huangShouYan).length,2);
   const findHuang=searchIndex(huangShouYan);
   for(const name of ['黃壽兖','黃壽兗'])assert.deepEqual(findHuang(name),huangShouYan);
+  const renCheng=['jc-268-383','jz-085-175','gx1880n-002-015'].map(row);
+  for(const r of renCheng)assert.deepEqual([r.person_id,r.label],['llp-14484','〔會稽〕任塍']);
+  assert.equal(renCheng[1].same_as,renCheng[0].id);
+  assert.deepEqual(groupReprints(renCheng).map(r=>r.session_year).sort(),[1879,1880]);
+  const heMao=['jc-271-157','jz-085-517'].map(row);
+  for(const r of heMao)assert.deepEqual([r.person_id,r.label],['llp-14537','〔山陰〕何楙']);
+  assert.equal(heMao[1].same_as,heMao[0].id);
+  for(const [jc,jz,pid,label] of [
+    ['jc-276-159','jz-086-517','llp-14617','〔山陰〕朱賡亮'],
+    ['jc-277-117','jz-086-585','llp-14631','〔會稽〕沈元豫'],
+    ['jc-085-337','jz-021-327','llp-11126','〔會稽〕章廷黻'],
+    ['jc-278-109','jz-087-097','llp-14651','〔山陰〕單春泩'],
+    ['jc-285-361','jz-088-447','llp-14780','〔山陰〕何壽章'],
+    ['jc-288-231','jz-089-255','llp-14827','〔山陰〕金冶良'],
+    ['jc-363-193','jz-047-513','llp-16044','〔會稽〕王崧年'],
+    ['jc-393-325','jz-056-005','llp-16574','〔山陰〕杜寶𩆩'],
+  ]){
+    const pair=[row(jc),row(jz)];
+    for(const r of pair)assert.deepEqual([r.person_id,r.label],[pid,label]);
+    assert.equal(pair[1].same_as,jc);
+    assert.deepEqual(searchIndex(pair)(pair[0].name),pair);
+  }
+  const zhangTingFu=['jc-277-219','jc-085-337','jz-021-327'].map(row);
+  assert.equal(zhangTingFu[0].person_id,zhangTingFu[1].person_id);
+  assert.equal(zhangTingFu[0].label,'〔會稽〕章廷黻');
+  assert.deepEqual(groupReprints(zhangTingFu).map(r=>[r.session_year,r.birth_year]).sort(),[[1888,1850],[1898,1857]]);
+  assert.equal(row('hxb1789-003-071').label,'〔渭南〕王松年');
+  assert.equal(row('tgjn-002-062').label,'〔山陰〕沈賡揚');
   const shen=row('jz-098-475');
   assert.equal(shen.label,'〔天津〕沈士鑅');
   assert.equal(shen.same_as,'gx1880n-004-137');
