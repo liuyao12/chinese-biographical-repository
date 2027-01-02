@@ -3763,12 +3763,12 @@ function calculateLayout(db, config) {
       const endY = Number(node.y || 0) + rowH / 2;
       if (!Number.isFinite(startX) || !Number.isFinite(startY) || !Number.isFinite(endX) || !Number.isFinite(endY)) return;
       const mergePoint = findAdoptionMergePoint(childId, startX, startY, endX, endY);
-      const sharesTrunk = mergePoint.alignedStem && lines.some(line => line.type === 'stem' && !line.isDashed
+      // Only CBR profiles use a separate column between aligned household stems.
+      // In Jiāpu keep the mini-program's continuous axis through 入嗣 and 出嗣.
+      const separateColumns = child.cbrPersonId && mergePoint.alignedStem && lines.some(line => line.type === 'stem' && !line.isDashed
         && line.parentRenderKey === (biologicalFatherNode.renderKey || biologicalFatherId)
         && nearlySame(line.x, startX) && spansValue(startY, line.y, line.y + line.h));
-      // A straight dotted link between two collinear household stems reads
-      // as one continuous family trunk. Give that link a separate column.
-      if (sharesTrunk && !nearlySame(startY, mergePoint.y)) {
+      if (separateColumns && !nearlySame(startY, mergePoint.y)) {
         const transportX = separateTransportX(startX, startY, mergePoint.y);
         addTransportBranch(startX, transportX, startY);
         addTransportStem(transportX, startY, mergePoint.y);

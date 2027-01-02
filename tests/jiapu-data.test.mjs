@@ -313,6 +313,27 @@ test('reported generation is a same-register fallback and conflicting reports re
   assert.equal(title([{...report,status:'proposed'}]),'');
 });
 
+test('Jiāpu dotted adoption lines remain on the shared axis of both solid stems',()=>{
+  const person=(id,birth,children=[])=>({id,firstname:id,gender:'male',bYear:String(birth),children,spouses:[],register:'a'});
+  for(const [adoptiveYear,birthYear,childYear] of [[1798,1826,1849],[1795,1798,1829],[1826,1798,1849]]) {
+    const people={
+      root:person('root',1770,['adoptive','birth']),
+      adoptive:person('adoptive',adoptiveYear,['child']),
+      birth:person('birth',birthYear,['child']),
+      child:{...person('child',childYear),bioFatherId:'birth',adoptiveFatherIds:['adoptive']}
+    };
+    const {lines}=calculateLayout({people},{rootId:'root',showTimeline:true});
+    const stems=lines.filter(l=>l.type==='stem'&&['adoptive','birth'].includes(l.parentId));
+    assert.equal(stems.length,2);
+    const cross=lines.filter(l=>l.isAdoptionCrossLink);
+    assert.equal(cross.length,1);
+    assert(cross[0].isDashed && cross[0].type==='stem');
+    for(const stem of stems)assert.equal(cross[0].x,stem.x);
+    const endpoints=stems.flatMap(s=>[s.y,s.y+s.h]);
+    assert(endpoints.includes(cross[0].y)&&endpoints.includes(cross[0].y+cross[0].h));
+  }
+});
+
 test('detached great-grandsons pack like sons without creating parent links', () => {
   // A descendant across missing generations uses the same row allocation
   // as a son, with its own date/column and no inferred parent.
