@@ -241,10 +241,12 @@ function edgesHTML(lines) {
 
 function reignHTML(reigns,labels) {
   return reigns.map(band => {
-    const style = 'left:' + px(band.x) + ';width:' + px(band.w) +
+    const moment = band.w === 0;
+    const style = 'left:' + px(band.x) + (moment ? '' : ';width:' + px(band.w)) +
       ';background:' + band.fill + ';color:' + band.ink + ';--edge:' + band.edge;
-    const name = labels ? '<span style="left:' + px(band.center-band.x) + '">' + h(band.label) + '</span>' : '';
-    return '<div class="reign-band" data-reign="' + h(band.label) + '" style="' + style + '">' + name + '</div>';
+    const left = moment ? '50%' : px(band.center-band.x);
+    const name = labels ? '<span style="left:' + left + '">' + h(band.label) + '</span>' : '';
+    return '<div class="reign-band' + (moment ? ' reign-moment' : '') + '" data-reign="' + h(band.label) + '" style="' + style + '">' + name + '</div>';
   }).join('');
 }
 

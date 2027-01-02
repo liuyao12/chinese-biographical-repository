@@ -7,7 +7,7 @@ import {parseCollection,registerViews} from '../assets/jiapu/collection.js';
 test('reign bands keep every Ming and Qing reign, including half a year for 泰昌',()=>{
   const layout={timelineStartYear:1320,timelineYearWidth:6,maxR:4000};
   const bands=buildReignBands(layout,12);
-  const mingQing=bands.slice(-27);
+  const mingQing=bands.slice(-30,-3);
   assert.equal(mingQing.map(b=>b.label).join(' '),'洪武 建文 永樂 洪熙 宣德 正統 景泰 天順 成化 弘治 正德 嘉靖 隆慶 萬曆 泰昌 天啟 崇禎 順治 康熙 雍正 乾隆 嘉慶 道光 咸豐 同治 光緒 宣統');
   assert.equal(mingQing[0].x,52+(1368-1320)*6);
   assert.equal(mingQing[3].w,6);
@@ -18,9 +18,22 @@ test('reign bands keep every Ming and Qing reign, including half a year for 泰�
     assert.equal(b.x,mingQing[i-1].x+mingQing[i-1].w);
     assert(b.center-mingQing[i-1].center>=24);
   }
-  assert(bands.slice(0,-27).every(b=>b.w>=24));
-  assert.deepEqual(buildReignBands({...layout,timelineStartYear:1950}),[]);
+  assert(bands.slice(0,-30).every(b=>b.w>=24));
+  assert.deepEqual(buildReignBands({...layout,timelineStartYear:2000}),[]);
   assert.equal(getTreeDisplayParts({events:[{year:1620,name:'舉人'}]}).addendum,'泰1舉人');
+});
+
+test('modern bands span ticks and 1949 stays centered on its year',()=>{
+  for (const step of [6,10]) {
+    const layout={timelineStartYear:1925,timelineYearWidth:step,maxR:1000};
+    const bands=buildReignBands(layout,12);
+    const tick=year=>52+(year-1925)*step+step/2;
+    assert.deepEqual(bands.map(b=>[b.label,b.x,b.w]),[
+      ['抗戰',tick(1937),8*step],['1949',tick(1949),0],['文革',tick(1966),10*step]
+    ]);
+    assert.equal(bands[1].center,tick(1949));
+    assert.deepEqual(buildReignBands({...layout,maxR:tick(1949)},12).map(b=>b.label),['抗戰']);
+  }
 });
 
 // Synthetic independent lines, a birth and succession pair, and a disputed link.

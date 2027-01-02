@@ -532,12 +532,13 @@ function buildReignBands(layout, offset = 0) {
   const palette = [
     ['#fcf8ef','#e7d9be','#80622f'], ['#f6f9f7','#d0e0da','#416961'],
     ['#f4f1f7','#ded6e6','#715b81'], ['#f1f7f6','#c9dfdb','#386b61'],
-    ['#e6dbbf','#d5be8e','#725522']
+    ['#e6dbbf','#d5be8e','#725522'],
+    ['#f6e6d5','#d9bb98','#875022'], ['#f2e3e8','#dbb7c6','#854458']
   ];
   const bands = [];
   const x = year => 40 + offset + (year-first)*step;
-  function band(from,to,label,tone) {
-    const left = Math.max(0,x(from)), right = Math.min(maxR,x(to));
+  function band(from,to,label,tone,position = x) {
+    const left = Math.max(0,position(from)), right = Math.min(maxR,position(to));
     if (right <= left || (from < 1368 && right-left < 24)) return;
     const [fill,edge,ink] = palette[tone];
     // Keep short reigns at their true scale. Only their lettering can
@@ -552,6 +553,16 @@ function buildReignBands(layout, offset = 0) {
     const from = boundary(i), to = boundary(i+1);
     band(from,to,label,to-from <= 1 ? 4 : (start < 1644 ? 0 : 2) + i%2);
   });
+  // In the original diagram modern events run tick to tick. A zero duration
+  // marks a single year with a line centered on its tick at every zoom.
+  const tick = year => x(year) + step/2;
+  band(1937,1945,'抗戰',5,tick);
+  const center = tick(1949);
+  if (center >= 0 && center < maxR) {
+    const ink = '#705169';
+    bands.push({label:'1949',x:center,w:0,center,fill:ink,edge:ink,ink});
+  }
+  band(1966,1976,'文革',6,tick);
   return bands;
 }
 
