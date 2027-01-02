@@ -16,7 +16,7 @@ import {panelName} from './jiapu-profile-panel.js';
 import {lifetimeTitle, nextYear, nodeAt, personAt, rulerX, rulerYear, validYear} from './jiapu-as-of.js';
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
-import {collectionPanel, examColors, familyLink, getCatalogue, initialFilters, loadCollection, projectCollection} from './jiapu-data.js';
+import {collectionPanel, degreeMatch, examColors, familyLink, getCatalogue, initialFilters, loadCollection, projectCollection} from './jiapu-data.js';
 
 const byId = id => document.getElementById(id);
 const viewport = byId('timeline-scroll');
@@ -724,7 +724,7 @@ function familyFilters(state) {
     bar.append(container);
   }
   for (const degree of manifest.defaultView.degrees) {
-    const count = [...profiles.values()].filter(p => p.exams.some(e => e.type === degree && e.status === 'accepted')).length;
+    const count = [...profiles.values()].filter(p => degreeMatch(p,degree,choices.scope)).length;
     add('degrees',[degree],degree + ' ' + count);
   }
   for (const p of manifest.defaultView.people) add('people',p.ids ?? [p.id],p.label);

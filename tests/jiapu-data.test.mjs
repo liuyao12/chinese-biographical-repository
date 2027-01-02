@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {collectionTree, initialFilters, projectCollection, loadCollection, collectionPanel} from '../assets/jiapu-data.js';
+import {collectionTree, degreeMatch, initialFilters, projectCollection, loadCollection, collectionPanel} from '../assets/jiapu-data.js';
 import {calculateLayout} from '../assets/jiapu/layout/family-logic.js';
 
 // Synthetic independent lines, a birth and succession pair, and a disputed link.
@@ -46,6 +46,33 @@ test('filtered trees follow only accepted ancestry, including mothers and adopti
   assert.equal(c.people.p5.events.length,0);
   assert.doesNotMatch(collectionPanel(c,'p6',String),/javascript:/);
   assert.match(collectionPanel(c,'p6',String),/待核/);
+});
+
+test('degree scope connects a husband through his wife and stops at married-in parents', () => {
+  const rows = people.map((p,i) => ({...p,group:i < 3 ? 'a' : 'b',
+    gender:[2,5].includes(i) ? 'female' : 'male'}));
+  const links = [rel(0,1),rel(0,2),rel(3,2,'spouse'),rel(2,4),rel(3,4),
+    rel(1,5,'spouse'),rel(6,5),rel(1,7),rel(5,7),rel(8,3)];
+  const records = [3,4,6,7,8].map(i=>({...exams[0],person:'p'+i}));
+  const c = {...collectionTree(rows,links,records,sources),
+    manifest:{...manifest,groups:{a:'甲',b:'乙'},defaultView:{degrees:['進士'],people:[],lineageGroups:['a']}}};
+  const f = initialFilters(c);
+  assert.deepEqual([...c.profiles.values()].filter(p=>degreeMatch(p,'進士',f.scope)).map(p=>p.id),['p3','p4','p7']);
+  const db = projectCollection(c,f);
+  assert.deepEqual(Object.keys(db.people),['p0','p1','p2','p3','p4','p5','p7']);
+  assert.equal(db.people.p5.bioFatherId,undefined);
+  assert.equal(db.people.p3.bioFatherId,undefined);
+  assert.equal(db.people.p4.motherId,'p2');
+  assert.equal(projectCollection(c,f,'p5').people.p5.bioFatherId,'p6');
+  assert.equal(Object.keys(projectCollection(c,{...f,full:true}).people).length,9);
+  f.degrees.clear();
+  f.people.add('p3');
+  const pair = projectCollection(c,f);
+  assert.deepEqual(Object.keys(pair.people),['p0','p2','p3']);
+  for (const showTimeline of [true,false]) {
+    const chart = calculateLayout(pair,{rootId:pair.activeRootId,showSpouses:true,showTimeline});
+    assert.deepEqual(new Set(chart.nodes.map(n=>n.id)),new Set(['p0','p2','p3']));
+  }
 });
 
 test('register starts position independent branches without persisting generated titles', () => {
