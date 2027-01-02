@@ -92,6 +92,17 @@ test('the 1876 register separates adjacent owners and connects independently ide
 });
 test('reviewed names and native places agree across their printed witnesses',()=>{
   const row=id=>corpus.find(r=>r.id===id);
+  for(const [jc,jz,name,pid] of [['jc-078-001','jz-019-297','趙鑾揚','llp-11014'],
+                               ['jc-094-339','jz-023-475','徐堉','llp-11264'],
+                               ['jc-110-237','jz-029-085','倪文焌','llp-11512'],
+                               ['jc-354-117','jz-046-139','查乘漢','llp-15886']]){
+    assert.equal(row(jz).same_as,jc);
+    for(const id of [jc,jz]){
+      assert.deepEqual([row(id).name,row(id).person_id],[name,pid]);
+      assert.ok(!row(id).pending_review);
+    }
+  }
+  assert.notEqual(row('jc-094-339').person_id,row('gx1877u-003-379').person_id);
   for(const id of ['jc-118-001','jz-030-561']){
     assert.deepEqual([row(id).name,row(id).person_id],['談長康','llp-11636']);
     assert.ok(!row(id).pending_review);
@@ -110,6 +121,35 @@ test('reviewed names and native places agree across their printed witnesses',()=
   assert.equal(row('jq1816-001-051-3').label,'〔宛平〕章誥');
   assert.equal(row('jz-094-485').label,'〔天津〕華學涑');
   assert.equal(row('jz-098-129').label,'〔天津〕華俊篪');
+  assert.equal(row('jz-094-017').label,'〔天津〕趙毓煊');
+  assert.equal(row('jz-097-353').label,'〔天津〕王廷棻');
+  assert.notEqual(row('jz-097-353').person_id,row('hxb1789-004-076-3').person_id);
+  assert.equal(row('jz-098-275').label,'〔天津〕石作棫');
+  for(const id of ['jc-087-077','jz-021-575'])assert.equal(row(id).label,'〔定州〕王延綸');
+  assert.equal(row('jz-021-575').same_as,'jc-087-077');
+  assert.equal(row('jz-097-041').label,'〔欒城〕許式槤');
+  assert.equal(row('mj1861-001-046-2').label,'〔定州〕楊植隰');
+  assert.equal(row('bq1881-001-180').label,'〔定州〕張兆鏞');
+  const shen=row('jz-098-475');
+  assert.equal(shen.label,'〔天津〕沈士鑅');
+  assert.equal(shen.same_as,'gx1880n-004-137');
+  assert.equal(shen.person_id,row(shen.same_as).person_id);
+  for(const [name,source,copies] of [
+    ['曹寯瀛','jc-052-431',['jz-012-595','gx1883h-003-067']],
+    ['嚴修','gx1883h-004-327',['jz-098-491']]
+  ]){
+    const records=corpus.filter(r=>r.name===name&&r.xian==='天津縣');
+    assert.equal(records.length,1+copies.length);
+    assert.equal(new Set(records.map(r=>r.person_id)).size,1);
+    assert.equal(groupReprints(records).length,1);
+    for(const id of copies)assert.equal(row(id).same_as,source);
+  }
+  const liPeng=row('jz-097-287');
+  assert.equal(liPeng.label,'〔天津〕李鵬池');
+  assert.deepEqual(searchIndex([liPeng])('李鳳池'),[liPeng]);
+  const xin=row('dc1844-002-050');
+  assert.deepEqual([xin.name,xin.preferred_name],['辛榞','辛家彥']);
+  assert.equal(xin.person_id,row('jz-097-323').person_id);
   for(const id of ['jc-174-001','jz-040-453','jn1885-001-097']){
     const r=row(id);
     assert.equal(r.name,'詹鼐');
