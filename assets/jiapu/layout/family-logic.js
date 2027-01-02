@@ -1453,13 +1453,18 @@ function registerGenerations(people, defaultRoot) {
         const value = resolve(parent);
         if (value) known.add(value + 1);
       }
+      // A reported descent can supply a display ordinal when the register
+      // has no stronger answer. Leave conflicting reports unnumbered.
+      const reported = new Set();
       for (const claim of p.ancestorClaims || []) {
-        if (claim.status !== 'accepted' || !Number.isSafeInteger(claim.generationGap) || claim.generationGap < 2) continue;
+        if (claim.status !== 'accepted' && claim.status !== 'reported') continue;
+        if (!Number.isSafeInteger(claim.generationGap) || claim.generationGap < 2) continue;
         if (p.register !== people[claim.ancestorId]?.register) continue;
         const value = resolve(claim.ancestorId);
-        if (value) known.add(value + claim.generationGap);
+        if (value) (claim.status === 'accepted' ? known : reported).add(value + claim.generationGap);
       }
-      if (known.size === 1) n = [...known][0];
+      const candidates = known.size ? known : reported;
+      if (candidates.size === 1) n = [...candidates][0];
     }
     visiting.delete(id);
     numbers.set(id, n);

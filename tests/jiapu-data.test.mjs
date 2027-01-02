@@ -170,7 +170,10 @@ test('named ancestors across missing generations remain distinct from parents an
     assert(!db.people.p6.bioFatherId);
     const chart = calculateLayout(db,{rootId:db.activeRootId,additionalRootIds:db.additionalRootIds,generationPeople:c.people,showGenerations:true});
     const n = chart.nodes.find(n=>n.id==='p6');
-    assert.equal(n.title,status==='accepted'?'七世':'');
+    assert.equal(n.title,'七世');
+    assert(n.isGeneration);
+    assert.equal(chart.nodes.find(n=>n.id==='p7').title,'八世');
+    assert(!c.people.p6.generation && !db.people.p6.generation);
     const gaps = chart.lines.filter(l=>l.isDescentGap);
     const end = gaps.find(l=>l.gapLabel);
     assert.equal(end.x+end.w,n.x);
@@ -184,6 +187,25 @@ test('named ancestors across missing generations remain distinct from parents an
   }
   assert.throws(()=>build({...claim,generationGap:1}));
   assert.throws(()=>build({...claim,from:'p3',to:'p0',status:'accepted'}));
+});
+
+test('reported generation is a same-register fallback and conflicting reports remain unresolved', () => {
+  const title = (claims,extra={}) => {
+    const c = collection();
+    c.people.p0.generation = 1;
+    const db = projectCollection(c,{full:true});
+    Object.assign(db.people.p6,{ancestorClaims:claims},extra);
+    const layout = calculateLayout(db,{rootId:db.activeRootId,additionalRootIds:db.additionalRootIds,showGenerations:true});
+    return layout.nodes.find(n=>n.id==='p6').title;
+  };
+  const report = {ancestorId:'p1',generationGap:3,status:'reported'};
+  const other = {...report,generationGap:4};
+  assert.equal(title([report]),'五世');
+  assert.equal(title([report,other]),'');
+  assert.equal(title([report,{...other,status:'accepted'}]),'六世');
+  assert.equal(title([report],{generation:9}),'九世');
+  assert.equal(title([report],{register:'other'}),'');
+  assert.equal(title([{...report,status:'proposed'}]),'');
 });
 
 test('detached great-grandsons pack like sons without creating parent links', () => {
@@ -225,7 +247,9 @@ test('detached great-grandsons pack like sons without creating parent links', ()
       assert.equal(end.x+end.w,node.x+(showTimeline ? 2 : 0));
       assert.equal(end.y,node.y+node.h/2);
       assert(!layout.lines.some(l=>l.childId===id));
-      assert(!people[id].bioFatherId && !node.title);
+      assert(!people[id].bioFatherId && !people[id].generation && !people[id].title);
+      assert.equal(node.title,'五世');
+      assert(node.isGeneration);
     }
     assert.deepEqual(people.younger.children,['son']);
   }
