@@ -1795,6 +1795,25 @@ test('ancestral addresses retain their spelling and target the attested district
     assert.equal(parts.at(-1).key,geoPath(p).join('/'));
   }
 });
+test('真定府 and 正定府 share one prefecture filter and keep the printed names',()=>{
+  const old=corpus.find(r=>r.id==='kx1682-001-069-2');
+  const newer=corpus.find(r=>r.id==='jz-097-041');
+  const rows=[old,newer,{...old,id:'copy'},corpus.find(r=>r.id==='jz-098-491')];
+  const expected=rows.slice(0,3);
+  assert.deepEqual(geoPath(old),['直隸','正定府','真定縣']);
+  assert.equal(canonicalGeoKey('直隸/真定府/真定縣'),'直隸/正定府/真定縣');
+  assert.deepEqual(registrationParts(old,registration(old))[1],{text:'真定府',key:'直隸/正定府'});
+  for(const fu of ['真定府','正定府']){
+    const result=filterRows(rows,{geo:['直隸/'+fu]});
+    assert.deepEqual(result.hits,expected);
+    assert.deepEqual(filterRows(rows,{fu}).hits,expected);
+    assert.deepEqual(searchIndex(rows)(fu),expected);
+    const branches=result.tree.find(n=>n.name==='直隸').children;
+    assert.deepEqual(branches.filter(n=>/^[真正]定府$/.test(n.name)).map(n=>[n.name,n.n]),[['正定府',2]]);
+  }
+  assert.deepEqual(filterRows(rows,{geo:['直隸/真定府/欒城縣']}).hits,[newer]);
+  assert.equal(old.fu,'真定府');
+});
 test('each visible place level selects a prefix of the same indexed address',()=>{
   for(const r of corpus){
     const parts=registrationParts(r,registration(r));

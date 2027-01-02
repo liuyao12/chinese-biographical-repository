@@ -12,6 +12,7 @@ variants.set('榘','矩');
 variants.set('衞','衛');
 variants.set('贽','贄');
 variants.set('边','邊');
+variants.set('鹏','鵬');
 export const schoolMatches=(name,query)=>fold(name).includes(fold(query.trim()));
 const fold = s => Array.from(foldVariants(s.normalize('NFC')), c => variants.get(c) || c).join('').replace(/[〔〕]/g,'').toLowerCase();
 export function registration(r,asPrinted=false) {
@@ -51,9 +52,12 @@ function locations(r,scope) {
   if (scope==='祖籍') return others.filter(p=>['祖籍','原籍'].includes(p.role));
   return others.filter(p=>p.role===scope);
 }
+// Keep the printed prefecture on the witness. Only the filter shares a key.
+const prefectureKey=name=>name==='真定府'||name==='眞定府'?'正定府':name;
 function placeKeys(p) {
   const area=region(p), local=p.district||district(p);
-  return [p.banner,p.place||registration(p),registration(p,true),p.wording,p.role,registerType(p),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
+  const alternate=prefectureKey(p.fu)==='正定府' && registration({...p,fu:p.fu==='正定府'?'真定府':'正定府'});
+  return [p.banner,p.place||registration(p),alternate,registration(p,true),p.wording,p.role,registerType(p),registrationKeys[p.ji],p.banner && '旗籍',p.banner && 'qiji',local,
     romanized[p.sheng],romanized[area],area && [area,p.fu,p.zhou,p.ting,p.xian||p.district,p.ji].join(''),
     area && local && area+local,p.sheng && local && p.sheng+local,area && local && [area,p.fu==='順天'?'順天府':p.fu,local,p.ji].join('')];
 }
@@ -166,7 +170,7 @@ function matchPlaces(r,scope,terms,people,includeKin=true) {
 const termsFor=query=>fold(query.trim()).replace(/(始遷祖|始祖)[:：]\s*/gu,'$1').split(/\s+/u).filter(Boolean).map(t=>
   t[2]==='省' && Object.hasOwn(romanized,t.slice(0,2)) ? t.slice(0,2)+t.slice(3) : t);
 
-const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':p.fu||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
+const fields = {sheng:p=>region(p),fu:p=>p.fu==='順天'?'順天府':prefectureKey(p.fu)||(p.xian&&p.zhou?'直隸'+p.zhou.replace(/^直隸/,''):null),district:p=>p.district||district(p),
   surname:(_,r)=>surnameKey(r),ji:(p,r)=>p===r&&r.banner ? ['旗籍',r.ji].filter(Boolean) : [registerType(p)].filter(Boolean)};
 const parents = {sheng:['surname','ji'],fu:['sheng','surname','ji'],district:['sheng','fu','surname','ji'],
   surname:['sheng','fu','district','ji'],ji:['sheng','fu','district','surname']};
@@ -175,7 +179,7 @@ const address=p=>p.place||registration({...p,ji:null});
 // 直隸太倉州 and 太倉直隸州 share a filter with 太倉州. The province
 // 直隸, the printed spelling, and any intervening prefecture are retained.
 function jurisdiction(name,i) {
-  return i && name.endsWith('州') ? name.replace(/^直隸(?=.+州$)/u,'').replace(/直隸州$/u,'州') : name;
+  return i && name.endsWith('州') ? name.replace(/^直隸(?=.+州$)/u,'').replace(/直隸州$/u,'州') : prefectureKey(name);
 }
 export function canonicalGeoKey(key) {
   // Older bookmarks could end in the current officer's name or the
@@ -274,6 +278,7 @@ export function registrationParts(p,text,branches) {
   let rest=text;
   for(const [i,level] of path.entries()) {
     const forms=[level];
+    if(level==='正定府') forms.push('真定府','眞定府');
     if(i===0) {
       if(p.sheng) forms.push(p.sheng);
       if(p.role && level==='奉天') forms.push('盛京');
@@ -364,7 +369,7 @@ export function geographyTree(matches,selected,branches) {
       for(const key of legacy)if(old===key||old.startsWith(key+'/'))insert(key.split('/'),id);
     }
   }
-  for(const key of selected) insert(key.split('/'));
+  for(const key of selected) insert(canonicalGeoKey(key).split('/'));
   function sorted(level,parent='') {
     const order=parent==='旗籍'?divisions:/^旗籍\/[^/]+$/.test(parent)?colors:[];
     const rank=name=>order.includes(name)?order.indexOf(name):order.length;
@@ -518,6 +523,7 @@ function schoolFacet(choice,kind){
 export function filterRows(rows,state,query='',people=byPerson(rows)) {
   const terms=termsFor(query);
   if(state.geo?.length)state={...state,geo:state.geo.map(canonicalGeoKey)};
+  if(state.fu)state={...state,fu:prefectureKey(state.fu)};
   if(state.surname) state={...state,surname:clanLookup(rows).canonical(state.surname)};
   const types=[state.ji].flat().filter(Boolean);
   const choices=[state.year].flat().filter(Boolean).map(String);

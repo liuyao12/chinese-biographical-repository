@@ -575,12 +575,12 @@ async function open() {
   const legacy=['sheng','fu','district'].filter(k=>params.get(k));
   if(!state.geo.length && legacy.length) {
     const matches=filterRows(rows,Object.fromEntries(legacy.map(k=>[k,params.get(k)]))).hits;
-    const last=params.get(legacy.at(-1)).replace(/^直隸(?=.+州$)/,'');
+    const last=canonicalGeoKey(params.get(legacy.at(-1))).replace(/^直隸(?=.+州$)/,'');
     state.geo=[...new Set(matches.map(p=>{
       const path=geoPath(p),index=path.indexOf(last);
       return path.slice(0,index<0?path.length:index+1).join('/');
     }))];
-    if(!state.geo.length) state.geo=[legacy.map(k=>params.get(k)).join('/')];
+    if(!state.geo.length) state.geo=[canonicalGeoKey(legacy.map(k=>params.get(k)).join('/'))];
   }
   const expanded=new Set(['旗籍']);
   for(const key of state.geo) {
