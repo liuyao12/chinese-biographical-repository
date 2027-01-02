@@ -130,6 +130,12 @@ test('reviewed names and native places agree across their printed witnesses',()=
   assert.equal(row('jz-097-041').label,'〔欒城〕許式槤');
   assert.equal(row('mj1861-001-046-2').label,'〔定州〕楊植隰');
   assert.equal(row('bq1881-001-180').label,'〔定州〕張兆鏞');
+  const huangShouYan=['jc-084-131','jc-281-027','jz-021-109'].map(row);
+  for(const r of huangShouYan)assert.deepEqual([r.person_id,r.label],['llp-11108','〔山陰〕黃壽兖']);
+  assert.equal(huangShouYan[2].same_as,huangShouYan[0].id);
+  assert.equal(groupReprints(huangShouYan).length,2);
+  const findHuang=searchIndex(huangShouYan);
+  for(const name of ['黃壽兖','黃壽兗'])assert.deepEqual(findHuang(name),huangShouYan);
   const shen=row('jz-098-475');
   assert.equal(shen.label,'〔天津〕沈士鑅');
   assert.equal(shen.same_as,'gx1880n-004-137');
