@@ -380,6 +380,11 @@ function article(id,hits,rows,query) {
       fields(multi?variants.get(row.id):info,!multi,notes,row.pending_review,row)+
       '<div class="session" lang="zh-Hant">'+summary+'</div><div class="source">'+source+'</div></div>').join('')+'</article>';
 }
+function witnessNames(row) {
+  // A profile's original name can already be the entire printed heading.
+  return row.names.filter(n=>!(n.kind==='原名'&&row.preferred_name&&
+    (n.form===row.name||(row.surname||'')+n.form===row.name))).map(n=>n.kind+n.form);
+}
 function witnessParts(r,multi,timeline,combined) {
   const checks=r.external?'<details class="register"><summary>'+ui('Register comparisons')+'</summary>'+
     r.external.map(c=>'<p>'+h(sourceLabels.get(c.source)??'《'+c.source+'》')+h(c.locator)+'<br>'+h(c.reading)+'</p>').join('')+'</details>':'';
@@ -407,7 +412,7 @@ function witnessParts(r,multi,timeline,combined) {
     h(bookLabel(s))+(s.volume==null?'':'<br>'+cite(s))+(s.name===r.name?'':'<small>'+h(s.name)+'</small>')+'</div>').join('');
   const raw=multi||r.sources.length>1?'<details class="original"><summary>'+ui('Show all readings')+'</summary>'+
     r.sources.map(s=>'<p>'+(r.sources.length>1?h(bookLabel(s))+cite(s)+' · ':'')+
-      h([s.name,...s.names.map(n=>n.kind+n.form),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place,...(s.schools||[]).map(x=>x.wording)].filter(Boolean).join('、'))+
+      h([s.name,...witnessNames(s),s.rank_text,s.birth_text||s.age_text,s.banner||registration(s,true)||s.short_place,...(s.schools||[]).map(x=>x.wording)].filter(Boolean).join('、'))+
       (s.pending_review?'<small>'+ui('Reading under review')+'</small>':'')+'</p>').join('')+'</details>':'';
   const preview=r.sources.find(s=>openingPage(s))||r;
   return {row:r,notes,summary,heading,session,directory,

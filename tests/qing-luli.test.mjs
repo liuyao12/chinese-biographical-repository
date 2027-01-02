@@ -184,6 +184,13 @@ test('reviewed names and native places agree across their printed witnesses',()=
   const xin=row('dc1844-002-050');
   assert.deepEqual([xin.name,xin.preferred_name],['辛榞','辛家彥']);
   assert.equal(xin.person_id,row('jz-097-323').person_id);
+  const xinRecords=[xin,row('jz-097-323')];
+  const xinProfile=comparePerson(xinRecords,registration).info;
+  assert.equal(xinProfile.title,'〔天津〕辛家彥');
+  assert.deepEqual(xinProfile.names,[{kind:'原名',form:'榞'}]);
+  const findXin=searchIndex(xinRecords);
+  for(const query of ['辛家彥','辛榞','原名榞'])assert.deepEqual(findXin(query),xinRecords);
+  assert.deepEqual(findXin('改名榞'),[]);
   for(const id of ['jc-174-001','jz-040-453','jn1885-001-097']){
     const r=row(id);
     assert.equal(r.name,'詹鼐');
@@ -1092,6 +1099,7 @@ test('later names lead the person heading while individual exam names stay searc
   const early=records.find(r=>r.id==='dc1844-003-038');
   const {info,variants}=comparePerson(records,registration);
   assert.equal(info.title,'〔錢塘〕許彭壽');
+  assert.deepEqual(info.names.filter(n=>['原名','改名'].includes(n.kind)),[{kind:'原名',form:'壽身'}]);
   assert.equal(variants.get(early.id).title,'〔錢塘〕許壽身');
   assert.equal(comparePerson([early],registration).info.examName,'許壽身');
   const search=searchIndex(records);
@@ -1140,6 +1148,7 @@ test('later Guo heading and 1835 father and son retain the register readings',()
   const info=comparePerson([guo],registration).info;
   assert.equal(info.title,'〔蘭谿〕郭鳳恩');
   assert.equal(info.examName,'郭鳳峻');
+  assert.deepEqual(info.names.map(n=>n.kind+n.form),['原名鳳峻','字廷秀','號亦梧']);
   assert.deepEqual(guo.names.map(x=>x.kind+x.form),['改名鳳恩','字廷秀','號亦梧']);
   for (const name of ['郭鳳峻','郭鳳恩']) assert.ok(searchIndex(corpus)(name).some(x=>x.id===guo.id));
   const father=get('dw1835-001-037-2'),son=get('dw1835-001-039-2');
@@ -1797,6 +1806,16 @@ test('孫慶咸 shows 原名光烈 and keeps the original 1844 heading',()=>{
   const find=searchIndex([sun]);
   for(const q of ['孫慶咸','孫光烈','原名光烈','原名孫光烈'])assert.deepEqual(find(q),[sun]);
   assert.deepEqual(find('改名光烈'),[]);
+});
+test('later headings preserve intermediate names, distinct variants and unverified readings',()=>{
+  const get=id=>corpus.find(r=>r.id===id);
+  const names=r=>comparePerson([r],registration).info.names.map(n=>n.kind+n.form);
+  assert.deepEqual(names(get('dc1844-002-049-3')),['原名普潤','改名譽芬']);
+  assert.deepEqual(names(get('dc1844-002-057-6')),['原名保生','字鶴年','號介眉','改名燁林']);
+  assert.deepEqual(names(get('jc-016-383')).filter(n=>n.startsWith('原名')),['原名寶衡']);
+  const zhang=get('dc1844-003-036-4');
+  assert.deepEqual(searchIndex([zhang])('原名玠'),[zhang]);
+  assert.deepEqual(names({...zhang,preferred_name:null}),['改名庭學']);
 });
 test('different headwords stay attached to the relevant witnesses',()=>{
   const [a,b]=searchIndex(corpus)('湯祖壽');

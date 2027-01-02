@@ -87,6 +87,18 @@ function rowKeys(row) {
   }
   return cache.get(row);
 }
+// A biography leads with the reviewed later name. Keep the register's
+// wording on its source row, including any other changes of name.
+function biographyNames(r) {
+  const later=r.preferred_name;
+  if(!later||later===r.name)return r.names;
+  const names=r.names.filter(n=>!(['改名','更名'].includes(n.kind)&&
+    (n.form===later||(r.surname||'')+n.form===later)));
+  const attested=names.length!==r.names.length||r.external?.some(c=>c.later_name===later);
+  if(!attested||names.some(n=>['原名','本名','榜名'].includes(n.kind)))return names;
+  const form=r.surname&&r.name.startsWith(r.surname)?r.name.slice(r.surname.length):r.name;
+  return [{kind:'原名',form},...names];
+}
 // Explicit name changes and headwords follow a reviewed person ID.
 // Courtesy names, sobriquets and other readings stay with their witness.
 function identityNames(r) {
@@ -96,6 +108,10 @@ function identityNames(r) {
     if(r.surname)out.push(r.surname+r.posthumous+'公');
   }
   const formsToIndex=[...r.names];
+  if(r.preferred_name&&!r.external?.some(c=>c.later_name===r.preferred_name)){
+    const original=biographyNames(r).find(n=>n.kind==='原名');
+    if(original&&!r.names.includes(original))formsToIndex.push(original);
+  }
   for(const {later_name} of r.external||[]) if(later_name) {
     const given=name=>r.surname&&name.startsWith(r.surname)?name.slice(r.surname.length):name;
     // Only a distinct original name makes the printed heading an intermediate name.
@@ -749,9 +765,10 @@ export function comparePerson(rows,location) {
   const same=f=>rows.every(r=>f(r)===f(first));
   const values=f=>[...new Set(rows.map(f).filter(Boolean))];
   const ranks=values(r=>r.rank_text),ages=values(r=>r.age_text),types=values(r=>r.ji);
-  const allNames=rows.flatMap(r=>r.names);
+  const nameLists=rows.map(biographyNames);
+  const allNames=nameLists.flat();
   const common=allNames.filter((n,i)=>allNames.findIndex(m=>m.kind===n.kind&&m.form===n.form)===i &&
-    rows.every(r=>!r.names.some(m=>m.kind===n.kind)||r.names.some(m=>m.kind===n.kind&&m.form===n.form)));
+    nameLists.every(names=>!names.some(m=>m.kind===n.kind)||names.some(m=>m.kind===n.kind&&m.form===n.form)));
   const sameName=same(r=>r.name), sameLabel=same(r=>r.label);
   const address=r=>location({...r,ji:null});
   const places=rows.filter(r=>address(r)).map(row=>({row,path:geoPath(row)}));
@@ -781,9 +798,9 @@ export function comparePerson(rows,location) {
     birth:time?dob.birth_text:day?dob.birth_text?.replace(/.時生?$/u,''):'',
     age:ages.length===1?ages[0]:''
   };
-  const variants=new Map(rows.map(r=>[r.id,{
+  const variants=new Map(rows.map((r,i)=>[r.id,{
     title:sharedTitle?'':r.label,
-    names:r.names.filter(n=>!common.some(m=>m.kind===n.kind&&m.form===n.form)),
+    names:nameLists[i].filter(n=>!common.some(m=>m.kind===n.kind&&m.form===n.form)),
     place:place?(ji?'':r.ji||''):address(r)+(r.ji||''),
     rank:ranks.length<=1?'':r.rank_text,
     year:day?null:r.birth_year,basis:day?null:r.birth_basis,
