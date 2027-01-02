@@ -501,14 +501,59 @@ function normalizeRankText(rank) {
   return text;
 }
 
-// Use the first character of a Ming or Qing reign for an exact exam year.
-const EXAM_REIGNS = [
-  [1368,'洪'],[1399,'建'],[1403,'永'],[1425,'洪'],[1426,'宣'],[1436,'正'],
-  [1450,'景'],[1457,'天'],[1465,'成'],[1488,'弘'],[1506,'正'],[1522,'嘉'],
-  [1567,'隆'],[1573,'萬'],[1620,'泰'],[1621,'天'],[1628,'崇'],[1644,'順'],
-  [1662,'康'],[1723,'雍'],[1736,'乾'],[1796,'嘉'],[1821,'道'],[1851,'咸'],
-  [1862,'同'],[1875,'光'],[1909,'宣']
+// Single annual chronology used by both the degree abbreviations and ruler.
+// https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&la=0&page=6&powerMode=0
+const MING_QING_REIGNS = [
+  [1368,'洪武'],[1399,'建文'],[1403,'永樂'],[1425,'洪熙'],[1426,'宣德'],[1436,'正統'],
+  [1450,'景泰'],[1457,'天順'],[1465,'成化'],[1488,'弘治'],[1506,'正德'],[1522,'嘉靖'],
+  [1567,'隆慶'],[1573,'萬曆'],[1620,'泰昌'],[1621,'天啟'],[1628,'崇禎'],[1644,'順治'],
+  [1662,'康熙'],[1723,'雍正'],[1736,'乾隆'],[1796,'嘉慶'],[1821,'道光'],[1851,'咸豐'],
+  [1862,'同治'],[1875,'光緒'],[1909,'宣統']
 ];
+
+// Longer periods in the earlier part of the chart, following the bundled
+// cn-era chronology. Explicit exclusive ends leave omitted short reigns blank.
+const EARLY_REIGNS = [
+  [806,821,'元和'],[827,836,'大和'],[836,841,'開成'],[841,847,'會昌'],[847,860,'大中'],
+  [860,874,'咸通'],[874,880,'乾符'],[915,921,'貞明'],[936,944,'天福'],[954,960,'顯德'],
+  [963,968,'乾德'],[968,976,'開寶'],[976,984,'太平興國'],[990,995,'淳化'],[998,1004,'咸平'],
+  [1008,1017,'大中祥符'],[1017,1022,'天禧'],[1023,1032,'天聖'],[1041,1049,'慶曆'],
+  [1049,1054,'皇祐'],[1056,1064,'嘉祐'],[1068,1078,'熙寧'],[1078,1086,'元豐'],[1086,1094,'元祐'],
+  [1102,1107,'崇寧'],[1111,1118,'政和'],[1119,1126,'宣和'],[1131,1163,'紹興'],
+  [1165,1174,'乾道'],[1174,1190,'淳熙'],[1190,1195,'紹熙'],[1195,1201,'慶元'],
+  [1208,1225,'嘉定'],[1228,1234,'紹定'],[1241,1253,'淳祐'],[1253,1259,'寶祐'],
+  [1260,1265,'景定'],[1265,1275,'咸淳'],[1279,1295,'至元'],[1297,1308,'大德'],
+  [1314,1321,'延祐'],[1324,1328,'泰定'],[1335,1341,'至元'],[1341,1368,'至正']
+];
+
+function buildReignBands(layout, offset = 0) {
+  const {timelineStartYear: first, timelineYearWidth: step, maxR} = layout;
+  if (!Number.isFinite(first) || !(step > 0) || !(maxR > 0)) return [];
+  const palette = [
+    ['#fcf8ef','#e7d9be','#80622f'], ['#f6f9f7','#d0e0da','#416961'],
+    ['#f4f1f7','#ded6e6','#715b81'], ['#f1f7f6','#c9dfdb','#386b61'],
+    ['#e6dbbf','#d5be8e','#725522']
+  ];
+  const bands = [];
+  const x = year => 40 + offset + (year-first)*step;
+  function band(from,to,label,tone) {
+    const left = Math.max(0,x(from)), right = Math.min(maxR,x(to));
+    if (right <= left || (from < 1368 && right-left < 24)) return;
+    const [fill,edge,ink] = palette[tone];
+    // Keep short reigns at their true scale. Only their lettering can
+    // extend beyond the edges. Give 天啟 room next to the half-year strip.
+    const center = (left+right)/2 + (label === '天啟' ? 6 : 0);
+    bands.push({label,x:left,w:right-left,center,fill,edge,ink});
+  }
+  EARLY_REIGNS.forEach(([from,to,label],i)=>band(from,to,label,i%2 ? 1 : 2));
+  // Split the 1620 cell for display only. Keep integer exam years unchanged.
+  const boundary = i => MING_QING_REIGNS[i]?.[0] === 1620 ? 1620.5 : MING_QING_REIGNS[i]?.[0] || 1912;
+  MING_QING_REIGNS.forEach(([start,label],i)=>{
+    const from = boundary(i), to = boundary(i+1);
+    band(from,to,label,to-from <= 1 ? 4 : (start < 1644 ? 0 : 2) + i%2);
+  });
+  return bands;
+}
 
 function degreeLabel(events) {
   const exams = (events || []).filter(e => e && (!e.status || e.status === 'accepted'));
@@ -516,9 +561,9 @@ function degreeLabel(events) {
   if (!exam) return '';
   const year = Number(exam.year);
   if (!Number.isInteger(year) || !year || year >= 1912) return exam.name;
-  for (let i = EXAM_REIGNS.length - 1; i >= 0; i--) {
-    const [start, prefix] = EXAM_REIGNS[i];
-    if (year >= start) return prefix + (year - start + 1) + exam.name;
+  for (let i = MING_QING_REIGNS.length - 1; i >= 0; i--) {
+    const [start, name] = MING_QING_REIGNS[i];
+    if (year >= start) return name[0] + (year - start + 1) + exam.name;
   }
   return year + exam.name;
 }
@@ -3866,4 +3911,4 @@ function calculateLayout(db, config) {
   };
 }
 
-export { descentTerm, calculateLayout, prepareLayout, formatHometown, getHometownDisplay, getTreeDisplayName, getTreeDisplayParts, getTitleAtYear, getTitleTransitions };
+export { buildReignBands, descentTerm, calculateLayout, prepareLayout, formatHometown, getHometownDisplay, getTreeDisplayName, getTreeDisplayParts, getTitleAtYear, getTitleTransitions };

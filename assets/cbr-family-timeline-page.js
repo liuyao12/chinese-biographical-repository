@@ -6,7 +6,7 @@ import {timelineName, timelineURL} from './cbr-family-timeline.js';
 import {titleFirstLabel} from './jiapu/layout/contextual-dynasty-title.js';
 import {timelineProfile} from './cbr-timeline-events.js';
 import {eventGroup} from './jiapu-profile-events.js';
-import {calculateLayout} from './jiapu/layout/family-logic.js';
+import {buildReignBands, calculateLayout} from './jiapu/layout/family-logic.js';
 import {branchExpansion, counterpart, occurrenceKey} from './jiapu-relationships.js';
 import {displayPerson, editorValues, eventColor, eventEditor, hydratePlaces, hydrateRelatives, personLabel, profileEditor, profilePanel} from './jiapu-profile-panel.js';
 import {discardLocal, readLocal, saveLocal} from './jiapu-local-profile.js';
@@ -41,6 +41,7 @@ let unit = displayUnit();
 let viewportWidth = window.innerWidth;
 
 const px = value => value * unit + 'px';
+const reignHeight = 68;
 const yearLabel = year => year < 0 ? t('{year} BCE', {year:-year}) : String(year);
 const statusText = (text, params) => bindText(status, text, params);
 
@@ -95,7 +96,8 @@ function layoutFor(db, state) {
     for (const row of [...layout.nodes, ...layout.lines, ...layout.rulerTicks]) row.x += offset;
     layout.maxR += offset;
   }
-  return {...layout, expansion, rulerOffset:offset + jiapuNode.leftPad + layout.timelineYearWidth / 2};
+  const reigns = state.collection && view.showTimeline ? buildReignBands(layout,offset) : [];
+  return {...layout, reigns, expansion, rulerOffset:offset + jiapuNode.leftPad + layout.timelineYearWidth / 2};
 }
 
 // Measure in Jiāpu layout units. The earliest ancestor can be many screens
@@ -105,7 +107,8 @@ function focusFrame(nodes, focusId, rootId) {
   if (!focus) return null;
   const root = nodes.find(node => node.id === rootId);
   const width = viewport.clientWidth / unit;
-  const height = viewport.clientHeight / unit - jiapuNode.rulerHeight;
+  const height = viewport.clientHeight / unit - jiapuNode.rulerHeight -
+    (session?.layout?.reigns?.length ? reignHeight : 0);
   const margin = 24;
   const x = focus.x + jiapuNode.leftPad;
   const y = focus.y + jiapuNode.topGap;
@@ -236,8 +239,17 @@ function edgesHTML(lines) {
   }).join('');
 }
 
+function reignHTML(reigns,labels) {
+  return reigns.map(band => {
+    const style = 'left:' + px(band.x) + ';width:' + px(band.w) +
+      ';background:' + band.fill + ';color:' + band.ink + ';--edge:' + band.edge;
+    const name = labels ? '<span style="left:' + px(band.center-band.x) + '">' + h(band.label) + '</span>' : '';
+    return '<div class="reign-band" data-reign="' + h(band.label) + '" style="' + style + '">' + name + '</div>';
+  }).join('');
+}
+
 function chartHTML(state) {
-  const {maxR, maxH, rulerTicks, nodes, lines} = state.layout;
+  const {maxR, maxH, rulerTicks, nodes, lines, reigns} = state.layout;
   // Generation stripes refer only to this register.
   const byBranch = state.collection && !view.showTimeline;
   const bands = byBranch ? rulerTicks.filter(tick => !tick.tone).map(tick =>
@@ -246,11 +258,18 @@ function chartHTML(state) {
     state.collection.manifest.groups[state.registerKey] + ' · 世次' : '世次依原譜') + '</span>' : rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
     '" style="left:' + px(tick.x + jiapuNode.leftPad + jiapuNode.yearWidth / 2) + '" title="' +
     h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + (view.showTimeline ? Math.abs(tick.label) : h(tick.label)) + '</span>').join('');
-  return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH) +
-    ';--jiapu-unit:' + unit + 'px">' + bands + edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('') +
+  const pad = reigns.length ? reignHeight : 0;
+  const strip = pad ? '<div class="reign-strip">' + reignHTML(reigns,true) + '</div>' : '';
+  const history = pad ? '<div class="reign-background" aria-hidden="true">' + reignHTML(reigns,false) + '</div>' : '';
+  const bottom = pad ? '<div class="timeline-axis lower-axis" aria-hidden="true" style="height:' +
+    px(jiapuNode.rulerHeight) + '">' + strip + ticks + '</div>' : '';
+  const tree = edgesHTML(lines) + nodes.map(node => nodeHTML(state, node)).join('');
+  return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH + pad*2) +
+    ';--jiapu-unit:' + unit + 'px;--reign-height:' + px(pad) + '">' + bands + history +
+    (pad ? '<div class="reign-content">' + tree + '</div>' : tree) +
     '<div id="asof-line" hidden></div><div class="timeline-axis" title="' +
     h(t('Select or drag a year on the ruler')) + '" style="height:' + px(jiapuNode.rulerHeight) + '">' +
-    ticks + '<span id="asof-handle" hidden></span></div></div>';
+    ticks + '<span id="asof-handle" hidden></span>' + strip + '</div>' + bottom + '</div>';
 }
 
 function dateRows(label, entries) {

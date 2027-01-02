@@ -1,8 +1,27 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {collectionTree, degreeMatch, initialFilters, projectCollection, loadCollection, collectionPanel} from '../assets/jiapu-data.js';
-import {calculateLayout} from '../assets/jiapu/layout/family-logic.js';
+import {buildReignBands,calculateLayout,getTreeDisplayParts} from '../assets/jiapu/layout/family-logic.js';
 import {parseCollection,registerViews} from '../assets/jiapu/collection.js';
+
+test('reign bands keep every Ming and Qing reign, including half a year for 泰昌',()=>{
+  const layout={timelineStartYear:1320,timelineYearWidth:6,maxR:4000};
+  const bands=buildReignBands(layout,12);
+  const mingQing=bands.slice(-27);
+  assert.equal(mingQing.map(b=>b.label).join(' '),'洪武 建文 永樂 洪熙 宣德 正統 景泰 天順 成化 弘治 正德 嘉靖 隆慶 萬曆 泰昌 天啟 崇禎 順治 康熙 雍正 乾隆 嘉慶 道光 咸豐 同治 光緒 宣統');
+  assert.equal(mingQing[0].x,52+(1368-1320)*6);
+  assert.equal(mingQing[3].w,6);
+  assert.equal(mingQing[14].x,52+(1620.5-1320)*6);
+  assert.equal(mingQing[14].w,3);
+  assert.equal(mingQing[26].w,18);
+  for (const [i,b] of mingQing.entries()) if(i) {
+    assert.equal(b.x,mingQing[i-1].x+mingQing[i-1].w);
+    assert(b.center-mingQing[i-1].center>=24);
+  }
+  assert(bands.slice(0,-27).every(b=>b.w>=24));
+  assert.deepEqual(buildReignBands({...layout,timelineStartYear:1950}),[]);
+  assert.equal(getTreeDisplayParts({events:[{year:1620,name:'舉人'}]}).addendum,'泰1舉人');
+});
 
 // Synthetic independent lines, a birth and succession pair, and a disputed link.
 const sources = [{id:'ref',title:'測試',url:'javascript:alert(1)'}];
