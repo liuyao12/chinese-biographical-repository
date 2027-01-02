@@ -501,9 +501,90 @@ function normalizeRankText(rank) {
   return text;
 }
 
+// Single annual chronology used by both the degree abbreviations and ruler.
+// https://dict.revised.moe.edu.tw/appendix.jsp?ID=3&la=0&page=6&powerMode=0
+const MING_QING_REIGNS = [
+  [1368,'洪武'],[1399,'建文'],[1403,'永樂'],[1425,'洪熙'],[1426,'宣德'],[1436,'正統'],
+  [1450,'景泰'],[1457,'天順'],[1465,'成化'],[1488,'弘治'],[1506,'正德'],[1522,'嘉靖'],
+  [1567,'隆慶'],[1573,'萬曆'],[1620,'泰昌'],[1621,'天啟'],[1628,'崇禎'],[1644,'順治'],
+  [1662,'康熙'],[1723,'雍正'],[1736,'乾隆'],[1796,'嘉慶'],[1821,'道光'],[1851,'咸豐'],
+  [1862,'同治'],[1875,'光緒'],[1909,'宣統']
+];
+
+// Longer periods in the earlier part of the chart, following the bundled
+// cn-era chronology. Explicit exclusive ends leave omitted short reigns blank.
+const EARLY_REIGNS = [
+  [806,821,'元和'],[827,836,'大和'],[836,841,'開成'],[841,847,'會昌'],[847,860,'大中'],
+  [860,874,'咸通'],[874,880,'乾符'],[915,921,'貞明'],[936,944,'天福'],[954,960,'顯德'],
+  [963,968,'乾德'],[968,976,'開寶'],[976,984,'太平興國'],[990,995,'淳化'],[998,1004,'咸平'],
+  [1008,1017,'大中祥符'],[1017,1022,'天禧'],[1023,1032,'天聖'],[1041,1049,'慶曆'],
+  [1049,1054,'皇祐'],[1056,1064,'嘉祐'],[1068,1078,'熙寧'],[1078,1086,'元豐'],[1086,1094,'元祐'],
+  [1102,1107,'崇寧'],[1111,1118,'政和'],[1119,1126,'宣和'],[1131,1163,'紹興'],
+  [1165,1174,'乾道'],[1174,1190,'淳熙'],[1190,1195,'紹熙'],[1195,1201,'慶元'],
+  [1208,1225,'嘉定'],[1228,1234,'紹定'],[1241,1253,'淳祐'],[1253,1259,'寶祐'],
+  [1260,1265,'景定'],[1265,1275,'咸淳'],[1279,1295,'至元'],[1297,1308,'大德'],
+  [1314,1321,'延祐'],[1324,1328,'泰定'],[1335,1341,'至元'],[1341,1368,'至正']
+];
+
+function buildReignBands(layout, offset = 0) {
+  const {timelineStartYear: first, timelineYearWidth: step, maxR} = layout;
+  if (!Number.isFinite(first) || !(step > 0) || !(maxR > 0)) return [];
+  const palette = [
+    ['#fcf8ef','#e7d9be','#80622f'], ['#f6f9f7','#d0e0da','#416961'],
+    ['#f4f1f7','#ded6e6','#715b81'], ['#f1f7f6','#c9dfdb','#386b61'],
+    ['#e6dbbf','#d5be8e','#725522'],
+    ['#f6e6d5','#d9bb98','#875022'], ['#f2e3e8','#dbb7c6','#854458']
+  ];
+  const bands = [];
+  const x = year => 40 + offset + (year-first)*step;
+  function band(from,to,label,tone,position = x) {
+    const left = Math.max(0,position(from)), right = Math.min(maxR,position(to));
+    if (right <= left || (from < 1368 && right-left < 24)) return;
+    const [fill,edge,ink] = palette[tone];
+    // Keep short reigns at their true scale. Only their lettering can
+    // extend beyond the edges. Give 天啟 room next to the half-year strip.
+    const center = (left+right)/2 + (label === '天啟' ? 6 : 0);
+    bands.push({label,x:left,w:right-left,center,fill,edge,ink});
+  }
+  EARLY_REIGNS.forEach(([from,to,label],i)=>band(from,to,label,i%2 ? 1 : 2));
+  // Split the 1620 cell for display only. Keep integer exam years unchanged.
+  const boundary = i => MING_QING_REIGNS[i]?.[0] === 1620 ? 1620.5 : MING_QING_REIGNS[i]?.[0] || 1912;
+  MING_QING_REIGNS.forEach(([start,label],i)=>{
+    const from = boundary(i), to = boundary(i+1);
+    band(from,to,label,to-from <= 1 ? 4 : (start < 1644 ? 0 : 2) + i%2);
+  });
+  // In the original diagram modern events run tick to tick. A zero duration
+  // marks a single year with a line centered on its tick at every zoom.
+  const tick = year => x(year) + step/2;
+  band(1937,1945,'抗戰',5,tick);
+  const center = tick(1949);
+  if (center >= 0 && center < maxR) {
+    const ink = '#705169';
+    bands.push({label:'1949',x:center,w:0,center,fill:ink,edge:ink,ink});
+  }
+  band(1966,1976,'文革',6,tick);
+  return bands;
+}
+
+function degreeLabel(events) {
+  const exams = (events || []).filter(e => e && (!e.status || e.status === 'accepted'));
+  const exam = exams.find(e => /^(進士|进士)$/.test(e.name)) || exams.find(e => /^(舉人|举人)$/.test(e.name));
+  if (!exam) return '';
+  const year = Number(exam.year);
+  if (!Number.isInteger(year) || !year || year >= 1912) return exam.name;
+  for (let i = MING_QING_REIGNS.length - 1; i >= 0; i--) {
+    const [start, name] = MING_QING_REIGNS[i];
+    if (year >= start) return name[0] + (year - start + 1) + exam.name;
+  }
+  return year + exam.name;
+}
+
 function getPersonAddendum(p) {
   if (!p) return '';
-  return String(p.addendum || '').trim();
+  const note = String(p.addendum || '').trim();
+  // A manually qualified degree takes precedence over event formatting.
+  if (/[進进]士|[舉举]人/.test(note)) return note;
+  return [note, degreeLabel(p.events)].filter(Boolean).join(' ');
 }
 
 function isHanCharacter(char) {
@@ -544,7 +625,11 @@ function getTreeDisplayParts(p, showHometown, visibleFatherHometown, options = {
   const prefixClan = getPrefixClanName(p);
   const rank = normalizeRankText(p && p.rank);
   const rawAddendum = getPersonAddendum(p);
-  const addendum = truncateTreeAddendum(rawAddendum);
+  const degree = degreeLabel(p && p.events);
+  // Keep the complete degree after a long courtesy name or sobriquet.
+  const addendum = degree && rawAddendum.endsWith(degree)
+    ? [truncateTreeAddendum(rawAddendum.slice(0, -degree.length)), degree].filter(Boolean).join(' ')
+    : truncateTreeAddendum(rawAddendum);
   const title = normalizeDynastyTitle(typeof options.displayTitle === 'string'
     ? options.displayTitle : p && p.title);
   const nameText = prefixClan ? String(p.firstname || '').trim() || '氏' : rawName;
@@ -1394,6 +1479,80 @@ function prepareLayout(db) {
   return { db, ...runEstimation(db) };
 }
 
+// Only branch heads need a recorded starting generation. Keep unplaced
+// fragments unnumbered when a register supplies its own starting points.
+function registerGenerations(people, defaultRoot) {
+  const parents = new Map(), numbers = new Map(), visiting = new Set();
+  let anchored = false;
+  for (const p of Object.values(people)) {
+    if (p.generation) anchored = true;
+    for (const id of p.children || []) {
+      if (!parents.has(id)) parents.set(id, new Set());
+      parents.get(id).add(p.id);
+    }
+  }
+  function resolve(id) {
+    if (numbers.has(id)) return numbers.get(id);
+    const p = people[id];
+    if (!p || visiting.has(id)) return null;
+    visiting.add(id);
+    let n = Number.isSafeInteger(p.generation) && p.generation > 0 ? p.generation : null;
+    if (!anchored && id === defaultRoot) n = 1;
+    else if (!n) {
+      const upstream = new Set(parents.get(id));
+      if (p.bioFatherId) upstream.add(p.bioFatherId);
+      for (const father of p.adoptiveFatherIds || []) upstream.add(father);
+      if (p.register && p.motherId && p.register === people[p.motherId]?.register) upstream.add(p.motherId);
+      const known = new Set();
+      for (const parent of upstream) {
+        if (p.register && p.register !== people[parent]?.register) continue;
+        const value = resolve(parent);
+        if (value) known.add(value + 1);
+      }
+      // A reported descent can supply a display ordinal when the register
+      // has no stronger answer. Leave conflicting reports unnumbered.
+      const reported = new Set();
+      for (const claim of p.ancestorClaims || []) {
+        if (claim.status !== 'accepted' && claim.status !== 'reported') continue;
+        if (!Number.isSafeInteger(claim.generationGap) || claim.generationGap < 2) continue;
+        if (p.register !== people[claim.ancestorId]?.register) continue;
+        const value = resolve(claim.ancestorId);
+        if (value) (claim.status === 'accepted' ? known : reported).add(value + claim.generationGap);
+      }
+      const candidates = known.size ? known : reported;
+      if (candidates.size === 1) n = [...candidates][0];
+    }
+    visiting.delete(id);
+    numbers.set(id, n);
+    return n;
+  }
+  Object.keys(people).forEach(resolve);
+  return numbers;
+}
+
+function generationText(n) {
+  const digits = '零一二三四五六七八九';
+  if (!n) return '';
+  if (n >= 10000) return String(n) + '世';
+  const units = ['', '十', '百', '千'];
+  let text = '', zero = false;
+  for (let i = 3; i >= 0; i--) {
+    const d = Math.floor(n / Math.pow(10, i)) % 10;
+    if (!d) { zero = !!text; continue; }
+    if (zero) text += digits[0];
+    if (!(i === 1 && !text && d === 1)) text += digits[d];
+    text += units[i];
+    zero = false;
+  }
+  return text + '世';
+}
+
+// Count parent-child steps. Never interpret a register ordinal as a distance.
+function descentTerm(gap, gender) {
+  const term = ({2:'孫',3:'曾孫',4:'玄孫'})[gap] || generationText(gap) + '孫';
+  return term + (gender === 'female' ? '女' : '');
+}
+
 function calculateLayout(db, config) {
   const { rootId, showTimeline, showSpouses, showMaternal, collapsedNodes } = config;
   const focusSpouseId = String(config.focusSpouseId || '').trim();
@@ -1426,10 +1585,15 @@ function calculateLayout(db, config) {
 
   const { spousesByPerson, followsPartner } = config.preparedData?.db === db ? config.preparedData : prepareLayout(db);
   const resolveDynastyTitle = createDynastyTitleResolver(db.people);
-  const getLayoutDisplayParts = (person, showHometown, fatherHometown, options = {}) =>
-    getTreeDisplayParts(person, showHometown, fatherHometown, {
+  const numbers = registerGenerations(config.generationPeople || db.people, db.activeRootId || rootId);
+  const getLayoutDisplayParts = (person, showHometown, fatherHometown, options = {}) => {
+    const parts = getTreeDisplayParts(person, showHometown, fatherHometown, {
       ...options, displayTitle: resolveDynastyTitle(person, undefined, options.titleParentId || '')
     });
+    if (!config.showGenerations || parts.title || !numbers.get(person.id)) return parts;
+    const title = generationText(numbers.get(person.id));
+    return { ...parts, title, isGeneration: true, name: title + ' ' + parts.name, fullName: title + ' ' + parts.fullName };
+  };
   const personalEventColors = EventColors.createEventColorResolver(true);
   const rowH = showTimeline ? TIMELINE_ROW_H : STANDARD_ROW_H;
   const rowStep = showTimeline ? TIMELINE_ROW_STEP : STANDARD_ROW_STEP;
@@ -1819,11 +1983,15 @@ function calculateLayout(db, config) {
   const getCompactNodeWidth = (parts) => {
     // Title, hometown, name and rank belong inside the standard box.
     const nameText = parts.hideNameText ? '' : (parts.nameText || parts.rawNameText || '');
-    const titleGap = parts.title && nameText && !parts.hometownPrefix ? 14 : 0;
+    const titleGap = parts.title && nameText && !parts.hometownPrefix ? (parts.isGeneration ? 8 : 14) : 0;
     const label = `${parts.title || ''}${parts.hometownPrefix || ''}${parts.nameSeparator || ''}${nameText}`;
     const rankText = parts.rank ? ` (${parts.rank})` : '';
-    return 64 + estimateTimelineTextWidth(label, 28, 14) + titleGap
-      + estimateTimelineTextWidth(rankText, 18, 9) + 14;
+    // Match the renderer's opening-bracket inset. Keep only a narrow margin
+    // after the final name or rank glyph, independent of notes and dates.
+    const labelLeft = label.startsWith('〔') ? 56 : 64;
+    const adjustment = parts.isGeneration ? estimateTimelineTextWidth(parts.title, 10, 5) : 0;
+    return labelLeft + estimateTimelineTextWidth(label, 28, 14) - adjustment + titleGap
+      + estimateTimelineTextWidth(rankText, 18, 9) + 8;
   };
   const estimateTimelineTextWidth = (text, cjkWidth, asciiWidth) => (
     Array.from(String(text || '')).reduce((sum, char) => (
@@ -1844,14 +2012,17 @@ function calculateLayout(db, config) {
   const getTimelineLabelOccupancyWidth = (displayParts, person, adoptionSuffix = '') => {
     const parts = displayParts || {};
     const nameText = parts.hideNameText ? '' : (parts.nameText || getDisplayName(person));
-    const titles = [parts.title || '', ...(showTimeline ? (person.events || []).map(getEventTitle) : [])];
+    const titles = [parts.isGeneration ? '' : parts.title || '', ...(showTimeline ? (person.events || []).map(getEventTitle) : [])];
     const widestTitle = titles.reduce((widest, title) => estimateTimelineTextWidth(title, 28, 14) > estimateTimelineTextWidth(widest, 28, 14) ? title : widest, '');
     const titleText = widestTitle ? `${widestTitle}${parts.hometownPrefix || !nameText ? '' : ' '}` : '';
-    const labelText = `${titleText}${parts.hometownPrefix || ''}${parts.nameSeparator || ''}${nameText}`;
+    const prefixWidth = parts.isGeneration ? estimateTimelineTextWidth(parts.title, 18, 9)
+      + (parts.hometownPrefix || !nameText ? 0 : 8) : 0;
+    const labelText = `${parts.hometownPrefix || ''}${parts.nameSeparator || ''}${nameText}`;
     const rankText = parts.rank ? ` (${parts.rank})` : '';
     const extraText = parts.addendum ? ` ${parts.addendum}` : '';
     const lifeText = getLifeText(person);
     return 54
+      + Math.max(prefixWidth, estimateTimelineTextWidth(titleText, 28, 14))
       + estimateTimelineTextWidth(labelText, 28, 14)
       + estimateTimelineTextWidth(rankText, 18, 9)
       + getTimelineAdoptionBadgeWidth(adoptionSuffix)
@@ -2545,8 +2716,9 @@ function calculateLayout(db, config) {
       kids.forEach(cid => findMaxRight(cid, depth + 1, visitedFmr));
     }
   };
-  findMaxRight(rootId, 0, new Set());
-  layoutRootIds.slice(1).forEach(id => findMaxRight(id, 0, new Set()));
+  const firstGeneration = Math.min(...layoutRootIds.map(id => numbers.get(id) || Infinity));
+  const rootDepth = id => !showTimeline && numbers.get(id) ? numbers.get(id) - firstGeneration : 0;
+  layoutRootIds.forEach(id => findMaxRight(id, rootDepth(id), new Set()));
 
   const visitedTraverse = new Set();
   const expandedHouseholdPersonIds = new Set();
@@ -2623,6 +2795,7 @@ function calculateLayout(db, config) {
       rawNameText: displayParts.rawNameText,
       hideNameText: displayParts.hideNameText,
       title: displayParts.title,
+      isGeneration: !!displayParts.isGeneration,
       titleParentId: displayParentId,
       adoptionSuffix,
       hometownPrefix: displayParts.hometownPrefix,
@@ -2693,6 +2866,7 @@ function calculateLayout(db, config) {
         rawNameText: spouseParts.rawNameText,
         hideNameText: spouseParts.hideNameText,
         title: spouseParts.title,
+        isGeneration: !!spouseParts.isGeneration,
         titleParentId: id,
         hometownPrefix: spouseParts.hometownPrefix,
         nameSeparator: spouseParts.nameSeparator,
@@ -2822,6 +2996,23 @@ function calculateLayout(db, config) {
     }
     return nextRow;
   };
+  // An isolated descendant gets a normal child slot, without assigning
+  // a father, changing generation evidence or creating a solid child edge.
+  const gapLeaves = new Map(), deferredRoots = new Set(), gapLanes = [];
+  for (const cid of layoutRootIds.slice(1)) {
+    const child = db.people[cid];
+    if (child.bioFatherId || child.motherId || child.adoptiveFatherId || child.adoptiveFatherIds?.length
+        || child.children?.length || child.spouses?.length) continue;
+    for (const claim of child.ancestorClaims || []) {
+      const ancestor = claim.ancestorId;
+      if (ancestor === cid || !db.people[ancestor]) continue;
+      if (!gapLeaves.has(ancestor)) gapLeaves.set(ancestor, []);
+      gapLeaves.get(ancestor).push({cid, claim});
+      deferredRoots.add(cid);
+    }
+  }
+  const gapLead = label => Array.from(label).length * 18 + 26;
+
   const traverse = (id, depth, rowIdx, lineage = 'patrilineal', renderKey = id, directParentId = '', displayParentId = directParentId) => {
     if (visitedTraverse.has(id)) return rowIdx;
     if (expandedHouseholdPersonIds.has(id) && id !== rootId) {
@@ -2885,6 +3076,7 @@ function calculateLayout(db, config) {
       rawNameText: displayParts.rawNameText,
       hideNameText: displayParts.hideNameText,
       title: displayParts.title,
+      isGeneration: !!displayParts.isGeneration,
       titleParentId: displayParentId,
       adoptionSuffix,
       hometownPrefix: displayParts.hometownPrefix,
@@ -2965,6 +3157,7 @@ function calculateLayout(db, config) {
             rawNameText: spouseParts.rawNameText,
             hideNameText: spouseParts.hideNameText,
             title: spouseParts.title,
+            isGeneration: !!spouseParts.isGeneration,
             titleParentId: id,
             hometownPrefix: spouseParts.hometownPrefix,
             nameSeparator: spouseParts.nameSeparator,
@@ -3276,6 +3469,25 @@ function calculateLayout(db, config) {
 
       }
     }
+    // Use the same row search and depth-first order as sons. In generation
+    // mode the column still reflects the actual number of missing steps.
+    for (const {cid, claim} of gapLeaves.get(id) || []) {
+      if (visitedTraverse.has(cid)) continue;
+      const child = db.people[cid];
+      const column = numbers.get(cid) ? rootDepth(cid) : depth + claim.generationGap;
+      const x = showTimeline ? getTimelineX(cid) : column * INDENT_W;
+      const width = showTimeline ? getTimelineOccupancyWidth(cid, child) : STANDARD_NODE_MIN_W;
+      const row = findTimelineRowForRange(nextAvailableRow, x, width);
+      const index = nodes.length;
+      nextAvailableRow = traverse(cid, depth + 1, row, lineage);
+      const leaf = nodes[index];
+      if (!leaf) continue;
+      leaf.x = x;
+      // Reserve the incoming stroke and its label during compaction. Only
+      // the final dashed path is painted, using the packed coordinates.
+      const left = Math.min(parentIconX, x - gapLead(descentTerm(claim.generationGap, child.gender)));
+      gapLanes.push({type:'branch', x:left, y:leaf.y + rowH / 2, w:x - left});
+    }
     return nextAvailableRow;
   };
 
@@ -3328,14 +3540,18 @@ function calculateLayout(db, config) {
     });
   };
 
-  traverse(rootId, 0, 0);
-  layoutRootIds.slice(1).forEach(id => {
+  traverse(rootId, rootDepth(rootId), 0);
+  const placeRoot = id => {
+    if (visitedTraverse.has(id)) return;
     const nextRow = Math.ceil(Math.max(0, ...nodes.map(node => node.y / rowStep))) + 2;
-    traverse(id, 0, nextRow);
-  });
+    traverse(id, rootDepth(id), nextRow);
+  };
+  layoutRootIds.slice(1).filter(id => !deferredRoots.has(id)).forEach(placeRoot);
+  // Keep the independent entry when its claimed ancestor is out of view.
+  deferredRoots.forEach(placeRoot);
   flushCousinMarriageMergeLines();
   collectSpouseAdoptionTransportLinks();
-  compactFamilyLayout(nodes, lines, {
+  compactFamilyLayout(nodes, gapLanes.length ? lines.concat(gapLanes) : lines, {
     rowStep, rowH,
     widthFor: node => showTimeline
       ? Math.max(node.w || 0, getTimelineLabelOccupancyWidth(node, db.people[node.id], node.adoptionSuffix),
@@ -3547,12 +3763,12 @@ function calculateLayout(db, config) {
       const endY = Number(node.y || 0) + rowH / 2;
       if (!Number.isFinite(startX) || !Number.isFinite(startY) || !Number.isFinite(endX) || !Number.isFinite(endY)) return;
       const mergePoint = findAdoptionMergePoint(childId, startX, startY, endX, endY);
-      const sharesTrunk = mergePoint.alignedStem && lines.some(line => line.type === 'stem' && !line.isDashed
+      // Only CBR profiles use a separate column between aligned household stems.
+      // In Jiāpu keep the mini-program's continuous axis through 入嗣 and 出嗣.
+      const separateColumns = child.cbrPersonId && mergePoint.alignedStem && lines.some(line => line.type === 'stem' && !line.isDashed
         && line.parentRenderKey === (biologicalFatherNode.renderKey || biologicalFatherId)
         && nearlySame(line.x, startX) && spansValue(startY, line.y, line.y + line.h));
-      // A straight dotted link between two collinear household stems reads
-      // as one continuous family trunk. Give that link a separate column.
-      if (sharesTrunk && !nearlySame(startY, mergePoint.y)) {
+      if (separateColumns && !nearlySame(startY, mergePoint.y)) {
         const transportX = separateTransportX(startX, startY, mergePoint.y);
         addTransportBranch(startX, transportX, startY);
         addTransportStem(transportX, startY, mergePoint.y);
@@ -3564,6 +3780,46 @@ function calculateLayout(db, config) {
     });
   };
   addTimelineAdoptionCrossLinks();
+
+  // Draw references after packing. Never move nodes or existing junctions here.
+  const gaps = [];
+  const seenClaims = new Set();
+  for (const lower of nodes) {
+    const person = db.people[lower.id];
+    for (const claim of person.ancestorClaims || []) {
+      const upper = occurrencesById.get(claim.ancestorId)?.[0];
+      const key = claim.ancestorId + '>' + lower.id + ':' + claim.generationGap;
+      if (!upper || upper.id === lower.id || seenClaims.has(key)) continue;
+      seenClaims.add(key);
+      gaps.push({upper,lower,claim,label:descentTerm(claim.generationGap,person.gender)});
+    }
+  }
+  for (const {upper,lower,claim,label} of gaps) {
+    const meta = {isDashed:true,isDescentGap:true,ancestorId:upper.id,descendantId:lower.id,
+      generationGap:claim.generationGap,claimStatus:claim.status};
+    const ax = upper.x + TRUNK_OFFSET;
+    // End the horizontal stroke at the middle of the left box edge, with
+    // room for the relationship above its final dashes.
+    const bx = lower.x + (showTimeline ? TIMELINE_YEAR_EDGE_INSET : 0);
+    const by = lower.y + rowH / 2;
+    const below = lower.y >= upper.y;
+    const ay = upper.y + (below ? rowH : 0);
+    const lead = gapLead(label);
+    let elbow = ax;
+    if (bx - ax < lead || Math.abs(lower.y - upper.y) < rowStep) {
+      // Backtrack through the inter-row gap for overlapping lifespans.
+      elbow = bx - lead;
+      const turnY = ay + (below ? 1 : -1) * rowStep / 2;
+      lines.push({...meta,type:'stem',x:ax,y:Math.min(ay,turnY),h:Math.abs(ay-turnY)});
+      lines.push({...meta,type:'branch',x:Math.min(elbow,ax),y:turnY,w:Math.abs(ax-elbow)});
+      lines.push({...meta,type:'stem',x:elbow,y:Math.min(turnY,by),h:Math.abs(by-turnY)});
+    } else {
+      lines.push({...meta,type:'stem',x:ax,y:Math.min(ay,by),h:Math.abs(ay-by)});
+    }
+    lines.push({...meta,type:'branch',x:elbow,y:by,w:bx-elbow,gapLabel:label});
+    maxD = Math.max(maxD,Math.ceil(Math.max(upper.x,lower.x)/INDENT_W)+1);
+  }
+  if (gaps.length) maxRow = Math.max(...nodes.map(n=>n.y / rowStep));
 
   if (!showTimeline && nodes.length > 0) {
     // Keep overflowing annotations reachable when scrolling and exporting.
@@ -3666,4 +3922,4 @@ function calculateLayout(db, config) {
   };
 }
 
-export { calculateLayout, prepareLayout, formatHometown, getHometownDisplay, getTreeDisplayName, getTreeDisplayParts, getTitleAtYear, getTitleTransitions };
+export { buildReignBands, descentTerm, calculateLayout, prepareLayout, formatHometown, getHometownDisplay, getTreeDisplayName, getTreeDisplayParts, getTitleAtYear, getTitleTransitions };

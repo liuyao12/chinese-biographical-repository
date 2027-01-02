@@ -3,18 +3,23 @@ import {clipDottedConnectorPaint, connectorRect, mergeCoincidentConnectorLines} 
 // Jiāpu's pages/tree/tree.js renderer uses a 750-rpx reference viewport.
 export const jiapuNode = Object.freeze({ rulerHeight:64, topGap:44, rowStep:56, leftPad:40, yearWidth:6 });
 
-export function nodeBox(node, openBranch) {
+export function nodeBox(node, openBranch, showTimeline = true) {
+  const type = openBranch ? 'plus' : node.iconType;
+  const bracket = (node.title || node.hometownPrefix || node.nameText || node.rawNameText || '').startsWith('〔');
+  const iconSize = type === 'marriage' || type === 'marriageCollapsed' ? 26 : 18;
+  if (!showTimeline) {
+    return {width:node.w, endEdge:true, fadeFrom:null, type, boxLeft:18,
+      labelLeft:bracket ? 56 : 64, iconSize, dot:0};
+  }
   const fade = Number(node.fadeStartPercent);
   const fadeFrom = fade > 0 && fade < 100 ? fade : null;
   const endEdge = !node.isLiving && fadeFrom === null;
   const width = Math.max(2, node.w + (endEdge ? 2 : 0));
-  const type = openBranch ? 'plus' : node.iconType;
   const boxLeft = Math.min(0, (width - 48) / 2);
-  const bracket = (node.title || node.hometownPrefix || node.nameText || node.rawNameText || '').startsWith('〔');
   return {
     width, endEdge:endEdge && node.w > 0, fadeFrom, type, boxLeft,
     labelLeft:boxLeft + 50 - (bracket ? 8 : 0),
-    iconSize:type === 'marriage' || type === 'marriageCollapsed' ? 26 : 18,
+    iconSize,
     dot:['leaf','plus','minus'].includes(type) && width < 48 ? Math.max(2, Math.min(6, width - 4)) : 0,
   };
 }
