@@ -98,8 +98,8 @@ function identityNames(r) {
   const formsToIndex=[...r.names];
   for(const {later_name} of r.external||[]) if(later_name) {
     const given=name=>r.surname&&name.startsWith(r.surname)?name.slice(r.surname.length):name;
-    // An explicit original name may precede both the heading and the later name.
-    const kind=r.names.some(n=>n.kind==='原名')?'更名':'原名';
+    // Only a distinct original name makes the printed heading an intermediate name.
+    const kind=r.names.some(n=>n.kind==='原名'&&n.form!==given(r.name)&&n.form!==r.name)?'更名':'原名';
     formsToIndex.push({kind,form:given(r.name)},{kind:'更名',form:given(later_name)});
   }
   for(const {kind,form} of formsToIndex) {

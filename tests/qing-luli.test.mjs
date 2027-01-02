@@ -1788,6 +1788,16 @@ test('later names from cited comparisons are searchable but separate from the pr
   }
   assert.equal(lookup('他他拉氏秀堃')[0].name,'秀寧');
 });
+test('孫慶咸 shows 原名光烈 and keeps the original 1844 heading',()=>{
+  const sun=corpus.find(r=>r.id==='dc1844-002-017-2');
+  const {info}=comparePerson([sun],registration);
+  assert.equal(info.title,'〔山陰〕孫慶咸');
+  assert.equal(info.examName,'孫光烈');
+  assert.deepEqual(info.names,[{kind:'原名',form:'光烈'}]);
+  const find=searchIndex([sun]);
+  for(const q of ['孫慶咸','孫光烈','原名光烈','原名孫光烈'])assert.deepEqual(find(q),[sun]);
+  assert.deepEqual(find('改名光烈'),[]);
+});
 test('different headwords stay attached to the relevant witnesses',()=>{
   const [a,b]=searchIndex(corpus)('湯祖壽');
   const other={...b,name:'湯祖壽',label:'〔婁縣〕湯祖壽',names:[{kind:'更名',form:'復蓀'}]};
