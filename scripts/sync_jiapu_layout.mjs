@@ -6,6 +6,19 @@ if (!source) throw Error('Usage: node scripts/sync_jiapu_layout.mjs <Jiāpu sour
 // The profile header can be synced independently of the canvas renderer.
 const profileOnly = process.argv.includes('--profile-only');
 const familyOnly = process.argv.includes('--family-logic-only');
+// Share only the pure reader. Keep it outside the layout dependency graph.
+const collectionOnly = process.argv.includes('--collection-only');
+if (collectionOnly || (!profileOnly && !familyOnly)) {
+  const input = await readFile(path.join(source,'utils','jiapu-collection.js'),'utf8');
+  const reader = input.replace(/^module\.exports = /m, 'export ');
+  if (/\brequire\s*\(|\bmodule\.exports\b/.test(reader) || !/^export \{ parseCollection,/m.test(reader))
+    throw Error('Unexpected collection reader module');
+  const dir = new URL('../assets/jiapu/',import.meta.url);
+  await mkdir(dir,{recursive:true});
+  await writeFile(new URL('collection.js',dir),
+    '// Jiāpu mini-program source, synced with scripts/sync_jiapu_layout.mjs.\n' + reader);
+}
+if (collectionOnly) process.exit(0);
 const emblemPath = path.join(source,'utils','profile-emblem.js');
 if (!familyOnly) try {
   const input = await readFile(emblemPath, 'utf8');

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {collectionTree, degreeMatch, initialFilters, projectCollection, loadCollection, collectionPanel} from '../assets/jiapu-data.js';
 import {calculateLayout} from '../assets/jiapu/layout/family-logic.js';
+import {parseCollection} from '../assets/jiapu/collection.js';
 
 // Synthetic independent lines, a birth and succession pair, and a disputed link.
 const sources = [{id:'ref',title:'測試',url:'javascript:alert(1)'}];
@@ -17,6 +18,22 @@ const manifest = {id:'test',title:'測試',schemaVersion:1,version:'1',groups:{a
   defaultView:{degrees:['進士'],people:[{label:'合選',ids:['p7','p8']}]},
   counts:{people:9,events:2,relationships:edges.length,sources:1}};
 const collection = () => ({...collectionTree(people,edges,exams,sources),manifest,sha:'a'.repeat(40)});
+
+test('a local snapshot projects without fetching, drawing or changing its evidence', () => {
+  const input = {manifest,people,relationships:edges,events:exams,sources};
+  const before = JSON.stringify(input);
+  const parsed = parseCollection(input);
+  const first = projectCollection(parsed,initialFilters(parsed));
+  first.people.p3.events[0].year = '1500';
+  first.people.p1.children.length = 0;
+  const second = projectCollection(parsed,initialFilters(parsed));
+  assert.equal(second.people.p3.events[0].year,'1660');
+  assert.deepEqual(second.people.p1.children,['p3']);
+  assert.equal(JSON.stringify(input),before);
+  assert.throws(()=>parseCollection({...input,people:[]}),/people/);
+  assert.throws(()=>parseCollection({...input,relationships:[...edges.slice(1),rel(1,9)]}));
+  assert.throws(()=>parseCollection({...input,sources:[{id:'wrong',title:'例'}]}));
+});
 
 test('filtered trees follow only accepted ancestry, including mothers and adoption', () => {
   const c = collection(), filters = initialFilters(c);
@@ -51,11 +68,12 @@ test('filtered trees follow only accepted ancestry, including mothers and adopti
 test('degree scope connects a husband through his wife and stops at married-in parents', () => {
   const rows = people.map((p,i) => ({...p,group:i < 3 ? 'a' : 'b',
     gender:[2,5].includes(i) ? 'female' : 'male'}));
+  rows[0].generation = 1;
   const links = [rel(0,1),rel(0,2),rel(3,2,'spouse'),rel(2,4),rel(3,4),
     rel(1,5,'spouse'),rel(6,5),rel(1,7),rel(5,7),rel(8,3)];
   const records = [3,4,6,7,8].map(i=>({...exams[0],person:'p'+i}));
   const c = {...collectionTree(rows,links,records,sources),
-    manifest:{...manifest,groups:{a:'甲',b:'乙'},defaultView:{degrees:['進士'],people:[],lineageGroups:['a']}}};
+    manifest:{...manifest,groups:{a:'甲',b:'乙'},defaultView:{degrees:['進士'],people:[]}}};
   const f = initialFilters(c);
   assert.deepEqual([...c.profiles.values()].filter(p=>degreeMatch(p,'進士',f.scope)).map(p=>p.id),['p3','p4','p7']);
   const db = projectCollection(c,f);

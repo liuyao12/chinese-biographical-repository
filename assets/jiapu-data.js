@@ -1,10 +1,11 @@
+import {parseCollection} from './jiapu/collection.js';
+export {parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection} from './jiapu/collection.js';
 import {descentTerm} from './jiapu/layout/family-logic.js';
 
 // The URL supplies collection and person IDs only. Resolve the public repository
 // once so that a new commit cannot change a relationship midway through a load.
 const repo = 'liuyao12/jiapu-data';
 const slug = /^[a-z][a-z0-9-]*$/;
-const personId = /^p[0-9]+$/;
 const revision = /^[0-9a-f]{40}$/;
 const files = ['people','relationships','events','sources'];
 export const examColors = new Map([['進士','#bb221a'],['舉人','#187955']]);
@@ -59,171 +60,11 @@ export async function loadCollection(id) {
   check(entry);
   const manifest = await json(base + entry.manifest);
   check(manifest.id === id && manifest.title === entry.title && manifest.schemaVersion === 1);
-  const rows = await Promise.all(files.map(async name => {
-    const values = await json(base + id + '/' + name + '.json');
-    check(Array.isArray(values) && values.length === manifest.counts[name]);
-    return values;
+  const snapshot = {manifest};
+  await Promise.all(files.map(async name => {
+    snapshot[name] = await json(base + id + '/' + name + '.json');
   }));
-  const tree = collectionTree(...rows);
-  if (manifest.defaultView) {
-    const {people,degrees,lineageGroups} = manifest.defaultView;
-    if (lineageGroups !== undefined) check(Array.isArray(lineageGroups) && lineageGroups.length &&
-      lineageGroups.every(key => typeof key === 'string' && Object.hasOwn(manifest.groups,key)));
-    check(Array.isArray(people) && people.every(p => typeof p.label === 'string' &&
-      (p.ids ?? [p.id]).length && (p.ids ?? [p.id]).every(id => tree.profiles.has(id))));
-    check(Array.isArray(degrees) && degrees.every(name => typeof name === 'string'));
-  }
-  return {...tree, manifest, sha, offlineHead};
-}
-
-export function collectionTree(records, relationships, events, sources) {
-  const people = Object.create(null);
-  const refs = new Map(sources.map(source => [source.id,source]));
-  const profiles = new Map();
-  const cited = row => check(row.sources?.length && row.sources.every(key => refs.has(key)));
-  check(records.length && refs.size === sources.length);
-  for (const p of records) {
-    cited(p);
-    check(personId.test(p.id) && !profiles.has(p.id) && typeof p.name === 'string' && p.name);
-    check([p.birth,p.death,p.birthCirca].every(n => n == null || Number.isInteger(n)));
-    check(p.generation == null || Number.isSafeInteger(p.generation) && p.generation > 0);
-    // Earlier releases repeated the generation in the title field.
-    const title = p.generation && /^[〇零一二三四五六七八九十百千廿卅卌0-9]+世$/u.test(p.title) ? '' : p.title || '';
-    profiles.set(p.id,{...p,title,links:[],exams:[]});
-    people[p.id] = {id:p.id, workspaceId:'jiapu', gender:p.gender, isLiving:false,
-      firstname:p.name, surname:'', title, register:p.group, generation:p.generation, addendum:p.alias || '',
-      bYear:String(p.birth ?? ''), dYear:String(p.death ?? ''),
-      children:[], spouses:[], adoptiveFatherIds:[], events:[]};
-  }
-  for (const record of relationships) {
-    const legacyGap = record.type === 'greatGrandparent' ? 3 : record.type === 'greatGreatGrandparent' ? 4 : 0;
-    const edge = legacyGap ? {...record,type:'ancestor',generationGap:legacyGap} : record;
-    cited(edge);
-    const a = people[edge.from], b = people[edge.to];
-    check(a && b && a !== b);
-    profiles.get(a.id).links.push(edge);
-    profiles.get(b.id).links.push(edge);
-    if (edge.type === 'ancestor') {
-      check(Number.isSafeInteger(edge.generationGap) && edge.generationGap >= 2);
-      check(['accepted','reported','proposed'].includes(edge.status));
-      (b.ancestorClaims ||= []).push({ancestorId:a.id,generationGap:edge.generationGap,status:edge.status});
-      continue;
-    }
-    if (edge.status !== 'accepted') continue;
-    if (edge.type === 'spouse') {
-      a.spouses.push(b.id);
-      b.spouses.push(a.id);
-    } else if (edge.type === 'adoptiveParent') {
-      b.adoptiveFatherIds.push(a.id);
-      a.children.push(b.id);
-    } else if (edge.type === 'parent') {
-      const field = a.gender === 'female' ? 'motherId' : 'bioFatherId';
-      check(!b[field] && ['male','female'].includes(a.gender));
-      b[field] = a.id;
-      if (field === 'bioFatherId') a.children.push(b.id);
-    }
-  }
-  for (const event of events) {
-    cited(event);
-    check(profiles.has(event.person));
-    profiles.get(event.person).exams.push(event);
-    if (event.status === 'accepted' && examColors.has(event.type) && Number.isInteger(event.year)) {
-      people[event.person].events.push({name:event.type,year:String(event.year)});
-    }
-  }
-  const visiting = new Set(), done = new Set();
-  function visit(id) {
-    if (!id || done.has(id)) return;
-    check(!visiting.has(id));
-    visiting.add(id);
-    const p = people[id];
-    for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) visit(parent);
-    for (const claim of p.ancestorClaims || []) if (claim.status === 'accepted') visit(claim.ancestorId);
-    visiting.delete(id);
-    done.add(id);
-  }
-  for (const id of profiles.keys()) visit(id);
-  return {profiles,refs,people};
-}
-
-// The layout's children array is paternal. Use the evidence links here so
-// descendants of daughters are in scope too, without following marriages upward.
-function lineageScope(profiles, groups) {
-  const members = new Set();
-  for (const p of profiles.values()) if (groups.includes(p.group)) members.add(p.id);
-  for (const id of members) {
-    for (const edge of profiles.get(id).links) {
-      if (edge.from === id && edge.status === 'accepted' &&
-          (edge.type === 'parent' || edge.type === 'adoptiveParent')) members.add(edge.to);
-    }
-  }
-  const spouses = new Set(), wives = new Map();
-  for (const id of members) {
-    const p = profiles.get(id);
-    for (const edge of p.links) {
-      if (edge.type !== 'spouse' || edge.status !== 'accepted') continue;
-      const other = edge.from === id ? edge.to : edge.from;
-      if (members.has(other)) continue;
-      spouses.add(other);
-      if (p.gender === 'female' && profiles.get(other).gender === 'male') {
-        if (!wives.has(other)) wives.set(other,[]);
-        wives.get(other).push(id);
-      }
-    }
-  }
-  return {members,spouses,wives};
-}
-
-export function initialFilters({manifest,profiles}) {
-  const options = manifest.defaultView;
-  const scope = options?.lineageGroups && lineageScope(profiles,options.lineageGroups);
-  return {full:!options, scope, degrees:new Set(options?.degrees), people:new Set(options?.people.flatMap(p => p.ids ?? [p.id]))};
-}
-
-export function degreeMatch(p, degree, scope) {
-  return (!scope || scope.members.has(p.id) || scope.wives.has(p.id)) &&
-    p.exams.some(e => e.status === 'accepted' && e.type === degree);
-}
-
-// Include the union of the selected paths, even through a non-matching
-// intermediary. Spouses and siblings are not a route to unrelated leaves.
-export function projectCollection(collection, filters, pinned, hiddenEvents = new Set()) {
-  const keep = new Set(), scope = filters.full ? undefined : filters.scope;
-  for (const p of collection.profiles.values()) {
-    if (filters.full || p.id === pinned || filters.people.has(p.id) ||
-        [...filters.degrees].some(degree => degreeMatch(p,degree,scope))) keep.add(p.id);
-  }
-  for (const id of keep) {
-    const p = collection.people[id];
-    for (const wife of scope?.wives.get(id) || []) keep.add(wife);
-    if (scope?.spouses.has(id) && id !== pinned) continue;
-    // Show the named reference without making it a structural parent.
-    for (const claim of p.ancestorClaims || []) keep.add(claim.ancestorId);
-    for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) if (parent) keep.add(parent);
-  }
-  const people = Object.create(null);
-  for (const id of collection.profiles.keys()) {
-    if (!keep.has(id)) continue;
-    const p = collection.people[id];
-    const visible = k => keep.has(k);
-    people[id] = {...p, spouses:p.spouses.filter(visible), children:p.children.filter(visible),
-      bioFatherId:visible(p.bioFatherId) ? p.bioFatherId : undefined,
-      motherId:visible(p.motherId) ? p.motherId : undefined,
-      ancestorClaims:p.ancestorClaims?.filter(c => visible(c.ancestorId)),
-      adoptiveFatherIds:p.adoptiveFatherIds.filter(visible), events:p.events.map(e => ({...e,hidden:hiddenEvents.has(e.name)}))};
-  }
-  // Keep independent natal lines even when they meet through marriage.
-  const roots = [];
-  for (const p of Object.values(people)) {
-    if (p.bioFatherId || p.adoptiveFatherIds.length) continue;
-    if (!p.children.length && p.spouses.some(id => {
-      const partner = people[id];
-      return partner.bioFatherId || partner.children.length || partner.adoptiveFatherIds.length || id < p.id;
-    })) continue;
-    roots.push(p.id);
-  }
-  const [activeRootId,...additionalRootIds] = roots;
-  return {activeRootId,additionalRootIds,people};
+  return {...parseCollection(snapshot), sha, offlineHead};
 }
 
 const kin = {
