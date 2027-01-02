@@ -17,7 +17,7 @@ import {lifetimeTitle, nextYear, nodeAt, personAt, rulerX, rulerYear, validYear}
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 import {collectionPanel, degreeMatch, examColors, familyLink, getCatalogue, initialFilters, loadCollection, projectCollection} from './jiapu-data.js';
-import {registerViews} from './jiapu/collection.js';
+import {hometownSource, registerViews} from './jiapu/collection.js';
 
 const byId = id => document.getElementById(id);
 const viewport = byId('timeline-scroll');
@@ -684,10 +684,11 @@ function updateDirectory(state, selected) {
     const group = family ? family.manifest.groups[p.group] : '';
     const info = [alias,dates || group,exams].filter(Boolean).join(' · ');
     const href = family ? familyLink(family.manifest.id,p.id) : timelineURL(p.cbrPersonId);
-    return {name,info,href,id:p.id,shown:visible.has(p.id),key:[name,p.title,info,group].join(' ').toLowerCase()};
+    const origin = family ? hometownSource(family.people,p.id)?.hometown : '';
+    return {name,info,href,id:p.id,shown:visible.has(p.id),key:[name,p.title,info,group,origin].join(' ').toLowerCase()};
   });
   entries.sort((a,b) => Number(b.shown) - Number(a.shown));
-  search.placeholder = family ? '搜尋全譜姓名、別名、科名' : '搜尋本圖姓名、別名、年份';
+  search.placeholder = family ? '搜尋姓名、別名、籍貫、科名' : '搜尋本圖姓名、別名、年份';
   const top = list.scrollTop;
   searchResults();
   list.scrollTop = top;

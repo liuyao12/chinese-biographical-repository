@@ -40,14 +40,15 @@ function collectionTree(records, relationships, events, sources) {
     cited(p);
     check(personId.test(p.id) && !profiles.has(p.id) && text(p.name) &&
       ['female','male','unknown'].includes(p.gender),p.id);
-    check([p.alias,p.title].every(t => t == null || text(t)),p.id);
+    check([p.alias,p.title,p.hometown].every(t => t == null || text(t)),p.id);
     check([p.birth,p.death,p.birthCirca].every(n => n == null || Number.isInteger(n)));
     check(p.generation == null || Number.isSafeInteger(p.generation) && p.generation > 0);
     // Earlier releases repeated the generation in the title field.
     const title = p.generation && /^[〇零一二三四五六七八九十百千廿卅卌0-9]+世$/u.test(p.title) ? '' : p.title || '';
-    profiles.set(p.id,{...p,title,links:[],exams:[]});
+    profiles.set(p.id,{...p,title,links:[],exams:[],residences:[]});
     people[p.id] = {id:p.id, workspaceId:'jiapu', gender:p.gender, isLiving:false,
       firstname:p.name, surname:'', title, register:p.group, generation:p.generation, addendum:p.alias || '',
+      ...(p.hometown ? {hometown:p.hometown.trim()} : {}),
       bYear:String(p.birth ?? ''), dYear:String(p.death ?? ''),
       children:[], spouses:[], adoptiveFatherIds:[], events:[]};
   }
@@ -85,7 +86,17 @@ function collectionTree(records, relationships, events, sources) {
     cited(event);
     check(profiles.has(event.person) && text(event.type) &&
       ['accepted','reported','alternative'].includes(event.status),event.person);
-    profiles.get(event.person).exams.push(event);
+    const profile = profiles.get(event.person);
+    if (/^(遷居|寓居|僑寓|退居|隨父寓|居於).+/u.test(event.type)) {
+      profile.residences.push(event);
+      if (event.status === 'accepted') {
+        const p = people[event.person];
+        const label = (Number.isInteger(event.year) ? event.year+' ' : '') + event.type;
+        p.addendum = [p.addendum,label].filter(Boolean).join(' ');
+      }
+      continue;
+    }
+    profile.exams.push(event);
     const degree = degreeOf(event.type);
     const marks = people[event.person].events;
     if (event.status === 'accepted' && exams.has(degree) && Number.isInteger(event.year) &&
@@ -197,6 +208,41 @@ function registerViews(people) {
   return views;
 }
 
+// Consult the complete family before filtering out a spouse's parents.
+// Like Jiāpu's editor hint, prefer the nearest father, then siblings and
+// children. Use only recorded origins and never cross a marriage or adoption.
+function hometownSource(people,id) {
+  const person = people[id];
+  if (!person) return;
+  const seen = new Set();
+  for (let p = person; p && !seen.has(p.id); p = people[p.bioFatherId]) {
+    if (p.hometown?.trim() && !p.inferredHometown) return p;
+    seen.add(p.id);
+  }
+  const father = people[person.bioFatherId];
+  for (const relative of [father, person.gender === 'male' && person]) {
+    if (!relative) continue;
+    const known = (relative.children || []).map(key => people[key]).filter(p =>
+      p?.bioFatherId === relative.id && p.hometown?.trim() && !p.inferredHometown);
+    if (known.length) {
+      const place = p => p.hometown.replace(/[縣县]$/u,'');
+      return known.every(p => place(p) === place(known[0])) ? known[0] : undefined;
+    }
+  }
+}
+
+function withHometown(people,p) {
+  const source = p.hometown ? p : hometownSource(people,p.id);
+  if (!source) return p;
+  const hometown = source.hometown;
+  // Compact qualified county names consistently on both canvases. Keep
+  // one-character counties such as 吳縣 legible and retain the full citation.
+  const county = hometown.match(/(?:府|省|直隸|直隶|浙江|江蘇|江苏|福建|山東|山东)([^府省縣县]{1,2})([縣县州])$/u);
+  const label = county && (county[1].length === 1 ? county[1]+county[2] : county[1]);
+  return {...p,hometown,...(p === source ? {} : {inferredHometown:true}),
+    ...(label && !p.hometownDisplay ? {hometownDisplay:label} : {})};
+}
+
 // Use only the selected households in the layout. The source profiles
 // retain both sides of every relationship for search and citations.
 function householdTree(source,scope,keep,hiddenEvents) {
@@ -206,7 +252,7 @@ function householdTree(source,scope,keep,hiddenEvents) {
     if (!visible(p.id)) continue;
     const partner = scope?.partners.has(p.id);
     const parent = id => !partner && id && visible(id) ? id : undefined;
-    people[p.id] = {...p, spouses:(p.spouses || []).filter(visible), children:(p.children || []).filter(visible),
+    people[p.id] = {...withHometown(source,p), spouses:(p.spouses || []).filter(visible), children:(p.children || []).filter(visible),
       bioFatherId:parent(p.bioFatherId), motherId:parent(p.motherId),
       ancestorClaims:p.ancestorClaims?.filter(c => parent(c.ancestorId)),
       adoptiveFatherIds:(p.adoptiveFatherIds || []).filter(parent),
@@ -251,4 +297,4 @@ function projectCollection(collection, filters, pinned, hiddenEvents = new Set()
   return householdTree(collection.people,scope,keep,hiddenEvents);
 }
 
-export { parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection, registerViews, householdScope, householdTree };
+export { parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection, registerViews, householdScope, householdTree, hometownSource, withHometown };

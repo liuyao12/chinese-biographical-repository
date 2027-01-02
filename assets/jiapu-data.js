@@ -1,4 +1,4 @@
-import {parseCollection} from './jiapu/collection.js';
+import {parseCollection, hometownSource} from './jiapu/collection.js';
 export {parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection} from './jiapu/collection.js';
 import {descentTerm} from './jiapu/layout/family-logic.js';
 
@@ -91,6 +91,12 @@ export function collectionPanel(collection, id, h, generation = '') {
   const years = dates.some(Boolean) ? dates.map(y => h(y || '？')).join('–') : '生卒未詳';
   const heading = '<div class="collection-meta">' + bio + '</div><h2>' +
     (p.title ? h(p.title) + ' ' : generation ? '<small>' + h(generation) + '</small> ' : '') + h(p.name) + '</h2>' + years + cite(p);
+  const source = hometownSource(collection.people,id);
+  const origin = source && profiles.get(source.id);
+  const hometown = origin ? '<div>籍貫　' + h(origin.hometown) + (origin.id === id ? '' :
+    ' <small>據<a href="' + link(origin.id) + '">' + h(origin.name) + '</a>推定</small>' + cite(origin)) + '</div>' : '';
+  const residences = p.residences.map(e =>
+    '<li>' + (Number.isInteger(e.year) ? e.year+' ' : '') + h(e.type) + qualification(e.status) + cite(e) + '</li>');
   const exams = p.exams.map(e => {
     const when = Number.isInteger(e.year) && e.status === 'accepted'
       ? '<button type="button" data-at-year="' + e.year + '">' + e.year + '</button>'
@@ -124,9 +130,9 @@ export function collectionPanel(collection, id, h, generation = '') {
     return '<li><a target="_blank" rel="noopener noreferrer" href="' + h(url.href) + '">' + label + '</a></li>';
   });
   const list = (name,rows) => rows.length ? '<h3>' + name + '</h3><ul>' + rows.join('') + '</ul>' : '';
-  return '<section class="collection-profile">' + heading +
+  return '<section class="collection-profile">' + heading + hometown +
     '<div class="jp-links"><a href="' + link(id) + '">此人連結</a></div>' +
-    list('科舉',exams) + list('親屬',links) + '<h3>出處</h3><ol>' + sources.join('') + '</ol>' +
+    list('居遷',residences) + list('科舉',exams) + list('親屬',links) + '<h3>出處</h3><ol>' + sources.join('') + '</ol>' +
     '<a class="collection-meta" target="_blank" rel="noopener noreferrer" href="' + dataURL(sha,manifest.id) +
     '">Jiāpu · ' + h(manifest.version) + ' · ' + sha.slice(0,7) + (offlineHead ? '（上次版本）' : '') + '</a></section>';
 }

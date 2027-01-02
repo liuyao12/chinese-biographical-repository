@@ -51,6 +51,58 @@ const manifest = {id:'test',title:'測試',schemaVersion:1,version:'1',groups:{a
   counts:{people:9,events:2,relationships:edges.length,sources:1}};
 const collection = () => ({...collectionTree(people,edges,exams,sources),manifest,sha:'a'.repeat(40)});
 
+test('origins are resolved before pruning and kept separate from the source',()=>{
+  const rows=people.map(p=>({...p}));
+  rows[0].hometown='浙江海寧';
+  rows[2].hometown='江蘇松江府青浦縣';
+  rows[4].hometown='浙江海鹽';
+  const c={...collectionTree(rows,edges,exams,sources),manifest,sha:'a'.repeat(40)};
+  const tree=projectCollection(c,initialFilters(c));
+  assert.equal(tree.people.p3.hometown,'浙江海寧');
+  assert.equal(tree.people.p3.inferredHometown,true);
+  assert.equal(tree.people.p2.hometown,'江蘇松江府青浦縣');
+  assert.equal(tree.people.p2.hometownDisplay,'青浦');
+  assert(!c.people.p3.hometown && !rows[3].hometown && !tree.people.p6.hometown);
+  assert.match(collectionPanel(c,'p3',String),/籍貫　浙江海寧.*某0<\/a>推定/);
+  assert.doesNotMatch(collectionPanel(c,'p2',String),/推定/);
+  rows[1].hometown='順天府宛平縣';
+  const revised={...collectionTree(rows,edges,exams,sources),manifest};
+  assert.equal(projectCollection(revised,initialFilters(revised)).people.p3.hometown,'順天府宛平縣');
+  rows[0].hometown=' ';
+  assert.throws(()=>collectionTree(rows,edges,exams,sources));
+});
+
+test('a son-in-law can use his own child’s recorded origin, never his wife’s',()=>{
+  const rows=people.map(p=>({...p}));
+  rows[0].hometown='浙江海寧';
+  rows[3].hometown='江蘇松江府青浦縣';
+  const family=[rel(0,2),rel(2,1,'spouse'),rel(1,3),rel(2,3)];
+  const project=()=>projectCollection({...collectionTree(rows,family,[],sources),manifest},
+    {people:new Set(['p1']),degrees:new Set()});
+  assert.equal(project().people.p1.hometown,'江蘇松江府青浦縣');
+  assert.equal(project().people.p1.inferredHometown,true);
+  assert(!project().people.p3);
+  rows[5].hometown='江蘇松江府青浦';
+  family.push(rel(1,5));
+  assert.equal(project().people.p1.hometownDisplay,'青浦');
+  rows[5].hometown='山東海豐';
+  assert(!project().people.p1.hometown);
+});
+
+test('documented moves are cited in the addendum without creating exam marks or changing registration',()=>{
+  const rows=people.map(p=>({...p}));
+  rows[0].hometown='浙江海寧';
+  rows[3].alias='憺餘';
+  const move={person:'p3',type:'隨父寓津',status:'accepted',sources:['ref']};
+  const c={...collectionTree(rows,edges,[...exams,move,{...move,type:'遷居宛平',status:'reported'}],sources),manifest,sha:'a'.repeat(40)};
+  const tree=projectCollection(c,initialFilters(c));
+  assert.equal(tree.people.p3.hometown,'浙江海寧');
+  assert.equal(tree.people.p3.addendum,'憺餘 隨父寓津');
+  assert.equal(tree.people.p3.events.length,1);
+  assert.deepEqual(c.profiles.get('p3').exams,[exams[0]]);
+  assert.match(collectionPanel(c,'p3',String),/居遷.*隨父寓津.*<sup.*科舉/);
+});
+
 test('registers separate independent counts, keep attached households and preserve the joint view', () => {
   const rows = people.map((p,i)=>({...p,group:['a','a','inlaw','a','b','a','b','b','c'][i]}));
   rows[0].generation = rows[4].generation = 1;
