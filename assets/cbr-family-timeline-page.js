@@ -524,6 +524,19 @@ function center(state) {
   if (frame) viewport.scrollTo({left:frame.left * unit, top:frame.top * unit});
 }
 
+// An indexed relative can have a profile without a place on the chart.
+// Centre on the closest recorded household, never add a root to satisfy a URL.
+function chartAnchor(collection, scope, id) {
+  if (!id || !scope || scope.visible(id)) return id;
+  const queue = new Set([id]);
+  for (const key of queue) {
+    if (scope.visible(key)) return key;
+    for (const edge of collection.profiles.get(key).links) {
+      if (edge.status !== 'proposed') queue.add(edge.from === key ? edge.to : edge.from);
+    }
+  }
+}
+
 function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   if (session !== state) return;
   const previous = state.layout?.nodes.find(node => node.renderKey === anchorKey);
@@ -559,20 +572,18 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   }
   if (state.collection && !state.db.people[state.focusId]) state.focusId = state.db.activeRootId;
   state.layout = layoutFor(state.db, state);
-  if (state.collection && state.pinned && !focusNode(state) && !state.db.additionalRootIds.includes(state.focusId)) {
-    state.db.additionalRootIds.push(state.focusId);
-    state.layout = layoutFor(state.db, state);
-  }
   const {nodes} = state.layout;
   if (!nodes.length) return;
   const selected = nodes.find(node => node.renderKey === state.selectedKey) || focusNode(state) || nodes[0];
-  state.selectedKey = selected.renderKey;
+  const profile = state.requested && !nodes.some(n=>n.id === state.requested) ? state.requested : undefined;
+  state.selectedKey = profile ? undefined : selected.renderKey;
   const active = document.activeElement;
   const activeKey = active?.dataset.key;
   const container = details.contains(active) ? details : viewport;
   viewport.innerHTML = chartHTML(state);
-  updateDirectory(state,selected.id);
-  updateDetails(state, selected);
+  updateDirectory(state,profile || selected.id);
+  updateDetails(state, profile ? {id:profile} : selected);
+  if (profile && state.opening && window.matchMedia('(max-width: 780px)').matches) details.classList.add('shown');
   delete subject.dataset.i18n;
   subject.textContent = state.registerKey ? state.collection.manifest.groups[state.registerKey] :
     state.collection?.manifest.title || personLabel(state.db.people[state.focusId]) || timelineName(profiles.get(state.id));
@@ -731,7 +742,7 @@ function familyFilters(state) {
       button.onclick = () => {
         if (key === state.registerKey) return;
         state.registerKey = key;
-        state.pinned = state.selectedKey = state.focusId = undefined;
+        state.requested = state.pinned = state.selectedKey = state.focusId = undefined;
         state.overrides.clear();
         search.value = '';
         history.replaceState(null,'',familyLink(manifest.id));
@@ -760,7 +771,7 @@ function familyFilters(state) {
         if (input.checked) choices[kind].add(value);
         else choices[kind].delete(value);
       }
-      state.pinned = undefined;
+      state.requested = state.pinned = undefined;
       state.overrides.clear();
       if (location.hash !== familyLink(manifest.id)) history.replaceState(null,'',familyLink(manifest.id));
       const anchor = state.selectedKey;
@@ -778,7 +789,8 @@ function familyFilters(state) {
     add('degrees',[degree],degree + ' ' + matches.length,hint);
   }
   for (const p of manifest.defaultView.people) {
-    const ids = p.ids ?? [p.id];
+    const ids = (p.ids ?? [p.id]).filter(id=>!choices.scope || choices.scope.visible(id));
+    if (!ids.length) continue;
     if (!branch || ids.some(id=>branch.has(id))) add('people',ids,p.label);
   }
   add('full',['all'],branch ? '本支全部' : '全譜');
@@ -806,7 +818,8 @@ async function openCollection(id) {
     state.collection = collection;
     if (!filterChoices.has(slug)) filterChoices.set(slug,initialFilters(collection));
     state.filters = filterChoices.get(slug);
-    state.pinned = state.focusId = person;
+    state.requested = person;
+    state.pinned = state.focusId = chartAnchor(collection,state.filters.scope,person);
     const {manifest} = collection;
     collectionBar.replaceChildren();
     state.registers = registerViews(collection.people);
@@ -845,7 +858,7 @@ async function openCollection(id) {
         state.filters.full = false;
         state.filters.people.clear();
         state.filters.degrees.clear();
-        state.pinned = state.selectedKey = undefined;
+        state.requested = state.pinned = state.selectedKey = undefined;
         state.overrides.clear();
         history.replaceState(null,'',familyLink(slug));
         state.filterBar.remove();
@@ -952,6 +965,7 @@ workspace.addEventListener('click', async event => {
     if (!canLeave()) return;
     if (editing()) { detailHeader.replaceChildren(); detailSelection = undefined; }
     if (event.target.closest('.jiapu-adoption') && jumpToOther(state,node)) return;
+    state.requested = undefined;
     state.selectedKey = node.renderKey;
     markProfile(node.id);
     for (const control of viewport.querySelectorAll('.timeline-person')) {

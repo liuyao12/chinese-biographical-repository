@@ -103,8 +103,23 @@ test('degree scope connects a husband through his wife and stops at married-in p
   assert.equal(db.people.p5.bioFatherId,undefined);
   assert.equal(db.people.p3.bioFatherId,undefined);
   assert.equal(db.people.p4.motherId,'p2');
-  assert.equal(projectCollection(c,f,'p5').people.p5.bioFatherId,'p6');
-  assert.equal(Object.keys(projectCollection(c,{...f,full:true}).people).length,9);
+  assert.equal(projectCollection(c,f,'p5').people.p5.bioFatherId,undefined);
+  assert.equal(c.people.p5.bioFatherId,'p6');
+  for (const full of [false,true]) for (const pinned of ['p3','p5','p6','p8']) {
+    const projection = projectCollection(c,{...f,full},pinned);
+    assert.deepEqual(projection.additionalRootIds,[]);
+    assert(!projection.people.p6 && !projection.people.p8);
+    for (const showTimeline of [false,true]) for (const showMaternal of [false,true]) {
+      const view = calculateLayout(projection,{...projection,rootId:projection.activeRootId,
+        showSpouses:true,showTimeline,showMaternal});
+      const husbands = view.nodes.filter(n=>n.id==='p3');
+      assert.equal(husbands.length,1);
+      assert(husbands[0].isSpouse && husbands[0].renderKey.startsWith('p2>spouse>'));
+      assert.equal(view.nodes.filter(n=>n.id==='p4').length,Number(showMaternal));
+      assert(!view.nodes.some(n=>n.relationshipCaptionName==='某8' || n.relationshipCaptionName==='某6'));
+    }
+  }
+  assert.match(collectionPanel({...c,sha:'a'.repeat(40)},'p3',String),/某8/);
   f.degrees.clear();
   f.people.add('p3');
   const pair = projectCollection(c,f);

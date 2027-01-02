@@ -108,56 +108,47 @@ function collectionTree(records, relationships, events, sources) {
   return {profiles,refs,people};
 }
 
-// The layout's children array is paternal. Use the evidence links here so
-// descendants of daughters are in scope too, without following marriages upward.
-function lineageScope(profiles) {
-  // An explicit generation anchors a register, never a new parent edge.
-  // Without any anchors there is no basis for picking a side of a marriage.
-  const groups = new Set();
-  for (const p of profiles.values()) if (p.generation) groups.add(p.group);
-  if (!groups.size) return;
-  const members = new Set();
-  for (const p of profiles.values()) if (groups.has(p.group)) members.add(p.id);
+// Mirror Jiāpu traversal. A daughter leads to her husband's household,
+// never to his parents. His children can include stepchildren, whose
+// recorded mother remains in the evidence and is not inferred here.
+function householdScope(people) {
+  if (!Object.values(people).some(p=>p.generation)) return;
+  const registers = registerViews(people);
+  if (!registers.size) return;
+  const native = new Set(), members = new Set(), partners = new Map(), husbands = new Set();
+  for (const p of Object.values(people)) {
+    if (registers.has(p.register)) native.add(p.id);
+  }
+  for (const id of native) members.add(id);
   for (const id of members) {
-    for (const edge of profiles.get(id).links) {
-      if (edge.from === id && edge.status === 'accepted' &&
-          (edge.type === 'parent' || edge.type === 'adoptiveParent')) members.add(edge.to);
+    const p = people[id];
+    const fathers = p.gender === 'female' ? p.spouses || [] : [id];
+    for (const father of fathers) {
+      for (const child of people[father]?.children || []) if (people[child]) members.add(child);
     }
   }
-  const spouses = new Set(), wives = new Map();
   for (const id of members) {
-    const p = profiles.get(id);
-    for (const edge of p.links) {
-      if (edge.type !== 'spouse' || edge.status !== 'accepted') continue;
-      const other = edge.from === id ? edge.to : edge.from;
-      if (members.has(other)) continue;
-      spouses.add(other);
-      if (p.gender === 'female' && profiles.get(other).gender === 'male') {
-        if (!wives.has(other)) wives.set(other,[]);
-        wives.get(other).push(id);
-      }
+    const p = people[id];
+    for (const spouse of p.spouses || []) {
+      if (!people[spouse] || members.has(spouse)) continue;
+      if (!partners.has(spouse)) partners.set(spouse,[]);
+      partners.get(spouse).push(id);
+      if (p.gender === 'female' && people[spouse].gender === 'male') husbands.add(spouse);
     }
   }
-  // Exclude only the outside spouse's upper family. Other independent
-  // registers remain searchable by degree even if they lack a generation.
-  const outside = new Set(spouses);
-  for (const id of outside) {
-    for (const edge of profiles.get(id).links) {
-      if (edge.to !== id || members.has(edge.from) || edge.status === 'proposed') continue;
-      if (['parent','adoptiveParent','ancestor','paternalUncle'].includes(edge.type)) outside.add(edge.from);
-    }
-  }
-  return {outside,spouses,wives};
+  const visible = id => members.has(id) || partners.has(id);
+  return {native,members,partners,husbands,visible};
 }
 
-function initialFilters({manifest,profiles}) {
+function initialFilters({manifest,people}) {
   const options = manifest.defaultView;
-  const scope = options && lineageScope(profiles);
-  return {full:!options, scope, degrees:new Set(options?.degrees), people:new Set(options?.people.flatMap(p => p.ids ?? [p.id]))};
+  const scope = householdScope(people);
+  return {full:!options, scope, degrees:new Set(options?.degrees),
+    people:new Set(options?.people.flatMap(p => p.ids ?? [p.id]).filter(id=>!scope || scope.visible(id)))};
 }
 
 function degreeMatch(p, degree, scope) {
-  return (!scope?.outside.has(p.id) || scope.wives.has(p.id)) &&
+  return (!scope || scope.members.has(p.id) || scope.husbands.has(p.id)) &&
     p.exams.some(e => e.status === 'accepted' && (e.type === degree || degreeOf(e.type) === degree));
 }
 
@@ -206,39 +197,28 @@ function registerViews(people) {
   return views;
 }
 
-// Include the union of the selected paths, even through a non-matching
-// intermediary. Spouses and siblings are not a route to unrelated leaves.
-function projectCollection(collection, filters, pinned, hiddenEvents = new Set(), branch) {
-  const keep = new Set(), scope = filters.full ? undefined : filters.scope;
-  for (const p of collection.profiles.values()) {
-    if (branch && !branch.has(p.id)) continue;
-    if (filters.full || p.id === pinned || filters.people.has(p.id) ||
-        [...filters.degrees].some(degree => degreeMatch(p,degree,scope))) keep.add(p.id);
-  }
-  for (const id of keep) {
-    const p = collection.people[id];
-    for (const wife of scope?.wives.get(id) || []) if (!branch || branch.has(wife)) keep.add(wife);
-    if (scope?.spouses.has(id) && id !== pinned) continue;
-    // Show the named reference without making it a structural parent.
-    for (const claim of p.ancestorClaims || []) if (!branch || branch.has(claim.ancestorId)) keep.add(claim.ancestorId);
-    for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) if (parent && (!branch || branch.has(parent))) keep.add(parent);
-  }
+// Use only the selected households in the layout. The source profiles
+// retain both sides of every relationship for search and citations.
+function householdTree(source,scope,keep,hiddenEvents) {
   const people = Object.create(null);
-  const visible = k => keep.has(k);
-  for (const id of collection.profiles.keys()) {
-    if (!keep.has(id)) continue;
-    const p = collection.people[id];
-    people[id] = {...p, spouses:p.spouses.filter(visible), children:p.children.filter(visible),
-      bioFatherId:visible(p.bioFatherId) ? p.bioFatherId : undefined,
-      motherId:visible(p.motherId) ? p.motherId : undefined,
-      ancestorClaims:p.ancestorClaims?.filter(c => visible(c.ancestorId)),
-      adoptiveFatherIds:p.adoptiveFatherIds.filter(visible), events:p.events.map(e => ({...e,hidden:hiddenEvents.has(e.name)}))};
+  const visible = id => (!keep || keep.has(id)) && (!scope || scope.visible(id));
+  for (const p of Object.values(source)) {
+    if (!visible(p.id)) continue;
+    const partner = scope?.partners.has(p.id);
+    const parent = id => !partner && id && visible(id) ? id : undefined;
+    people[p.id] = {...p, spouses:(p.spouses || []).filter(visible), children:(p.children || []).filter(visible),
+      bioFatherId:parent(p.bioFatherId), motherId:parent(p.motherId),
+      ancestorClaims:p.ancestorClaims?.filter(c => parent(c.ancestorId)),
+      adoptiveFatherIds:(p.adoptiveFatherIds || []).filter(parent),
+      events:(p.events || []).map(e => hiddenEvents ? {...e,hidden:hiddenEvents.has(e.name)} : {...e})};
+    if (p.adoptiveFatherId) people[p.id].adoptiveFatherId = parent(p.adoptiveFatherId);
   }
-  // Keep independent natal lines even when they meet through marriage.
   const roots = [];
   for (const p of Object.values(people)) {
-    if (p.bioFatherId || p.adoptiveFatherIds.length) continue;
+    if (scope && !scope.native.has(p.id)) continue;
+    if (p.bioFatherId || p.adoptiveFatherIds.length || p.adoptiveFatherId) continue;
     if (!p.children.length && p.spouses.some(id => {
+      if (scope && !scope.native.has(id)) return false;
       const partner = people[id];
       return partner.bioFatherId || partner.children.length || partner.adoptiveFatherIds.length || id < p.id;
     })) continue;
@@ -248,4 +228,27 @@ function projectCollection(collection, filters, pinned, hiddenEvents = new Set()
   return {activeRootId,additionalRootIds,people};
 }
 
-export { parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection, registerViews };
+// Include the union of selected paths, including a spouse's attachment
+// to the natal branch even when selected alone or by a deep link.
+function projectCollection(collection, filters, pinned, hiddenEvents = new Set(), branch) {
+  const keep = new Set(), scope = filters.scope || householdScope(collection.people);
+  const eligible = id => (!branch || branch.has(id)) && (!scope || scope.visible(id));
+  for (const p of collection.profiles.values()) {
+    if (!eligible(p.id)) continue;
+    if (filters.full || p.id === pinned || filters.people.has(p.id) ||
+        [...filters.degrees].some(degree => degreeMatch(p,degree,scope))) keep.add(p.id);
+  }
+  for (const id of keep) {
+    const p = collection.people[id];
+    const attachments = scope?.partners.get(id);
+    if (attachments) {
+      for (const spouse of attachments) if (eligible(spouse)) keep.add(spouse);
+      continue;
+    }
+    for (const claim of p.ancestorClaims || []) if (eligible(claim.ancestorId)) keep.add(claim.ancestorId);
+    for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) if (parent && eligible(parent)) keep.add(parent);
+  }
+  return householdTree(collection.people,scope,keep,hiddenEvents);
+}
+
+export { parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection, registerViews, householdScope, householdTree };
