@@ -186,6 +186,51 @@ test('named ancestors across missing generations remain distinct from parents an
   assert.throws(()=>build({...claim,from:'p3',to:'p0',status:'accepted'}));
 });
 
+test('detached great-grandsons pack like sons without creating parent links', () => {
+  // A descendant across missing generations uses the same row allocation
+  // as a son, with its own date/column and no inferred parent.
+  for (const showTimeline of [false,true]) {
+    const makePerson = (id,year,children=[]) => ({
+      id,firstname:id,workspaceId:'test',gender:'male',bYear:String(year),children,spouses:[]
+    });
+    const people = {
+      root:makePerson('root',1680,['elder','younger']),
+      elder:makePerson('elder',1710,['cousin']),
+      cousin:makePerson('cousin',1750,['neighbor']),
+      neighbor:makePerson('neighbor',1790),
+      younger:makePerson('younger',1715,['son']),
+      son:makePerson('son',1740),
+      lower:makePerson('lower',1791),
+      second:makePerson('second',1793)
+    };
+    people.root.generation = 1;
+    for (const p of [people.lower,people.second]) {
+      p.ancestorClaims = [{ancestorId:'younger',generationGap:3,status:'reported'}];
+    }
+    const options = {rootId:'root',additionalRootIds:['lower','second'],showTimeline,showGenerations:true};
+    const layout = calculateLayout({activeRootId:'root',people},options);
+    const find = id => layout.nodes.find(n=>n.id===id);
+    const upper = find('younger'), son = find('son');
+    const step = son.y - upper.y;
+    assert(step > 0);
+    assert.equal(find('lower').y,son.y + step);
+    assert.equal(find('second').y,find('lower').y + step);
+    for (const id of ['lower','second']) {
+      const node = find(id);
+      assert.equal(layout.nodes.filter(n=>n.id===id).length,1);
+      assert(Math.abs(node.y-find('neighbor').y) >= node.h * 1.5);
+      if (!showTimeline) assert.equal(node.x-upper.x,3*(son.x-upper.x));
+      const end = layout.lines.find(l=>l.descendantId===id && l.gapLabel);
+      assert.equal(end.gapLabel,'曾孫');
+      assert.equal(end.x+end.w,node.x+(showTimeline ? 2 : 0));
+      assert.equal(end.y,node.y+node.h/2);
+      assert(!layout.lines.some(l=>l.childId===id));
+      assert(!people[id].bioFatherId && !node.title);
+    }
+    assert.deepEqual(people.younger.children,['son']);
+  }
+});
+
 test('invalid ancestry, broken citations and contradictory parents are rejected', () => {
   for (const bad of [rel(3,0),rel(3,2),rel(4,1),rel(0,99)]) {
     assert.throws(() => collectionTree(people,edges.concat(bad),exams,sources));

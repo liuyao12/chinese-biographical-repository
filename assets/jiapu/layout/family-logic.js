@@ -2935,6 +2935,23 @@ function calculateLayout(db, config) {
     }
     return nextRow;
   };
+  // An isolated descendant gets a normal child slot, without assigning
+  // a father, changing generation evidence or creating a solid child edge.
+  const gapLeaves = new Map(), deferredRoots = new Set(), gapLanes = [];
+  for (const cid of layoutRootIds.slice(1)) {
+    const child = db.people[cid];
+    if (child.bioFatherId || child.motherId || child.adoptiveFatherId || child.adoptiveFatherIds?.length
+        || child.children?.length || child.spouses?.length) continue;
+    for (const claim of child.ancestorClaims || []) {
+      const ancestor = claim.ancestorId;
+      if (ancestor === cid || !db.people[ancestor]) continue;
+      if (!gapLeaves.has(ancestor)) gapLeaves.set(ancestor, []);
+      gapLeaves.get(ancestor).push({cid, claim});
+      deferredRoots.add(cid);
+    }
+  }
+  const gapLead = label => Array.from(label).length * 18 + 26;
+
   const traverse = (id, depth, rowIdx, lineage = 'patrilineal', renderKey = id, directParentId = '', displayParentId = directParentId) => {
     if (visitedTraverse.has(id)) return rowIdx;
     if (expandedHouseholdPersonIds.has(id) && id !== rootId) {
@@ -3391,6 +3408,25 @@ function calculateLayout(db, config) {
 
       }
     }
+    // Use the same row search and depth-first order as sons. In generation
+    // mode the column still reflects the actual number of missing steps.
+    for (const {cid, claim} of gapLeaves.get(id) || []) {
+      if (visitedTraverse.has(cid)) continue;
+      const child = db.people[cid];
+      const column = numbers.get(cid) ? rootDepth(cid) : depth + claim.generationGap;
+      const x = showTimeline ? getTimelineX(cid) : column * INDENT_W;
+      const width = showTimeline ? getTimelineOccupancyWidth(cid, child) : STANDARD_NODE_MIN_W;
+      const row = findTimelineRowForRange(nextAvailableRow, x, width);
+      const index = nodes.length;
+      nextAvailableRow = traverse(cid, depth + 1, row, lineage);
+      const leaf = nodes[index];
+      if (!leaf) continue;
+      leaf.x = x;
+      // Reserve the incoming stroke and its label during compaction. Only
+      // the final dashed path is painted, using the packed coordinates.
+      const left = Math.min(parentIconX, x - gapLead(descentTerm(claim.generationGap, child.gender)));
+      gapLanes.push({type:'branch', x:left, y:leaf.y + rowH / 2, w:x - left});
+    }
     return nextAvailableRow;
   };
 
@@ -3444,13 +3480,17 @@ function calculateLayout(db, config) {
   };
 
   traverse(rootId, rootDepth(rootId), 0);
-  layoutRootIds.slice(1).forEach(id => {
+  const placeRoot = id => {
+    if (visitedTraverse.has(id)) return;
     const nextRow = Math.ceil(Math.max(0, ...nodes.map(node => node.y / rowStep))) + 2;
     traverse(id, rootDepth(id), nextRow);
-  });
+  };
+  layoutRootIds.slice(1).filter(id => !deferredRoots.has(id)).forEach(placeRoot);
+  // Keep the independent entry when its claimed ancestor is out of view.
+  deferredRoots.forEach(placeRoot);
   flushCousinMarriageMergeLines();
   collectSpouseAdoptionTransportLinks();
-  compactFamilyLayout(nodes, lines, {
+  compactFamilyLayout(nodes, gapLanes.length ? lines.concat(gapLanes) : lines, {
     rowStep, rowH,
     widthFor: node => showTimeline
       ? Math.max(node.w || 0, getTimelineLabelOccupancyWidth(node, db.people[node.id], node.adoptionSuffix),
@@ -3680,24 +3720,8 @@ function calculateLayout(db, config) {
   };
   addTimelineAdoptionCrossLinks();
 
-  // These claims do not participate in traversal or parent/child expansion.
-  // Put a detached endpoint beside its counterpart, leaving a clear lane for
-  // the label. Shift existing junctions with their rows, preserving all dates.
+  // Draw references after packing. Never move nodes or existing junctions here.
   const gaps = [];
-  const gapParticipants = new Set();
-  const detached = node => {
-    const p = db.people[node.id];
-    return !node.isSpouse && !gapParticipants.has(node.id) && !p.bioFatherId && !p.motherId
-      && !p.adoptiveFatherIds?.length && !p.children?.length && !p.spouses?.length
-      && occurrencesById.get(node.id).length === 1;
-  };
-  const makeSpace = (at, distance) => {
-    for (const line of lines) {
-      if (line.y >= at) line.y += distance;
-      else if (line.type !== 'branch' && line.y + line.h >= at) line.h += distance;
-    }
-    for (const n of nodes) if (n.y + rowH / 2 >= at) n.y += distance;
-  };
   const seenClaims = new Set();
   for (const lower of nodes) {
     const person = db.people[lower.id];
@@ -3706,33 +3730,20 @@ function calculateLayout(db, config) {
       const key = claim.ancestorId + '>' + lower.id + ':' + claim.generationGap;
       if (!upper || upper.id === lower.id || seenClaims.has(key)) continue;
       seenClaims.add(key);
-      const gap = claim.generationGap;
-      const spacing = rowStep * 2;
-      if (detached(lower)) {
-        makeSpace(upper.y + rowH, spacing);
-        lower.y = upper.y + spacing;
-        if (!showTimeline && !numbers.get(lower.id)) lower.x = upper.x + gap * INDENT_W;
-      } else if (detached(upper)) {
-        makeSpace(lower.y, spacing);
-        upper.y = lower.y - spacing;
-        if (!showTimeline && !numbers.get(upper.id)) upper.x = Math.max(0, lower.x - gap * INDENT_W);
-      }
-      gapParticipants.add(upper.id);
-      gapParticipants.add(lower.id);
-      gaps.push({upper,lower,claim,label:descentTerm(gap,person.gender)});
+      gaps.push({upper,lower,claim,label:descentTerm(claim.generationGap,person.gender)});
     }
   }
   for (const {upper,lower,claim,label} of gaps) {
     const meta = {isDashed:true,isDescentGap:true,ancestorId:upper.id,descendantId:lower.id,
       generationGap:claim.generationGap,claimStatus:claim.status};
-    const ax = upper.x + Math.min(90,Math.max(4,upper.w / 2));
+    const ax = upper.x + TRUNK_OFFSET;
     // End the horizontal stroke at the middle of the left box edge, with
     // room for the relationship above its final dashes.
     const bx = lower.x + (showTimeline ? TIMELINE_YEAR_EDGE_INSET : 0);
     const by = lower.y + rowH / 2;
     const below = lower.y >= upper.y;
     const ay = upper.y + (below ? rowH : 0);
-    const lead = Array.from(label).length * 18 + 26;
+    const lead = gapLead(label);
     let elbow = ax;
     if (bx - ax < lead || Math.abs(lower.y - upper.y) < rowStep) {
       // Backtrack through the inter-row gap for overlapping lifespans.
