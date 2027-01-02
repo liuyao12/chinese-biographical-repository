@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {collectionTree, degreeMatch, initialFilters, projectCollection, loadCollection, collectionPanel} from '../assets/jiapu-data.js';
 import {calculateLayout} from '../assets/jiapu/layout/family-logic.js';
-import {parseCollection} from '../assets/jiapu/collection.js';
+import {parseCollection,registerViews} from '../assets/jiapu/collection.js';
 
 // Synthetic independent lines, a birth and succession pair, and a disputed link.
 const sources = [{id:'ref',title:'測試',url:'javascript:alert(1)'}];
@@ -18,6 +18,28 @@ const manifest = {id:'test',title:'測試',schemaVersion:1,version:'1',groups:{a
   defaultView:{degrees:['進士'],people:[{label:'合選',ids:['p7','p8']}]},
   counts:{people:9,events:2,relationships:edges.length,sources:1}};
 const collection = () => ({...collectionTree(people,edges,exams,sources),manifest,sha:'a'.repeat(40)});
+
+test('registers separate independent counts, keep attached households and preserve the joint view', () => {
+  const rows = people.map((p,i)=>({...p,group:['a','a','inlaw','a','b','a','b','b','c'][i]}));
+  rows[0].generation = rows[4].generation = 1;
+  const c = {...collectionTree(rows,edges,[{...exams[0],type:'解元'}],sources),manifest};
+  const views = registerViews(c.people);
+  assert.deepEqual([...views.keys()],['a','b','c']);
+  assert(views.get('a').has('p2'));
+  const f = initialFilters(c);
+  f.degrees = new Set(['舉人']);
+  assert(degreeMatch(c.profiles.get('p3'),'舉人',f.scope));
+  const a = projectCollection(c,f,undefined,new Set(),views.get('a'));
+  assert.deepEqual(Object.keys(a.people),['p0','p1','p2','p3']);
+  assert.deepEqual(a.people.p3.adoptiveFatherIds,[]);
+  assert.equal(a.people.p3.events[0].name,'舉人');
+  assert.equal(c.profiles.get('p3').exams[0].type,'解元');
+  const b = projectCollection(c,{full:true},undefined,new Set(),views.get('b'));
+  assert.deepEqual(Object.keys(b.people),['p4','p6','p7']);
+  assert.deepEqual(b.people.p4.children,[]);
+  assert.equal(Object.keys(projectCollection(c,{full:true}).people).length,9);
+  assert.deepEqual(c.people.p3.adoptiveFatherIds,['p4']);
+});
 
 test('a local snapshot projects without fetching, drawing or changing its evidence', () => {
   const input = {manifest,people,relationships:edges,events:exams,sources};

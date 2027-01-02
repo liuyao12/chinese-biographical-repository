@@ -26,6 +26,10 @@ main.timeline-shell { margin: 0; padding: 0; max-width: none; }
 .collection-bar, .collection-filters, .collection-filters label { display:flex; align-items:center; }
 .collection-bar { justify-content:space-between; gap:10px; padding:9px 16px; background:#f8faf9; font-size:13px; border-bottom:1px solid var(--rule); }
 .collection-filters { flex-wrap:wrap; gap:6px 14px; }
+.register-switch { display:inline-flex; flex-wrap:wrap; gap:2px; padding:2px; border:1px solid #c7d7d0; border-radius:7px; background:white; }
+.collection-bar .register-switch button { padding:5px 10px; border:0; border-radius:5px; color:#285744; background:transparent; cursor:pointer; font:inherit; font-weight:400; }
+.collection-bar .register-switch button[aria-pressed=true] { background:#28614f; color:white; }
+.register-switch button:focus-visible { outline:2px solid #14533b; outline-offset:2px; }
 .collection-tools { display:flex; gap:9px; }
 .collection-tools label { display:flex; align-items:center; gap:5px; cursor:pointer; }
 .collection-tools input { margin:0; accent-color:#28614f; }

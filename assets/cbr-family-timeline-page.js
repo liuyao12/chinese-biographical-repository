@@ -17,6 +17,7 @@ import {lifetimeTitle, nextYear, nodeAt, personAt, rulerX, rulerYear, validYear}
 import {createCbrTree, treeId, toTreePerson} from './jiapu/layout/cbr-tree.js';
 import {connectorPaint, jiapuNode, nodeBox} from './jiapu-node-box.js';
 import {collectionPanel, degreeMatch, examColors, familyLink, getCatalogue, initialFilters, loadCollection, projectCollection} from './jiapu-data.js';
+import {registerViews} from './jiapu/collection.js';
 
 const byId = id => document.getElementById(id);
 const viewport = byId('timeline-scroll');
@@ -237,11 +238,12 @@ function edgesHTML(lines) {
 
 function chartHTML(state) {
   const {maxR, maxH, rulerTicks, nodes, lines} = state.layout;
-  // The same column can represent different registers.
+  // Generation stripes refer only to this register.
   const byBranch = state.collection && !view.showTimeline;
   const bands = byBranch ? rulerTicks.filter(tick => !tick.tone).map(tick =>
     '<i class="collection-stripe" style="left:' + px(tick.x) + ';width:' + px(rulerTicks[1].x-rulerTicks[0].x) + '"></i>').join('') : '';
-  const ticks = byBranch ? '<span class="collection-ruler">世次依各支原譜</span>' : rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
+  const ticks = byBranch ? '<span class="collection-ruler">' + h(state.registerKey ?
+    state.collection.manifest.groups[state.registerKey] + ' · 世次' : '世次依原譜') + '</span>' : rulerTicks.map(tick => '<span class="timeline-tick' + (tick.isMajor ? ' major' : '') +
     '" style="left:' + px(tick.x + jiapuNode.leftPad + jiapuNode.yearWidth / 2) + '" title="' +
     h(tick.label < 0 ? t('{year} BCE', {year:-tick.label}) : tick.label) + '">' + (view.showTimeline ? Math.abs(tick.label) : h(tick.label)) + '</span>').join('');
   return '<div class="timeline-canvas" style="width:' + px(maxR) + ';height:' + px(maxH) +
@@ -526,7 +528,22 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   if (session !== state) return;
   const previous = state.layout?.nodes.find(node => node.renderKey === anchorKey);
   const {scrollLeft, scrollTop} = viewport;
-  state.db = state.collection ? projectCollection(state.collection,state.filters,state.pinned,hiddenEvents) : project(state.tree.project());
+  if (state.collection) {
+    const split = !view.showTimeline && state.registers.size > 1;
+    if (split && !state.registerKey) {
+      const target = previous?.id || state.pinned || state.focusId;
+      state.registerKey = [...state.registers].find(([,ids])=>ids.has(target))?.[0] || state.registers.keys().next().value;
+    }
+    if (!split) state.registerKey = undefined;
+    if (state.filterKey !== state.registerKey || !state.filterBar) {
+      const bar = familyFilters(state);
+      if (state.filterBar) state.filterBar.replaceWith(bar);
+      else collectionBar.prepend(bar);
+      state.filterBar = bar;
+      state.filterKey = state.registerKey;
+    }
+    state.db = projectCollection(state.collection,state.filters,state.pinned,hiddenEvents,state.registers.get(state.registerKey));
+  } else state.db = project(state.tree.project());
   eventMenu(state.db.people,state.collection);
   if (state.collection && !state.db.activeRootId) {
     state.layout = detailSelection = undefined;
@@ -557,7 +574,8 @@ function refresh(state, anchorKey = state.selectedKey, recenter = false) {
   updateDirectory(state,selected.id);
   updateDetails(state, selected);
   delete subject.dataset.i18n;
-  subject.textContent = state.collection?.manifest.title || personLabel(state.db.people[state.focusId]) || timelineName(profiles.get(state.id));
+  subject.textContent = state.registerKey ? state.collection.manifest.groups[state.registerKey] :
+    state.collection?.manifest.title || personLabel(state.db.people[state.focusId]) || timelineName(profiles.get(state.id));
   paintYear(state);
   details.hidden = false;
   const current = nodes.find(node => node.renderKey === anchorKey);
@@ -698,8 +716,37 @@ function familyFilters(state) {
   bar.setAttribute('role','group');
   bar.setAttribute('aria-label','篩選世系');
   const choices = state.filters;
-  function add(kind, values, label) {
+  const branch = state.registers.get(state.registerKey);
+  if (branch) {
+    const picker = document.createElement('div');
+    picker.className = 'register-switch';
+    picker.setAttribute('role','group');
+    picker.setAttribute('aria-label','切換支系');
+    for (const key of state.registers.keys()) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.register = key;
+      button.textContent = manifest.groups[key];
+      button.setAttribute('aria-pressed',String(key === state.registerKey));
+      button.onclick = () => {
+        if (key === state.registerKey) return;
+        state.registerKey = key;
+        state.pinned = state.selectedKey = state.focusId = undefined;
+        state.overrides.clear();
+        search.value = '';
+        history.replaceState(null,'',familyLink(manifest.id));
+        closePanel();
+        refresh(state,undefined,true);
+        state.filterBar.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
+      };
+      picker.append(button);
+    }
+    bar.append(picker);
+  }
+  if (!manifest.defaultView) return bar;
+  function add(kind, values, label, hint) {
     const container = document.createElement('label');
+    if (hint) container.title = hint;
     const input = document.createElement('input');
     input.type = 'checkbox';
     input.checked = kind === 'full' ? choices.full : values.every(value => choices[kind].has(value));
@@ -724,11 +771,17 @@ function familyFilters(state) {
     bar.append(container);
   }
   for (const degree of manifest.defaultView.degrees) {
-    const count = [...profiles.values()].filter(p => degreeMatch(p,degree,choices.scope)).length;
-    add('degrees',[degree],degree + ' ' + count);
+    const matches = [...profiles.values()].filter(p => (!branch || branch.has(p.id)) && degreeMatch(p,degree,choices.scope));
+    const own = matches.filter(p=>p.group === state.registerKey).length;
+    const hint = branch && own !== matches.length
+      ? manifest.groups[state.registerKey] + '本支 ' + own + ' 人，另含姻親及女系後人 ' + (matches.length-own) + ' 人' : '';
+    add('degrees',[degree],degree + ' ' + matches.length,hint);
   }
-  for (const p of manifest.defaultView.people) add('people',p.ids ?? [p.id],p.label);
-  add('full',['all'],'全譜');
+  for (const p of manifest.defaultView.people) {
+    const ids = p.ids ?? [p.id];
+    if (!branch || ids.some(id=>branch.has(id))) add('people',ids,p.label);
+  }
+  add('full',['all'],branch ? '本支全部' : '全譜');
   return bar;
 }
 
@@ -756,7 +809,7 @@ async function openCollection(id) {
     state.pinned = state.focusId = person;
     const {manifest} = collection;
     collectionBar.replaceChildren();
-    if (manifest.defaultView) collectionBar.append(familyFilters(state));
+    state.registers = registerViews(collection.people);
     const tools = document.createElement('div');
     tools.className = 'collection-tools';
     const label = document.createElement('label');
@@ -795,7 +848,8 @@ async function openCollection(id) {
         state.pinned = state.selectedKey = undefined;
         state.overrides.clear();
         history.replaceState(null,'',familyLink(slug));
-        collectionBar.firstElementChild.replaceWith(familyFilters(state));
+        state.filterBar.remove();
+        state.filterBar = undefined;
         refresh(state);
       };
       tools.append(clear);
@@ -970,7 +1024,7 @@ workspace.addEventListener('change', ({target}) => {
   if (key) view[key] = target.checked;
   else if (kind) return setBands(kind,target.checked);
   else return;
-  if (session?.layout) refresh(session);
+  if (session?.layout || session?.registers) refresh(session);
 });
 for (const button of workspace.querySelectorAll('[data-zoom]')) {
   button.addEventListener('click', () => {

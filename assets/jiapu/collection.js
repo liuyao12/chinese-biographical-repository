@@ -3,6 +3,7 @@
 // Parse one snapshot, then project fresh layout input for each view.
 const personId = /^p[0-9]+$/;
 const exams = new Set(['進士','舉人']);
+const degreeOf = type => type === '解元' ? '舉人' : type;
 const has = (obj,key) => Object.prototype.hasOwnProperty.call(obj,key);
 const text = value => typeof value === 'string' && value.trim().length > 0;
 
@@ -85,8 +86,11 @@ function collectionTree(records, relationships, events, sources) {
     check(profiles.has(event.person) && text(event.type) &&
       ['accepted','reported','alternative'].includes(event.status),event.person);
     profiles.get(event.person).exams.push(event);
-    if (event.status === 'accepted' && exams.has(event.type) && Number.isInteger(event.year)) {
-      people[event.person].events.push({name:event.type,year:String(event.year)});
+    const degree = degreeOf(event.type);
+    const marks = people[event.person].events;
+    if (event.status === 'accepted' && exams.has(degree) && Number.isInteger(event.year) &&
+        !marks.some(m => m.name === degree && m.year === String(event.year))) {
+      marks.push({name:degree,year:String(event.year)});
     }
   }
   const visiting = new Set(), done = new Set();
@@ -154,24 +158,70 @@ function initialFilters({manifest,profiles}) {
 
 function degreeMatch(p, degree, scope) {
   return (!scope?.outside.has(p.id) || scope.wives.has(p.id)) &&
-    p.exams.some(e => e.status === 'accepted' && e.type === degree);
+    p.exams.some(e => e.status === 'accepted' && (e.type === degree || degreeOf(e.type) === degree));
+}
+
+// Group the displays, without changing the recorded descent or inferring a
+// shared ordinal. Never merge independently numbered registers via a spouse.
+function registerViews(people) {
+  const byGroup = new Map(), numbered = new Set(), adjacent = new Map();
+  for (const p of Object.values(people)) {
+    if (!p.register) return new Map();
+    if (!byGroup.has(p.register)) {
+      byGroup.set(p.register,new Set());
+      adjacent.set(p.register,new Set());
+    }
+    byGroup.get(p.register).add(p.id);
+    if (p.generation) numbered.add(p.register);
+  }
+  for (const p of Object.values(people)) {
+    for (const id of [p.bioFatherId,p.motherId,...(p.adoptiveFatherIds || []),...(p.spouses || [])]) {
+      const other = people[id]?.register;
+      if (!other || other === p.register) continue;
+      adjacent.get(p.register).add(other);
+      adjacent.get(other).add(p.register);
+    }
+  }
+  const views = new Map(), seen = new Set();
+  for (const group of byGroup.keys()) if (numbered.has(group)) views.set(group,byGroup.get(group));
+  for (const group of byGroup.keys()) {
+    if (numbered.has(group) || seen.has(group)) continue;
+    const cluster = new Set([group]), anchors = new Set();
+    for (const g of cluster) {
+      seen.add(g);
+      for (const next of adjacent.get(g)) {
+        if (numbered.has(next)) anchors.add(next);
+        else cluster.add(next);
+      }
+    }
+    // A group of in-laws with exactly one attachment follows that register.
+    // Ambiguous ties stay separate. No additional links are introduced.
+    if (anchors.size === 1) {
+      const ids = views.get([...anchors][0]);
+      for (const g of cluster) for (const id of byGroup.get(g)) ids.add(id);
+    } else {
+      for (const g of cluster) views.set(g,byGroup.get(g));
+    }
+  }
+  return views;
 }
 
 // Include the union of the selected paths, even through a non-matching
 // intermediary. Spouses and siblings are not a route to unrelated leaves.
-function projectCollection(collection, filters, pinned, hiddenEvents = new Set()) {
+function projectCollection(collection, filters, pinned, hiddenEvents = new Set(), branch) {
   const keep = new Set(), scope = filters.full ? undefined : filters.scope;
   for (const p of collection.profiles.values()) {
+    if (branch && !branch.has(p.id)) continue;
     if (filters.full || p.id === pinned || filters.people.has(p.id) ||
         [...filters.degrees].some(degree => degreeMatch(p,degree,scope))) keep.add(p.id);
   }
   for (const id of keep) {
     const p = collection.people[id];
-    for (const wife of scope?.wives.get(id) || []) keep.add(wife);
+    for (const wife of scope?.wives.get(id) || []) if (!branch || branch.has(wife)) keep.add(wife);
     if (scope?.spouses.has(id) && id !== pinned) continue;
     // Show the named reference without making it a structural parent.
-    for (const claim of p.ancestorClaims || []) keep.add(claim.ancestorId);
-    for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) if (parent) keep.add(parent);
+    for (const claim of p.ancestorClaims || []) if (!branch || branch.has(claim.ancestorId)) keep.add(claim.ancestorId);
+    for (const parent of [p.bioFatherId,p.motherId,...p.adoptiveFatherIds]) if (parent && (!branch || branch.has(parent))) keep.add(parent);
   }
   const people = Object.create(null);
   const visible = k => keep.has(k);
@@ -198,4 +248,4 @@ function projectCollection(collection, filters, pinned, hiddenEvents = new Set()
   return {activeRootId,additionalRootIds,people};
 }
 
-export { parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection };
+export { parseCollection, collectionTree, initialFilters, degreeMatch, projectCollection, registerViews };
