@@ -315,12 +315,13 @@ span.jiapu-icon { pointer-events: none; }
 .jiapu-adoption {
   margin-left: calc(6 * var(--jiapu-unit));
   padding: 0 calc(3 * var(--jiapu-unit));
-  border: var(--jiapu-unit) solid #c8ced6;
+  border: max(1px, var(--jiapu-unit)) solid #000;
   border-radius: calc(5 * var(--jiapu-unit));
-  background: #f1f3f5;
+  background: transparent;
 }
+.jiapu-label-halo .jiapu-adoption { border-color: transparent; }
 .jiapu-caption { margin-left: calc(8 * var(--jiapu-unit)); }
-.jiapu-adoption:hover { color: var(--blue); border-color: currentColor; }
+.jiapu-label:not(.jiapu-label-halo) .jiapu-adoption:hover { color: var(--blue); }
 .jiapu-life {
   margin-left: calc(14 * var(--jiapu-unit));
   color: #666;
