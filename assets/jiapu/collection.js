@@ -40,7 +40,7 @@ function collectionTree(records, relationships, events, sources) {
     cited(p);
     check(personId.test(p.id) && !profiles.has(p.id) && text(p.name) &&
       ['female','male','unknown'].includes(p.gender),p.id);
-    check([p.alias,p.title,p.hometown].every(t => t == null || text(t)),p.id);
+    check([p.alias,p.title,p.hometown,p.bDate,p.dDate].every(t => t == null || text(t)),p.id);
     check([p.birth,p.death,p.birthCirca].every(n => n == null || Number.isInteger(n)));
     check(p.generation == null || Number.isSafeInteger(p.generation) && p.generation > 0);
     // Earlier releases repeated the generation in the title field.
@@ -49,6 +49,8 @@ function collectionTree(records, relationships, events, sources) {
     people[p.id] = {id:p.id, workspaceId:'jiapu', gender:p.gender, isLiving:false,
       firstname:p.name, surname:'', title, register:p.group, generation:p.generation, addendum:p.alias || '',
       ...(p.hometown ? {hometown:p.hometown.trim()} : {}),
+      ...(p.bDate ? {bDate:p.bDate.trim()} : {}),
+      ...(p.dDate ? {dDate:p.dDate.trim()} : {}),
       bYear:String(p.birth ?? ''), dYear:String(p.death ?? ''),
       children:[], spouses:[], adoptiveFatherIds:[], events:[]};
   }

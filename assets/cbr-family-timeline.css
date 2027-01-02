@@ -40,9 +40,21 @@ main.timeline-shell { margin: 0; padding: 0; max-width: none; }
 .collection-profile { font:16px/1.6 var(--song); }
 .collection-profile small, .collection-meta, .collection-profile sup { font:12px/1.4 system-ui,sans-serif; color:#566575; }
 .collection-profile sup, .collection-profile li small { margin-left:5px; }
-.collection-profile h2 small { font:17px var(--song); }
-.collection-profile .jp-links { margin:10px 0; font:14px system-ui,sans-serif; }
-#timeline-detail-header .collection-profile h3 { border-top:1px solid var(--rule); margin-top:16px; padding:12px 0 4px; color:#245846; }
+.collection-profile .jp-name { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.collection-profile .jp-place { color:var(--muted); margin-left:-.45em; }
+.collection-profile .jp-dates { margin:9px 0 4px; gap:4px 9px; }
+.collection-profile .jp-dates time { font:15px Consolas,monospace; color:#19232d; }
+.collection-profile .jp-original-date { font-size:15px; line-height:1.55; color:#43515e; }
+.collection-profile .jp-links { margin:10px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--rule); }
+.collection-profile .kin-columns h3 { margin-bottom:4px; }
+.collection-profile .kin-card sup { font-size:10px; margin-left:2px; }
+.collection-profile .kin-card { text-decoration:none; }
+.collection-profile .jp-sources { padding:10px 0; margin-top:16px; border:0; border-top:1px solid var(--rule); background:transparent; }
+.collection-profile .jp-sources summary { font:15px/1.6 var(--song); color:#245846; cursor:pointer; }
+.collection-profile ul.jp-records { margin-top:8px; }
+.collection-profile [aria-label="科舉"] { display:flex; gap:4px 12px; flex-wrap:wrap; }
+.collection-profile [aria-label="科舉"] li { border-left:3px solid var(--exam); padding:0 0 0 6px; color:var(--exam); }
+#timeline-detail-header .collection-profile [data-at-year] { color:inherit; font:inherit; }
 .collection-profile ul, .collection-profile ol { margin:0; padding:0; }
 .collection-profile ul { list-style:none; }
 .collection-profile ol { font:13px/1.6 system-ui,sans-serif; padding-left:22px; margin-bottom:16px; }

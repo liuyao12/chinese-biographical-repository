@@ -81,45 +81,109 @@ export function collectionPanel(collection, id, h, generation = '') {
   const link = key => familyLink(manifest.id,key);
   const citations = new Map();
   function cite(row) {
-    return '<sup>' + row.sources.map(key => {
+    const numbers = row.sources.map(key => {
       if (!citations.has(key)) citations.set(key,citations.size + 1);
       return citations.get(key);
-    }).join('·') + '</sup>';
+    }).sort((a,b) => a-b);
+    const ranges = [];
+    for (let i=0; i<numbers.length; i++) {
+      const start = numbers[i];
+      while (numbers[i+1] === numbers[i]+1) i++;
+      ranges.push(start === numbers[i] ? start : start + '–' + numbers[i]);
+    }
+    return '<sup>' + ranges.join('·') + '</sup>';
   }
-  const bio = [manifest.groups[p.group],p.nameStatus ? '姓名待核' : '',p.alias].filter(Boolean).map(h).join(' · ');
-  const dates = [p.birth || (p.birthCirca ? '約' + p.birthCirca : ''),p.death];
-  const years = dates.some(Boolean) ? dates.map(y => h(y || '？')).join('–') : '生卒未詳';
-  const heading = '<div class="collection-meta">' + bio + '</div><h2>' +
-    (p.title ? h(p.title) + ' ' : generation ? '<small>' + h(generation) + '</small> ' : '') + h(p.name) + '</h2>' + years + cite(p);
+  const native = collection.people[id];
+  const years = row => {
+    const birth = row.birth ?? (row.birthCirca ? '約' + row.birthCirca : '');
+    return birth || row.death ? h(birth || '？') + '～' + h(row.death || '？') : '';
+  };
+  const gender = p.gender === 'female' ? '女' : p.gender === 'male' ? '男' : '';
   const source = hometownSource(collection.people,id);
   const origin = source && profiles.get(source.id);
-  const hometown = origin ? '<div>籍貫　' + h(origin.hometown) + (origin.id === id ? '' :
-    ' <small>據<a href="' + link(origin.id) + '">' + h(origin.name) + '</a>推定</small>' + cite(origin)) + '</div>' : '';
+  const home = origin ? '<div class="jp-place" aria-label="籍貫">〔' + h(origin.hometown) + '〕' +
+    (origin.id === id ? '' : '<small>據<a href="' + link(origin.id) + '">' + h(origin.name) +
+    '</a>推定</small>' + cite(origin)) + '</div>' : '';
+  const heading = '<div class="jp-name"><h2>' + (p.title ? '<span>' + h(p.title) + '</span> ' :
+    generation ? '<small>' + h(generation) + '</small> ' : '') + h(p.name) + '</h2>' +
+    (gender ? '<span class="jp-gender ' + p.gender + '">' + gender + '</span>' : '') + '</div>' +
+    (p.alias ? '<div class="jp-addendum">' + h(p.alias) + '</div>' : '');
+  const age = p.birth && p.death && p.death >= p.birth ? '享年 ' + (p.death-p.birth+1) + ' 虛歲' : '';
+  const dates = '<div class="jp-dates"><time>' + (years(p) || (native.bDate || native.dDate ? '' : '生卒未詳')) +
+    '</time>' + age + cite(p) + '</div>' + ['bDate','dDate'].map((key,i) => native[key] ?
+      '<div class="jp-original-date">' + (i ? '卒於' : '生於') + h(native[key]) + '</div>' : '').join('');
   const residences = p.residences.map(e =>
     '<li>' + (Number.isInteger(e.year) ? e.year+' ' : '') + h(e.type) + qualification(e.status) + cite(e) + '</li>');
   const exams = p.exams.map(e => {
-    const when = Number.isInteger(e.year) && e.status === 'accepted'
-      ? '<button type="button" data-at-year="' + e.year + '">' + e.year + '</button>'
-      : h(e.year || e.range?.join('–') || '年份未詳');
-    return '<li>' + when + ' ' + h(e.type) + qualification(e.status) + cite(e) + '</li>';
+    const color = examColors.get(e.type === '解元' ? '舉人' : e.type) || '#475968';
+    const label = h(e.year || e.range?.join('–') || '年份未詳') + ' ' + h(e.type);
+    const chip = Number.isInteger(e.year) && e.status === 'accepted'
+      ? '<button type="button" data-at-year="' + e.year + '">' + label + '</button>' : label;
+    return '<li style="--exam:' + color + '">' + chip + qualification(e.status) + cite(e) + '</li>';
   });
-  const links = p.links.map(edge => {
+
+  // Only follow explicit, accepted parent links. An ancestor across a gap
+  // remains a cited statement, never a parent or a basis for siblings.
+  const accepted = (row,type) => row.links.filter(e => e.status === 'accepted' && e.type === type);
+  const parents = row => accepted(row,'parent').filter(e => e.to === row.id);
+  const card = (row,edge,term = '') => {
+    const life = years(row);
+    return '<div class="kin-row ' + row.gender + '"><a class="kin-card" href="' + link(row.id) +
+      '"><span>' + h(term) + (term ? ' ' : '') + h(row.name) + cite(edge) + '</span>' +
+      (life ? '<time>' + life + '</time>' : '') + '</a></div>';
+  };
+  const group = (label,rows) => rows.length ? '<div class="kin-group"><h3>' + label +
+    '</h3> <div class="kin-list">' + rows.join('') + '</div></div>' : '';
+  const lineage = [];
+  let child = p;
+  for (const label of [native.adoptiveFatherIds.length ? '本生父' : '父','祖父','曾祖父']) {
+    const edge = parents(child).find(e => e.from === collection.people[child.id].bioFatherId);
+    if (!edge) break;
+    child = profiles.get(edge.from);
+    lineage.unshift(group(label,[card(child,edge)]));
+  }
+  const ancestors = lineage.map((row,i) => '<div class="kin-level" style="--indent:' +
+    (12*i) + '%">' + row + '</div>').join('');
+  const mothers = [], spouses = [], children = [], adoptive = [], adopted = [], others = [];
+  const siblings = new Map();
+  for (const edge of parents(p)) {
+    const parent = profiles.get(edge.from);
+    if (parent.gender === 'female') mothers.push(card(parent,edge));
+    for (const sibling of accepted(parent,'parent')) {
+      if (sibling.from === parent.id && sibling.to !== id && !siblings.has(sibling.to))
+        siblings.set(sibling.to,card(profiles.get(sibling.to),sibling));
+    }
+  }
+  for (const edge of p.links) {
     const outgoing = edge.from === id;
     const other = profiles.get(outgoing ? edge.to : edge.from);
+    if (edge.status === 'accepted') {
+      if (edge.type === 'spouse') { spouses.push(card(other,edge)); continue; }
+      if (edge.type === 'parent') {
+        if (outgoing) children.push(card(other,edge,other.gender === 'female' ? '女' : other.gender === 'male' ? '子' : ''));
+        continue;
+      }
+      if (edge.type === 'adoptiveParent') {
+        (outgoing ? adopted : adoptive).push(card(other,edge));
+        continue;
+      }
+    }
     if (edge.type === 'ancestor') {
       const relation = descentTerm(edge.generationGap,profiles.get(edge.to).gender);
       const name = '<a href="' + link(other.id) + '">' + h(other.name) + '</a>';
       const statement = outgoing ? relation + ' ' + name : name + '之' + relation;
-      return '<li>' + statement + qualification(edge.status) + cite(edge) +
-        '<br><small>相隔 ' + edge.generationGap + ' 代' + (edge.sourceTerm ? ' · 原文「' + h(edge.sourceTerm) + '」' : '') + '</small></li>';
+      others.push('<li>' + statement + qualification(edge.status) + cite(edge) +
+        '<br><small>相隔 ' + edge.generationGap + ' 代' + (edge.sourceTerm ? ' · 原文「' + h(edge.sourceTerm) + '」' : '') + '</small></li>');
+      continue;
     }
     let term = kin[edge.type]?.[outgoing ? 0 : 1] || edge.type;
     if (edge.type === 'lineageClaim' && edge.sourceTerm) term += '「' + edge.sourceTerm + '」';
-    if (edge.type === 'parent') term = outgoing ? (other.gender === 'female' ? '女' : '子') :
-      (other.gender === 'female' ? '母' : '父');
-    return '<li>' + h(term) + ' <a href="' + link(other.id) + '">' + h(other.name) + '</a>' +
-      qualification(edge.status) + cite(edge) + '</li>';
-  });
+    others.push('<li>' + h(term) + ' <a href="' + link(other.id) + '">' + h(other.name) + '</a>' +
+      qualification(edge.status) + cite(edge) + '</li>');
+  }
+  const relatives = '<div class="kin-lineage">' + ancestors + '</div><div class="kin-columns"><div>' +
+    group('嗣父',adoptive) + group('母',mothers) + group('配偶',spouses) + group('兄弟姊妹',[...siblings.values()]) +
+    '</div><div>' + group('子女',children) + group('嗣子女',adopted) + '</div></div>';
   const sources = [...citations.keys()].map(key => {
     const s = refs.get(key);
     const label = [s.title,s.volume && '卷' + s.volume,s.pdfPage && '影像' + s.pdfPage].filter(Boolean).map(h).join(' · ');
@@ -129,10 +193,12 @@ export function collectionPanel(collection, id, h, generation = '') {
     if (s.pdfPage && url.hostname === 'commons.wikimedia.org') url.searchParams.set('page',s.pdfPage);
     return '<li><a target="_blank" rel="noopener noreferrer" href="' + h(url.href) + '">' + label + '</a></li>';
   });
-  const list = (name,rows) => rows.length ? '<h3>' + name + '</h3><ul>' + rows.join('') + '</ul>' : '';
-  return '<section class="collection-profile">' + heading + hometown +
-    '<div class="jp-links"><a href="' + link(id) + '">此人連結</a></div>' +
-    list('居遷',residences) + list('科舉',exams) + list('親屬',links) + '<h3>出處</h3><ol>' + sources.join('') + '</ol>' +
-    '<a class="collection-meta" target="_blank" rel="noopener noreferrer" href="' + dataURL(sha,manifest.id) +
-    '">Jiāpu · ' + h(manifest.version) + ' · ' + sha.slice(0,7) + (offlineHead ? '（上次版本）' : '') + '</a></section>';
+  const list = (name,rows) => rows.length ? '<ul class="jp-records" aria-label="' + name + '">' + rows.join('') + '</ul>' : '';
+  return '<section class="collection-profile">' + home + heading + dates +
+    list('居遷',residences) + list('科舉',exams) +
+    '<div class="jp-links"><a href="' + link(id) + '">此人連結</a></div>' + relatives + list('其他親屬',others) +
+    '<details class="jp-sources"><summary>出處 ' + sources.length + '</summary><ol>' + sources.join('') + '</ol></details>' +
+    '<div class="collection-meta">' + h(manifest.groups[p.group]) + (p.nameStatus ? ' · 姓名待核' : '') +
+    ' · <a target="_blank" rel="noopener noreferrer" href="' + dataURL(sha,manifest.id) +
+    '">Jiāpu · ' + h(manifest.version) + ' · ' + sha.slice(0,7) + (offlineHead ? '（上次版本）' : '') + '</a></div></section>';
 }

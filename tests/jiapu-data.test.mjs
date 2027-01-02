@@ -63,7 +63,7 @@ test('origins are resolved before pruning and kept separate from the source',()=
   assert.equal(tree.people.p2.hometown,'江蘇松江府青浦縣');
   assert.equal(tree.people.p2.hometownDisplay,'青浦');
   assert(!c.people.p3.hometown && !rows[3].hometown && !tree.people.p6.hometown);
-  assert.match(collectionPanel(c,'p3',String),/籍貫　浙江海寧.*某0<\/a>推定/);
+  assert.match(collectionPanel(c,'p3',String),/〔浙江海寧〕.*某0<\/a>推定/);
   assert.doesNotMatch(collectionPanel(c,'p2',String),/推定/);
   rows[1].hometown='順天府宛平縣';
   const revised={...collectionTree(rows,edges,exams,sources),manifest};
@@ -100,7 +100,28 @@ test('documented moves are cited in the addendum without creating exam marks or 
   assert.equal(tree.people.p3.addendum,'憺餘 隨父寓津');
   assert.equal(tree.people.p3.events.length,1);
   assert.deepEqual(c.profiles.get('p3').exams,[exams[0]]);
-  assert.match(collectionPanel(c,'p3',String),/居遷.*隨父寓津.*<sup.*科舉/);
+  assert.match(collectionPanel(c,'p3',String),/aria-label="居遷".*隨父寓津.*<sup.*aria-label="科舉"/);
+});
+
+test('source dates survive projection independently from years and are escaped in the read-only profile',()=>{
+  const rows=structuredClone(people);
+  Object.assign(rows[3],{birth:1650,death:1707,bDate:'順治庚寅四月初二日午時',dDate:'康熙丁亥十二月廿一日<test>'});
+  rows[0].dDate='成化年間';
+  rows[1].birth=1620;
+  const c={...collectionTree(rows,edges,exams,sources),manifest,sha:'a'.repeat(40)};
+  const tree=projectCollection(c,initialFilters(c));
+  assert.equal(tree.people.p3.bYear,'1650');
+  assert.equal(tree.people.p3.dDate,rows[3].dDate);
+  const html=collectionPanel(c,'p3',s=>String(s).replaceAll('<','&lt;'),'三世');
+  assert.match(html,/三世.*某3.*1650～1707.*58 虛歲.*生於順治庚寅四月初二日午時.*卒於康熙丁亥十二月廿一日&lt;test>/);
+  assert.match(html,/祖父.*某0.*本生父.*某1.*嗣父.*某4.*母.*某2/);
+  assert.doesNotMatch(html,/<test>/);
+  assert.match(collectionPanel(c,'p0',String),/卒於成化年間/);
+  assert.doesNotMatch(collectionPanel(c,'p1',String),/生於|卒於|虛歲/);
+  for (const bad of ['  ',123,{}]) {
+    rows[3].bDate=bad;
+    assert.throws(()=>collectionTree(rows,edges,exams,sources));
+  }
 });
 
 test('registers separate independent counts, keep attached households and preserve the joint view', () => {
